@@ -4,7 +4,7 @@ Updated: 2026-12-22.
 
 ## Focus
 
-A first release of the political territory set (Stage 1; names: R068) for Track Your Regions. The rules for Stage 1 are decided (D038–D087 in [decisions.md](decisions.md), R045–R068 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
+A first release of the political territory set (Stage 1; names: R068) for Track Your Regions. The rules for Stage 1 are decided (D038–D088 in [decisions.md](decisions.md), R045–R068 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
 
 **The first release is the 2026 edition** (owner, 2026-12-22): the latest facts we have, cutoff 2026-12-31; the next edition is the end of 2027 (D049). The goal is a release TYR can implement points of view on.
 
@@ -29,7 +29,7 @@ Track Your Regions now works with the political territory set directly: its sess
 
 ## Done on 2026-11-20–21
 
-- Names fixed (D087 / R068): base substrate, political territory set, travel canon. Seven places where older rules mix the last two in substance are Q024; the first to decide is whether claims to uninhabited land stay without a territory in the first release. Whether `canon.json` is renamed is asked by TYR (Syncer).
+- Names fixed (D087 / R068): base substrate, political territory set, travel canon. Seven places where older rules mix the last two in substance are Q024; the first to decide is whether claims to uninhabited land stay without a territory in the first release. Shaksgam already has a base unit of its own (GADM `Z02`, 4,577 km², bound to CN), so there the residents test (R051) is the only obstacle, not a missing outline. The import tree is now `political_territory_set.json` (D088).
 - D075 / R061 adopted: every political territory carries an access mark (ordinary, expedition, closed) in `regions.csv`; how to evidence closure is Q022. TYR counts expedition political territories on a line of their own.
 - Own outlines add only land where GADM has none: `geometry/land/<file>` (the outline intersected with World Polygons 11.4). Before this, Northern Cyprus, Somaliland and Essequibo gained their territorial sea.
 - D076 / R062 adopted: every political territory has a `common_name` (CLDR 48 for coded political territories, Wikipedia titles for descriptive area names; TYR request 23).

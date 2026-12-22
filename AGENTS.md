@@ -16,7 +16,7 @@ The owner and the agent work on it together, in conversation. Each question gets
 | whose land it is (Stage 1; released as the package) | political territory set | political territory |
 | where people travel (Stage 2; does not exist yet) | travel canon | travel region |
 
-A separate political territory does not mean a separate country. Do not say "canon" or "region" alone. In Russian: базовая подложка / базовый участок, политическая разбивка / политическая территория, travel-канон / travel-регион. Which older rules hold for which set is Q024. Decisions, dated reports and package file names keep the old words.
+A separate political territory does not mean a separate country. Do not say "canon" or "region" alone. In Russian: базовая подложка / базовый участок, политическая разбивка / политическая территория, travel-канон / travel-регион. Which older rules hold for which set is Q024. Decisions, dated reports and `regions.csv` with its columns keep the old words.
 
 ## Language
 

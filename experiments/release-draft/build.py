@@ -2,7 +2,7 @@
 """Build a draft release package (R059) from the Stage 1 list, the GADM binding and the custom geometries.
 
 Not a release: the inputs are experiment outputs and several tables in inputs/ are reviewed by hand.
-Writes release/ next to this file: canon.json (TYR's import tree), regions.csv, membership.csv, geometry/,
+Writes release/ next to this file: political_territory_set.json (TYR's import tree), regions.csv, membership.csv, geometry/,
 manifest.json, and gaps.csv for what could not be filled.
 
 Membership semantics: a region is the union of its `include` rows minus its `exclude` rows; rows of a custom
@@ -220,7 +220,7 @@ def main() -> None:
     view_name = {p: p.split("/", 1)[1] if "/" in p else p for p in parties}
     own.get("EH", {}).setdefault("EH", "EH")              # an entry's own government, where it has a view
     third = positions.Positions(REPO, view_name)
-    tree_country: dict[str, str] = {}                        # where a disputed region stands in canon.json
+    tree_country: dict[str, str] = {}                        # where a disputed region stands in political_territory_set.json
     views = []                                               # every known view of a disputed region, one row each
     for r in table:
         rid = r["region_id"]
@@ -346,7 +346,7 @@ def main() -> None:
     (OUT / "geometry" / "land").mkdir(exist_ok=True)
     for f in sorted((REPO / "data" / "custom-geometries" / "land").glob("*.geojson")):
         (OUT / "geometry" / "land" / f.name).write_bytes(f.read_bytes())
-    (OUT / "canon.json").write_text(json.dumps(tree, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (OUT / "political_territory_set.json").write_text(json.dumps(tree, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     # the common name of every region (R062, D076): CLDR for coded regions, else a listed Wikipedia title, else the
     # register name
     cldr = json.loads((REPO / "data" / "names" / "cldr-48.0.0-en-territories.json").read_text())

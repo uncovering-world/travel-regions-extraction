@@ -1,8 +1,8 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.16-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.17-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
-The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D087: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
+The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D088: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
 ## How to read the log
 
@@ -823,3 +823,12 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the project itself keeps the name Canonical Travel Regions, and the package keeps `canon.json` and `region_id`, so the old words stay in sight. Renaming files is not decided.
 - Status: accepted.
 - Basis: owner decision, 2026-12-22, confirmed in this repository's conversation ("Да, подтверждаю"). The names were first settled in the Track Your Regions session. The reading table and the explanations in R068 are the agent's.
+
+### D088 — The package's import tree is named after the set it holds
+
+- Decision: `canon.json` in the release package becomes `political_territory_set.json`. A name that brings in another word, such as `tree.json`, is rejected.
+- Rationale: the file holds the political territory set, not the travel canon, and D087 has just fixed one name for each.
+- Rules: R059 (amended), R068.
+- Counterarguments: `region_id` and `regions.csv` keep the old word; they are not part of this decision. A consumer that reads `canon.json` must change the name it reads.
+- Status: accepted.
+- Basis: owner decision, 2026-12-22: the file is to be called what the set is called. The English spelling with underscores is the agent's, after the package's other files.
