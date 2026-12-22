@@ -201,6 +201,8 @@ CU,area/guantanamo-bay,-75.1418079,19.9587501,1.308e-09,0,moved
 CU,area/guantanamo-bay,-75.19125404,19.90680304,1.326e-10,0,moved
 CY,CY,33.8963418,35.0165563,205.8,4080,kept: wider than a rim
 CY,area/akrotiri-dhekelia,33.7170403,35.0373562,13.56,447,moved
+CY,area/akrotiri-dhekelia,33.706376,35.0710584,3.603,392,moved
+CY,area/akrotiri-dhekelia,33.8745101,35.1210511,1.821,243,moved
 CY,area/akrotiri-dhekelia,33.7009802,35.016406,0.6229,318,moved
 CY,area/akrotiri-dhekelia,33.907489,35.0927837,0.2395,173,moved
 CY,area/akrotiri-dhekelia,33.8930666,35.1117737,0.1534,142,moved
@@ -218,8 +220,6 @@ CY,area/cyprus-buffer-zone,33.47752568,35.05426551,5.168e-07,0,moved
 CY,area/cyprus-buffer-zone,33.478612696,35.061758601,1.937e-07,0,moved
 CY,area/cyprus-buffer-zone,33.45950862,35.00434189,1.642e-07,0,moved
 CY,area/cyprus-buffer-zone,33.9093435,35.07058478,8.212e-08,0,moved
-CY,area/northern-cyprus,33.706376,35.0710584,3.603,392,moved
-CY,area/northern-cyprus,33.8745101,35.1210511,1.821,243,moved
 CY,area/northern-cyprus,33.6325511,35.039999,0.01469,15,moved
 CY,area/northern-cyprus,33.4756718,35.0780821,0.0001767,1,moved
 CY,area/northern-cyprus,33.4763425,35.076051,5.104e-05,0,moved
