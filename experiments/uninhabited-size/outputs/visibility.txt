@@ -1,0 +1,18 @@
+Shaksgam | 4577 | IND: desk 19.0px phone 9.1px | CHN: desk 12.0px phone 4.3px | PAK: desk 35.3px phone 18.2px
+Patagonian Ice Field | 1409 | CHL: desk 7.4px phone 6.0px | ARG: desk 8.5px phone 6.9px
+Nelang | 1085 | CHN: desk 5.5px phone 2.0px | IND: desk 8.7px phone 4.2px
+Kaurik+Shipki | 308 | CHN: desk 3.0px phone 1.1px | IND: desk 4.7px phone 2.3px
+Doklam | 269 | CHN: desk 2.6px phone 1.0px | BTN: desk 53.0px phone 17.2px
+Barahoti | 258 | CHN: desk 2.7px phone 1.0px | IND: desk 4.2px phone 2.0px
+Wadi Halfa | 210 | EGY: desk 9.1px phone 4.3px | SDN: desk 6.7px phone 2.9px
+Danube pockets | 100 | HRV: desk 15.8px phone 7.6px | SRB: desk 16.7px phone 10.8px
+Susta | 50 | IND: desk 1.8px phone 0.9px | NPL: desk 9.5px phone 3.1px
+Noktundo | 32 | KOR: desk 7.3px phone 3.3px | RUS: desk 0.2px phone 0.1px
+Ukatny | 14.9 | KAZ: desk 1.3px phone 0.4px | RUS: desk 0.2px phone 0.0px
+Senkaku | 7 | JPN: desk 0.7px phone 0.3px | CHN: desk 0.4px phone 0.2px
+Navassa | 5.4 | HTI: desk 7.2px phone 2.7px | USA: desk 0.1px phone 0.0px
+Dokdo | 0.19 | KOR: desk 0.5px phone 0.2px | JPN: desk 0.1px phone 0.1px
+IND km2 for 5x5 px desktop 365 phone 1585
+CHN km2 for 5x5 px desktop 878 phone 6777
+ARG km2 for 5x5 px desktop 497 phone 753
+CHL km2 for 5x5 px desktop 649 phone 983
