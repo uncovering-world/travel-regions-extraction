@@ -1,6 +1,6 @@
 # Positions of states on disputed regions
 
-What states that are not parties to a dispute say about whose a region is: who recognised whom, who rejects a change of control, who takes no side. The parties' own claims are in the [register of disputed areas](../disputed-areas/README.md).
+What states that are not parties to a dispute say about whose a region is: who recognised whom, who rejects a change of control, who takes no side. A few rows are a party's own claim that needs more than the one passage the register holds (`state` and `country` are the same). Otherwise the parties' claims are in the [register of disputed areas](../disputed-areas/README.md).
 
 | File | Edited by | Content |
 |---|---|---|

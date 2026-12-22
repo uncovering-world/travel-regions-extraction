@@ -330,8 +330,8 @@ def main() -> None:
     last_d = max(re.findall(r"^### (D\d+)", (REPO / "docs" / "decisions.md").read_text(), re.M))
     manifest = {
         # status: "draft" (a consumer loads it for checks and never publishes it) or "release" (TYR request 31)
-        "release": "draft-2026-10-04", "status": "draft",
-        "cutoff": "2025-12-31",
+        "release": "draft-2026-12-22", "status": "draft",
+        "cutoff": "2026-12-31",
         "rules": f"docs/spec.md {spec_version} (D038-{last_d})",
         "registry": {"ISO 3166-1": "iso-codes 4.20.1", "Natural Earth": "v5.1.2"},
         # an edition is identified by (provider, pin); the label is for people (TYR's request after round 13)
@@ -362,6 +362,10 @@ def main() -> None:
                         "table_sha256": file_sha256(added_csv), "pieces": len(added_pieces),
                         "undecided_pieces": sum(p["basis"] == "undecided" for p in added_pieces)}
                        if added_pieces else None),
+        # substrate units no region takes, each with the reason (TYR refuses to publish while one is unexplained)
+        "left_out": [{"source": GADM, "unit": r["gid_0"], "reason": r["basis"]}
+                     for r in read("experiments/release-draft/inputs/gadm_leftovers.csv")
+                     if not r["region"]],
         "counts": {"regions": len(table), "countries_in_tree": len(children),
                    "membership_rows": len(membership), "gaps": len(gaps)},
         "inputs": {rel: hashlib.sha256((REPO / rel).read_bytes()).hexdigest() for rel in INPUTS},

@@ -1,8 +1,8 @@
 {
-  "release": "draft-2026-10-04",
+  "release": "draft-2026-12-22",
   "status": "draft",
-  "cutoff": "2025-12-31",
-  "rules": "docs/spec.md 0.4.13-draft (D038-D083)",
+  "cutoff": "2026-12-31",
+  "rules": "docs/spec.md 0.4.14-draft (D038-D084)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"
@@ -39,6 +39,13 @@
     "pieces": 554407,
     "undecided_pieces": 4
   },
+  "left_out": [
+    {
+      "source": "GADM 4.1",
+      "unit": "XCA",
+      "reason": "GADM: Caspian Sea; water, not a region"
+    }
+  ],
   "counts": {
     "regions": 329,
     "countries_in_tree": 256,
@@ -55,12 +62,12 @@
     "experiments/release-draft/inputs/binding_overrides.csv": "40e00d9e2e4542153e8bf028bcb5f5a317aac74c08f2c338d35be49543a63f2f",
     "experiments/release-draft/inputs/gadm_leftovers.csv": "fc46c06dad74297edff82dd4cfa64535b0ea492125018f6815b1018bd5cef070",
     "data/custom-geometries/sources.csv": "cff61a9b4ee4ff57f8e21f648ad935f402a6d7cbbffa021ef0657367faac9ae7",
-    "experiments/stage1-list/inputs/claims.csv": "edac8180392443ec3f17c05844e23ae36d5a7cda34941abc41a48fb1f8e17a48",
+    "experiments/stage1-list/inputs/claims.csv": "9019d1e17aaad430708738736c291fd6d812d4410f0d133760f165eb026ebfc8",
     "data/custom-geometries/sources.json": "deb6746746918f5b80843053fd8ac5bfa4c72974288dd391e7cdfaeadbe2373d",
     "experiments/expedition-regions/outputs/summary.json": "f7450dac76833cece8353d21dbd3e2a4c962e704f338f74265972b41cd2d40ac",
     "data/names/cldr-48.0.0-en-territories.json": "158c1d575308f7e46912edbeda435c8fe2ef5dad280798231f3a432e406b1807",
     "data/names/common_names.csv": "ceed962b0635ecf036e4040e6766c5dc981671c75c262ac06625e059fe09ef89",
-    "docs/spec.md": "adc561dfaeca9a44a51ac3eaf41181431a091f536a9821d8d6e5a59926f58f8e"
+    "docs/spec.md": "07de6cfb706209377f12ab87d5c38eb9f25b2875488a3f04c1ff6b5d1754bc52"
   },
   "correspondence": "none: first draft"
 }

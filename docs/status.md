@@ -6,11 +6,13 @@ Updated: 2026-12-22.
 
 A first Stage 1 release of the canon for Track Your Regions. The rules for Stage 1 are decided (D038–D084 in [decisions.md](decisions.md), R045–R065 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
 
-**The first release is the 2026 edition** (owner, 2026-12-22): the latest facts we have, cutoff 2026-12-31; the next edition is the end of 2027 (D049). The draft's manifest still says 2025-12-31 and is corrected at the next build. The goal is a release TYR can implement points of view on.
+**The first release is the 2026 edition** (owner, 2026-12-22): the latest facts we have, cutoff 2026-12-31; the next edition is the end of 2027 (D049). The goal is a release TYR can implement points of view on.
 
 ## Done on 2026-12-22
 
-- Views of states that are not parties: until now they repeated the controller. What those states say is now collected in [data/state-positions](../data/state-positions/README.md): `collect.py` reads who recognises whom (10 entities, 1,943 rows) and four UN roll calls (5 regions, 965 rows); statements only reading can find go into `positions.csv` with the `ctr-positions` skill (empty so far). No view reads them yet: how they turn into a view waits for the owner.
+- Views of states that are not parties: until now they repeated the controller. What those states say is now collected in [data/state-positions](../data/state-positions/README.md): `collect.py` reads who recognises whom (10 entities, 1,943 rows) and four UN roll calls (5 regions, 965 rows); statements only reading can find go into `positions.csv` with the `ctr-positions` skill (so far six claims of parties). No view reads them yet: how they turn into a view waits for the owner.
+- Views corrected from sourced claims: Western Sahara east of the berm is Morocco's under Morocco's view; the Sahrawi republic (EH) has a view, both parts its own; the Spratly Islands are China's, Taiwan's and Viet Nam's under theirs (the Philippines, Malaysia and Brunei claim a part or only sea: no country; Brunei has no view of its own any more); the Cyprus buffer zone is Cyprus's under its view.
+- `manifest.json`: cutoff 2026-12-31, and `left_out` names the one GADM unit no region takes (the Caspian Sea).
 
 Track Your Regions now works with the canon directly: its session for the revised catalogue model (TYR #2634) sends requests and defects by cross-session message. Its list of requests is local to TYR (`docs/local/research/2634-method/v9/canon-requests.md` in that repository). TYR has adopted D049: a trip's date picks the release of its year, so no dated attribution periods are needed. Catalogue points for R060 are a read-only snapshot under `~/tyr-exports/`; OSM extracts come from the dev stack's keeper (the Syncer session), one batched request per planet pass.
 
@@ -48,7 +50,6 @@ Track Your Regions now works with the canon directly: its session for the revise
 
 - Release draft (#22), open items:
   - D081 built (`added_land_D081.py`); Minerva Reefs and Imia/Kardak stay undecided until a holder is sourced; TYR needs no country per view for special places (its rule O1: the land counts for the holder under every view); the added land is joined into the release draft (`membership.csv` precedence 3, `manifest.json` `added_land`, the 4 undecided pieces in `gaps.csv`); Roca Partida is not in World Polygons and needs another source;
-  - Western Sahara under Morocco's view (needs Morocco's claim to the whole territory as a sourced register fact);
   - Hans Island (is the 2022 agreement in force?): the Folketing consented on 19 December 2023 (ft.dk, B 14, 2023-24 session, timetable; read through en.wikipedia Hans Island, revision 1386274128, 2026-11-22); Greenland's Inatsisartut approved it on 31 May 2023 (naalakkersuisut.gl); Canada's ratification and the date of entry into force are not found (Global Affairs Canada's treaty database was unavailable on 2026-11-22). Uninhabited, 1.3 km²: kept with GL until entry into force is confirmed;
   - 45 unexplained fragments in the display check, mostly real exclaves to list in `inputs/known_fragments.csv`;
   - near Pyla a 0.6 km² part of Cyprus moved to Dhekelia by D073: a village area under R060, to be checked by hand;
