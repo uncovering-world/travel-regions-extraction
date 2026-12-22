@@ -49,6 +49,7 @@ INPUTS = [
     "experiments/release-draft/inputs/leases.csv",
     "experiments/release-draft/inputs/binding_overrides.csv",
     "experiments/release-draft/inputs/gadm_leftovers.csv",
+    "experiments/release-draft/inputs/cut_off_hand.csv",
     "data/state-positions/recognition.csv",
     "data/state-positions/votes.csv",
     "data/state-positions/positions.csv",

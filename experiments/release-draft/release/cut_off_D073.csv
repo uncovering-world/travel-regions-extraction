@@ -871,9 +871,20 @@ IN,area/kalapani,80.7524433,30.3809923,0.6287,181,moved
 IN,area/kalapani,80.7298886,30.4019517,0.1173,82,moved
 IN,area/kalapani,80.8022212,30.3241547,0.06348,95,moved
 IN,area/kalapani,80.8739658,30.3015637,0.0178,39,moved
+KI,PF,-143.0888126,-17.8464235,0.1023,61,moved
+KI,PF,-143.0747076,-17.8340373,0.08819,49,moved
+KI,PF,-143.0689698,-17.8367689,0.0266,44,moved
+KI,PF,-143.0876577,-17.8500601,0.02299,40,moved
+KI,PF,-143.0876838,-17.8517466,0.008566,39,moved
+KI,PF,-143.0822952,-17.843339,0.001361,15,moved
+KI,PF,-143.0664628,-17.8365391,0.0009401,7,moved
+KI,PF,-143.0813248,-17.8424926,6.687e-05,3,moved
 KP,KR,128.000857,38.2878368,7.902,860,moved
 KP,KR,126.7777782,37.9641251,0.06628,54,moved
 KP,area/korean-dmz,128.3628294,38.6283701,0.0006667,10,moved
+LB,area/golan-heights,35.7109892,33.3053569,0.003182,14,moved
+LB,area/golan-heights,35.7082968,33.3031696,0.001295,8,moved
+LB,area/shebaa-farms,35.7144357,33.310117,0.0005459,4,moved
 MD,area/moldovan-held-left-bank,29.3033861,47.2243338,0.7928,310,moved
 MD,area/moldovan-held-left-bank,29.3383313,47.2467226,0.4076,131,moved
 MD,area/moldovan-held-left-bank,29.246547,47.1862624,0.3414,204,moved
@@ -894,6 +905,8 @@ PS,area/east-jerusalem,35.2266451,31.7933943,0.01851,28,moved
 PS,area/east-jerusalem,35.2312016,31.767832,0.01472,42,moved
 PS,area/east-jerusalem,35.2316511,31.7711687,0.005522,18,moved
 PS,area/east-jerusalem,35.2303967,31.7623719,0.002702,9,moved
+RU,SJ,36.7575715,80.1537128,6.124,207,moved
+RU,US,-169.0661206,65.7839642,28.43,1560,moved
 RU,area/kuril-islands,147.8696901,45.394091,1.137,68,moved
 RU,area/kuril-islands,145.5712239,43.7883993,1.159,77,moved
 RU,area/kuril-islands,146.465889,44.4200023,0.5754,48,moved
@@ -910,6 +923,7 @@ RU,area/kuril-islands,147.7023154,45.1486448,0.337,55,moved
 RU,area/kuril-islands,145.9509366,43.4527028,0.3225,82,moved
 RU,area/kuril-islands,147.5790484,44.8383518,0.2833,38,moved
 RU,area/kuril-islands,145.9070746,43.4195814,0.2882,76,moved
+RU,area/kuril-islands,146.7939768,43.7460673,0.261,78,moved
 RU,area/kuril-islands,148.2821064,45.1970442,0.2441,73,moved
 RU,area/kuril-islands,146.0007272,44.3420341,0.2453,36,moved
 RU,area/kuril-islands,148.6470292,45.5309308,0.2319,49,moved
@@ -921,6 +935,7 @@ RU,area/kuril-islands,147.4944356,44.7860789,0.2186,37,moved
 RU,area/kuril-islands,147.8718478,45.2277511,0.212,58,moved
 RU,area/kuril-islands,146.6230431,43.7588567,0.212,66,moved
 RU,area/kuril-islands,147.6403035,45.0764948,0.2057,43,moved
+RU,area/kuril-islands,146.7011594,43.7262072,0.2054,63,moved
 RU,area/kuril-islands,148.422373,45.244593,0.1903,46,moved
 RU,area/kuril-islands,147.6123684,44.879056,0.19,32,moved
 RU,area/kuril-islands,147.1603272,44.7687697,0.1868,43,moved
@@ -1035,6 +1050,7 @@ RU,area/kuril-islands,146.8099819,43.8768437,0.07353,53,moved
 RU,area/kuril-islands,147.1096801,44.5686587,0.07265,32,moved
 RU,area/kuril-islands,146.000695,43.3625979,0.07401,76,moved
 RU,area/kuril-islands,147.4463142,44.9622752,0.07181,40,moved
+RU,area/kuril-islands,146.8528816,43.7902099,0.07277,63,moved
 RU,area/kuril-islands,146.8068141,43.781614,0.07255,32,moved
 RU,area/kuril-islands,147.6638527,45.0857371,0.07012,32,moved
 RU,area/kuril-islands,146.8067819,43.8707998,0.07146,52,moved
@@ -1053,6 +1069,7 @@ RU,area/kuril-islands,148.745108,45.550276,0.06169,30,moved
 RU,area/kuril-islands,146.9335033,44.5919983,0.06247,38,moved
 RU,area/kuril-islands,145.9013833,44.2584694,0.06228,30,moved
 RU,area/kuril-islands,147.5272082,45.110072,0.06047,45,moved
+RU,area/kuril-islands,146.711084,43.732195,0.0617,42,moved
 RU,area/kuril-islands,146.5870739,43.7983704,0.06136,41,moved
 RU,area/kuril-islands,148.8694431,45.4029219,0.0591,38,moved
 RU,area/kuril-islands,146.1711162,44.5126035,0.05993,52,moved
@@ -1113,6 +1130,7 @@ RU,area/kuril-islands,146.8947271,44.5172656,0.04507,44,moved
 RU,area/kuril-islands,148.4968359,45.2578859,0.0443,31,moved
 RU,area/kuril-islands,147.1570968,44.8206723,0.04441,30,moved
 RU,area/kuril-islands,148.5648081,45.4688987,0.0438,29,moved
+RU,area/kuril-islands,146.8016116,43.7592482,0.04509,48,moved
 RU,area/kuril-islands,148.3470266,45.2249288,0.04397,38,moved
 RU,area/kuril-islands,147.2038326,44.7971339,0.04416,37,moved
 RU,area/kuril-islands,147.1729884,44.81674,0.04412,26,moved
@@ -1185,6 +1203,7 @@ RU,area/kuril-islands,146.0171631,44.3875225,0.03313,42,moved
 RU,area/kuril-islands,146.7755631,43.7634394,0.03342,24,moved
 RU,area/kuril-islands,148.6143675,45.4969445,0.03229,27,moved
 RU,area/kuril-islands,146.8216604,43.7897631,0.03317,29,moved
+RU,area/kuril-islands,146.7915912,43.7524466,0.03311,40,moved
 RU,area/kuril-islands,146.0060011,44.3780172,0.03271,35,moved
 RU,area/kuril-islands,147.1904818,44.8015726,0.0322,22,moved
 RU,area/kuril-islands,148.6393202,45.5127715,0.03157,34,moved
@@ -1237,6 +1256,7 @@ RU,area/kuril-islands,147.5100875,44.9926394,0.02735,35,moved
 RU,area/kuril-islands,145.86522,44.030243,0.02776,23,moved
 RU,area/kuril-islands,148.2656913,45.1848581,0.0272,40,moved
 RU,area/kuril-islands,148.3616636,45.2260147,0.02701,25,moved
+RU,area/kuril-islands,146.9119648,43.8175176,0.02764,46,moved
 RU,area/kuril-islands,146.883754,43.8544103,0.02758,22,moved
 RU,area/kuril-islands,145.8655277,44.0220197,0.02748,23,moved
 RU,area/kuril-islands,148.3779484,45.227469,0.02658,19,moved
@@ -1358,6 +1378,7 @@ RU,area/kuril-islands,147.5867415,45.083897,0.01843,17,moved
 RU,area/kuril-islands,148.3263449,45.2224737,0.01838,20,moved
 RU,area/kuril-islands,145.6964663,43.9093443,0.01875,14,moved
 RU,area/kuril-islands,148.4225045,45.3403448,0.01826,27,moved
+RU,area/kuril-islands,146.7923349,43.756244,0.01876,33,moved
 RU,area/kuril-islands,146.9055559,43.8166655,0.01872,31,moved
 RU,area/kuril-islands,146.9134352,43.844965,0.01871,23,moved
 RU,area/kuril-islands,147.7890332,45.2087931,0.01819,18,moved
@@ -1534,6 +1555,7 @@ RU,area/kuril-islands,145.7894591,43.9554001,0.01017,21,moved
 RU,area/kuril-islands,146.4346409,44.3765858,0.01009,16,moved
 RU,area/kuril-islands,146.8433301,43.7902124,0.01019,27,moved
 RU,area/kuril-islands,148.0044151,45.0281827,0.009951,18,moved
+RU,area/kuril-islands,146.6881507,43.7322538,0.01017,20,moved
 RU,area/kuril-islands,146.0100023,44.3725436,0.01005,22,moved
 RU,area/kuril-islands,147.5233965,45.1003494,0.009902,21,moved
 RU,area/kuril-islands,146.0793561,43.4259055,0.01017,16,moved
@@ -1585,6 +1607,7 @@ RU,area/kuril-islands,148.3444562,45.2988103,0.00874,28,moved
 RU,area/kuril-islands,147.4311155,44.7648481,0.008821,17,moved
 RU,area/kuril-islands,148.0554511,45.069017,0.008705,24,moved
 RU,area/kuril-islands,146.4851393,44.3517136,0.008812,26,moved
+RU,area/kuril-islands,146.7036421,43.7286922,0.008877,32,moved
 RU,area/kuril-islands,148.106667,45.2567181,0.008583,17,moved
 RU,area/kuril-islands,146.0868607,43.4270404,0.008829,14,moved
 RU,area/kuril-islands,148.4627731,45.252045,0.008534,14,moved
@@ -1609,6 +1632,7 @@ RU,area/kuril-islands,147.7613004,45.1960189,0.008014,16,moved
 RU,area/kuril-islands,148.2883798,45.2751113,0.007942,13,moved
 RU,area/kuril-islands,146.0901733,43.4420758,0.00817,12,moved
 RU,area/kuril-islands,148.0541534,45.0669001,0.007914,31,moved
+RU,area/kuril-islands,146.7926494,43.7495702,0.008082,33,moved
 RU,area/kuril-islands,146.7265593,43.8471041,0.008061,28,moved
 RU,area/kuril-islands,147.280883,44.6556515,0.007809,18,moved
 RU,area/kuril-islands,146.1899638,44.5002462,0.007788,25,moved
@@ -1858,12 +1882,14 @@ RU,area/kuril-islands,147.95722,45.4206722,0.003733,14,moved
 RU,area/kuril-islands,147.3151157,44.6871798,0.003777,13,moved
 RU,area/kuril-islands,145.9393225,44.1489495,0.003808,8,moved
 RU,area/kuril-islands,145.910277,43.4474132,0.003834,6,moved
+RU,area/kuril-islands,146.9109988,43.8193701,0.0038,13,moved
 RU,area/kuril-islands,146.6191388,43.7425144,0.003796,19,moved
 RU,area/kuril-islands,145.9301886,43.4512709,0.003806,17,moved
 RU,area/kuril-islands,146.2492233,44.2726479,0.003734,12,moved
 RU,area/kuril-islands,146.0770835,43.4177959,0.003786,11,moved
 RU,area/kuril-islands,146.317153,44.4256853,0.00372,13,moved
 RU,area/kuril-islands,145.8773908,44.0206042,0.003737,18,moved
+RU,area/kuril-islands,146.8507813,43.7918616,0.003729,21,moved
 RU,area/kuril-islands,146.0683615,43.430066,0.003695,13,moved
 RU,area/kuril-islands,146.0388159,44.1854226,0.003642,13,moved
 RU,area/kuril-islands,146.6306449,43.7212863,0.003665,19,moved
@@ -1951,6 +1977,7 @@ RU,area/kuril-islands,145.8745939,44.2321641,0.002737,9,moved
 RU,area/kuril-islands,146.2783216,44.4426977,0.002721,12,moved
 RU,area/kuril-islands,148.8567944,45.3664536,0.002671,12,moved
 RU,area/kuril-islands,146.8806962,43.8132538,0.002737,16,moved
+RU,area/kuril-islands,146.6944116,43.7304536,0.002728,11,moved
 RU,area/kuril-islands,146.8169327,43.7891334,0.002722,13,moved
 RU,area/kuril-islands,145.6726132,43.9059876,0.002694,14,moved
 RU,area/kuril-islands,148.2629136,45.2706034,0.00263,18,moved
@@ -2048,6 +2075,7 @@ RU,area/kuril-islands,148.4606762,45.376502,0.001907,13,moved
 RU,area/kuril-islands,146.1267518,44.2662952,0.001941,15,moved
 RU,area/kuril-islands,146.8371116,43.8871633,0.001945,14,moved
 RU,area/kuril-islands,146.3460675,44.3181676,0.001929,9,moved
+RU,area/kuril-islands,146.8400238,43.8015184,0.001945,8,moved
 RU,area/kuril-islands,148.4657763,45.3754142,0.001888,11,moved
 RU,area/kuril-islands,148.8318087,45.4262964,0.001885,9,moved
 RU,area/kuril-islands,146.0570457,44.2190299,0.001923,14,moved
@@ -2141,8 +2169,10 @@ RU,area/kuril-islands,146.0579663,44.2203697,0.001471,7,moved
 RU,area/kuril-islands,145.4475338,43.8601464,0.001465,10,moved
 RU,area/kuril-islands,147.5911927,45.0830252,0.001432,7,moved
 RU,area/kuril-islands,147.284083,44.8775567,0.001436,14,moved
+RU,area/kuril-islands,146.841292,43.8003611,0.001457,5,moved
 RU,area/kuril-islands,145.7596834,43.9292526,0.001453,7,moved
 RU,area/kuril-islands,148.0232931,45.0467553,0.001421,7,moved
+RU,area/kuril-islands,146.7909565,43.7488267,0.001452,5,moved
 RU,area/kuril-islands,148.2052397,45.2626635,0.001414,8,moved
 RU,area/kuril-islands,146.3187271,44.42546,0.001425,10,moved
 RU,area/kuril-islands,146.7462961,43.8291653,0.001434,10,moved
@@ -2195,6 +2225,7 @@ RU,area/kuril-islands,147.0132832,44.6471755,0.001144,6,moved
 RU,area/kuril-islands,148.7309725,45.5468045,0.001126,11,moved
 RU,area/kuril-islands,146.0615235,44.2257628,0.001149,11,moved
 RU,area/kuril-islands,146.036439,43.4179438,0.001163,9,moved
+RU,area/kuril-islands,146.9771492,44.6528726,0.001131,5,moved
 RU,area/kuril-islands,148.533657,45.4489146,0.001106,7,moved
 RU,area/kuril-islands,146.0551557,44.2156362,0.001128,10,moved
 RU,area/kuril-islands,148.1613085,45.2582857,0.001098,4,moved
@@ -2251,6 +2282,7 @@ RU,area/kuril-islands,146.276831,44.4432041,0.0008786,10,moved
 RU,area/kuril-islands,148.4747209,45.3919442,0.0008618,10,moved
 RU,area/kuril-islands,148.1124211,45.2565861,0.0008606,6,moved
 RU,area/kuril-islands,148.4590807,45.3596357,0.000858,7,moved
+RU,area/kuril-islands,146.6914522,43.732647,0.0008816,10,moved
 RU,area/kuril-islands,147.9994831,45.0246332,0.0008507,9,moved
 RU,area/kuril-islands,148.4827114,45.4141298,0.0008444,10,moved
 RU,area/kuril-islands,146.8000557,43.8746346,0.0008594,2,moved
@@ -2469,6 +2501,7 @@ RU,area/kuril-islands,146.8645521,43.8097891,0.0002713,5,moved
 RU,area/kuril-islands,148.1291499,45.2565276,0.0002632,1,moved
 RU,area/kuril-islands,145.5567114,43.7275259,0.0002683,3,moved
 RU,area/kuril-islands,148.4812652,45.2611336,0.0002562,1,moved
+RU,area/kuril-islands,146.8518793,43.7922103,0.0002623,4,moved
 RU,area/kuril-islands,148.6966473,45.5402223,0.0002531,4,moved
 RU,area/kuril-islands,145.423392,43.8455889,0.0002594,1,moved
 RU,area/kuril-islands,146.3311479,43.6194983,0.0002564,3,moved
@@ -2531,6 +2564,7 @@ RU,area/kuril-islands,146.0250355,44.3933157,0.0001524,3,moved
 RU,area/kuril-islands,146.6881657,43.7344091,0.0001537,2,moved
 RU,area/kuril-islands,146.865494,43.8100005,0.0001531,3,moved
 RU,area/kuril-islands,146.1852574,43.4957977,0.0001517,3,moved
+RU,area/kuril-islands,146.8534878,43.7918669,0.0001497,4,moved
 RU,area/kuril-islands,145.5583782,43.7222029,0.0001465,4,moved
 RU,area/kuril-islands,146.0544136,44.2144551,0.0001421,2,moved
 RU,area/kuril-islands,145.8995527,44.1086308,0.0001416,2,moved
@@ -2566,6 +2600,7 @@ RU,area/kuril-islands,146.6758316,43.8269963,0.0001218,3,moved
 RU,area/kuril-islands,146.7342968,43.8506245,0.0001211,3,moved
 RU,area/kuril-islands,146.7490681,43.85751,0.0001207,1,moved
 RU,area/kuril-islands,145.8742632,44.0710575,0.0001198,2,moved
+RU,area/kuril-islands,146.8433758,43.7991947,0.0001195,2,moved
 RU,area/kuril-islands,147.9532394,45.4221526,0.0001162,2,moved
 RU,area/kuril-islands,145.6046892,43.8691802,0.0001188,2,moved
 RU,area/kuril-islands,146.000005,43.372197,0.0001176,2,moved
@@ -2629,6 +2664,7 @@ RU,area/kuril-islands,145.7911846,44.1500528,7.002e-05,1,moved
 RU,area/kuril-islands,147.1990949,44.7524273,6.916e-05,1,moved
 RU,area/kuril-islands,146.3052588,44.4291547,6.936e-05,2,moved
 RU,area/kuril-islands,146.1634159,43.4176239,6.966e-05,2,moved
+RU,area/kuril-islands,146.7012057,43.72867,6.843e-05,1,moved
 RU,area/kuril-islands,146.2949389,43.6246826,6.851e-05,1,moved
 RU,area/kuril-islands,146.7599936,43.8647009,6.558e-05,2,moved
 RU,area/kuril-islands,148.847555,45.3453907,6.379e-05,2,moved
@@ -2728,6 +2764,7 @@ RU,area/kuril-islands,146.0742435,43.423424,1.426e-05,0,moved
 RU,area/kuril-islands,148.684711,45.3364173,1.235e-05,1,moved
 RU,area/kuril-islands,148.1596784,45.1388268,1.2e-05,1,moved
 RU,area/kuril-islands,145.7294416,43.9172314,1.221e-05,1,moved
+RU,area/kuril-islands,146.8492316,43.792822,1.154e-05,1,moved
 RU,area/kuril-islands,148.4624289,45.2512287,1.106e-05,0,moved
 RU,area/kuril-islands,148.863323,45.4714,1.064e-05,1,moved
 RU,area/kuril-islands,147.6192311,44.9332772,1.059e-05,0,moved
@@ -2795,6 +2832,10 @@ RU,area/kuril-islands,148.7111053,45.5416673,4.002e-08,0,moved
 RU,area/kuril-islands,146.9100035,43.8431456,2.208e-08,0,moved
 RU,area/kuril-islands,146.6795842,43.7155571,2.916e-09,0,moved
 RU,area/kuril-islands,147.9538411,45.4215355,1.063e-09,0,moved
+SB,PG,159.459726077,-4.506272326,1.213e-14,0,moved
+SB,PG,159.40982633981844,-4.465842868214251,1.873e-15,0,moved
+SB,PG,159.45194949969266,-4.500565116329838,7.489e-16,0,moved
+SB,PG,159.42851047948884,-4.486022154747344,4.308e-16,0,moved
 SD,CF,23.5510178,8.7307084,41.51,1506,moved
 SD,CF,23.6329633,9.545015,0.825,358,moved
 SD,CF,23.4923455,9.1723529,0.01373,43,moved
@@ -3303,6 +3344,9 @@ SD,area/kafia-kingi,23.6476666,9.3809877,0.0103,38,moved
 SD,area/kafia-kingi,23.9897589,8.7109043,0.008888,22,moved
 SD,area/kafia-kingi,23.970498,8.7230471,0.001069,12,moved
 SD,area/kafia-kingi,23.6358149,9.4648984,0.0005234,4,moved
+SJ,RU,36.7169763,80.1435793,0.2221,36,moved
+SJ,RU,36.7639335,80.1408292,0.1001,24,moved
+SJ,RU,36.6959733,80.1466921,0.01393,16,moved
 SO,DJ,43.1420044,11.2757598,0.02512,35,moved
 SO,DJ,43.1332155,11.2615266,0.02476,21,moved
 SO,DJ,43.1587225,11.3024533,0.02122,42,moved
@@ -3362,6 +3406,23 @@ SY,LB,35.8211401,33.3902698,0.2674,50,moved
 SY,LB,35.815624,33.3717421,0.02986,54,moved
 SY,LB,35.817840974468545,33.377200438686465,1.01e-15,0,moved
 SY,area/undof-zone,35.8183213,33.3650982,0.0939,113,moved
+UM,US,-171.74166699999998,25.764504000000045,3.473e-14,0,moved
+UM,US,-171.7403633210071,25.758257061744597,3.186e-15,0,moved
+US,RU,-169.0735873,65.7435169,0.7265,84,moved
+US,RU,-169.1024719,65.7914731,0.3435,106,moved
+US,RU,-169.0281497,65.7760805,0.2955,103,moved
+US,RU,-169.0345134,65.7663719,0.1848,62,moved
+US,RU,-169.0054272,65.786633,0.09591,55,moved
+US,RU,-169.0951046,65.8047098,0.03924,40,moved
+US,RU,-169.08996,65.8114585,0.02063,40,moved
+US,RU,-169.1115658,65.7700568,0.01418,22,moved
+US,RU,-168.9969093,65.8034194,0.01196,25,moved
+US,RU,-169.0301677,65.8139038,0.007895,14,moved
+US,RU,-168.9990904,65.7983175,0.003123,17,moved
+US,RU,-169.0377133,65.8144635,0.001826,5,moved
+US,RU,-168.9982628,65.7997783,0.001605,12,moved
+US,RU,-169.0400391,65.8144638,0.001508,5,moved
+US,UM,-171.7338036,25.7695134,4.199,788,moved
 UZ,KG,71.0441431,40.2437882,1.245,317,moved
 YE,rule/ye-socotra,53.3199241,12.538333,17.14,527,moved
 YE,rule/ye-socotra,52.2773105,12.2011384,14.89,441,moved

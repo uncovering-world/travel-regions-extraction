@@ -79,7 +79,9 @@ def inner_point(g) -> tuple[float, float]:
 
 
 def polygons(g):
-    return [p for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon" and not p.is_empty]
+    if g.is_empty:
+        return []
+    return [p for part in g.geoms for p in polygons(part)] if hasattr(g, "geoms") else [g] if g.geom_type == "Polygon" else []
 
 
 def split(g):

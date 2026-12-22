@@ -297,6 +297,20 @@
    }
   },
   {
+   "region": "SS",
+   "source": "custom geometry",
+   "unit": "abyei-south-sudan-side.geojson",
+   "polygon_km2": 3872.59,
+   "on_gadm_land_km2": 3884.63,
+   "donors": [
+    "SD"
+   ],
+   "taken_from": {
+    "already its own": 3588.75,
+    "SD": 295.88
+   }
+  },
+  {
    "region": "TF",
    "source": "custom geometry",
    "unit": "bassas-da-india.geojson",
@@ -799,13 +813,13 @@
    "region": "area/kuril-islands",
    "source": "custom geometry",
    "unit": "kuril-islets.geojson",
-   "polygon_km2": 1.58,
-   "on_gadm_land_km2": 1.51,
+   "polygon_km2": 2.33,
+   "on_gadm_land_km2": 2.22,
    "donors": [
     "RU"
    ],
    "taken_from": {
-    "RU": 1.51
+    "RU": 2.22
    }
   },
   {

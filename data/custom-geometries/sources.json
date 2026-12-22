@@ -3121,6 +3121,43 @@
    "file": "northwestern-hawaiian-islands.geojson",
    "notes": "Laysan, Lisianski and Kure, which belong to the State of Hawaii; GADM puts them in its Midway unit. GADM 4.1 files the land under UM; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
    "remnants_to": "UM>US"
+  },
+  {
+   "place": "abyei-south-sudan-side",
+   "region": "SS",
+   "donors": "SD",
+   "rank": 2,
+   "whose_line": "the northern limit of South Sudan beside the Abyei Area, as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 272",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     272
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     27.829,
+     9.335,
+     29.522,
+     10.215
+    ]
+   },
+   "file": "abyei-south-sudan-side.geojson",
+   "notes": "South Sudan beside the Abyei Area: without it a strip GADM files in Sudan would lie between the Area and South Sudan, because the two sources draw the southern limit of the Area differently. The box only limits the file to GADM's district Abyei, whose land it sorts.",
+   "remnants_to": ""
   }
  ]
 }

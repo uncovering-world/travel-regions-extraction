@@ -35,6 +35,7 @@ OUT = ROOT / "cache" / "map"
 # D073 moves a strip or rim, not land: a cut-off part moves only if no point of it lies farther than this from its
 # edge (the radius of the largest circle inside it), i.e. it is a strip at most twice as wide. Wider parts stay with
 # the donor and are listed as kept.
+CUT_OFF_HAND = ROOT / "inputs" / "cut_off_hand.csv"
 RIM_MAX_RADIUS_M = 2000
 
 
@@ -71,17 +72,20 @@ def main():
 
     # 1. GADM rows to regions, by identifiers (united polygons are cached: the step takes minutes)
     united = OUT / f"united-{args.tolerance}.pickle"
-    key = hashlib.sha256((release / "membership.csv").read_bytes()).hexdigest()
+    # the united GADM rows depend only on the GADM rows of the table, not on the own outlines
+    key1 = hashlib.sha256(repr(sorted((m["region_id"], m["unit"], m["role"]) for m in membership
+                                      if m["source"] == "GADM 4.1")).encode()).hexdigest()
+    key = hashlib.sha256((release / "membership.csv").read_bytes() + CUT_OFF_HAND.read_bytes()).hexdigest()
     geoms = None
     if united.exists():
         cached = pickle.loads(united.read_bytes())
-        if cached["key"] == key:
+        if cached["key"] == key1:
             geoms = {rid: wkb.loads(g) for rid, g in cached["geoms"].items()}
             log(f"united regions read from {united.name}")
     if geoms is None:
         geoms = unite(args.tolerance, inc, exc)
         OUT.mkdir(parents=True, exist_ok=True)
-        united.write_bytes(pickle.dumps({"key": key, "geoms": {rid: wkb.dumps(g) for rid, g in geoms.items()}}))
+        united.write_bytes(pickle.dumps({"key": key1, "geoms": {rid: wkb.dumps(g) for rid, g in geoms.items()}}))
     final = OUT / f"final-{args.tolerance}.pickle"
     own_files = sorted((REPO / "data" / "custom-geometries").glob("*.geojson")) + sorted((REPO / "data" / "custom-geometries" / "land").glob("*.geojson"))
     # the cache holds the result of apply_own, so it also depends on that function's code
@@ -290,7 +294,9 @@ def apply_own(geoms, membership, mains=None):
     for rid, parts in own.items():
         geoms[rid] = shapely.make_valid(shapely.union_all(parts + ([geoms[rid]] if rid in geoms else [])))
     log("own geometries applied")
-    moves, kept = cut_off(geoms, start, outlines, mains)
+    with CUT_OFF_HAND.open(encoding="utf-8", newline="") as handle:
+        hand = [(shapely.Point(float(r["lon"]), float(r["lat"])), r["region"]) for r in csv.DictReader(handle)]
+    moves, kept = cut_off(geoms, start, outlines, mains, hand)
     # the list for the consumer comes from the full-precision detail layer (mains given), which covers every own
     # geometry; the simplified full map can detach a strip that stays joined to its donor at full precision
     name = "cut_off_D073.csv" if mains is not None else "cut_off_D073_simplified.csv"
@@ -317,7 +323,10 @@ def inner_point(g) -> tuple[float, float]:
     return c[0], c[1]
 
 def polygons(g) -> list:
-    return [p for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon"] if not g.is_empty else []
+    """The polygons of g, also those nested in a collection (make_valid returns a multipolygon beside a line)."""
+    if g.is_empty:
+        return []
+    return [p for part in g.geoms for p in polygons(part)] if hasattr(g, "geoms") else [g] if g.geom_type == "Polygon" else []
 
 
 def km2(g) -> float:
@@ -333,13 +342,14 @@ def inner_radius_m(g) -> float:
     return r * 111320 * min(1.0, math.cos(math.radians(lat)) or 1.0)
 
 
-def cut_off(geoms, start, outlines, mains=None):
+def cut_off(geoms, start, outlines, mains=None, hand=()):
     """D073: a part of a donor that an own geometry cut off from the donor's main land (a strip, an island's rim) goes
     to the region the outline's source puts there, else to the neighbour with the longest shared border; it stays if
     the outline's source leaves it out on purpose (it lies in a hole of the outline: a settlement excluded from a
     lease, an enclave left out of a district) or if another register area's outline covers it. The outlines we use
     draw only their own region, so outside a hole the source says nothing about the part: the longest border decides.
-    Returns the moves (donor, receiver, part)."""
+    hand: (point, region) from inputs/cut_off_hand.csv — a part holding the point goes to that region (R060: only
+    pieces of 1 km² or more, or with people, a road or a sight). Returns the moves (donor, receiver, part)."""
     donors = sorted({d for _, _, ds in outlines for d in ds if d in geoms})
     ids = sorted(geoms)
     tree = shapely.STRtree([geoms[i] for i in ids])
@@ -356,7 +366,12 @@ def cut_off(geoms, start, outlines, mains=None):
         before = polygons(start[d])
         before_tree = shapely.STRtree(before)
         for p in parts:
-            if p is main or main.intersects(p):
+            # touching the main land at a single point is not being joined to it (the strip along Bir Tawil's east edge)
+            if p is main or (main.intersects(p) and shapely.intersection(main, p).length > 0):
+                continue
+            # land an own outline gave to this region is not cut off from it, although the region is a donor elsewhere
+            # (Big Diomede given to Russia, which is also the donor of the Kuril outline)
+            if any(r == d and o.intersects(p) and shapely.intersection(o, p).area > 0.5 * p.area for r, o, _ in outlines):
                 continue
             # a part the outlines left whole (an island, an exclave) is not cut off
             if any(abs(before[k].area - p.area) <= 1e-12 * max(1.0, before[k].area)
@@ -375,6 +390,7 @@ def cut_off(geoms, start, outlines, mains=None):
             if not shared:
                 continue
             to = max(sorted(shared), key=lambda n: shared[n])
+            to = next((region for point, region in hand if region in geoms and p.intersects(point)), to)
             if any(r != to and r.startswith("area/") and shapely.intersection(o, p).area > 0.01 * p.area
                    for r, o, _ in outlines):
                 log(f"  D073: part of {d} at {c.x:.4f},{c.y:.4f} lies in another register area's outline; kept")

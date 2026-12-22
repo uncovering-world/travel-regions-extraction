@@ -44,7 +44,7 @@ from pathlib import Path
 
 from shapely import make_valid, wkb
 from shapely import clip_by_rect
-from shapely.geometry import LineString, Point, Polygon, mapping, shape
+from shapely.geometry import LineString, Point, Polygon, box as shapely_box, mapping, shape
 from shapely.ops import linemerge, polygonize, substring, unary_union
 
 HERE = Path(__file__).resolve().parent
@@ -416,10 +416,16 @@ def build_place(place: dict, inputs: dict, paths: dict) -> bytes:
             raise SystemExit(f"{place['place']}: {len(parts)} parts contain the {len(points)} points")
         geometry = mapping(unary_union(parts))
         operation += f"; only the parts that contain the points {sel['part_at']}"
+    if "box" in sel:
+        # only the part of the source feature inside a box: a stretch of a country beside another outline of ours
+        geometry = mapping(shape(geometry).intersection(shapely_box(*sel["box"])))
+        operation += f"; only the part inside the box {sel['box']}"
     if "control_line" in sel:
         # D066: the land is divided by a line of control, not outlined: the file is that line, with a point on the
         # holder's side; the consumer splits the donors' substrate units by it and keeps the side with the point
         geometry, operation = control_line(path, sel)
+    if shape(geometry).is_empty:
+        raise SystemExit(f"{place['place']}: the outline is empty")
     geometry = json.loads(json.dumps(geometry))  # tuples -> lists
     props = {k: place[k] for k in CSV_COLUMNS if k not in ("file", "notes", "remnants_to")}
     if "holder_point" in sel:

@@ -50,7 +50,7 @@
   "counts": {
     "regions": 329,
     "countries_in_tree": 256,
-    "membership_rows": 665,
+    "membership_rows": 666,
     "gaps": 4
   },
   "inputs": {
@@ -62,12 +62,13 @@
     "experiments/release-draft/inputs/leases.csv": "aa710ad12ba69798e3ded00ac1d461497d91b9143196d848c9d6d1524e1d44b2",
     "experiments/release-draft/inputs/binding_overrides.csv": "ef9cd9411bd04112d3562807c6ab2cadb20c89cf0d994919f318961a4350aa57",
     "experiments/release-draft/inputs/gadm_leftovers.csv": "fc46c06dad74297edff82dd4cfa64535b0ea492125018f6815b1018bd5cef070",
+    "experiments/release-draft/inputs/cut_off_hand.csv": "5249830b886ce001ebcac2b2919b4e58daf89b8d14f973722691c90108d4e40a",
     "data/state-positions/recognition.csv": "8b3278a82113d17915a17f1b89bf3ed7c5689a0f56aafcbf21869cbcfdd78e06",
     "data/state-positions/votes.csv": "a840d33ce537634f5890f767599ffe2740673d1aaa244de812b81359f3a1630c",
     "data/state-positions/positions.csv": "cb3a2f63b4df97681b20b4f5e05e6c8a4119a68cff67cbe9a6905591e9c4b029",
-    "data/custom-geometries/sources.csv": "c78ad0b56959d862d5011a2725a5eb6a4cef19ef353d61d0a5a4c156882f6190",
+    "data/custom-geometries/sources.csv": "30c1cf4fafd925eb844635520e53097a519ea19bf23e703f4f57367702bd2495",
     "experiments/stage1-list/inputs/claims.csv": "7967285c77e674a073f6d6e0c255e2e740737258c5c9f4a2b8203d9ffcc20998",
-    "data/custom-geometries/sources.json": "75872c284ef8e0b2acd98396222f8b41a51c02f8830d4f858869145b65a6c258",
+    "data/custom-geometries/sources.json": "96d337778541209a71a2c21022f2a2478541645302df57e0313fb1d17eae8457",
     "experiments/expedition-regions/outputs/summary.json": "f7450dac76833cece8353d21dbd3e2a4c962e704f338f74265972b41cd2d40ac",
     "data/names/cldr-48.0.0-en-territories.json": "158c1d575308f7e46912edbeda435c8fe2ef5dad280798231f3a432e406b1807",
     "data/names/common_names.csv": "ceed962b0635ecf036e4040e6766c5dc981671c75c262ac06625e059fe09ef89",
