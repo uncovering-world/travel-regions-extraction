@@ -1,0 +1,234 @@
+{
+ "places": 89,
+ "found_inhabited": [
+  "belize-guatemala-claim",
+  "bhutan-china-north",
+  "estonia-russia-border",
+  "sakteng",
+  "tunbs"
+ ],
+ "area_unknown": [
+  "al-fashaga",
+  "banc-du-geyser",
+  "bosnia-serbia-drina",
+  "chile-peru-land-triangle",
+  "conejo-island",
+  "congo-river-islands",
+  "david-gareja",
+  "doumeira",
+  "durand-line",
+  "estonia-russia-border",
+  "ethiopia-somalia-provisional-line",
+  "fasht-ad-dibal-qitat-jaradah",
+  "guinea-liberia-makona",
+  "isla-suarez",
+  "klek-skolj",
+  "kostajnica-island",
+  "ladakh-lac-buffer-zones",
+  "lake-nyasa-islands",
+  "lebanon-syria-undelimited",
+  "logoba-moyo",
+  "lunkinda-pweto",
+  "margherita-peak",
+  "mekong-islands",
+  "nepal-china-humla",
+  "ntem-island",
+  "orange-river-boundary",
+  "otangav",
+  "point-20",
+  "preah-vihear",
+  "roc-legacy-claims",
+  "sabanerwa",
+  "sarengrad-vukovar-islands",
+  "saudi-uae-border",
+  "sindabezi",
+  "sir-creek",
+  "sudan-south-sudan-other-border-areas",
+  "sveta-gera",
+  "ta-muen-thom-emerald-triangle",
+  "thai-lao-land-border-villages",
+  "tort-kocho-road",
+  "yalu-tumen-islands"
+ ],
+ "thresholds": {
+  "5": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)",
+    "india-china-middle-sector (Barahoti and Lapthal)",
+    "minerva-reefs",
+    "scattered-islands-mozambique-channel",
+    "caspian-islets-ukatny"
+   ],
+   "outline_missing": [
+    "bhutan-china-west",
+    "azerbaijani-held-armenian-border-areas",
+    "wadi-halfa-salient",
+    "croatia-serbia-danube-pockets",
+    "susta",
+    "doi-lang",
+    "noktundo",
+    "wake-island",
+    "senkaku",
+    "navassa",
+    "glorioso-islands"
+   ]
+  },
+  "10": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)",
+    "india-china-middle-sector (Barahoti and Lapthal)",
+    "minerva-reefs",
+    "scattered-islands-mozambique-channel",
+    "caspian-islets-ukatny"
+   ],
+   "outline_missing": [
+    "bhutan-china-west",
+    "azerbaijani-held-armenian-border-areas",
+    "wadi-halfa-salient",
+    "croatia-serbia-danube-pockets",
+    "susta",
+    "doi-lang",
+    "noktundo"
+   ]
+  },
+  "20": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)",
+    "india-china-middle-sector (Barahoti and Lapthal)",
+    "minerva-reefs",
+    "scattered-islands-mozambique-channel"
+   ],
+   "outline_missing": [
+    "bhutan-china-west",
+    "azerbaijani-held-armenian-border-areas",
+    "wadi-halfa-salient",
+    "croatia-serbia-danube-pockets",
+    "susta",
+    "doi-lang",
+    "noktundo"
+   ]
+  },
+  "50": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)",
+    "india-china-middle-sector (Barahoti and Lapthal)"
+   ],
+   "outline_missing": [
+    "bhutan-china-west",
+    "azerbaijani-held-armenian-border-areas",
+    "wadi-halfa-salient",
+    "croatia-serbia-danube-pockets",
+    "susta"
+   ]
+  },
+  "100": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)",
+    "india-china-middle-sector (Barahoti and Lapthal)"
+   ],
+   "outline_missing": [
+    "bhutan-china-west",
+    "azerbaijani-held-armenian-border-areas",
+    "wadi-halfa-salient",
+    "croatia-serbia-danube-pockets"
+   ]
+  },
+  "200": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)",
+    "india-china-middle-sector (Barahoti and Lapthal)"
+   ],
+   "outline_missing": [
+    "bhutan-china-west",
+    "azerbaijani-held-armenian-border-areas",
+    "wadi-halfa-salient"
+   ]
+  },
+  "250": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)",
+    "india-china-middle-sector (Barahoti and Lapthal)"
+   ],
+   "outline_missing": [
+    "bhutan-china-west"
+   ]
+  },
+  "300": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)",
+    "india-china-middle-sector (Kaurik and Shipki)"
+   ],
+   "outline_missing": []
+  },
+  "350": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)"
+   ],
+   "outline_missing": []
+  },
+  "500": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)"
+   ],
+   "outline_missing": []
+  },
+  "1000": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field",
+    "india-china-middle-sector (Nelang)"
+   ],
+   "outline_missing": []
+  },
+  "1200": {
+   "outline_known": [
+    "shaksgam",
+    "southern-patagonian-ice-field"
+   ],
+   "outline_missing": []
+  },
+  "1500": {
+   "outline_known": [
+    "shaksgam"
+   ],
+   "outline_missing": []
+  },
+  "2000": {
+   "outline_known": [
+    "shaksgam"
+   ],
+   "outline_missing": []
+  },
+  "5000": {
+   "outline_known": [],
+   "outline_missing": []
+  }
+ }
+}

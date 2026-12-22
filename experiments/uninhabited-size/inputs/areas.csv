@@ -1,0 +1,29 @@
+area_id,part,area_km2,residents,outline,pressed,source,note
+shaksgam,,4577,no,yes,yes,GADM 4.1 unit Z02 measured on WGS84,"5,180 in the register, 5,316 in Natural Earth; India's foreign ministry called it Indian territory in May 2024 (https://www.thedailystar.net/news/world/news/india-lodges-protest-against-chinas-construction-shaksgam-valley-3600776) and January 2026 (https://www.dawn.com/news/1966730)"
+southern-patagonian-ice-field,,1409,unknown,yes,unchecked,Natural Earth 10m disputed areas v5.1.2 (NE_ID 1729635141),"Undelimited sector of the 1998 agreement; Chile complained of Argentine exercises there (https://www.emol.com/noticias/Nacional/2026/12/09/1219530/cancilleria-reclamo-entrenamientos-argentina-camposhielo.html). No source read says whether anyone lives there. R058 as it stands makes an undelimited stretch a special place"
+india-china-middle-sector,Nelang,1085,unknown,yes,unchecked,GADM 4.1 units Z09 as one piece,"Villages evacuated in 1962 and being resettled (https://etvbharat.com/en/!state/homestays-to-come-up-near-indo-china-border-in-uttarkashi-enn24092603495); one GADM unit of it is 984 km2"
+india-china-middle-sector,Kaurik and Shipki,308,unknown,yes,unchecked,GADM 4.1 units Z04 as one piece,
+india-china-middle-sector,Barahoti and Lapthal,258,unknown,yes,unchecked,GADM 4.1 units Z05 as one piece,"Wikipedia gives 750 km2 for the area China disputes"
+bhutan-china-west,,269,unknown,unknown,unchecked,register,"Natural Earth draws 146 km2"
+bhutan-china-north,,1237,yes,yes,unchecked,Natural Earth 10m disputed areas v5.1.2,"495 km2 in other sources; Chinese villages with new residents, Demalong with 70 families (https://amp.cnn.com/cnn/2024/11/05/asia/china-bhutan-border-dst-intl-hnk): inhabited, so not a case for a size rule"
+wadi-halfa-salient,,210,no,unknown,unchecked,register,"Most of it is under Lake Nasser; 30 to 40 km2 of land is left (https://en.wikipedia.org/w/index.php?title=Wadi_Halfa_Salient&oldid=1375488077)"
+siachen,,1633,no,yes,unchecked,Natural Earth (register field ne_area_km2),"Inside area/indian-jammu-kashmir-ladakh, which has the same holder and claimant: a territory of its own would show nothing new"
+kula-kangri,,400,unknown,unknown,unchecked,register,"Bhutan gave up its claim"
+lake-constance,,473,unknown,unknown,unchecked,register,"Open water; no claim recorded"
+croatia-serbia-danube-pockets,,100,unknown,unknown,unchecked,register,"Up to 140 km2 in other sources"
+azerbaijani-held-armenian-border-areas,,215,unknown,no,unchecked,https://en.wikipedia.org/wiki/2021-present_Armenia-Azerbaijan_border_crisis (source S0019 of the register),"Estimates run from 50 to 215"
+libya-algeria-claim,,32000,unknown,unknown,no,register,"Dormant: no official step recorded"
+libya-niger-tummo,,25000,unknown,unknown,no,register,"Dormant: no official step recorded"
+belize-guatemala-claim,,12272,yes,yes,yes,register,"Toledo District alone has 41,537 people: inhabited, R051 already applies"
+sakteng,,742,yes,yes,yes,register,"About 5,000 people: inhabited, R051 already applies"
+tunbs,,12.3,yes,yes,yes,register,"690 people on Greater Tunb in 2016: inhabited, R051 already applies"
+estonia-russia-border,,,yes,unknown,yes,,"Ivangorod and Pechory are towns: inhabited"
+scattered-islands-mozambique-channel,,44,no,yes,unchecked,GADM 4.1 unit Iles Eparses,"Five separate places; the unit also holds other islands"
+minerva-reefs,,48,no,yes,unchecked,release gaps.csv (World Polygons 11.4),
+caspian-islets-ukatny,,14.9,no,yes,unchecked,https://en.wikipedia.org/wiki/Ukatny_Island (source S0245 of the register),
+moselle-condominium,,6.2,no,yes,no,https://de.wikipedia.org/wiki/Gemeinschaftliches_deutsch-luxemburgisches_Hoheitsgebiet (source S0003 of the register),"A condominium, not a dispute"
+doi-lang,,36,unknown,unknown,unchecked,register field parties,
+bajo-nuevo,,0.01,no,yes,unchecked,own outline,
+scarborough-shoal,,0.36,no,yes,unchecked,own outline,
+serranilla,,0.14,no,yes,unchecked,own outline,
+sapodilla-cayes,,0.2,no,yes,unchecked,own outline,
