@@ -23,6 +23,7 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
+import numpy as np
 import shapely
 from shapely import wkb
 from shapely.geometry import mapping, shape
@@ -90,7 +91,7 @@ def main():
     own_files = sorted((REPO / "data" / "custom-geometries").glob("*.geojson")) + sorted((REPO / "data" / "custom-geometries" / "land").glob("*.geojson"))
     # the cache holds the result of apply_own, so it also depends on that function's code
     import inspect
-    key2 = key + hashlib.sha256(b"".join(f.read_bytes() for f in own_files) + (inspect.getsource(apply_own) + inspect.getsource(cut_off) + inspect.getsource(inner_radius_m) + inspect.getsource(inner_point)
+    key2 = key + hashlib.sha256(b"".join(f.read_bytes() for f in own_files) + (inspect.getsource(apply_own) + inspect.getsource(cut_off) + inspect.getsource(clip) + inspect.getsource(inner_radius_m) + inspect.getsource(inner_point)
                                                                   + repr(RIM_MAX_RADIUS_M)).encode()).hexdigest()
     cached = pickle.loads(final.read_bytes()) if final.exists() else {}
     if cached.get("key") == key2:
@@ -250,7 +251,7 @@ def apply_own(geoms, membership, mains=None):
         geom = shapely.make_valid(shapely.union_all([shape(f["geometry"]) for f in data["features"]]))
         # only the neighbourhood of the piece matters: clip whole countries to its box before any union
         x0, y0, x1, y1 = geom.bounds
-        local = lambda g: shapely.make_valid(shapely.clip_by_rect(g, x0 - 0.1, y0 - 0.1, x1 + 0.1, y1 + 0.1))
+        local = lambda g: shapely.make_valid(clip(g, x0 - 0.1, y0 - 0.1, x1 + 0.1, y1 + 0.1))
         donors = [d for d in m.get("clip_to", "").split() if d in geoms]
         taken = shapely.intersection(geom, shapely.union_all([local(geoms[d]) for d in donors])) if donors else shapely.Polygon()
         near = [local(geoms[ids[i]]) for i in tree.query(geom)]
@@ -342,6 +343,14 @@ def inner_radius_m(g) -> float:
     return r * 111320 * min(1.0, math.cos(math.radians(lat)) or 1.0)
 
 
+def clip(g, x0, y0, x1, y1):
+    """clip_by_rect, or the slower exact intersection where it fails: on some rings GEOS leaves three points and raises."""
+    try:
+        return shapely.clip_by_rect(g, x0, y0, x1, y1)
+    except shapely.errors.GEOSException:
+        return shapely.intersection(shapely.make_valid(g), shapely.box(x0, y0, x1, y1))
+
+
 def cut_off(geoms, start, outlines, mains=None, hand=()):
     """D073: a part of a donor that an own geometry cut off from the donor's main land (a strip, an island's rim) goes
     to the region the outline's source puts there, else to the neighbour with the longest shared border; it stays if
@@ -365,17 +374,22 @@ def cut_off(geoms, start, outlines, mains=None, hand=()):
         shapely.prepare(main)
         before = polygons(start[d])
         before_tree = shapely.STRtree(before)
+        before_areas = shapely.area(np.array(before, dtype=object))
         for p in parts:
+            if p is main:
+                continue
+            # a part the outlines left whole (an island, an exclave) is not cut off; areas are compared first, because
+            # testing thousands of islands against a whole mainland took minutes
+            near_before = before_tree.query(p)
+            same = near_before[np.abs(before_areas[near_before] - p.area) <= 1e-12 * np.maximum(1.0, before_areas[near_before])]
+            if any(before[k].intersects(p) for k in same):
+                continue
             # touching the main land at a single point is not being joined to it (the strip along Bir Tawil's east edge)
-            if p is main or (main.intersects(p) and shapely.intersection(main, p).length > 0):
+            if main.intersects(p) and shapely.intersection(main, p).length > 0:
                 continue
             # land an own outline gave to this region is not cut off from it, although the region is a donor elsewhere
             # (Big Diomede given to Russia, which is also the donor of the Kuril outline)
             if any(r == d and o.intersects(p) and shapely.intersection(o, p).area > 0.5 * p.area for r, o, _ in outlines):
-                continue
-            # a part the outlines left whole (an island, an exclave) is not cut off
-            if any(abs(before[k].area - p.area) <= 1e-12 * max(1.0, before[k].area)
-                   for k in before_tree.query(p, predicate="intersects")):
                 continue
             c = p.representative_point()
             if any(hull.contains(c) and not o.contains(c)
@@ -383,7 +397,7 @@ def cut_off(geoms, start, outlines, mains=None, hand=()):
                 continue                                    # left out by the outline's source: stays
             near = [ids[k] for k in tree.query(p.buffer(1e-6), predicate="intersects") if ids[k] != d]
             x0, y0, x1, y1 = p.bounds
-            shared = {n: shapely.intersection(p.boundary, shapely.clip_by_rect(geoms[n], x0 - 1e-4, y0 - 1e-4, x1 + 1e-4,
+            shared = {n: shapely.intersection(p.boundary, clip(geoms[n], x0 - 1e-4, y0 - 1e-4, x1 + 1e-4,
                                                                                y1 + 1e-4).buffer(1e-6)).length
                       for n in near}
             shared = {n: v for n, v in shared.items() if v > 0}
