@@ -71,4 +71,11 @@ Track Your Regions now works with the political territory set directly: its sess
 
 ## Next step
 
-Answer TYR's open requests and settle a rule for GADM's overlaps. Then add the islands GADM lacks, clear the open items above, cut a first release candidate and answer TYR's remaining requests.
+State at the end of the session of 2026-12-22 (nothing uncommitted, no job running):
+
+1. **Open question to the owner**, asked and not answered: adopt 500 km² for uninhabited disputed land (own territory if the outline is known and the claim is pressed; [check](../experiments/uninhabited-size/README.md))? If yes, record it with `ctr-decide` (R051, R052, R050 as amended by D063; next free D089, R069) and give Shaksgam its territory (GADM `Z02`, now bound to CN). The Southern Patagonian Ice Field (needs R058 changed) and Nelang wait for checks of residents and official steps. Answered so far on Q024: item 7 only in direction ("large, outline known"), and how such territories relate to travel regions is left for later; items 1–6 not discussed.
+2. **Corrections to the release that need no decision** ("To fix before the release" above): the year 2026 in `experiments/stage1-list/run.py` (active-conflict marks must read the last year UCDP has); `inhabited` facts and outlines for southern Belize, Sakteng and Greater Tunb; Ilemi; Puntland once its entry rule is confirmed for the end of 2026. Also found inhabited: the north of the Bhutan–China border ([CNN on Demalong](https://amp.cnn.com/cnn/2024/11/05/asia/china-bhutan-border-dst-intl-hnk)) and Ivangorod with Pechory; whether a rule gives them a territory is not worked out. The two facts tried in a scratch copy imported cleanly with `data/disputed-areas/import_facts.py`. Then rebuild the package, render the map, run every check and look at each changed place.
+3. **Then the owner's word on the release:** manifest `status` `release` and a tag; tell TYR's Syncer session. The list of disputed territories changes with 1 and 2, so nobody should fix the numbers 56 or 329.
+4. **After that, track-your-regions#3398** (passed on by Syncer as the owner's decision; not started): what a reader with no chosen point of view sees for a disputed territory; run the candidate rules over all disputed territories and hand Syncer the report and the list or outlines for the count of places. Write to Syncer when it starts.
+
+Tools on this machine: Python with shapely and pyproj is `~/.cache/ctr-scratch/venv/bin/python`.
