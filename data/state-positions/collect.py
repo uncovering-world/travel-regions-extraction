@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Who recognises whom, from Wikipedia's lists at pinned revisions, and how states voted on resolutions about disputed
-regions, from UN Watch's copies of the roll calls.
+regions, from the UN Digital Library's voting records.
 Writes recognition.csv, votes.csv and LISTS.md.
 
     python3 data/state-positions/collect.py --latest --date YYYY-MM-DD   # move the pins to the current revisions, then build
@@ -12,8 +12,8 @@ It says that no recognition took place, not that the state said anything. The bu
 country name it expects is missing; where a list's own total differs from the rows counted, LISTS.md says so.
 
 A vote is not a statement of whose a region is. `owner_in_title` is the country the resolution's own title gives it to
-("The occupied Syrian Golan"); what a yes to such a text means for a view is the owner's rule. The roll calls are not
-versioned: they are read with --latest and otherwise taken from cache/.
+("The occupied Syrian Golan"); what a yes to such a text means for a view is the owner's rule. The Assembly
+votes on these texts every year: for a new edition put the newest resolution and its record into lists.json.
 """
 from __future__ import annotations
 
@@ -27,6 +27,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ElementTree
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -218,36 +219,48 @@ def build(config: dict) -> tuple[list[dict], list[str]]:
     return rows, notes
 
 
+MARC = {"m": "http://www.loc.gov/MARC21/slim"}
+VOTES = {"Y": "yes", "N": "no", "A": "abstain", None: "absent"}
+
+
 def roll_calls(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
+    """The UN Digital Library's voting records: MARC field 967 is one member state ($c its ISO 3166-1 alpha-3 code, $d its
+    vote, absent if it did not vote), 996 the totals, 791 the resolution, 992 the day."""
     codes, rows, notes = Codes(config), [], []
     un_table = max(tables(page(config["revisions"][config["un_members"]["article"]])), key=lambda t: len(t[2]))
     members = {codes(bare(cells[0])) for _, cells in un_table[2]}
+    with (ROOT.parents[1] / "experiments" / "stage1-world-draft" / "inputs" / "iso3166-1.csv").open(encoding="utf-8") as handle:
+        alpha2 = {r["alpha_3"]: r["alpha_2"] for r in csv.DictReader(handle)}
     for spec in config["votes"]:
-        kept = CACHE / (spec["resolution"].replace("/", "-") + ".html")
+        kept = CACHE / (spec["resolution"].replace("/", "-") + ".xml")
         if fresh or not kept.exists():
-            with urllib.request.urlopen(urllib.request.Request(spec["url"], headers={"User-Agent": AGENT}), timeout=40) as response:
+            CACHE.mkdir(parents=True, exist_ok=True)
+            with urllib.request.urlopen(urllib.request.Request(spec["url"] + "/export/xm", headers={"User-Agent": AGENT}), timeout=40) as response:
                 kept.write_bytes(response.read())
-        markup = kept.read_text(encoding="utf-8")
-        quoted(spec["title"], text(markup), spec["resolution"])
-        full = markup[markup.index('class="voteResults'):]
-        parts = re.split(r'<h3[^>]*><span class="phrase">(\w+)</span><span class="count">(\d+)</span>', full)[1:]
+        record = ElementTree.fromstring(kept.read_bytes())
+
+        def field(tag: str, code: str) -> str:
+            return record.findtext(f".//m:datafield[@tag='{tag}']/m:subfield[@code='{code}']", "", MARC).strip()
+        title, day = field("245", "a").rstrip(" :"), field("992", "a")
+        if (field("791", "a"), title) != (spec["resolution"], spec["title"]):
+            raise SystemExit(f"{spec['resolution']}: the record is {field('791', 'a')} {title!r}")
         voted: dict[str, str] = {}
-        for vote, count, body in zip(parts[::3], parts[1::3], parts[2::3]):
-            names = [text(n) for n in re.findall(r"<li>(.*?)</li>", body.split("</ul>")[0], re.S)]
-            unnamed = [n for n in names if not codes(n)]
-            if unnamed or len(names) != int(count):
-                raise SystemExit(f"{spec['resolution']} {vote}: {len(names)} names for {count} votes; without a code: {unnamed}")
-            for name in names:
-                if codes(name) in voted:
-                    raise SystemExit(f"{spec['resolution']}: {name} stands in two lists")
-                voted[codes(name)] = vote.lower()
+        for state in record.findall(".//m:datafield[@tag='967']", MARC):
+            cell = {x.get("code"): x.text for x in state}
+            if cell["c"] not in alpha2 or alpha2[cell["c"]] in voted:
+                raise SystemExit(f"{spec['resolution']}: no code for {cell} or a second row")
+            voted[alpha2[cell["c"]]] = VOTES[cell.get("d")]
         if set(voted) != members:
             raise SystemExit(f"{spec['resolution']}: the roll call and the UN members differ: {sorted(set(voted) ^ members)}")
+        counts = {vote: sum(v == vote for v in voted.values()) for vote in VOTES.values()}
+        stated = {vote: int(field("996", code) or 0) for vote, code in zip(VOTES.values(), "bcde")}
+        if counts != stated:
+            raise SystemExit(f"{spec['resolution']}: {counts} counted, {stated} stated")
         rows += [{"region_id": region, "state": state, "vote": voted[state], "resolution": spec["resolution"], "title": spec["title"],
                   "owner_in_title": spec["owner"], "source_url": spec["url"], "read_on": config["read_on"]}
                  for region in spec["regions"] for state in sorted(voted)]
-        total = ", ".join(f"{count} {vote.lower()}" for vote, count in zip(parts[::3], parts[1::3]))
-        notes.append(f"- {spec['resolution']} ({', '.join(f'`{x}`' for x in spec['regions'])}): {total}.")
+        total = ", ".join(f"{count} {vote}" for vote, count in counts.items())
+        notes.append(f"- {spec['resolution']}, {day} ({', '.join(f'`{x}`' for x in spec['regions'])}): {total}.")
     return rows, notes
 
 

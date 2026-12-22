@@ -18,7 +18,7 @@ Read 2026-12-22, at the revisions in `pins.json`. 1943 rows.
 
 ## Votes
 
-- A/RES/80/223 (`area/crimea`): 79 yes, 16 no, 73 abstain, 25 absent.
-- A/RES/80/82 (`area/golan-heights`): 146 yes, 6 no, 23 abstain, 18 absent.
-- A/RES/80/81 (`area/east-jerusalem`): 146 yes, 13 no, 17 abstain, 17 absent.
-- A/RES/79/292 (`area/abkhazia`, `area/south-ossetia`): 107 yes, 9 no, 49 abstain, 28 absent.
+- A/RES/81/152, 2026-12-16 (`area/crimea`): 82 yes, 19 no, 74 abstain, 18 absent.
+- A/RES/81/81, 2026-12-07 (`area/golan-heights`): 153 yes, 9 no, 15 abstain, 16 absent.
+- A/RES/81/82, 2026-12-07 (`area/east-jerusalem`): 146 yes, 12 no, 19 abstain, 16 absent.
+- A/RES/80/264, 2026-06-04 (`area/abkhazia`, `area/south-ossetia`): 107 yes, 8 no, 55 abstain, 23 absent.

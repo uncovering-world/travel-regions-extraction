@@ -5,7 +5,7 @@ What states that are not parties to a dispute say about whose a region is: who r
 | File | Edited by | Content |
 |---|---|---|
 | `recognition.csv` | `collect.py` | Who recognises whom, from Wikipedia's lists at the revisions in `pins.json`: `recognises`, `withdrew`, `not_recognised` (no recognition took place; the state need not have said anything) |
-| `votes.csv` | `collect.py` | How every UN member voted on a resolution about a disputed region, and the country the resolution's title gives it to |
+| `votes.csv` | `collect.py` | How every UN member voted on the newest resolution about a disputed region (UN Digital Library), and the country the resolution's title gives it to |
 | `lists.json` | hand | Which lists, sentences and resolutions `collect.py` reads |
 | `LISTS.md` | `collect.py` | Totals, and where a list's own total differs from its rows |
 | `positions.csv` | `check.py --add` | One row per statement, with the speaker, the passage and its source |

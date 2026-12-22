@@ -40,13 +40,13 @@
      "rest": ["recognises", "is not recognised by two UN members, South Korea [ 50 ] [ 51 ] and Japan"]}
   ],
   "votes": [
-    {"resolution": "A/RES/80/223", "url": "https://unwatch.org/database/resoltions/a-res-80-223/", "regions": ["area/crimea"], "owner": "UA",
+    {"resolution": "A/RES/81/152", "url": "https://digitallibrary.un.org/record/4136253", "regions": ["area/crimea"], "owner": "UA",
      "title": "Situation of human rights in the temporarily occupied territories of Ukraine, including the Autonomous Republic of Crimea and the city of Sevastopol"},
-    {"resolution": "A/RES/80/82", "url": "https://unwatch.org/database/resoltions/a-res-80-82/", "regions": ["area/golan-heights"], "owner": "SY",
+    {"resolution": "A/RES/81/81", "url": "https://digitallibrary.un.org/record/4135035", "regions": ["area/golan-heights"], "owner": "SY",
      "title": "The occupied Syrian Golan"},
-    {"resolution": "A/RES/80/81", "url": "https://unwatch.org/database/resoltions/a-res-80-81/", "regions": ["area/east-jerusalem"], "owner": "PS",
+    {"resolution": "A/RES/81/82", "url": "https://digitallibrary.un.org/record/4135036", "regions": ["area/east-jerusalem"], "owner": "PS",
      "title": "Israeli settlements in the Occupied Palestinian Territory, including East Jerusalem, and the occupied Syrian Golan"},
-    {"resolution": "A/RES/79/292", "url": "https://unwatch.org/database/resoltions/a-res-79-292/", "regions": ["area/abkhazia", "area/south-ossetia"], "owner": "GE",
+    {"resolution": "A/RES/80/264", "url": "https://digitallibrary.un.org/record/4115389", "regions": ["area/abkhazia", "area/south-ossetia"], "owner": "GE",
      "title": "Status of internally displaced persons and refugees from Abkhazia, Georgia, and the Tskhinvali region/South Ossetia, Georgia"}
   ],
   "not_a_state": ["Sovereign Military Order of Malta"],
