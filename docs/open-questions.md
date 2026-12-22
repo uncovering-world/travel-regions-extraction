@@ -1,6 +1,6 @@
 # Canonical Travel Regions — open questions of the model
 
-Version: 0.4.6-draft. Date: 2026-12-22. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
+Version: 0.4.7-draft. Date: 2026-12-23. Changes in 0.4.7-draft: Q024 item 7 narrowed by D089. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
 
 The order reflects the potential scale of change to the world map: from a change in the definition of almost all regions to changes in individual classes and in history. These are model questions. "Which document is required now?" and "Where does the line run on date t?" are data tasks, not separate items of this list.
 
@@ -258,6 +258,6 @@ Until D087 one word named the pieces of both sets. Reading every rule on 2026-12
 4. **Identity** (R032): the rules are written for final regions, and the ids shipped are those of political territories. Not decided what happens to `ES` when Stage 2 divides it. Proposal, not adopted: political territories keep their ids; a travel region has its own id and a field naming its political territory.
 5. **Special places** (R046): the parent is a political territory today; for a traveller it would be the travel region.
 6. **Access mark and common name** (R061, R062): written for what a traveller sees, attached to political territories today. R061 says the mark moves to the finest region at Stage 2; R062 says nothing.
-7. **Residents test** (R050–R053): it was adopted for what a visitor meets, and its effect is political: claimed land without civilians gets no territory, so some points of view cannot be assembled (Shaksgam). D063 names this cost for line disputes. Not decided whether it stands for the first release.
+7. **Residents test** (R050–R053): it was adopted for what a visitor meets, and its effect is political: claimed land without civilians gets no territory, so some points of view cannot be assembled (Shaksgam). D063 names this cost for line disputes. Not decided whether it stands for the first release. Narrowed on 2026-12-23 by D089 / R069: large uninhabited claimed land (2,500 km² and more) gets a political territory; smaller land does not. How such territories relate to travel regions stays open.
 
 **Closure criterion:** the owner decides each point; the rules concerned then name the set they mean.

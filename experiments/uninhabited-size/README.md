@@ -47,12 +47,33 @@ The first round only showed where the list does not change; that is no reason fo
 2. **What is seen.** The only effect is the map under a claimant's point of view. Side of the place when the claimant's whole country fits a 1200 × 800 map (`visibility.py`, `outputs/visibility.txt`): Shaksgam 19 px (India), the ice field 7 to 9 px (Chile, Argentina), Nelang 5 to 6 px (China), Kaurik with Shipki and Barahoti 3 px. On maps drawn at that size, with and without the change, Shaksgam shows as a notch in the border and the others are not noticed without a pointer to them.
 3. **Practice.** No source read gives a reason for a number near 500. CShapes codes territorial changes from 10,000 km² "to keep the effort manageable" ([R Journal 2010](https://journal.r-project.org/articles/RJ-2010-004/RJ-2010-004.pdf)). Natural Earth states no minimum and notes that small disputed areas "could be better symbolized with a point symbol" ([10m disputed areas](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/)), which is what special places are.
 
+### Third round, 2026-12-23: which number makes the fewest mistakes?
+
+`optimum.py` (needs shapely and pyproj; `outputs/optimum.txt`) frames each claimant's country as Track Your Regions does (50 px of padding) and calls a place legible when it covers the published minimum legible area of 0.25 cm² (18.9 px a side at 96 px to the inch; [Cornell map-scale table](https://www.css.cornell.edu/faculty/dgr2/_static/files/pdf/MapScales.pdf), "Vink Definition"). A mistake is a legible place left out, or a territory no claimant can see.
+
+All 38 claimed places with a known area, on a 1600 × 1000 map:
+
+| Threshold, km² | Visible, left out | Added, not visible | Mistakes |
+|---|---|---|---|
+| 1 | 0 | 18 | 18 |
+| 50 | 0 | 6 | 6 |
+| 100 | 0 | 5 | 5 |
+| 250 | 2 | 4 | 6 |
+| 500 and 1,000 | 3 | 2 | 5 |
+| 1,400 | 3 | 1 | 4 |
+| **1,410–4,577** | 3 | 0 | **3** |
+| 5,000 | 4 | 0 | 4 |
+
+The three left out (Doklam for Bhutan, the Armenian border heights, the Danube pockets for Croatia) have no checked outline and could not enter at any threshold. Among places with a checked outline the interval makes no mistake.
+
+Inside the interval the number should stand farthest from both neighbours, because areas differ between sources (Shaksgam: 4,577, 5,180 and 5,316 km²). The best is the geometric mean of 1,409 and 4,577, which is 2,539; rounded, **2,500**. It sorts both right even if an area is wrong by a factor of 1.7; 2,000 allows 1.4, 1,500 only 1.06.
+
+Limits: the result needs a large map. At 1200 × 800 Shaksgam measures 18.4 px, just under the published size, and on a phone 7.5 px; the ice field stays at less than half of Shaksgam on both computer screens. Half of the 74 claimants have maps on which less than 643 km² is already legible, so one number is coarse for small countries.
+
 ## Conclusion
 
-500 km², proposed after the first round, is withdrawn: it would add two places whose change nobody sees. If the reason for a territory is that the map under a point of view is visibly wrong, the threshold lies between the ice field (1,409 km²) and Shaksgam (4,577 km²); every value there selects Shaksgam alone. Proposal: **2,000 km²**, outline known, claim pressed.
-
-Strongest argument against: this is a rule for one place today, with no effect on any count. It is also blunt: what is visible depends on the size of the claimant. Doklam (269 km²) would measure 53 px on Bhutan's map and the Danube pockets (100 km²) 16 px on Croatia's; neither has a checked outline, so neither could enter now. The alternative is no size rule and Shaksgam on the list of known inaccuracies.
+2,500 km², outline known, claim pressed. Adopted as [D089](../../docs/decisions.md) (R069). It selects Shaksgam today. The earlier proposals (1,000, 500, 2,000) are withdrawn.
 
 ## Status
 
-Concluded, 2026-12-23. The rule and the number are the owner's decision.
+Concluded, 2026-12-23.

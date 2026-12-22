@@ -259,6 +259,7 @@ area/artsvashen,Artsvashen (Bashkend),registry: points of view differ,Azerbaijan
 area/arunachal-pradesh,Arunachal Pradesh,residents; points of view differ,holder,secondary,who holds it
 area/azad-kashmir,Azad Jammu and Kashmir,residents; points of view differ,holder,secondary,who holds it
 area/baikonur,Baikonur Cosmodrome and city,leased area held by the lessee,the lessor; held by Russia (lessee): the lessee establishes and ensures law and ,secondary,
+area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),residents; points of view differ,holder,secondary,who holds it
 area/bir-tawil,Bir Tawil,unclaimed land,none,secondary,
 area/ceuta,Ceuta,residents; points of view differ,holder,secondary,who holds it
 area/crimea,Crimea and Sevastopol,registry: points of view differ,Russia (accepted 2017); active conflict,secondary,
@@ -273,6 +274,7 @@ area/golan-heights,Golan Heights,registry: points of view differ,"Israel (the te
 area/gornja-siga,Gornja Siga and other west-bank pockets,unclaimed land,none,secondary,
 area/guantanamo-bay,Guantanamo Bay Naval Base,leased area held by the lessee,the lessor; held by Split: United States (lessee) inside the base — complete jur,secondary,
 area/halaib-triangle,Hala'ib Triangle,residents; points of view differ,holder,secondary,who holds it
+area/ilemi-triangle,Ilemi Triangle,residents; points of view differ,holder,secondary,who holds it
 area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),residents; points of view differ,holder,secondary,who holds it
 area/junagadh,Junagadh and Manavadar,residents; points of view differ,holder,secondary,who holds it
 area/kafia-kingi,Kafia Kingi enclave,registry: points of view differ,by the settling rule,secondary,who holds it and since when
@@ -291,12 +293,15 @@ area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița a
 area/northern-cyprus,Turkish Republic of Northern Cyprus,registry: points of view differ,Turkish Republic of Northern Cyprus (accepted 1977),secondary,
 area/paracel-islands,Paracel Islands,residents; islet group,holder,secondary,who holds it
 area/rincon-de-artigas,Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz,residents; points of view differ (line dispute),holder,secondary,
+area/sakteng,Sakteng Wildlife Sanctuary,residents; points of view differ,holder,secondary,who holds it
+area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),large uninhabited claim; points of view differ,holder,secondary,
 area/shebaa-farms,Shebaa Farms and Kfarchouba hills,registry: points of view differ,Israel (accepted 1970); active conflict,secondary,
 area/somaliland,Somaliland,registry: points of view differ,"Somaliland, except a significant eastern part lost to the SSC-Khatumo administration after the Las Anod conflict (accepted 1994)",secondary,
 area/south-ossetia,South Ossetia,registry: points of view differ,South Ossetian and Russian forces (accepted 2011),secondary,
 area/spratly-islands,Spratly Islands,residents; islet group,holder,secondary,who holds it
 area/tigri,New River Triangle (Tigri),residents; points of view differ (line dispute),holder,secondary,
 area/transnistria,Transnistria (including Bender),registry: points of view differ,Transnistria's de facto authorities (they question arrivals and may deny entry) (accepted 1995),secondary,
+area/tunbs,Greater and Lesser Tunb,residents; points of view differ,holder,secondary,who holds it
 area/undof-zone,UNDOF area of separation,residents; no single holder,none,secondary,
 area/western-sahara-moroccan-controlled,Western Sahara west of the berm,registry: points of view differ,held by Morocco since 1979 (de facto control of most of the territory after Mauritania withdrew),secondary,
 rule/au-macquarie-island,Macquarie Island (Macquarie Island Nature Reserve),entry rule: permit_whole_territory,AU,confirmed_primary,
@@ -324,6 +329,7 @@ rule/sh-ascension,Ascension Island,entry rule: own_visa_system,SH,confirmed_prim
 rule/sh-saint-helena,Saint Helena,entry rule: own_visa_system,SH,cited_secondary,
 rule/sh-tristan-da-cunha,Tristan da Cunha,entry rule: permit_whole_territory,SH,confirmed_primary,
 rule/sj-jan-mayen,Jan Mayen,entry rule: permit_whole_territory,SJ,unconfirmed,
+rule/so-puntland,Puntland,entry rule: own_visa_system,SO,cited_secondary,whether the unit is a top-level unit of its country
 rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),entry rule: permit_whole_territory,TJ,cited_secondary,
 rule/tw-penghu,Penghu County,entry rule: visa_exemption,TW,cited_secondary,
 rule/tz-zanzibar,Zanzibar,entry rule: separate_immigration_control,TZ,cited_secondary,

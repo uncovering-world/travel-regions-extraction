@@ -109,7 +109,6 @@ ru-saatse-boot,Saatse Boot road (Värska-Ulitina),"entry rule that does not make
 ru-saimaa-canal,Saimaa Canal (Russian section),"entry rule that does not make a region: transit_only, zone_or_band"
 ru-zato-closed-cities,Russia closed cities (ZATO),"entry rule that does not make a region: permit_whole_territory, site_list"
 sa-mecca,Mecca (haram boundary),"entry rule that does not make a region: permit_whole_territory, site_list"
-so-puntland,Puntland,"entry rule that does not make a region: own_visa_system, admin_unit"
 sy-aanes,North and East Syria (AANES/Rojava),"entry rule that does not make a region: own_visa_system, de_facto_territory"
 tm-restricted-zones,"Turkmenistan restricted border zones (Dashoguz, Kerki, Hazar, Serakhs, Serhetabat etc.)","entry rule that does not make a region: permit_whole_territory, zone_or_band"
 tw-matsu,Lienchiang County (Matsu),"entry rule that does not make a region: visa_exemption, admin_unit"

@@ -8,9 +8,11 @@
 | kind | paper_claim | secondary | 2026-10-03 | S0036 | In the virtual meeting of the Global Environment Facility (GEF), China objected to a grant for the Sakteng Wildlife Sanctuary in eastern Bhutan's Trashigang District claiming that the area was disputed. |
 | origin | On 2 June 2020 China raised the claim for the first time; it had never come up in the boundary talks. | secondary | 2026-10-03 | S0036 | On 2 June 2020, China raised a new dispute over territory that has never come up in boundary talks earlier. |
 | on_the_ground | One of Bhutan's protected areas, on Bhutan's tentative list for UNESCO. | secondary | 2026-10-03 | S0195 | It is one of the country's protected areas and is listed as a tentative site in Bhutan's Tentative List for UNESCO inclusion. |
+| inhabited | yes | primary | 2026-12-22 | S0391 | approximately 5000 semi-nomad inhabitants (Brokpa) of Merak and Sakteng residing across the jurisdiction |
 | area_km2 | 742.46 | secondary | 2026-10-03 | S0195 | Area 742.46 km 2 (286.67 sq mi) |
 
 Sources:
 
 - S0036: https://en.wikipedia.org/w/index.php?title=Bhutan%E2%80%93China_border&oldid=1370428766
 - S0195: https://en.wikipedia.org/w/index.php?title=Sakteng_Wildlife_Sanctuary&oldid=1362903313
+- S0391: https://www.dofps.gov.bt/introduction-sakteng-wildlife-sanctuary/

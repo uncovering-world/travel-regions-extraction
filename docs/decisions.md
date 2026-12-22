@@ -1,8 +1,8 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.17-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.18-draft. Date: 2026-12-23. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
-The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D088: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
+The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D089: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
 ## How to read the log
 
@@ -832,3 +832,12 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: `region_id` and `regions.csv` keep the old word; they are not part of this decision. A consumer that reads `canon.json` must change the name it reads.
 - Status: accepted.
 - Basis: owner decision, 2026-12-22: the file is to be called what the set is called. The English spelling with underscores is the agent's, after the package's other files.
+
+### D089 — Large uninhabited claimed land gets a political territory, from 2,500 km²
+
+- Decision: a claimed area without resident civilians is a political territory of its own when its outline is known, the claim is pressed (D071), a supported point of view puts it in another country, and the outline measures at least 2,500 km². It is attributed to its holder. Smaller areas stay special places.
+- Rationale: the owner wants large land with a known outline separated, so that a point of view shows it, without "a million islets". No place concerned holds a catalogue point, so the only effect is the map. Over the 38 claimed places with a known area, framed as Track Your Regions frames a country, a threshold between 1,409 and 4,577 km² makes the fewest mistakes (places visibly wrong but left out, plus territories nobody can see): 3, against 4 to 18 below it and 4 above it. The 3 have no checked outline, so no threshold could admit them today. Inside the interval 2,500 stands farthest from both neighbours: either area may be wrong by a factor of 1.7 without changing the result; at 1,500 a factor of 1.06 is enough, at 4,000 a factor of 1.14.
+- Rules: R069; R050, R051 amended; Q024 item 7 answered for the political territory set.
+- Counterarguments: today the rule selects one place, Shaksgam. One number cannot fit every country: on the maps of small claimants much smaller places are legible (Doklam, 269 km², for Bhutan), and they stay out. On a phone not even Shaksgam reaches the published legible size.
+- Status: accepted.
+- Basis: the rule is the owner's proposal of 2026-12-22 ("если … там никто не живет, но территория очень большая, то все-таки выделять ее, если граница известна"); on 2026-12-23 the owner told the agent to stop asking whether to adopt it and to find the best value and prove it. The number is the agent's, from the [experiment](../experiments/uninhabited-size/README.md). How such territories relate to travel regions is left for later (owner, 2026-12-22).

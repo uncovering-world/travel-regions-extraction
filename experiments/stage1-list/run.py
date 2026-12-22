@@ -24,8 +24,9 @@ BY_CONTROL = {"de_facto_state", "occupied_or_annexed"}        # settling rule de
 NOT_A_WITNESS = {"none", "customs_or_tax_only", "transit_only"}
 CITED = {"confirmed_primary", "cited_secondary"}
 GROUP_ONLY = re.compile(r"in approved tour groups|^tour groups", re.I)   # a rule for organised groups only is not a witness
-RELEASE_YEAR = 2025
-WAIT = 3                                                      # quiet years before a new holder is accepted                                           # a rule must hold at the ends of 2024 and 2025
+RELEASE_YEAR = 2026                                           # an entry rule must hold at the ends of 2025 and 2026 (R055)
+LARGE_KM2 = 2500                                              # D089: an uninhabited claim of this size gets a territory
+WAIT = 3                                                      # quiet years before a new holder is accepted
 
 
 def read(path: Path) -> list[dict]:
@@ -41,6 +42,8 @@ def main() -> None:
     not_witness = {r["id"] for r in read(ROOT / "inputs" / "not_a_witness.csv")}
     lease_roles = {r["area_id"]: r for r in read(ROOT / "inputs" / "lease_holders.csv")}
     no_outline = {r["area_id"] for r in read(ROOT / "inputs" / "no_outline.csv")}   # R047: no stated line, no cell
+    # D089: outlines of uninhabited claimed areas large enough to be looked at, measured on the outline the release uses
+    outline_km2 = {r["area_id"]: float(r["outline_area_km2"]) for r in read(ROOT / "inputs" / "large_uninhabited.csv")}
     # D064-D069: a point of view is a party's sourced claims; inputs/claims.csv reads the register's facts into codes
     claims = {r["area_id"]: r for r in read(ROOT / "inputs" / "claims.csv")}
 
@@ -71,6 +74,8 @@ def main() -> None:
     sys.path.insert(0, str(REPO / "experiments" / "settling-rule"))
     import run as settling                                    # the pinned UCDP data and the clock
     fight_years, _, _ = settling.load_fighting()
+    # a year UCDP has not published yet is unknown, not quiet: the clock and the conflict mark stop at its last year
+    known_until = min(RELEASE_YEAR, max(y for ys in fight_years.values() for y in ys))
     conflicts = {r["area_id"]: [i for i in r["ucdp_conflict_ids"].split(";") if i]
                  for r in read(REPO / "data" / "disputed-areas" / "ucdp-links.csv")}
     for link in links.values():
@@ -181,6 +186,9 @@ def main() -> None:
             # D063: a line dispute takes the residents test when a supported point of view differs
             h = held.get(a["area_id"], {})
             region("residents; points of view differ (line dispute)", h.get("holder", "holder"))
+        elif kind in ("line_position", "paper_claim") and lives != "yes" and differ and pressed(a["area_id"]) \
+                and outline_km2.get(a["area_id"], 0) >= LARGE_KM2:
+            region("large uninhabited claim; points of view differ", held.get(a["area_id"], {}).get("holder", "holder"))
         elif kind in SPECIAL:
             place("a dispute about a line or an undelimited stretch; the land goes with whoever holds it")
         elif kind == "unclaimed":
@@ -219,8 +227,8 @@ def main() -> None:
                 since = re.search(r"(1[5-9]\d\d|20[0-2]\d)", h["holder_since"])
                 if a["area_id"] in conflicts and since:
                     fighting = set().union(*(fight_years[i] for i in conflicts[a["area_id"]])) if conflicts[a["area_id"]] else set()
-                    accepted, _ = settling.simulate(int(since.group(1)), None, fighting, WAIT, RELEASE_YEAR)
-                    active = RELEASE_YEAR in fighting
+                    accepted, _ = settling.simulate(int(since.group(1)), None, fighting, WAIT, known_until)
+                    active = known_until in fighting
                     whose = (f"{h['holder']} (accepted {accepted})" if accepted else f"unsettled: held by {h['holder']} since {since.group(1)}")
                     whose += "; active conflict" if active else ""
                     pending = ""

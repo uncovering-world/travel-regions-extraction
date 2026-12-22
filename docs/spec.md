@@ -1,6 +1,6 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.18-draft. Date: 2026-12-22. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.19-draft. Date: 2026-12-23. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
@@ -443,6 +443,8 @@ An area whose register `kind` is `line_position` is not a cell. Its land belongs
 
 Amended by D063: such an area is a political territory of its own when a supported point of view (R045) puts it in another country and civilians live there, attributed to its holder; otherwise the rule above applies.
 
+Amended by D089: without residents, a large area is a political territory under R069.
+
 ### R051 — Islets and paper claims: the residents test [accepted; D045]
 
 *Resident civilians* means the register's `inhabited` = `yes`; `garrison_only` and `no` do not count.
@@ -456,6 +458,8 @@ An islet group held in parts by several parties with no line between the parts i
 Amended by D070: a paper claim with resident civilians is a political territory only if the claimant has pressed it by an official step (a law, an official map, a court case, a protest or letter to an international body, a government statement) within the last N years (Q021); otherwise it is a special place, its land goes with the holder, and the claimant's point of view still shows the claim.
 
 Amended by D071: the claim is pressed at a release if the claimant took such steps in at least two distinct calendar years of the ten years up to the release; a step its government disowned, or one that does not name the area, does not count.
+
+Amended by D089: without residents, a large claimed area is a political territory under R069.
 
 ### R052 — Zones with no single holder [accepted; D046]
 
@@ -602,3 +606,14 @@ How to read the files (clarification, 2026-12-22; no change of rule):
 - "Canon" without a qualifier names neither set, and "region" without a qualifier does not name a political territory. The import tree of the package is `political_territory_set.json` (D088); its other file names, column names and ids keep their spelling (`region_id`, `regions.csv`).
 
 This item names things; it changes no boundary and no other rule.
+
+### R069 — Large uninhabited claimed land [accepted; D089]
+
+An area of kind `line_position` or `paper_claim` without resident civilians (`inhabited` is not `yes`) is a political territory, attributed to its holder (R048), when all four hold:
+
+1. a supported point of view puts it in a country other than its holder's (R045);
+2. the claim is pressed at the release (R051 as amended by D071);
+3. its outline is known (R047);
+4. that outline, as the release draws it, measures at least **2,500 km²** on the WGS84 ellipsoid. Separate pieces are measured one by one.
+
+Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not covered; none known today reaches this size.

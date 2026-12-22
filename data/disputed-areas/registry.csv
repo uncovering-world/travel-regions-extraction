@@ -24,7 +24,7 @@ baikonur-zhezkazgan-fall-base,Baikonur lease: the rocket-stage base at Zhezkazga
 bajo-nuevo,Bajo Nuevo Bank,sourced,islets_for_maritime_zone,Colombia (administers); United States (claims); Jamaica (named as party to the dispute),,no,,secondary,2026-10-03,,1159320425
 banc-du-geyser,Banc du Geyser,sourced,islets_for_maritime_zone,France (controls; claims it within the EEZ of the Glorioso Islands); Comoros (claims); Madagascar (claims),,no,,secondary,2026-10-03,,
 baqoura-ghamr,Baqoura (Naharayim) and Al-Ghamr (Tzofar),sourced,resolved_recently,Jordan (sovereign); Israel (recognises Jordanian sovereignty),,,,secondary,2026-10-03,,
-belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),sourced,paper_claim,"Belize (administers); Guatemala (claims the territory between the Sibun and Sarstoon rivers, and formally all of Belize)",12272,,,secondary,2026-10-03,,
+belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),sourced,paper_claim,"Belize (administers); Guatemala (claims the territory between the Sibun and Sarstoon rivers, and formally all of Belize)",12272,yes,,secondary,2026-10-03,,
 bender,Bender (Tighina),sourced,de_facto_state,Transnistria (de facto control since 1992); Moldova (within its internationally recognised borders),,,,secondary,2026-10-04,Q192176,
 bhutan-china-north,"Jakarlung, Pasamlung and Beyul Khenpajong",sourced,no_agreed_boundary,"Bhutan; China (disputed areas, named in China's 1996 exchange offer)",,,,secondary,2026-10-03,,
 bhutan-china-west,"Doklam, Dramana, Shakhatoe, Sinchulung and western Haa",sourced,no_agreed_boundary,Bhutan (claims); China (claims),269,,,secondary,2026-10-03,,
@@ -163,7 +163,7 @@ sabah,Eastern Sabah (North Borneo),sourced,paper_claim,Malaysia (administers Sab
 sabanerwa,Sabanerwa and the Rufunzo Valley,sourced,line_position,Burundi (Ngozi province); Rwanda (Butare province) - each side claims Sabanerwa,,,,secondary,2026-10-03,,
 sadr-free-zone,Western Sahara east of the berm (Free Zone),sourced,de_facto_state,Sahrawi Arab Democratic Republic / Polisario Front (controls); Morocco (claims; occupies the area west of the Berm),,yes,,secondary,2026-10-03,,
 saimaa-canal,Saimaa Canal (Russian section),sourced,lease_or_base,Finland (leaseholder); Russia (lessor),,,open,secondary,2026-10-03,,
-sakteng,Sakteng Wildlife Sanctuary,sourced,paper_claim,Bhutan (administers; rejects the claim); China (stated in June 2020 that the area is disputed),742.46,,,secondary,2026-10-03,,
+sakteng,Sakteng Wildlife Sanctuary,sourced,paper_claim,Bhutan (administers; rejects the claim); China (stated in June 2020 that the area is disputed),742.46,yes,,secondary,2026-10-03,,
 sapodilla-cayes,Sapodilla Cayes,sourced,islets_for_maritime_zone,Belize (administers; applicant in the pending ICJ case on sovereignty over the cayes); Honduras (claims; respondent); Guatemala (claims; admitted to the case as a non-party intervener in March 2026),,no,,secondary,2026-10-03,,1159320435
 sarengrad-vukovar-islands,Islands of Šarengrad and Vukovar,sourced,line_position,Serbia (has held both islands since the 1990s war); Croatia (claims; the islands were left out when the surrounding region was rejoined with Croatia in 1998),,,open,secondary,2026-10-03,,
 saudi-kuwait-neutral-zone,"Saudi-Kuwaiti neutral zone, Qaruh and Umm al Maradim",sourced,resolved_recently,Kuwait (held the 1965 separation line to be the de jure border; Qaruh and Umm al Maradim lie north of it); Saudi Arabia (recognised the line only as de facto),5770,,,secondary,2026-10-03,,
@@ -205,7 +205,7 @@ tort-kocho-road,Tort-Kocho road (Vorukh access),sourced,own_regime,Kyrgyzstan; T
 transnistria,Transnistria (including Bender),sourced,de_facto_state,Transnistria (declared independence from Moldova in 1990; recognised only by South Ossetia and Abkhazia); Moldova (all UN member states consider Transnistria part of it),4163,yes,open,secondary,2026-10-03,,
 transnistria-security-zone,Dniester Security Zone,sourced,own_regime,"Joint Control Commission (Moldova, Transnistria, Russia)",,yes,,secondary,2026-10-03,,
 tromelin,Tromelin Island,sourced,islets_for_maritime_zone,France (administers as part of the French Southern and Antarctic Lands); Mauritius (claims),0.8,garrison_only,,secondary,2026-10-03,,
-tunbs,Greater and Lesser Tunb,sourced,paper_claim,"Iran (administers as part of Hormozgan province); United Arab Emirates (claims, for the Emirate of Ras al-Khaimah)",12.3,,,secondary,2026-10-03,,
+tunbs,Greater and Lesser Tunb,sourced,paper_claim,"Iran (administers as part of Hormozgan province); United Arab Emirates (claims, for the Emirate of Ras al-Khaimah)",12.3,yes,,secondary,2026-10-03,,
 undof-zone,UNDOF area of separation,sourced,own_regime,Syria; Israel; United Nations (UNDOF maintains the ceasefire between Israeli and Syrian forces and supervises the disengagement agreement),235,yes,,secondary,2026-10-03,,
 varosha,Varosha (Maraş),sourced,occupied_or_annexed,Northern Cyprus (controls); Cyprus (de jure territory),6.19,yes,open,secondary,2026-10-03,,
 wadi-halfa-salient,Wadi Halfa Salient,sourced,paper_claim,Egypt (claims under the original 1899 border along the 22nd parallel); Sudan (claims under the amended border of 1902),210,no,,secondary,2026-10-03,,
