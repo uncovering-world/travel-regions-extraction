@@ -1,6 +1,6 @@
 # How we work
 
-The owner and the agent work on the canon together, in conversation. [AGENTS.md](../AGENTS.md) holds the invariants; this page says where results go.
+The owner and the agent work on the political territory set and the travel canon together, in conversation. [AGENTS.md](../AGENTS.md) holds the invariants; this page says where results go.
 
 ## Choosing the means
 

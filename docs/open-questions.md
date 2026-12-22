@@ -1,6 +1,6 @@
 # Canonical Travel Regions — open questions of the model
 
-Version: 0.4.5-draft. Date: 2026-12-22. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
+Version: 0.4.6-draft. Date: 2026-12-22. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
 
 The order reflects the potential scale of change to the world map: from a change in the definition of almost all regions to changes in individual classes and in history. These are model questions. "Which document is required now?" and "Where does the line run on date t?" are data tasks, not separate items of this list.
 
@@ -68,9 +68,9 @@ Narrowed, 2026-10-03 (D050, R014, R056): the owner adopted the convention this q
 
 ## Q006 — Should a legal dispute preserve a separate identity without travel discontinuity?
 
-**Status: closed, 2026-10-03 (D038, D043–D048).** A dispute is kept separate when a declared perspective of the reference registry places the area in another country (R045), subject to the treatment by kind: border-line disputes are special places (R050); islets and paper claims are regions where civilians live (R051); zones with no single holder are regions where civilians live and the parties state an outline (R052); leases follow the lessor (R053). A claim no declared perspective shows gives a marker. This explains D006 and D007 by a general norm, the closure criterion below; whether the release build confirms the derivation is check V011, not this question. The text below is kept for history.
+**Status: closed, 2026-10-03 (D038, D043–D048).** A dispute is kept separate when a declared perspective of the reference registry places the area in another country (R045), subject to the treatment by kind: border-line disputes are special places (R050); islets and paper claims are political territories where civilians live (R051); zones with no single holder are political territories where civilians live and the parties state an outline (R052); leases follow the lessor (R053). A claim no declared perspective shows gives a marker. This explains D006 and D007 by a general norm, the closure criterion below; whether the release build confirms the derivation is check V011, not this question. The text below is kept for history.
 
-**Impact: all disputed/occupied areas and the residual regions of controlling states.** R010, R016, R022, R024; D006, D007, D013, D014.
+**Impact: all disputed/occupied areas and the residual political territories of controlling states.** R010, R016, R022, R024; D006, D007, D013, D014.
 
 Different de facto authority inside a disputed area justifies an internal split. It does not prove separation from the ordinary territory of the same controller. Claims are declared overlays, but D007 requires that Western Sahara not be dissolved into Morocco. One must not quietly add "disputed=true" to the hard signature and keep asserting that a dispute divides nothing.
 
@@ -136,7 +136,7 @@ Narrowed, 2026-10-03: the owner adopted explicit conventions with IDs and ration
 
 ## Q012 — How does Stage 2 determine the destination partition?
 
-**Impact: the final Canonical Travel Regions partition inside every Stage 1 cell.** Rules R009 and R040–R042; decisions D024, D026, D027, and D029.
+**Impact: the travel canon inside every Stage 1 cell.** Rules R009 and R040–R042; decisions D024, D026, D027, and D029.
 
 Stage 2 must treat destination semantics as first-class inputs while producing a deterministic, exhaustive, mutually exclusive refinement. Candidate factors include geographic coherence, destination identity, itinerary coherence, gateway or travel-graph structure, cultural-regional coherence, and stable traveller-facing destination concepts. Their definitions, interactions, thresholds, evidence requirements, and temporal behavior are not yet specified.
 
@@ -152,7 +152,7 @@ Note, 2026-10-03 (D040): the Antarctic Stage 1 cell is divided in Stage 2 by how
 
 R047 says where an outline comes from — a line the parties state — and that the substrate is extended with a custom geometry where it has no fitting unit. It does not say which sources carry such lines, how a geometry is digitised from them and pinned, how its version relates to the release and to the substrate's version, or how a cell is bound to substrate units when it does exist. As of 2026-10-03 only 23 of the register's 210 areas are linked to Natural Earth and 10 to Wikidata.
 
-Narrowed on 2026-10-04 by D056: the sources are Natural Earth, GADM, OpenStreetMap and custom geometries from cited documents; left open is how a geometry is pinned and versioned and how a region is bound to substrate units. Narrowed again by D059: custom geometries come from Natural Earth first, then OpenStreetMap or Commons maps, then digitised documents; regions bind to GADM 4.1 units as in the [GADM binding](../experiments/gadm-binding/README.md).
+Narrowed on 2026-10-04 by D056: the sources are Natural Earth, GADM, OpenStreetMap and custom geometries from cited documents; left open is how a geometry is pinned and versioned and how a political territory is bound to substrate units. Narrowed again by D059: custom geometries come from Natural Earth first, then OpenStreetMap or Commons maps, then digitised documents; political territories bind to GADM 4.1 units as in the [GADM binding](../experiments/gadm-binding/README.md).
 
 **Closure criterion:** a design that, for each cell, names its geometry source and version, reproduces the geometry from a pinned input, and reports a cell whose substrate has no fitting unit instead of approximating it silently (consumer contract C6).
 
@@ -170,17 +170,17 @@ Narrowed on 2026-10-04 by D065: Natural Earth's attributions are a lead, not a p
 
 ## Q015 — Scope test details: what is a top-level or detached unit, and what does a rule over several units give?
 
-**Impact: which entry rules make regions.** R014, R056; D050.
+**Impact: which entry rules make political territories.** R014, R056; D050.
 
-The scope test of R056 needs: a source for a country's top-level units that is not tied to one substrate; what counts as detached (an island, an exclave) and as "a rule written for it, not a line in a list"; and what a unit "with exceptions" is. One rule over several top-level units satisfies the test for each of them (the owner's known rough case: five Mexican states under one card); whether that gives one region per unit or one region for their union is not decided — CR-W gives no witness between them.
+The scope test of R056 needs: a source for a country's top-level units that is not tied to one substrate; what counts as detached (an island, an exclave) and as "a rule written for it, not a line in a list"; and what a unit "with exceptions" is. One rule over several top-level units satisfies the test for each of them (the owner's known rough case: five Mexican states under one card); whether that gives one political territory per unit or one political territory for their union is not decided — CR-W gives no witness between them.
 
 **Closure criterion:** generic definitions with counterexamples, and a decision on rules over several units.
 
-## Q016 — Areas with no single holder that are not regions
+## Q016 — Areas with no single holder that are not political territories
 
 **Impact: special places in buffer zones, divided islet groups and undecidable control.** R048, R051, R052; D043, D045, D046.
 
-Two cases have no decided outcome: (a) an islet group held in parts by several parties with no line between the parts — it has no single country in the canon's attribution; (b) a zone of kind `own_regime` that is not a region (no residents or no stated outline) — which region takes its land, given that the zone is never split between the neighbours; (c) — an area where the holder test of R048 cannot tell the parties apart — was closed by D055 (civil administration, otherwise no holder).
+Two cases have no decided outcome: (a) an islet group held in parts by several parties with no line between the parts — it has no single country in the project's attribution; (b) a zone of kind `own_regime` that is not a political territory (no residents or no stated outline) — which political territory takes its land, given that the zone is never split between the neighbours; (c) — an area where the holder test of R048 cannot tell the parties apart — was closed by D055 (civil administration, otherwise no holder).
 
 **Closure criterion:** a rule for each case that keeps R003/R004 and draws no line the parties do not state (R047).
 
@@ -206,19 +206,19 @@ D049 fixes the yearly release, entry after two consecutive releases and exit aft
 
 ## Q020 — What counts as a sourced claim, and what happens to Natural Earth's differences until they are checked?
 
-**Impact: which disputed areas become regions under D065.** R045; D064, D065.
+**Impact: which disputed areas become political territories under D065.** R045; D064, D065.
 
 D065 builds every country's point of view from its sourced claims and treats Natural Earth's views as a lead. Not decided: which documents count as a claim (law, constitution, official map, government statement, a claim pressed at a court) and whether one is enough; what a claim is when the sources disagree (a constitution that keeps it while an unratified treaty renounces it); whether de facto authorities have views (from Q014); how the outline of a claim is sourced where the claimant publishes no line (R047); and whether a Natural Earth difference that has not been checked yet keeps cutting a boundary in drafts until it is.
 
 **Closure criterion:** the owner decides each point, recorded in R045.
 
-Narrowed on 2026-10-04 by D067: a reliable secondary source with the quoted passage is enough, marked with its evidence level. Narrowed on 2026-10-04 by D068: a claim counts until renounced by an explicit act in force; and by D069: a party that is already a region attributed to itself has a view. Still open: the outline of a claim without a published line; unchecked Natural Earth differences.
+Narrowed on 2026-10-04 by D067: a reliable secondary source with the quoted passage is enough, marked with its evidence level. Narrowed on 2026-10-04 by D068: a claim counts until renounced by an explicit act in force; and by D069: a party that is already a political territory attributed to itself has a view. Still open: the outline of a claim without a published line; unchecked Natural Earth differences.
 
-## Q021 — How recent must the official step be for a paper claim to make a region?
+## Q021 — How recent must the official step be for a paper claim to make a political territory?
 
-**Impact: which paper claims with residents are regions and which are curiosities.** R051; D070.
+**Impact: which paper claims with residents are political territories and which are curiosities.** R051; D070.
 
-D070 makes a paper claim with residents a region only while the claimant presses it by an official step within the last N years. Not decided: N, and whether every kind of step listed in D070 counts the same.
+D070 makes a paper claim with residents a political territory only while the claimant presses it by an official step within the last N years. Not decided: N, and whether every kind of step listed in D070 counts the same.
 
 **Closure criterion:** the owner sets N, recorded in R051.
 
@@ -240,8 +240,24 @@ The first useful experiment should compare several explicitly named profiles on 
 
 ## Q023 — How do the positions of a state that is not a party turn into its point of view?
 
-**Impact: which country a region counts for under the views of most states.** R045, R065, R066; D084, D085.
+**Impact: which country a political territory counts for under the views of most states.** R045, R065, R066; D084, D085.
 
 **Status: narrowed by D084 and D085.** Decided: non-recognition of a breakaway entity (R065); statements, recognitions, votes and their order, and that a view is unknown where nothing applies (R066).
 
-Open: explanations of vote that qualify a "yes" are not collected; most disputed regions have no mass source, so almost every third state's view of them is unknown until statements are entered; whether a statement can lapse with time. The facts are in [data/state-positions](../data/state-positions/README.md).
+Open: explanations of vote that qualify a "yes" are not collected; most disputed political territories have no mass source, so almost every third state's view of them is unknown until statements are entered; whether a statement can lapse with time. The facts are in [data/state-positions](../data/state-positions/README.md).
+
+## Q024 — Which rules written for "regions" hold for political territories, which for travel regions, and which for both?
+
+**Impact: what a release promises, and what happens to it when the travel canon exists.** R003, R004, R005, R009, R026, R032, R046, R050–R053, R055, R059, R061, R062; D087.
+
+Until D087 one word named the pieces of both sets. Reading every rule on 2026-12-22 found these places where the two are mixed in substance, not only in words:
+
+1. **Coverage** (R003, R004): full coverage without overlaps is written for "regions" and checked on the political territory set. Presumably it holds for both.
+2. **What a release is** (R055, R059 against R005, R009): R055 calls a release the canon; R005 and R009 call Stage 1 internal and only Stage 2 final. What is released today is the political territory set.
+3. **Counting** (consumer contract C3, a proposal; [importer needs](proposals/tyr-importer-needs.md), items 4 and 5): "3 of 17 regions of Spain" can be kept only by the travel canon.
+4. **Identity** (R032): the rules are written for final regions, and the ids shipped are those of political territories. Not decided what happens to `ES` when Stage 2 divides it. Proposal, not adopted: political territories keep their ids; a travel region has its own id and a field naming its political territory.
+5. **Special places** (R046): the parent is a political territory today; for a traveller it would be the travel region.
+6. **Access mark and common name** (R061, R062): written for what a traveller sees, attached to political territories today. R061 says the mark moves to the finest region at Stage 2; R062 says nothing.
+7. **Residents test** (R050–R053): it was adopted for what a visitor meets, and its effect is political: claimed land without civilians gets no territory, so some points of view cannot be assembled (Shaksgam). D063 names this cost for line disputes. Not decided whether it stands for the first release.
+
+**Closure criterion:** the owner decides each point; the rules concerned then name the set they mean.

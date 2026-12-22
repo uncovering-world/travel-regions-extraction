@@ -2,11 +2,21 @@
 
 ## What this project is
 
-This repository designs the **region canon for [Track Your Regions](https://github.com/uncovering-world/track-your-regions)** (TYR, usually checked out next to this repo as `../track-your-regions`): a reproducible, exhaustive, mutually exclusive, single-level partition of the world that TYR uses to count where people have been. TYR is the consumer. Its product needs are requirements; its quick proposals (e.g. TYR #786) are inputs, not specifications.
+This repository designs the **travel canon for [Track Your Regions](https://github.com/uncovering-world/track-your-regions)** (TYR, usually checked out next to this repo as `../track-your-regions`): a reproducible, exhaustive, mutually exclusive, single-level partition of the world that TYR uses to count where people have been. TYR is the consumer. Its product needs are requirements; its quick proposals (e.g. TYR #786) are inputs, not specifications.
 
 The owner and the agent work on it together, in conversation. Each question gets the means it needs: an owner's decision, a discussion of options, desk research, an experiment, or code. There is no fixed pipeline. What is fixed is where results land and how they are marked — see [docs/workflow.md](docs/workflow.md).
 
 **Start every session with [docs/status.md](docs/status.md)** — the current focus, decisions waiting for the owner, active experiments and the next step.
+
+## Names (R068, D087)
+
+| Question | Whole | Piece |
+|---|---|---|
+| what the map is assembled from | base substrate | base unit |
+| whose land it is (Stage 1; released as the package) | political territory set | political territory |
+| where people travel (Stage 2; does not exist yet) | travel canon | travel region |
+
+A separate political territory does not mean a separate country. Do not say "canon" or "region" alone. In Russian: базовая подложка / базовый участок, политическая разбивка / политическая территория, travel-канон / travel-регион. Which older rules hold for which set is Q024. Decisions, dated reports and package file names keep the old words.
 
 ## Language
 
@@ -18,7 +28,7 @@ Reply to the person in the language they write in. Everything that becomes publi
 - They change only when the owner explicitly decides something in the conversation. Research findings, experiment conclusions, reviews, issues and agent output are proposals until then. Use the `ctr-decide` skill to record a decision.
 - Never renumber or reuse R/D/Q IDs; allocate the next free one and supersede instead of deleting.
 - Current state: the pairwise Stage 1 core `S1-core-v1` is CR-W only (R044, amended by R056); CR-J is a defined candidate, not adopted; D004–D007 are accepted product constraints. Since 2026-10-03 (D038–D086) Stage 1 also refines a reference registry of ISO 3166-1 and Natural Earth's points of view (R045), treats disputed and special-status areas by the register's facts and the settling rule (R046–R054, R058), and releases are yearly and built under the product profile `S1-product-v1` (R055, R057). Their open details are Q013–Q023. The proposals in [docs/reviews/2026-09-24-independent-review.md](docs/reviews/2026-09-24-independent-review.md) are pending, not adopted.
-- **Stage 2 design and experiments are allowed** (owner decision, 2026-09-25). A Stage 2 rule enters the canon only through adoption, like any rule, and Stage 2 only refines Stage 1 (R041).
+- **Stage 2 design and experiments are allowed** (owner decision, 2026-09-25). A Stage 2 rule is in force only through adoption, like any rule, and Stage 2 only refines Stage 1 (R041).
 
 ## Discipline that holds on every path
 
@@ -62,6 +72,6 @@ python3 experiments/source-pilot/validate.py
 git diff --check
 ```
 
-For changes to the canon's geometry or the map: `experiments/release-draft/check_custom.py`, `check_cover.py`, and after a render `check_display.py`, then a look at the `plot_findings.py` pictures of the findings and of every area the change touched.
+For changes to the project's geometry or the map: `experiments/release-draft/check_custom.py`, `check_cover.py`, and after a render `check_display.py`, then a look at the `plot_findings.py` pictures of the findings and of every area the change touched.
 
 For documentation-only changes, `git diff --check` and a check that changed relative links resolve are enough. Report the checks actually run.

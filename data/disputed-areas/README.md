@@ -2,7 +2,7 @@
 
 Facts about land areas whose attribution to a country is contested, undefined or special: de facto states, occupied areas, buffer zones, leases, claimed territories, disputed islets, border-line disputes and areas with no agreed boundary.
 
-**The register holds facts, not decisions.** Whether an area becomes a canon cell, a tickable special place or a marker on a boundary is decided by rules in [docs/spec.md](../../docs/spec.md) that read these facts. Changing one's mind means changing a rule, not this data.
+**The register holds facts, not decisions.** Whether an area becomes a political territory, a tickable special place or a marker on a boundary is decided by rules in [docs/spec.md](../../docs/spec.md) that read these facts. Changing one's mind means changing a rule, not this data.
 
 ## Files
 

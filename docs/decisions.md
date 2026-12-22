@@ -1,8 +1,8 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.15-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.16-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
-The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D086: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
+The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D087: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
 ## How to read the log
 
@@ -813,3 +813,13 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the import tree needs a place for every region, so a disputed one stands under its controller there; the tree's position says nothing about whose it is. A consumer that reads only `country_code` loses these regions until it reads the new columns.
 - Status: accepted.
 - Basis: owner statements in the conversation of 2026-12-22 (the task is to separate the units on which views are built, not to assign them; no notion of a default view); the column format is the agent's.
+
+### D087 — Names: base substrate, political territory set, travel canon
+
+- Decision: three things get fixed names, each with a name for the whole and for its piece: the **base substrate** made of **base units** (what the map is assembled from); the **political territory set** made of **political territories** (whose land it is); the **travel canon** made of **travel regions** (where people travel). In Russian: базовая подложка and базовый участок; политическая разбивка and политическая территория; travel-канон and travel-регион. A separate political territory does not mean a separate country. Living documents use these names.
+- How to read older text: decisions, dated reports and frozen experiments keep their words. "Stage 1 cell", "cell" and "region" of a release = political territory; "Stage 1 release", "canon release" and "the canon" said of the package = a release of the political territory set; "final region", "canonical region" and "cell" of Stage 2 = travel region; "canonical partition" = travel canon; "the canon's attribution" and "the canon's geometry" = the project's; "substrate", "base layer" = base substrate.
+- Rationale: one word, "canon", named both the 329 political territories that exist and the travel regions that do not exist yet, and "region" named the pieces of both. Rules and promises written for one were read as said of the other.
+- Rules: R068 (new); wording of the other rules; notes on R003, R032, R046, R055, R059, R061, R062; Q024 (new).
+- Counterarguments: the project itself keeps the name Canonical Travel Regions, and the package keeps `canon.json` and `region_id`, so the old words stay in sight. Renaming files is not decided.
+- Status: accepted.
+- Basis: owner decision, 2026-12-22, confirmed in this repository's conversation ("Да, подтверждаю"). The names were first settled in the Track Your Regions session. The reading table and the explanations in R068 are the agent's.

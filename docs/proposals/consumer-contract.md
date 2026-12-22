@@ -1,5 +1,7 @@
 # Consumer contract — proposal
 
+> **Names (D087, 2026-12-22).** Written before the names were fixed. "Canon release" and "region" here mean the political territory set and its political territories, except in what is said about counts per country: that belongs to the travel canon (Q024). See [spec R068](../spec.md).
+
 **Status: proposal, not adopted.** Issue: [#27](https://github.com/uncovering-world/travel-regions-extraction/issues/27). When adopted, each item becomes an R item in [spec.md](../spec.md) through a D entry.
 
 Track Your Regions (TYR) is the consumer of the canon. This page states what TYR needs from it, where each need comes from, and how a draft partition is checked against it. Sources: TYR issues #587, #767–#771 and #1159 (read 2026-10-03), TYR's `docs/tech/world-view-import-format.md` (commit f0acfc077), and the owner's statements in conversation on 2026-10-03.

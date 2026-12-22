@@ -1,5 +1,7 @@
 # What Track Your Regions' importer needs to load a canon release — draft issues
 
+> **Names (D087, 2026-12-22).** Written before the names were fixed. "Canon release" and "region" here mean the political territory set and its political territories, except in what is said about counts per country: that belongs to the travel canon (Q024). See [spec R068](../spec.md).
+
 **Status: proposal, to be raised in the TYR repository by its maintainers; nothing is filed from here (AGENTS.md).** Basis: the release format adopted as D060 (R059) and the [draft release package](../../experiments/release-draft/README.md). Read against TYR's `docs/tech/world-view-import-format.md` and `docs/tech/world-views.md` at commit 77cdbd081.
 
 Today a world view is uploaded as a tree of names with optional `sourceUrl`, `wikidataId`, `regionMapUrl` and `mapImageCandidates`; a matcher (`country-based`, `hierarchical` or `none`) binds leaves to GADM divisions and an admin reviews the rest. The draft release can be loaded that way now, with review. Each item below removes a step that is manual or lossy for a canon release.

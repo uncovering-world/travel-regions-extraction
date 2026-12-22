@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.16-draft. Date: 2026-12-22. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.17-draft. Date: 2026-12-22. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -30,21 +30,23 @@ LAND_V0 is a limitation of the first experiment, **not a claim that all possible
 
 For fixed U and moment t the union of the regions equals U. Every point of U is assigned to exactly one region. The absence of population, of permission to visit, of a recognised sovereign or of geodata does not exempt from the coverage requirement. An experiment may show an unresolved area, but must not pass it off as a completed canonical classification.
 
+Note, 2026-12-22 (D087): whether R003 and R004 are stated for the political territory set and the travel canon alike is Q024.
+
 ### R004 — Mutually exclusive regions [accepted]
 
 The point sets of the regions are pairwise disjoint. In the file representation closed polygons may share edges and vertices; ownership of these points is established by R029. An intersection of positive area is forbidden. A nonzero overlap must not be hidden by drawing order.
 
 ### R005 — Single-level hierarchy [accepted]
 
-Parent/child inclusion relations between simultaneously valid canonical regions are forbidden. Political entities, archipelagos, historical areas, disputed areas and policy areas exist in other object types. Links to them allow many-to-many and intersections. The historical predecessor/successor link is not a hierarchy of current regions.
+Parent/child inclusion relations between simultaneously valid travel regions are forbidden. Political entities, archipelagos, historical areas, disputed areas and policy areas exist in other object types. Links to them allow many-to-many and intersections. The historical predecessor/successor link is not a hierarchy of current regions.
 
-Stage 1 and Stage 2 are construction stages, not levels in the published ontology. Only the Stage 2 output is the final Canonical Travel Regions partition, and that output remains single-level.
+Stage 1 and Stage 2 are construction stages, not levels in the published ontology. Only the Stage 2 output is the final travel canon, and that output remains single-level.
 
-### R006 — Definition of a canonical travel region [tentative; Q001]
+### R006 — Definition of a travel region [tentative; Q001]
 
-A canonical travel region is a nonempty class of points of U in the published Stage 2 partition that has a stable identity, a geometry at moment t and explicit links to the applicable travel policies, legal-status records and control records. Inside the class no proven mandatory separation remains under the chosen version of the specification. Trip conditions are computed without implicit inheritance from another canonical region.
+A travel region is a nonempty class of points of U in the published Stage 2 partition that has a stable identity, a geometry at moment t and explicit links to the applicable travel policies, legal-status records and control records. Inside the class no proven mandatory separation remains under the chosen version of the specification. Trip conditions are computed without implicit inheritance from another travel region.
 
-Canonical means "an unambiguous result given fixed rules, facts and parameters", not "the only correct natural division". A separate territory does not mean a separate state. Regions may have MultiPolygon geometry.
+"Canonical" means "an unambiguous result given fixed rules, facts and parameters", not "the only correct natural division". A separate territory does not mean a separate state. Regions may have MultiPolygon geometry.
 
 ## Formal construction procedure
 
@@ -60,7 +62,7 @@ Note, 2026-10-03 (D050): R056 narrows which classes are witnesses — transit, o
 
 ### R008 — Certificate of mandatory separation [tentative]
 
-`must_separate(A,B,profile)` and `hard_compatible(A,B,profile)` are independent Stage 1 predicates. `must_separate` means sufficient positive evidence forbids A and B from occupying one final canonical travel region under the selected profile. `hard_compatible` means positive evidence establishes equivalence across the profile's complete hard signature and no mandatory-separation certificate applies. It means only that Stage 1 requires no boundary between A and B. It does not decide whether Stage 2 places them in one final region. `not must_separate` does not imply `hard_compatible`.
+`must_separate(A,B,profile)` and `hard_compatible(A,B,profile)` are independent Stage 1 predicates. `must_separate` means sufficient positive evidence forbids A and B from occupying one final travel region under the selected profile. `hard_compatible` means positive evidence establishes equivalence across the profile's complete hard signature and no mandatory-separation certificate applies. It means only that Stage 1 requires no boundary between A and B. It does not decide whether Stage 2 places them in one final region. `not must_separate` does not imply `hard_compatible`.
 
 Each `must_separate(A,B,profile)` contains rule_id, versioned profile/traveller scope, the geographic scope of A/B, as_of, verified premises and facts with sources. In production `S1-core-v1` only a CR-W certificate under R044 with all five gates is sufficient. The institutional grounds of R011 are available only to the historical experiments P2/P3, not to the current production profile. Absence of a CR-W certificate is not `hard_compatible`. An unknown premise remains unknown and does not turn into false.
 
@@ -75,7 +77,7 @@ Each `must_separate(A,B,profile)` contains rule_id, versioned profile/traveller 
 5. `signatures_equal(A,B,profile)` can be true only when both signatures are complete and every typed hard dimension is equal. A finite set of traveller examples cannot prove completeness.
 6. `hard_compatible` requires complete equal hard signatures and no applicable `must_separate` certificate. Absence of a witness, an empty search result, and `not must_separate` are not positive compatibility evidence.
 7. Stage 2 processes each Stage 1 cell independently and may subdivide it using destination-partition semantics. Stage 2 may never combine points from different Stage 1 cells.
-8. The final canonical partition is the Stage 2 output. Stage 1 output is an internal construction boundary, not a final region assignment.
+8. The travel canon is the Stage 2 output. Stage 1 output is an internal construction boundary, not a final region assignment.
 
 Hard-signature equality must be an equivalence relation, and Stage 1 must be order-independent. If hard constraints permit multiple coarsest partitions, the Stage 1 result is unresolved; names and political labels cannot break the tie. The rule for selecting the destination partition within each Stage 1 cell remains open in Q012.
 
@@ -113,7 +115,7 @@ Amendment, 2026-10-03 (D050, R056): a standing rule that makes presence in a who
 
 In current production only a territorial legal effect that has passed G-HARD and the other gates of R044 gives CR-W. The unresolved boundary between territorial presence permit and spatial overlay remains Q005/Q009, even if the permit is verified. Whole administrative scope, the size and the name of the destination do not close the gate.
 
-A permit that regulates access to a place inside an already accessible traveller-facing admission jurisdiction is by default a spatial access overlay, not a ground for a split. This class includes tickets and bookings, border and military zones, guarded facilities, local nature reserves, closed routes and activity-specific permits. Their geometry may cross administrative boundaries or coincide with an entire municipality, district and even a federal subject: area and coincidence with an administrative unit do not by themselves turn an overlay into a canonical region.
+A permit that regulates access to a place inside an already accessible traveller-facing admission jurisdiction is by default a spatial access overlay, not a ground for a split. This class includes tickets and bookings, border and military zones, guarded facilities, local nature reserves, closed routes and activity-specific permits. Their geometry may cross administrative boundaries or coincide with an entire municipality, district and even a federal subject: area and coincidence with an administrative unit do not by themselves turn an overlay into a travel region.
 
 Such a local difference is not an R007 witness between the containing territory and the rest of the same admission jurisdiction: it answers `LocalAccessDecision(point_or_route,C,t)` after general admission, not `TravelDecision(destination,C,t)` about admission to an independent destination. An overlay stores its own geometry, purpose, affected traveller classes, permit issuer and validity. For a border zone or another restricted-regime zone it is recorded separately whether the permit applies to the whole zone, only to an inner strip, to a specific route or to a type of activity.
 
@@ -123,7 +125,7 @@ A permit that regulates ordinary civilian admission to the candidate territory a
 
 A control label or a difference in military control does not by itself require a split. Control evidence may support CR-W if it proves an actual hard territorial travel consequence and all gates of R044, including territorial legal effect and standing rule. A difference in physical coercion without a defined hard consequence is not added as a hidden dimension; civil, military, border and enforcement roles remain separate, shared/noninstitutional control is Q007, temporal uncertainty is Q008. Uncertain operational geometry does not turn into a precise line without R030.
 
-Note, 2026-10-03 (D043): who holds an area is defined by R048 (the party that can in practice admit, refuse and remove a civilian), and a forcible change of control changes the canon's attribution only under the settling rule R049. A label still does not split by itself.
+Note, 2026-10-03 (D043): who holds an area is defined by R048 (the party that can in practice admit, refuse and remove a civilian), and a forcible change of control changes the project's attribution only under the settling rule R049. A label still does not split by itself.
 
 ### R016 — What is not sufficient for a split by itself [tentative; amended by D038]
 
@@ -165,7 +167,7 @@ An island, an exclave and the need to transit through a neighbouring state do no
 
 ### R022 — Disputed territories [tentative; Q006]
 
-A dispute creates a dispute object with geometry and legal positions, but not automatically a canonical region or a Stage 1 boundary. A proven territorial admission/legal-route/access consequence may give CR-W under R044; dispute/claim/recognition are not sufficient by themselves. A claim polygon does not assign points. The requirement to keep a legal-status area separate without CR-W remains unresolved Q006, and the accepted D006/D007 do not turn into rules and are not considered satisfied by overlays or by a future Stage 2.
+A dispute creates a dispute object with geometry and legal positions, but not automatically a travel region or a Stage 1 boundary. A proven territorial admission/legal-route/access consequence may give CR-W under R044; dispute/claim/recognition are not sufficient by themselves. A claim polygon does not assign points. The requirement to keep a legal-status area separate without CR-W remains unresolved Q006, and the accepted D006/D007 do not turn into rules and are not considered satisfied by overlays or by a future Stage 2.
 
 Note, 2026-10-03 (D038, D044–D048): a disputed area is separated where a declared perspective of the reference registry places it in another country (R045), and the register of disputed and special-status areas decides by kind whether an area is a region, a special place or a marker (R050–R054). D006 and D007 are expected to follow from R045; they stay accepted constraints until a release check confirms it (D036).
 
@@ -173,7 +175,7 @@ Note, 2026-10-03 (D038, D044–D048): a disputed area is separated where a decla
 
 The de facto system of territorial admission is assessed under CR-W/R044 regardless of the number of recognising states. The independence of admission competence is assessed separately as the non-adopted CR-J candidate of R011. Counterexample: the same hard decisions as before, with recognition having changed, do not give a new split. The name of a state and a claim contour do not replace operational scope.
 
-Note, 2026-10-03 (D038, D043, D050): a de facto state is separated where a declared perspective shows it (R045), or by the holder's own entry rule for the area with an outline the parties state (R056, rule for held areas), and at the latest when the canon accepts its holder under R049.
+Note, 2026-10-03 (D038, D043, D050): a de facto state is separated where a declared perspective shows it (R045), or by the holder's own entry rule for the area with an outline the parties state (R056, rule for held areas), and at the latest when the project accepts its holder under R049.
 
 ### R024 — Occupation and disputed control [tentative; Q006, Q007]
 
@@ -181,7 +183,7 @@ De jure sovereignty/legal status, de facto control and traveller reality are sto
 
 If a CR-W discontinuity is proven inside an area, the corresponding scopes are separated under R044. Separation from the ordinary territory of the same controller requires its own CR-W certificate; an internal control boundary does not replace it. D006 concerns ordinary Ukraine, D013 about ordinary Russia remains tentative; D007 is not guaranteed in the absence of CR-W. International legal status is stored independently of claims, but the label itself is not a hard dimension. Legal applicability to C must be proven independently of a bare claim, otherwise Q006. Neither occupation nor military control automatically defines a contour or the number of cells.
 
-Note, 2026-10-03 (D043): the canon's attribution of an area whose control changed by force follows the settling rule R049; while the line moves, no area is delimited and the regions touched carry a flag.
+Note, 2026-10-03 (D043): the project's attribution of an area whose control changed by force follows the settling rule R049; while the line moves, no area is delimited and the regions touched carry a flag.
 
 ### R025 — Uninhabited and closed territories [tentative]
 
@@ -246,6 +248,8 @@ For a pure renaming and a digitisation correction the region_id is kept and the 
 A visit event stores the time and the geographic evidence separately from the region_id at the time of recording; recalculation against a new map must not silently rewrite the user's history.
 
 Note, 2026-10-03 (D049): the set of regions changes only at a yearly release (R055); between releases only errors of ours are corrected. Correspondence tables and a de-minimis rule for geometry corrections are not decided (Q019).
+
+Note, 2026-12-22 (D087): the text above says "region" and was written before the two sets had names of their own. What it means for the political territory set and for the travel canon is Q024.
 
 ### R033 — Build manifest [tentative]
 
@@ -317,7 +321,7 @@ Territorial/legal identity concerns institutional status: separate legal or stat
 
 ### R043 — Project boundary [accepted]
 
-This repository covers Stage 1 Mandatory Separation, Stage 2 Destination Partition, and their final single-level Canonical Travel Regions partition. Any finer subdivision beyond that canonical destination partition is outside this project's ontology and must not influence Stage 1 or Stage 2 rules.
+This repository covers Stage 1 Mandatory Separation, Stage 2 Destination Partition, and their final single-level travel canon. Any finer subdivision beyond that canonical destination partition is outside this project's ontology and must not influence Stage 1 or Stage 2 rules.
 
 ### R044 — CR-W: proven hard territorial TravelDecision discontinuity [accepted; D032]
 
@@ -351,32 +355,32 @@ Items R045–R057 record the owner's decisions of 2026-10-03 (D038–D053). They
 
 ### R045 — Reference registry [accepted; D038, D039]
 
-The **declared perspectives** are ISO 3166-1 and the national points of view of Natural Earth, each at a pinned edition stated in the build manifest (R033). Each declared perspective P assigns land to countries; land that P assigns to no country is P's remainder. The canon's own attribution under R049 is treated as one more perspective for this rule.
+The **declared perspectives** are ISO 3166-1 and the national points of view of Natural Earth, each at a pinned edition stated in the build manifest (R033). Each declared perspective P assigns land to countries; land that P assigns to no country is P's remainder. The project's own attribution under R049 is treated as one more perspective for this rule.
 
 ```text
 for every declared perspective P and every Stage 1 cell s:
     s lies within exactly one country of P, or within P's remainder
 ```
 
-Because Stage 2 refines Stage 1 (R041), no final region crosses a country boundary under any declared perspective. The registry adds boundaries only; CR-W and R049–R054 may separate further inside its classes. It is a declared product rule with an external source, not an identity predicate (R010) and not a CR-W certificate.
+Because Stage 2 refines Stage 1 (R041), no travel region crosses a country boundary under any declared perspective. The registry adds boundaries only; CR-W and R049–R054 may separate further inside its classes. It is a declared product rule with an external source, not an identity predicate (R010) and not a CR-W certificate.
 
 Decided qualifications:
 
-1. An area with its own ISO 3166-1 entry is always a region.
-2. An area that R050–R054 make a special place creates no boundary, even where a declared perspective places it in another country: its land stays in the region of its holder (D045, D052). How the consumer learns that perspective's attribution is part of Q018.
+1. An area with its own ISO 3166-1 entry is always a political territory.
+2. An area that R050–R054 make a special place creates no boundary, even where a declared perspective places it in another country: its land stays in the political territory of its holder (D045, D052). How the consumer learns that perspective's attribution is part of Q018.
 3. Antarctic claims create no boundary (R026).
 
-**Editions.** The canon is pinned to stated editions of ISO 3166-1 and Natural Earth. It moves to a new edition only by the owner's decision at a release, after a report of what the new edition would change (R055). Which Natural Earth attributions count as declared perspectives in detail, and how errors in its attributes are handled, is Q014.
+**Editions.** Releases are pinned to stated editions of ISO 3166-1 and Natural Earth. The project moves to a new edition only by the owner's decision at a release, after a report of what the new edition would change (R055). Which Natural Earth attributions count as declared perspectives in detail, and how errors in its attributes are handled, is Q014.
 
 Amended by D064: the supported points of view also include, for every party to a dispute in the register that has no Natural Earth view, that party's own view built from its sourced claim.
 
 Amended by D065: every country's point of view is built from its sourced claims (a law, its constitution, an official map or a government statement). Natural Earth's national points of view are a lead: each difference between them is checked against the country's claims, and a difference that no sourced claim supports cuts no boundary. What counts as a sourced claim and how unchecked differences are treated is Q020.
 
-Amended by D067: a claim may rest on a reliable secondary source that reports it, with the quoted passage; its evidence level is recorded and shown with the region it creates, and the claimant's own document replaces the secondary source when found.
+Amended by D067: a claim may rest on a reliable secondary source that reports it, with the quoted passage; its evidence level is recorded and shown with the political territory it creates, and the claimant's own document replaces the secondary source when found.
 
 Amended by D068: a claim counts until the claimant renounces it by an explicit act in force (a treaty in force, a ruling it accepts, an amendment of its constitution or law); a claim called dormant or formal still counts, and a treaty not in force does not end it.
 
-Amended by D069: a party the canon already treats as a country (a region attributed to itself under R049) has a point of view like an ISO 3166-1 country.
+Amended by D069: a party the project already treats as a country (a political territory attributed to itself under R049) has a point of view like an ISO 3166-1 country.
 
 Amended by D084: a state that is not a party to a dispute may have a view of it too, built from its sourced position; the rules are R065 and R066 (D085).
 
@@ -386,17 +390,19 @@ A **special place** is an object with its own location or outline that is not a 
 
 Which places become special places or markers is stated by R049–R056: border-line disputes, undelimited stretches, uninhabited islets and claimed rocks, uninhabited zones with no single holder and small leases are special places; entry rules that fail R056 are markers. How the consumer carries special places is Q018.
 
+Note, 2026-12-22 (D087): the text above says "region" and was written before the two sets had names of their own. What it means for the political territory set and for the travel canon is Q024.
+
 ### R047 — Outlines come from lines the parties state [accepted; D042]
 
-The outline of a cell created for an area of the register, or for an area held by a party other than the one the surrounding region is attributed to, is never drawn by this project. It is a line the parties themselves state: a claim line, a ceasefire or armistice line, a treaty or lease line, or a coastline. A front line is never an outline. Where no such line exists, there is no cell: the place is a special place (R046), or, for an area whose control changed by force, the flag of R049 applies.
+The outline of a cell created for an area of the register, or for an area held by a party other than the one the surrounding political territory is attributed to, is never drawn by this project. It is a line the parties themselves state: a claim line, a ceasefire or armistice line, a treaty or lease line, or a coastline. A front line is never an outline. Where no such line exists, there is no cell: the place is a special place (R046), or, for an area whose control changed by force, the flag of R049 applies.
 
-The registry and the register say which places are separate and whose they are; they are not the only source of outlines. The substrate is extensible: where it has no unit that fits the stated line, a custom geometry is added from a cited source of that line. Outlines may be taken from Natural Earth, GADM or OpenStreetMap, or digitised from a cited document; the licences of these datasets apply as they do to Track Your Regions, of which the canon is part (amended by D056). Where the substrate cannot represent a place as the canon needs, the canon's geometry is Natural Earth's polygon, else OpenStreetMap or a Commons map, else an outline digitised from a cited document; a more detailed source replaces Natural Earth place by place after review, at a release (amended by D059). Sources are ranked by whose line they draw: a party's own published line, then an agreed line drawn by a neutral publisher, then OpenStreetMap, then Natural Earth; every own geometry is clipped to the substrate units of the regions it takes land from (amended by D062). How geometries are pinned and versioned is Q013.
+The registry and the register say which places are separate and whose they are; they are not the only source of outlines. The substrate is extensible: where it has no unit that fits the stated line, a custom geometry is added from a cited source of that line. Outlines may be taken from Natural Earth, GADM or OpenStreetMap, or digitised from a cited document; the licences of these datasets apply as they do to Track Your Regions, of which this project is part (amended by D056). Where the substrate cannot represent a place as the project needs, the project's geometry is Natural Earth's polygon, else OpenStreetMap or a Commons map, else an outline digitised from a cited document; a more detailed source replaces Natural Earth place by place after review, at a release (amended by D059). Sources are ranked by whose line they draw: a party's own published line, then an agreed line drawn by a neutral publisher, then OpenStreetMap, then Natural Earth; every own geometry is clipped to the substrate units of the political territories it takes land from (amended by D062). How geometries are pinned and versioned is Q013.
 
-Amended by D066: where the holder of land is known (R048) but no party publishes the line up to which it holds, the land is divided between the holders by the best available line of actual control, in the source order above, with the source recorded; the line has held since a ceasefire (a moving front does not qualify, R049) and only decides which region the land goes to. The project draws no polygon for the purpose.
+Amended by D066: where the holder of land is known (R048) but no party publishes the line up to which it holds, the land is divided between the holders by the best available line of actual control, in the source order above, with the source recorded; the line has held since a ceasefire (a moving front does not qualify, R049) and only decides which political territory the land goes to. The project draws no polygon for the purpose.
 
-Amended by D072: where an own geometry outlines a detached part of a country that the substrate draws elsewhere or differently, the rest of the substrate's copy outside the outline goes to the region the outline's source puts there, if it is the rest of a detached part of the donor that the outline overlaps (never the donor's main land), no register area or recorded claim covers it, and the outline's own source assigns it to the receiving country.
+Amended by D072: where an own geometry outlines a detached part of a country that the substrate draws elsewhere or differently, the rest of the substrate's copy outside the outline goes to the political territory the outline's source puts there, if it is the rest of a detached part of the donor that the outline overlaps (never the donor's main land), no register area or recorded claim covers it, and the outline's own source assigns it to the receiving country.
 
-Amended by D073: where an own geometry cuts a piece of a donor off from the donor's main land, or leaves a rim of the same island with the donor, the piece goes to the region the outline's source puts there, or, where that source does not cover the place, to the neighbouring region with the longest shared border — unless another register area or recorded claim covers it; then it stays and is reported.
+Amended by D073: where an own geometry cuts a piece of a donor off from the donor's main land, or leaves a rim of the same island with the donor, the piece goes to the political territory the outline's source puts there, or, where that source does not cover the place, to the neighbouring political territory with the longest shared border — unless another register area or recorded claim covers it; then it stays and is reported.
 
 ### R048 — The holder of an area [accepted; D043]
 
@@ -404,9 +410,9 @@ Amended by D073: where an own geometry cuts a piece of a donor off from the dono
 
 ### R049 — Unsettled areas and the settling time [accepted; D043, D053]
 
-**When it applies.** All three must hold; otherwise the canon's attribution does not change.
+**When it applies.** All three must hold; otherwise the project's attribution does not change.
 
-1. *Force*: a party takes control of the area without the consent of the party the canon attributes it to.
+1. *Force*: a party takes control of the area without the consent of the party the project attributes it to.
 2. *Claim*: the new holder asserts the area as its own or as a separate entity.
 3. *Stated outline*: any boundary involved is a line the parties state (R047).
 
@@ -420,44 +426,44 @@ Amended by D073: where an own geometry cuts a piece of a donor off from the dono
 |---|---|---|
 | Acceptance by time | T quiet calendar years in a row under the same holder | Attribution moves to the holder; the other side stays a claimant |
 | Acceptance by an act | The side that lost the area stops contesting by an explicit act: an agreement, an accepted ruling, a renunciation of the claim, or that party ceasing to exist; a dated, sourced fact. Nothing weaker counts | Attribution moves at the next release, without waiting |
-| Return | Control goes back to the party the canon attributes the area to | None |
+| Return | Control goes back to the party the project attributes the area to | None |
 | Fighting without change of control | Active conflict, same holder | Flag only |
 
-There is no original or rightful holder: a party that retakes an area the canon attributes to someone else is a new holder like any other.
+There is no original or rightful holder: a party that retakes an area the project attributes to someone else is a new holder like any other.
 
-**While the line moves.** When control changes over part of a region and the held part has no outline the parties state, no area is delimited and no region is created, even if entry to that part follows other rules. The regions it touches keep their attribution and carry a flag that part of them is unsettled, held by whom and since when, with active conflict while it applies. Once the parties state a line, the held part becomes an unsettled area and the clock applies.
+**While the line moves.** When control changes over part of a political territory and the held part has no outline the parties state, no area is delimited and no political territory is created, even if entry to that part follows other rules. The political territories it touches keep their attribution and carry a flag that part of them is unsettled, held by whom and since when, with active conflict while it applies. Once the parties state a line, the held part becomes an unsettled area and the clock applies.
 
-**The status creates no regions.** An unsettled area becomes a region of its own only through the registry (R045) or CR-W (R044, R056, including the witness for held areas), and at acceptance at the latest, because its attribution then differs from the rest of its former region; a strip between two neighbours then moves into the neighbour's region instead. Until then it stays inside the region of the party it is attributed to, marked.
+**The status creates no political territories.** An unsettled area becomes a political territory of its own only through the registry (R045) or CR-W (R044, R056, including the witness for held areas), and at acceptance at the latest, because its attribution then differs from the rest of its former political territory; a strip between two neighbours then moves into the neighbour's political territory instead. Until then it stays inside the political territory of the party it is attributed to, marked.
 
 **First release.** The attribution of each contested area is found by applying this rule to its record: the holder whose control the other side last stopped contesting. Only the last settled holder is needed.
 
 ### R050 — Disputes about where a border line runs [accepted; D044]
 
-An area whose register `kind` is `line_position` is not a cell. Its land belongs to the region of its holder (R048), and the dispute is a special place (R046). Where its holders' line of control is not published, D066 (R047) says how the land is divided.
+An area whose register `kind` is `line_position` is not a cell. Its land belongs to the political territory of its holder (R048), and the dispute is a special place (R046). Where its holders' line of control is not published, D066 (R047) says how the land is divided.
 
-Amended by D063: such an area is a region of its own when a supported point of view (R045) puts it in another country and civilians live there, attributed to its holder; otherwise the rule above applies.
+Amended by D063: such an area is a political territory of its own when a supported point of view (R045) puts it in another country and civilians live there, attributed to its holder; otherwise the rule above applies.
 
 ### R051 — Islets and paper claims: the residents test [accepted; D045]
 
 *Resident civilians* means the register's `inhabited` = `yes`; `garrison_only` and `no` do not count.
 
-1. An area of kind `islets_for_maritime_zone` with resident civilians is a region, outlined by its coastlines. Otherwise it is a special place, and its land goes with its holder.
-2. An area of kind `paper_claim` is a region if a declared perspective (R045) places it in a country other than its holder's and it has resident civilians. If a declared perspective shows the claim and the area has no resident civilians, it is a special place and its land goes with its holder. A claim that no declared perspective shows gives only a marker.
-3. An area with its own ISO 3166-1 entry is a region regardless of this test.
+1. An area of kind `islets_for_maritime_zone` with resident civilians is a political territory, outlined by its coastlines. Otherwise it is a special place, and its land goes with its holder.
+2. An area of kind `paper_claim` is a political territory if a declared perspective (R045) places it in a country other than its holder's and it has resident civilians. If a declared perspective shows the claim and the area has no resident civilians, it is a special place and its land goes with its holder. A claim that no declared perspective shows gives only a marker.
+3. An area with its own ISO 3166-1 entry is a political territory regardless of this test.
 
 An islet group held in parts by several parties with no line between the parts is Q016. When the last residents leave, R055 applies.
 
-Amended by D070: a paper claim with resident civilians is a region only if the claimant has pressed it by an official step (a law, an official map, a court case, a protest or letter to an international body, a government statement) within the last N years (Q021); otherwise it is a special place, its land goes with the holder, and the claimant's point of view still shows the claim.
+Amended by D070: a paper claim with resident civilians is a political territory only if the claimant has pressed it by an official step (a law, an official map, a court case, a protest or letter to an international body, a government statement) within the last N years (Q021); otherwise it is a special place, its land goes with the holder, and the claimant's point of view still shows the claim.
 
 Amended by D071: the claim is pressed at a release if the claimant took such steps in at least two distinct calendar years of the ten years up to the release; a step its government disowned, or one that does not name the area, does not count.
 
 ### R052 — Zones with no single holder [accepted; D046]
 
-An area of kind `own_regime` (a buffer, separation or demilitarised zone, a condominium) is a region attributed to no country in the canon's attribution if civilians live there and the parties state its outline (R047). Otherwise it is a special place. The zone is never split between the neighbouring parties. Which region takes the land of such a special place is Q016.
+An area of kind `own_regime` (a buffer, separation or demilitarised zone, a condominium) is a political territory attributed to no country in the project's attribution if civilians live there and the parties state its outline (R047). Otherwise it is a special place. The zone is never split between the neighbouring parties. Which political territory takes the land of such a special place is Q016.
 
 ### R053 — Leased areas and bases [accepted; D047]
 
-An area of kind `lease_or_base` is attributed to the lessor's country, since the parties agree whose land it is; the lessee is recorded on it. It is a region when its holder (R048) is a state other than the lessor and civilians live there; otherwise it stays in the lessor's region as a special place (amended by D057, which replaced the test "entry follows rules of its own", and D058, which added the residents test).
+An area of kind `lease_or_base` is attributed to the lessor's country, since the parties agree whose land it is; the lessee is recorded on it. It is a political territory when its holder (R048) is a state other than the lessor and civilians live there; otherwise it stays in the lessor's political territory as a special place (amended by D057, which replaced the test "entry follows rules of its own", and D058, which added the residents test).
 
 ### R054 — Recently resolved disputes [accepted; D048]
 
@@ -473,6 +479,8 @@ An area of kind `resolved_recently` needs no rule of its own: the agreed outcome
 
 How the three years are counted against releases, correspondence tables between releases and a de-minimis rule for geometry corrections are Q019.
 
+Note, 2026-12-22 (D087): the text above says "region" and was written before the two sets had names of their own. What it means for the political territory set and for the travel canon is Q024.
+
 ### R056 — CR-W amendments: witnesses and scopes [accepted; D050]
 
 These amend how R044's gates are read. One valid class suffices regardless of frequency (D032), as before.
@@ -482,7 +490,7 @@ These amend how R044's gates are read. One valid class suffices regardless of fr
 3. **Local border traffic is not a witness** (G-CONTEXT). A rule only for residents of a neighbouring area across the border is a marker.
 4. **Tour-operator-only access is a witness** (G-CONTEXT, G-HARD). A rule under which a place can be reached only through a tour operator closes it to an independent visitor, unlike a concession for groups.
 5. **Payments do not separate** (G-HARD). A mandatory fee or purchase on arrival is not a hard difference; only rules on who may enter and for how long do (a visa, a permit, a separate control, a stay limit). Fees are markers.
-6. **Scope test for units of one country** (G-SCOPE). A place with its own entry rule is a region only if it is (a) a whole top-level unit of its country, or (b) a smaller but detached unit — an island or an exclave — with a rule written for it, not a line in a list. Everything else is a marker inside its region: border bands and districts, lists of islands or ports, closed towns, single valleys. One rule over several top-level units, and the operational definition of the units, are Q015.
+6. **Scope test for units of one country** (G-SCOPE). A place with its own entry rule is a political territory only if it is (a) a whole top-level unit of its country, or (b) a smaller but detached unit — an island or an exclave — with a rule written for it, not a line in a list. Everything else is a marker inside its political territory: border bands and districts, lists of islands or ports, closed towns, single valleys. One rule over several top-level units, and the operational definition of the units, are Q015.
 7. **Whole-unit presence permits** (G-HARD). A standing rule that makes presence in a whole unit conditional on a permit for an ordinary visitor is a hard difference in `permission_to_enter_or_be_present_in_territorial_scope` and separates that unit, for the units that pass item 6. A permit for part of a unit stays a marker (R014).
 8. **Held areas** (G-SCOPE). For an area held (R048) by a party other than the one that claims it as its ordinary territory, the holder's own entry rule for the area, with an outline the parties state (R047), is the witness; item 6 is not applied.
 
@@ -499,7 +507,7 @@ Releases are built under `S1-product-v1`:
 | Check ID | Rules | Property checked |
 |---|---|---|
 | V001 | R002–R004 | union(regions) == U; no overlap of positive area; empty regions are forbidden |
-| V002 | R005 | No current canonical parent/child and no duplicate aggregate cells |
+| V002 | R005 | No current travel-region parent/child and no duplicate aggregate cells |
 | V003 | R028–R030 | Shared edges, vertices, holes, the antimeridian and the poles have a deterministic lookup |
 | V004 | R007–R009, R038 | Every hard split has a certificate; `hard_compatible` has a complete equal signature; permuting the inputs does not change the result |
 | V005 | R016–R017 | Renaming, new claims, a change of advisory and the opening of a flight do not by themselves change the partition |
@@ -508,7 +516,7 @@ Releases are built under `S1-product-v1`:
 | V008 | R031–R033 | One manifest reproduces an identical result; a historical correction is available separately; no overlap of intervals within one revision stream |
 | V009 | R034–R038 | unknown does not turn into false; the absence of a witness does not become `hard_compatible`; unresolved is not counted as the definition of a region |
 | V010 | R008–R010, R038 | The same facts under substituted country names give an isomorphic result; the manual registry is shown separately |
-| V011 | R045, R050–R054 | For each declared perspective and the canon's attribution, every region lies within at most one country; each exception is the land of a special place under R050–R054, listed with its rule |
+| V011 | R045, R050–R054 | For each declared perspective and the project's attribution, every political territory lies within at most one country; each exception is the land of a special place under R050–R054, listed with its rule |
 
 These checks are specified here, but the geometry pipeline is not yet implemented. In this release the structure of the CSV and the links between documents have been checked.
 
@@ -523,53 +531,74 @@ This is a spot check of the basic distinctions, not a re-verification of all the
 
 ### R058 — Unclaimed land and boundaries that are not agreed [accepted; D054]
 
-An area that no state claims is a region attributed to no country; its outline is the part that the neighbours' own claim lines leave out (R047). An area where a boundary must exist between states that each hold territory on their side, but no line is agreed or defined for that stretch, is not a region: its land goes with its holder (R048) and the area is a special place (R046).
+An area that no state claims is a political territory attributed to no country; its outline is the part that the neighbours' own claim lines leave out (R047). An area where a boundary must exist between states that each hold territory on their side, but no line is agreed or defined for that stretch, is not a political territory: its land goes with its holder (R048) and the area is a special place (R046).
 
 ### R059 — Release package [accepted; D060]
 
-A release consists of: TYR's world-view import tree (`canon.json`: country, then region, with names and Wikidata ids); `regions.csv` (one row per region: identifier, name, Wikidata id, basis, country under each declared perspective); `membership.csv` (one row per region and substrate unit: region, substrate and version, unit identifier); `geometry/` (the canon's own geometries, R047, with source and licence); and `manifest.json` (release identifier, cutoff date, rule and registry versions, input hashes, correspondence to the previous release). Files are sorted and deterministic. Amended by D086: `views.csv` (one row per disputed region and state whose view is known: country, basis, evidence, source) is part of the package, and `regions.csv` gives a disputed region its controller and claimants instead of a country.
+A release consists of: TYR's world-view import tree (`canon.json`: country, then region, with names and Wikidata ids); `regions.csv` (one row per region: identifier, name, Wikidata id, basis, country under each declared perspective); `membership.csv` (one row per region and substrate unit: region, substrate and version, unit identifier); `geometry/` (the project's own geometries, R047, with source and licence); and `manifest.json` (release identifier, cutoff date, rule and registry versions, input hashes, correspondence to the previous release). Files are sorted and deterministic. Amended by D086: `views.csv` (one row per disputed region and state whose view is known: country, basis, evidence, source) is part of the package, and `regions.csv` gives a disputed region its controller and claimants instead of a country.
+
+Note, 2026-12-22 (D087): the text above says "region" and was written before the two sets had names of their own. What it means for the political territory set and for the travel canon is Q024.
 
 ### R060 — Precision work on small pieces of geometry [accepted; D074]
 
-A small piece of geometry — a strip or rim where two sources draw one coast or line differently, a detached fragment, a difference between two drawings of a line — is fixed by hand only if at least one holds: (1) people live on it or it holds a settlement; (2) a road, a border crossing, a bridge end, a landing or a sight lies on it; (3) a real catalogue point of the consumer lies within 1 km of it; (4) it is land the substrate does not draw at all (always added). A piece that meets none of these and is smaller than 1 km² keeps the assignment of the automatic rule for its kind (R047 as amended by D073) without a hand fix. No piece is left in no region, and every piece left rough is listed with its area in the release's check report (R029). The rule governs effort on outlines only; it does not decide which places are regions (D052).
+A small piece of geometry — a strip or rim where two sources draw one coast or line differently, a detached fragment, a difference between two drawings of a line — is fixed by hand only if at least one holds: (1) people live on it or it holds a settlement; (2) a road, a border crossing, a bridge end, a landing or a sight lies on it; (3) a real catalogue point of the consumer lies within 1 km of it; (4) it is land the substrate does not draw at all (always added). A piece that meets none of these and is smaller than 1 km² keeps the assignment of the automatic rule for its kind (R047 as amended by D073) without a hand fix. No piece is left in no political territory, and every piece left rough is listed with its area in the release's check report (R029). The rule governs effort on outlines only; it does not decide which places are political territories (D052).
 
 ### R061 — Access mark of a region [accepted; D075]
 
 Every region of a release carries exactly one access mark, never blank: `ordinary`, `expedition` or `closed`, with its evidence (source, quote, read date, as for the register's facts). `expedition`: no permanent civilian population (rotating staff are not residents) and no regular way in for an ordinary visitor — no scheduled flight, ferry or supply ship with bookable passage, and no open road or path; sold expedition cruises, fly-cruises and organised expedition tours do not count as regular access. `closed`: civilians are barred from entering and no permit opens the place; travel advice alone is not evidence of closure (what counts as evidence is Q022). Otherwise `ordinary`; where the facts are not yet known the mark is `ordinary` and the evidence says `unverified`. The mark is a fact about the region: it changes no boundary and decides no count. It is re-read for every yearly release (R055). At Stage 2 the mark belongs to the finest region it applies to.
 
+Note, 2026-12-22 (D087): the text above says "region" and was written before the two sets had names of their own. What it means for the political territory set and for the travel canon is Q024.
+
 ### R062 — Common name of a region [accepted; D076; amended by D077, D080]
 
 Every region of a release carries `common_name`, never blank, beside its formal `name`. For a region with an ISO 3166-1 code it is Unicode CLDR's plain English territory name for that code, from a pinned CLDR version; where that name carries a qualifier ("SAR", a " - " suffix, or a second name in brackets at its end), CLDR's `-alt-short` form, else its `-alt-variant` form (amended by D077, D080). For a region without a code it is the title of the English Wikipedia article or redirect on that place, listed with its URL and read date in `data/names/common_names.csv`, where the register name is a description; otherwise the register name. The common name is for display; identity is the region id.
 
-### R063 — Ground two substrate units of different regions both draw [accepted; D078; amended by D079, D082]
+Note, 2026-12-22 (D087): the text above says "region" and was written before the two sets had names of their own. What it means for the political territory set and for the travel canon is Q024.
+
+### R063 — Ground two substrate units of different political territories both draw [accepted; D078; amended by D079, D082]
 
 Before use, the units of a substrate edition are cleaned as one polygonal coverage over every unit at its finest level: vertices and edges are snapped within 1e-7°, gaps are not filled (gap width 0), and an overlap that survives belongs to the unit with the longest common border (D078) — `ST_CoverageClean(geom, 0, 1e-7, 'MERGE_LONGEST_BORDER')` or an equivalent on GEOS ≥ 3.14. The cleaned coverage is the one-window result; it may be computed in longitude windows (never by country), followed by one more cleaning of every unit with a neighbour in another window together with their neighbours, whose result replaces the first for those units (amended by D082). Cleaning comes before own geometries and the land rule. The release states this recipe and the GEOS version it used, and lists every overlap wider than the snapping distance with both units, the holder, a point inside it, and its area; the list may be empty. Checks between producer and consumer compare within the snapping distance. It serves V001.
 
 ### R064 — Land the substrate does not draw [accepted; D081; amended by D083]
 
-Land that the pinned land source draws and that no substrate unit (after R063's cleaning) and no own geometry covers is added, piece by piece, to the region with which the piece shares the longest border. A piece that borders no region takes the region that the land source's country code for it maps to. A piece matched to no region either way is listed in the release with its land source code, a point inside it and its area, and is decided by hand; until then it is a reported gap (V001). The register's facts (R047) and own geometries come first. Added land is shipped as geometry with its source and licence (R059). A piece smaller than 0.01 km² is not added: it stays land no region holds, left to the consumer's nearest-region rule, and the release counts such pieces and reports those near a catalogue point (amended by D083). It serves R060 (4) and V001.
+Land that the pinned land source draws and that no substrate unit (after R063's cleaning) and no own geometry covers is added, piece by piece, to the political territory with which the piece shares the longest border. A piece that borders no political territory takes the political territory that the land source's country code for it maps to. A piece matched to no political territory either way is listed in the release with its land source code, a point inside it and its area, and is decided by hand; until then it is a reported gap (V001). The register's facts (R047) and own geometries come first. Added land is shipped as geometry with its source and licence (R059). A piece smaller than 0.01 km² is not added: it stays land no political territory holds, left to the consumer's nearest-region rule, and the release counts such pieces and reports those near a catalogue point (amended by D083). It serves R060 (4) and V001.
 
 ### R065 — The view of a state that is not a party: breakaway entities [accepted; D084]
 
-For a region of kind `de_facto_state` whose holder is the entity itself, which has no ISO 3166-1 entry, and which exactly one country claims: under the point of view of a state that is not a party to the dispute and does not recognise the entity (it never did, or withdrew its recognition), the region belongs to the claiming country. The release marks this attribution as inferred from non-recognition and gives the source for the non-recognition. The rule changes no boundary. Other facts about a state's position are R066.
+For a political territory of kind `de_facto_state` whose holder is the entity itself, which has no ISO 3166-1 entry, and which exactly one country claims: under the point of view of a state that is not a party to the dispute and does not recognise the entity (it never did, or withdrew its recognition), the political territory belongs to the claiming country. The release marks this attribution as inferred from non-recognition and gives the source for the non-recognition. The rule changes no boundary. Other facts about a state's position are R066.
 
 ### R066 — The view of a state that is not a party: order of evidence [accepted; D085]
 
-Under the point of view of a state that is not a party to the dispute, a disputed region belongs to the country given by the first of these that applies:
+Under the point of view of a state that is not a party to the dispute, a disputed political territory belongs to the country given by the first of these that applies:
 
-1. *statement*: the state's latest statement on whose the region is. A latest statement that it takes no side makes the view unknown. A statement of a fallen regime, or one known only through a party to the dispute, does not count;
-2. *recognises*: the state recognises the entity that holds the region, or whose own ISO 3166-1 entry the region is: that entity;
-3. *not_recognised*: R065. Where the only claimant is an entity that has no ISO 3166-1 entry and the state does not recognise it, the region belongs to its holder;
-4. *vote*: in the latest roll call on the matter the state voted for a UN resolution whose title names the country the region belongs to: that country. A vote against, an abstention and an absence give nothing.
+1. *statement*: the state's latest statement on whose the political territory is. A latest statement that it takes no side makes the view unknown. A statement of a fallen regime, or one known only through a party to the dispute, does not count;
+2. *recognises*: the state recognises the entity that holds the political territory, or whose own ISO 3166-1 entry the political territory is: that entity;
+3. *not_recognised*: R065. Where the only claimant is an entity that has no ISO 3166-1 entry and the state does not recognise it, the political territory belongs to its holder;
+4. *vote*: in the latest roll call on the matter the state voted for a UN resolution whose title names the country the political territory belongs to: that country. A vote against, an abstention and an absence give nothing.
 
 Otherwise the view is unknown; it never falls back to the holder. The release gives the basis, the evidence level and the source with each view. The rule changes no boundary.
 
-### R067 — A disputed region has no country of the canon's own [accepted; D086]
+### R067 — A disputed political territory has no country of the project's own [accepted; D086]
 
-A region is *disputed* in a release when a party's point of view puts it in another country than its holder's, or than none. For such a region the release gives the controller, the claimants and each known view; its own country field is `none` with the reason `disputed` (or the reason that already applied). The controller is the attribution of R048, R049 and R050–R054. A release offers no default view.
+A political territory is *disputed* in a release when a party's point of view puts it in another country than its holder's, or than none. For such a political territory the release gives the controller, the claimants and each known view; its own country field is `none` with the reason `disputed` (or the reason that already applied). The controller is the attribution of R048, R049 and R050–R054. A release offers no default view.
 
 How to read the files (clarification, 2026-12-22; no change of rule):
 
-- A region is disputed exactly when its `claimants` field is filled. `no_country_basis` alone does not tell: a disputed region carries `disputed`, `own_regime` or `several_holders`, and the last two have claimants but no controller.
-- A pair of region and state that `views.csv` does not list means: unknown for a disputed region; for every other region, the region's own country, or no country where the land is unclaimed.
+- A political territory is disputed exactly when its `claimants` field is filled. `no_country_basis` alone does not tell: a disputed political territory carries `disputed`, `own_regime` or `several_holders`, and the last two have claimants but no controller.
+- A pair of political territory and state that `views.csv` does not list means: unknown for a disputed political territory; for every other political territory, the political territory's own country, or no country where the land is unclaimed.
 - Parties are written as ISO 3166-1 alpha-2 codes, Kosovo as `XK`. An entity without a code is written as its region id without the `area/` prefix (`area/abkhazia` → `abkhazia`), in every file, column value and `view_` column name.
+
+### R068 — Names of the three sets [accepted; D087]
+
+| Question | Whole | Piece |
+|---|---|---|
+| What is the map assembled from? | **base substrate** | **base unit** |
+| Whose land is it? | **political territory set** | **political territory** |
+| Where do people travel? | **travel canon** | **travel region** |
+
+- A **base unit** is a piece of source land: a unit of GADM 4.1, a piece of added land (R064) or land inside an own outline (R047). "Substrate" without a qualifier in older text means the boundary dataset, today GADM 4.1.
+- A **political territory** is a cell of the Stage 1 partition; "cell" and "Stage 1 cell" are synonyms. **A separate political territory does not mean a separate country.** Which pieces exist is decided by R045, R049–R058 and R044 with R056, not by this item: some exist because entry rules differ, and Antarctica is one territory in spite of the claims to it (R026).
+- A **travel region** is a cell of the Stage 2 partition and lies inside exactly one political territory (R041). "Final region" and "canonical region" are synonyms.
+- "Canon" without a qualifier names neither set, and "region" without a qualifier does not name a political territory. File names, column names and ids in the package keep their spelling (`canon.json`, `region_id`, `regions.csv`).
+
+This item names things; it changes no boundary and no other rule.

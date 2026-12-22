@@ -1,6 +1,6 @@
-# The canon's own geometries
+# The project's own geometries
 
-Outlines the canon needs where the substrate (GADM 4.1) cannot represent a place (R047, D059, D062): one GeoJSON file per place, each with its source, whose line it is, and its licence in its properties. **Status: a draft built on 2026-10-04 for review; the choices marked below are proposals, not decisions.**
+Outlines the project needs where the substrate (GADM 4.1) cannot represent a place (R047, D059, D062): one GeoJSON file per place, each with its source, whose line it is, and its licence in its properties. **Status: a draft built on 2026-10-04 for review; the choices marked below are proposals, not decisions.**
 
 ## The rule (D062, R047)
 
@@ -13,7 +13,7 @@ Sources are ranked by whose line they draw:
 
 A place takes the highest-ranked source that has a polygon of it. The files are the source's geometry unmodified: every input is already WGS84 longitude/latitude, so nothing is reprojected; where a source draws a place as several features they are merged by a plain union; an OpenStreetMap relation is assembled from its member ways (outer rings minus inner rings). Nothing is cut out of a larger feature and nothing is clipped. Two exceptions are explicit in `sources.json`: an outline drawn from the boundary points a document lists (a transcription in `documents/`, straight lines between the points, river edges along a pinned OSM river line, the areas the document excludes cut out), and a line of control (D066): where no party publishes the line up to which a holder holds, the file is the best available line of control with a point on the holder's side, and the consumer splits the donors' units by it and keeps the side with the point.
 
-**Clipping is the consumer's job.** GADM's licence forbids redistribution, so the clip to the substrate is not done in these files. `donors` lists the regions (ids of `experiments/release-draft/release/regions.csv`) whose GADM units a place may take land from. The consumer keeps the part of a geometry that lies on the donors' GADM units or on the receiving region's own units, plus the part of `land/<file>` that lies on no GADM unit at all (land GADM lacks, such as islets), and drops the rest. So a place never takes land from a neighbour that is not a donor, and never adds sea: an administrative outline (an OpenStreetMap boundary relation, for one) often includes the territorial sea. `land/<file>` is the outline intersected with World Polygons 11.4, a land-only source, written by `build.py`; a file with no land companion (a line of control) adds nothing. An empty `donors` means the place only adds land where GADM has none.
+**Clipping is the consumer's job.** GADM's licence forbids redistribution, so the clip to the substrate is not done in these files. `donors` lists the political territories (ids of `experiments/release-draft/release/regions.csv`) whose GADM units a place may take land from. The consumer keeps the part of a geometry that lies on the donors' GADM units or on the receiving political territory's own units, plus the part of `land/<file>` that lies on no GADM unit at all (land GADM lacks, such as islets), and drops the rest. So a place never takes land from a neighbour that is not a donor, and never adds sea: an administrative outline (an OpenStreetMap boundary relation, for one) often includes the territorial sea. `land/<file>` is the outline intersected with World Polygons 11.4, a land-only source, written by `build.py`; a file with no land companion (a line of control) adds nothing. An empty `donors` means the place only adds land where GADM has none.
 
 ## Files
 
@@ -31,7 +31,7 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 
 ## Places
 
-| Rank | Place → region | Whose line | Licence |
+| Rank | Place → political territory | Whose line | Licence |
 |---|---|---|---|
 | 1 | `south-ossetia` → area/south-ossetia | Georgia's official unit "Provisional Administration" (GE48), COD-AB | CC BY-IGO |
 | 1 | `ye-socotra` → rule/ye-socotra | Yemen's governorate of Socotra (YE32), COD-AB | CC BY-IGO |
@@ -79,14 +79,14 @@ Each row of `sources.csv` gives the publisher, URL, version, feature ids and not
 
 ## Contradictions and open places
 
-- **Two parties, two lines** — the canon does not choose; it cuts along both (R045). Checked on 2026-10-04:
+- **Two parties, two lines** — the project does not choose; it cuts along both (R045). Checked on 2026-10-04:
   - East Jerusalem: the area between Israel's municipal boundary (Ministry of Interior layer `muni_il`) and the 1949 line (US State Department) is 67.1 km², within 1% of the Natural Earth polygon used here (66.6 km²); inhabited. Kept as is; the municipal layer's licence is not stated, so it is not copied here.
   - Dragonja: the 2017 award puts the boundary on the river, which is also Croatia's line; on land the two lines differ only by slivers about 9 m wide. The Natural Earth strip, which moved 0.58 km² from Slovenia to Croatia, was removed; GADM's units stand.
   - Kalapani: Nepal's 2020 line (geoBoundaries' digitisation, CC BY 4.0) and India's line (State Department) enclose 415 km² with seasonal villages (Gunji, Kuti, Nabi). How it is treated is the owner's question (a line dispute under D044, but a supported point of view, Nepal's, puts it in Nepal).
 - **Bhutan (northwest valleys):** Natural Earth's polygon lies where the State Department has China and overlaps none of OSM's Bhutan–China disputed areas. The file is OSM's Bhutan-held northern disputed area; it lies in GADM's Bhutan already, so the 1,220 km² of Tibet stay with Tibet. That it is the register's Pasamlung/Jakarlung is unverified.
-- **Demchok:** the canon's input gives Natural Earth's whole 2,268 km² "Demchok" to India's region; the register says each side holds its side of the Line of Actual Control. The file is OSM's India-controlled western sector (533 km²); the whole sector (OSM relation 2713466, about 1,474 km²) is the alternative.
+- **Demchok:** the project's input gives Natural Earth's whole 2,268 km² "Demchok" to India's political territory; the register says each side holds its side of the Line of Actual Control. The file is OSM's India-controlled western sector (533 km²); the whole sector (OSM relation 2713466, about 1,474 km²) is the alternative.
 - **Natural Earth's names swapped:** its "Bajo Nuevo" feature lies at Serranilla and its "Serranilla" at Bajo Nuevo. The membership rows of the two Natural Earth ids should be swapped when they point to these files.
-- **Assignments the register contradicts:** Hans Island has been split between Canada and Greenland since 2022 (the canon gives all of it to GL); Mbanié belongs to Equatorial Guinea per the ICJ's 2025 judgment (the canon gives it to GA).
+- **Assignments the register contradicts:** Hans Island has been split between Canada and Greenland since 2022 (the project gives all of it to GL); Mbanié belongs to Equatorial Guinea per the ICJ's 2025 judgment (the project gives it to GA).
 
 ## Checks
 

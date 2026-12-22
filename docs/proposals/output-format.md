@@ -1,5 +1,7 @@
 # Output format for Track Your Regions — proposal
 
+> **Names (D087, 2026-12-22).** Written before the names were fixed. "Canon release" and "region" here mean the political territory set and its political territories, except in what is said about counts per country: that belongs to the travel canon (Q024). See [spec R068](../spec.md).
+
 **Status: adopted as D060 (R059) on 2026-10-04.** It implements requirement C5 of the [consumer contract](consumer-contract.md) and feeds issue [#22](https://github.com/uncovering-world/travel-regions-extraction/issues/22). Read against TYR's `docs/tech/world-view-import-format.md` and `docs/tech/world-views.md` at commit f0acfc077 (2026-10-03).
 
 ## What TYR's file import does today

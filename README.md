@@ -1,8 +1,8 @@
 # Canonical Travel Regions
 
-Working specification and experimental data for building a reproducible, single-level partition of the world into canonical travel regions — the region canon for [Track Your Regions](https://github.com/uncovering-world/track-your-regions).
+Working specification and experimental data for building a reproducible, single-level partition of the world into travel regions — the travel canon for [Track Your Regions](https://github.com/uncovering-world/track-your-regions).
 
-The partition is constructed in two internal stages. Stage 1 establishes mandatory hard boundaries. Stage 2 may subdivide each Stage 1 cell using destination semantics. The invariant `Stage2Partition refines Stage1Partition` prevents later work from crossing a mandatory boundary. These stages are not a user-visible hierarchy; the Stage 2 output is the single-level canonical partition.
+The partition is constructed in two stages from a **base substrate** (today GADM 4.1, added land and own outlines). Stage 1 establishes mandatory hard boundaries; its result is the **political territory set** (whose land it is), made of political territories. A separate political territory does not mean a separate country. Stage 2 may subdivide each political territory using destination semantics; its result is the **travel canon** (where people travel), made of travel regions. The names are fixed in spec R068. The invariant `Stage2Partition refines Stage1Partition` prevents later work from crossing a mandatory boundary. These stages are not a user-visible hierarchy; the Stage 2 output is the single-level travel canon.
 
 The current normative Stage 1 production profile is **`S1-core-v1`**, containing only **CR-W: proven hard territorial TravelDecision discontinuity**, subject to all five proof gates in spec R044. CR-J remains a well-defined normative candidate, not adopted. Undefined territorial/legal identity is excluded; P1/P2/P3 remain historical non-production experiment profiles. No final world partition is produced.
 
@@ -22,7 +22,7 @@ The current normative Stage 1 production profile is **`S1-core-v1`**, containing
 - `experiments/q001/stage1-core-adoption.md` — CR-W adoption, residual questions, accepted-regression gaps and the separate current evaluator input contract.
 - [Source-to-explanation pilot](experiments/source-pilot/README.md) — readable Denmark/Greenland, France/Reunion and Tibet dossiers, fresh source observations, exceptions and precise research gaps; not production certificates.
 
-## Working toward the canon
+## Working toward the travel canon
 
 The owner and coding agents work in conversation: each question gets the means it needs — a decision, a discussion, desk research, an experiment or code. Results land in fixed places with fixed markings; see [docs/workflow.md](docs/workflow.md). Normative documents change only through an explicit owner decision. Stage 2 design and experiments are allowed; no Stage 2 rule is adopted yet. Start from [docs/status.md](docs/status.md).
 
