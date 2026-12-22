@@ -407,8 +407,9 @@ def main() -> None:
                         "table_sha256": file_sha256(added_csv), "pieces": len(added_pieces),
                         "undecided_pieces": sum(p["basis"] == "undecided" for p in added_pieces)}
                        if added_pieces else None),
-        "views": "views.csv: whose a disputed region (regions.csv no_country_basis or claimants) is under each state's "
-                 "view, with its basis; a pair not listed is unknown (view_* columns say so), never the controller",
+        "views": "views.csv: whose a disputed region (one with claimants in regions.csv) is under each state's view, "
+                 "with its basis; a pair not listed is unknown for a disputed region, never the controller, and the "
+                 "region's own country (or none, if unclaimed) for every other region",
         # substrate units no region takes, each with the reason (TYR refuses to publish while one is unexplained)
         "left_out": [{"source": GADM, "unit": r["gid_0"], "reason": r["basis"]}
                      for r in read("experiments/release-draft/inputs/gadm_leftovers.csv")

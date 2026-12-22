@@ -2,7 +2,7 @@
   "release": "draft-2026-12-22",
   "status": "draft",
   "cutoff": "2026-12-31",
-  "rules": "docs/spec.md 0.4.15-draft (D038-D086)",
+  "rules": "docs/spec.md 0.4.16-draft (D038-D086)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"
@@ -39,7 +39,7 @@
     "pieces": 554407,
     "undecided_pieces": 4
   },
-  "views": "views.csv: whose a disputed region (regions.csv no_country_basis or claimants) is under each state's view, with its basis; a pair not listed is unknown (view_* columns say so), never the controller",
+  "views": "views.csv: whose a disputed region (one with claimants in regions.csv) is under each state's view, with its basis; a pair not listed is unknown for a disputed region, never the controller, and the region's own country (or none, if unclaimed) for every other region",
   "left_out": [
     {
       "source": "GADM 4.1",
@@ -71,7 +71,7 @@
     "experiments/expedition-regions/outputs/summary.json": "f7450dac76833cece8353d21dbd3e2a4c962e704f338f74265972b41cd2d40ac",
     "data/names/cldr-48.0.0-en-territories.json": "158c1d575308f7e46912edbeda435c8fe2ef5dad280798231f3a432e406b1807",
     "data/names/common_names.csv": "ceed962b0635ecf036e4040e6766c5dc981671c75c262ac06625e059fe09ef89",
-    "docs/spec.md": "c3c7eddec27c33929218370a009e830c6fff93ba283c464c175a4a26367ae014"
+    "docs/spec.md": "07e36fe9949567d2d447fbb32c4394b53dafbecf0e0401eddf7d9317bf9bca6b"
   },
   "correspondence": "none: first draft"
 }

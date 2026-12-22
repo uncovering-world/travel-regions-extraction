@@ -42,7 +42,7 @@ Track Your Regions now works with the canon directly: its session for the revise
 
 - The open questions that remain: Q015, Q016, Q018, Q019, Q020, Q013.
 - Bir Tawil: whether a party's stated boundary attributes land to a neighbour under its view (TYR no longer needs it).
-- Stable keys for the five de facto states and for retired ISO codes (TYR request 6). TYR uses `x-abkhazia` … and `x-cs-1993` meanwhile.
+- Stable keys for retired ISO codes (TYR request 6); TYR uses `x-cs-1993` meanwhile. The five de facto states are written as in R067 (`abkhazia` …); TYR's own keys are `x-abkhazia` ….
 
 ## Active
 

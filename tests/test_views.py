@@ -75,3 +75,14 @@ def test_release():
             assert r[c] == expected, (rid, c)
         for party in r["claimants"].split():                 # a claimant's own view is known
             assert (rid, party) in views, (rid, party)
+
+
+def test_party_spelling():
+    """R067: a two-letter code, or the region id without its area/ prefix, everywhere."""
+    regions = rows("regions.csv")
+    slugs = {r["region_id"].split("/", 1)[1] for r in regions if r["region_id"].startswith("area/")}
+    used = {c[5:] for c in regions[0] if c.startswith("view_")}
+    used |= {v[k] for v in rows("views.csv") for k in ("view", "country")}
+    for r in regions:
+        used |= {r["controller"], *r["claimants"].split()} | {v for c, v in r.items() if c.startswith("view_")}
+    assert not {u for u in used - {"", "none", "unknown"} if not (len(u) == 2 and u.isupper()) and u not in slugs}
