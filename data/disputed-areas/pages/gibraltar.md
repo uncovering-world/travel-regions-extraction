@@ -10,6 +10,7 @@
 | on_the_ground | A treaty signed on 14 July 2026 removes routine border controls at the Gibraltar-Spain frontier and brings Gibraltar into the Schengen Area and the EU Customs Union. | secondary | 2026-10-03 | S0086 | The agreement was later formalised on 14 July 2026, when the UK, Spain, Gibraltar and the European Union signed a treaty in Brussels removing routine border controls at the Gibraltar–Spain frontier and enabling Gibraltar's participation in the Schengen Area and the European Union Customs Union. |
 | inhabited | yes | secondary | 2026-10-03 | S0086 | Gibraltar is home to around 38,000 people, primarily Gibraltarians . |
 | area_km2 | 6.8 | secondary | 2026-10-03 | S0086 | It has an area of 6.8 km 2 (2.6 sq mi) and is bordered to the north by Spain ( Campo de Gibraltar ). |
+| holder | United Kingdom | secondary | 2026-12-22 | S0086 | is a British Overseas Territory |
 | ne_name | Gibraltar | machine | 2026-10-03 | NE |  |
 | ne_type | Disputed | machine | 2026-10-03 | NE |  |
 | ne_note | Admin. By U.K.; Claimed by Spain | machine | 2026-10-03 | NE |  |

@@ -15,4 +15,4 @@ What states that are not parties to a dispute say about whose a region is: who r
 
 `positions.csv` holds only what needs reading. How to collect and what each column and value means: the [`ctr-positions` skill](../../.agents/skills/ctr-positions/SKILL.md). Nothing is entered from memory, and a state for which nothing was found is recorded as `not_found`, never guessed.
 
-**How they turn into a view:** a state that does not recognise a breakaway entity counts its region as the claiming country, marked as inferred (R065, D084). The rest — recognitions, votes, conflicting statements, and what to show where nothing is known — is Q023. The release's view columns do not read these files yet. A position changes no region and no boundary.
+**How they turn into a view:** a state that does not recognise a breakaway entity counts its region as the claiming country, marked as inferred (R065, D084). How statements, recognitions and votes count, and in what order, is R066 (D085); where nothing applies the view is unknown. `experiments/release-draft/positions.py` applies this and writes `release/views.csv`. A position changes no region and no boundary.

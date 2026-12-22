@@ -19,6 +19,7 @@ import io
 import json
 import re
 import shutil
+import sys
 import os
 from pathlib import Path
 
@@ -48,6 +49,9 @@ INPUTS = [
     "experiments/release-draft/inputs/leases.csv",
     "experiments/release-draft/inputs/binding_overrides.csv",
     "experiments/release-draft/inputs/gadm_leftovers.csv",
+    "data/state-positions/recognition.csv",
+    "data/state-positions/votes.csv",
+    "data/state-positions/positions.csv",
     "data/custom-geometries/sources.csv",
     "experiments/stage1-list/inputs/claims.csv",
     "data/custom-geometries/sources.json",
@@ -56,6 +60,10 @@ INPUTS = [
     "data/names/common_names.csv",
     "docs/spec.md",
 ]
+
+
+sys.path.insert(0, str(ROOT))
+import positions  # noqa: E402
 
 
 def read(rel: str) -> list[dict]:
@@ -205,16 +213,49 @@ def main() -> None:
             parties.add(holder)
         for party in parties:
             own.setdefault(rid, {})[party] = party
+        if rid.isupper() and parties and single(holder):
+            own[rid].setdefault(holder, rid)              # an ISO entry's holder counts it as that entry (GB: FK)
     parties = sorted({p for v in own.values() for p in v} | overlay_parties)
     view_name = {p: p.split("/", 1)[1] if "/" in p else p for p in parties}
+    own.get("EH", {}).setdefault("EH", "EH")              # an entry's own government, where it has a view
+    third = positions.Positions(REPO, view_name)
+    tree_country: dict[str, str] = {}                        # where a disputed region stands in canon.json
+    views = []                                               # every known view of a disputed region, one row each
     for r in table:
-        slug = r["region_id"].split("/", 1)[1] if r["region_id"].startswith("area/") else ""
+        rid = r["region_id"]
+        slug = rid.split("/", 1)[1] if rid.startswith("area/") else ""
         canon = r["country_code"] or ("none" if r["country"] == "none" else slug if "area/" + slug in parties else
                                      next((view_name[p] for p in parties if p.startswith("area/") and
                                            attribution.get(p, {}).get("country") == r["country"]), ""))
-        for p in parties:
-            mine = own.get(r["region_id"], {}).get(p)
-            r[f"view_{view_name[p]}"] = view_name[mine] if mine else canon
+        sides = own.get(rid, {})
+        if attribution.get(rid, {}).get("basis", "").endswith("(R058)"):
+            sides = {}                                    # land nobody claims: who administers it does not count it its own
+        party = claims.get(slug, {}).get("holder", "")
+        if single(party) and party == canon:
+            sides.setdefault(party, party)                # the holder of a sovereign base counts it its own
+        disputed = any((view_name.get(v, v)) != canon for v in sides.values())
+        holder = claims.get(slug, {}).get("holder", "") if slug else canon
+        for viewer in sorted(third.viewers | set(parties)):
+            if not disputed:
+                country = canon
+            elif viewer in sides:
+                country = view_name.get(sides[viewer], sides[viewer])
+                views.append({"region_id": rid, "view": view_name.get(viewer, viewer), "country": country,
+                              "basis": "party", "evidence": "", "source_url": ""})
+            else:
+                country, basis, evidence, source = third.view(rid, viewer, sides, holder)
+                if country != "unknown":
+                    views.append({"region_id": rid, "view": view_name.get(viewer, viewer), "country": country,
+                                  "basis": basis, "evidence": evidence, "source_url": source})
+            if viewer in view_name:
+                r[f"view_{view_name[viewer]}"] = country
+        # R067 (D086): a region whose views differ has no country of the canon's own; who controls it is a fact
+        r["controller"] = canon if disputed and canon != "none" else ""
+        r["claimants"] = " ".join(sorted(view_name.get(p, p) for p, v in sides.items() if view_name.get(v, v) != canon)) if disputed else ""
+        if disputed:
+            tree_country[rid] = r["country"]
+            r["no_country_basis"] = r["no_country_basis"] or "disputed"
+            r["country"], r["country_code"] = "none", ""
 
     # membership: GADM units, ISO regions as GADM countries minus units bound elsewhere, custom geometries
     membership = []
@@ -277,11 +318,13 @@ def main() -> None:
     # TYR import tree: World -> country -> regions (a country with one region is a leaf)
     by_country: dict[str, list[dict]] = {}
     for r in table:
-        by_country.setdefault(r["country"] or "No country", []).append(r)
+        # the tree needs a place for every region: a disputed one stands under its controller, which says nothing
+        # about whose it is (R067)
+        by_country.setdefault(tree_country.get(r["region_id"], r["country"]) or "No country", []).append(r)
     children = []
     for country in sorted(by_country, key=lambda c: (c == "No country", c)):
-        regs = sorted(by_country[country], key=lambda r: (r["country_code"] != r["region_id"], r["name"]))
-        nodes = [{"name": r["name"] if r["region_id"] != r["country_code"] else country,
+        regs = sorted(by_country[country], key=lambda r: ((r["controller"] or r["country_code"]) != r["region_id"], r["name"]))
+        nodes = [{"name": r["name"] if r["region_id"] != (r["controller"] or r["country_code"]) else country,
                   **({"wikidataId": r["wikidata_id"]} if r["wikidata_id"] else {})} for r in regs]
         if len(nodes) == 1 and country != "No country":
             children.append(nodes[0])
@@ -321,9 +364,11 @@ def main() -> None:
         r["access_evidence"] = (f"{v}; experiments/expedition-regions" if v and not v.startswith("undecided")
                                 else "unverified")
     write_csv(OUT / "regions.csv", sorted(table, key=lambda r: r["region_id"]),
-              ["region_id", "name", "common_name", "wikidata_id", "basis", "country", "country_code", "no_country_basis", "lessee", "lease_until", "evidence", "open", "access",
+              ["region_id", "name", "common_name", "wikidata_id", "basis", "country", "country_code", "no_country_basis", "controller", "claimants", "lessee", "lease_until", "evidence", "open", "access",
                "access_evidence"]
               + [f"view_{view_name[p]}" for p in parties])
+    write_csv(OUT / "views.csv", sorted(views, key=lambda v: (v["region_id"], v["view"])),
+              ["region_id", "view", "country", "basis", "evidence", "source_url"])
     write_csv(OUT / "membership.csv", membership, ["region_id", "source", "unit", "role", "precedence", "clip_to", "remnants_to"])
     write_csv(OUT / "gaps.csv", gaps, ["item", "missing"])
     spec_version = re.search(r"^Version: (\S+)\.", (REPO / "docs" / "spec.md").read_text(), re.M).group(1)
@@ -362,6 +407,8 @@ def main() -> None:
                         "table_sha256": file_sha256(added_csv), "pieces": len(added_pieces),
                         "undecided_pieces": sum(p["basis"] == "undecided" for p in added_pieces)}
                        if added_pieces else None),
+        "views": "views.csv: whose a disputed region (regions.csv no_country_basis or claimants) is under each state's "
+                 "view, with its basis; a pair not listed is unknown (view_* columns say so), never the controller",
         # substrate units no region takes, each with the reason (TYR refuses to publish while one is unexplained)
         "left_out": [{"source": GADM, "unit": r["gid_0"], "reason": r["basis"]}
                      for r in read("experiments/release-draft/inputs/gadm_leftovers.csv")

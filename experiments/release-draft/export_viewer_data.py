@@ -215,9 +215,11 @@ def nearest(x: float, y: float, geometry: dict) -> float:
     return min(math.hypot((px - x) * k, py - y) for poly in polygons(geometry) for ring in poly for px, py in ring)
 
 
-def status(country: str, listed: str) -> str:
-    """Whose the area is in the canon, and where it stands under the settling rule (R049), from the Stage 1 list."""
+def status(country: str, listed: str, controller: str = "", claimants: str = "") -> str:
+    """Who controls the area, or whose it is, and where it stands under the settling rule (R049), from the Stage 1 list."""
     out = [f"counted to {country}." if country and country != "none" else "counted to no country."]
+    if controller or claimants:                              # disputed: no country of the canon's own (R067)
+        out = [f"disputed: controlled by {controller or 'no single party'}, claimed by {claimants or 'no one else'}."]
     accepted = re.search(r"accepted (\d{4})", listed)
     if accepted:
         out.append(f"The holder's control was accepted under the settling rule in {accepted.group(1)}.")
@@ -306,7 +308,7 @@ def main() -> None:
         r = rows.get(rid, {})
         s = listed.get(rid, {})
         povs = {k[5:]: v for k, v in r.items() if k.startswith("view_")}   # each party's point of view (D064-D069)
-        povs["__canon"] = r.get("country_code", "")
+        povs["__canon"] = r.get("controller") or r.get("country_code", "")   # a disputed region: its controller
         basis = s.get("basis", r.get("basis", ""))
         key = "entry rule" if basis.startswith("entry rule:") else basis
         text, refs = WHY.get(key, ("", []))
@@ -318,9 +320,10 @@ def main() -> None:
         units = [f"{m['role']} {m['source']} {m['unit']}" + (f" (clip to {m['clip_to']})" if m.get("clip_to") else "")
                  for m in membership if m["region_id"] == rid]
         features.append({"type": "Feature", "geometry": geom, "properties": {
-            "id": rid, "name": r.get("name", rid), "country": r.get("country", ""), "country_code": r.get("country_code", ""),
+            "id": rid, "name": r.get("name", rid), "country": r.get("country", ""),
+            "country_code": r.get("controller") or r.get("country_code", ""),
             "basis": basis, "why": text, "rules": [{"id": x, "url": rules[x][0], "title": rules[x][1]} for x in refs if x in rules],
-            "status": status(r.get("country", ""), s.get("country", "")) if rid.startswith("area/") else "",
+            "status": status(r.get("country", ""), s.get("country", ""), r.get("controller", ""), r.get("claimants", "")) if rid.startswith("area/") else "",
             "evidence": r.get("evidence", ""), "evidence_text": EVIDENCE.get(r.get("evidence", ""), r.get("evidence", "")),
             "open": r.get("open", ""), "wikidata_id": r.get("wikidata_id", ""), "povs": povs,
             "facts": (area_evidence(area_id) if area_id else []) + (rule_evidence(rule_id) if rule_id else []),
@@ -336,7 +339,7 @@ def main() -> None:
                 continue
             views = sorted(k for k, v in q["povs"].items() if v == mine and not k.startswith("__"))
             if q["country_code"] == p["id"]:
-                related.setdefault(other, "the canon counts it to this country")
+                related.setdefault(other, "controlled by this country")
             elif views:
                 total = sum(1 for k in q["povs"] if not k.startswith("__"))
                 who = ", ".join(views) if len(views) <= 5 else f"{len(views)} of the {total}"
