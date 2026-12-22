@@ -15,4 +15,4 @@ What states that are not parties to a dispute say about whose a region is: who r
 
 `positions.csv` holds only what needs reading. How to collect and what each column and value means: the [`ctr-positions` skill](../../.agents/skills/ctr-positions/SKILL.md). Nothing is entered from memory, and a state for which nothing was found is recorded as `not_found`, never guessed.
 
-**Not decided yet:** how these statements turn into a country's point of view (whether recognising a state counts as "belongs to it", what a rejection, a vote or two conflicting statements show). Until the owner decides, the release's view columns do not read these files. A position changes no region and no boundary.
+**How they turn into a view:** a state that does not recognise a breakaway entity counts its region as the claiming country, marked as inferred (R065, D084). The rest — recognitions, votes, conflicting statements, and what to show where nothing is known — is Q023. The release's view columns do not read these files yet. A position changes no region and no boundary.

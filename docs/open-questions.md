@@ -1,6 +1,6 @@
 # Canonical Travel Regions — open questions of the model
 
-Version: 0.4.3-draft. Date: 2026-11-19. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
+Version: 0.4.4-draft. Date: 2026-12-22. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
 
 The order reflects the potential scale of change to the world map: from a change in the definition of almost all regions to changes in individual classes and in history. These are model questions. "Which document is required now?" and "Where does the line run on date t?" are data tasks, not separate items of this list.
 
@@ -237,3 +237,9 @@ D075 marks a region closed when civilians are barred and no permit opens it, and
 Exact visa scopes of islands, the state of border crossing points, the current line of control, coastline quality and the availability of authoritative polygons are tasks of collecting and verifying facts. They are marked in the CSV as `evidence_status`/`premises`. Resolving them may unblock the application of an already defined rule, but does not automatically answer Q001–Q012.
 
 The first useful experiment should compare several explicitly named profiles on one small set of facts. The main indicators: violated accepted constraints, the number of unresolved outcomes, the number of unjustified splits, the number of regions and the sensitivity of the result to a change of profile. Reducing unresolved by manually assigning the "correct" regions is not progress of the model.
+
+## Q023 — How do the positions of a state that is not a party turn into its point of view?
+
+**Impact: which country a region counts for under the views of most states.** R045, R065; D084.
+
+D084 decides one case: a state that does not recognise a breakaway entity. Not decided: what a recognition gives; what a vote for or against a UN resolution whose title names the owner gives; which of two conflicting statements counts, and whether a statement of a fallen regime still does; and what a view shows where nothing is known. Until now every such view repeated the holder, which no decision asked for. The facts are in [data/state-positions](../data/state-positions/README.md).

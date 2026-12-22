@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.13-draft. Date: 2026-11-23. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.14-draft. Date: 2026-12-22. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -378,6 +378,8 @@ Amended by D068: a claim counts until the claimant renounces it by an explicit a
 
 Amended by D069: a party the canon already treats as a country (a region attributed to itself under R049) has a point of view like an ISO 3166-1 country.
 
+Amended by D084: a state that is not a party to a dispute may have a view of it too, built from its sourced position; the first rule for this is R065, the rest is Q023.
+
 ### R046 — Special places and markers [accepted; D041]
 
 A **special place** is an object with its own location or outline that is not a region. It is tickable, it is shown with the region that holds its land (its parent region), it is not counted as a region, and it does not change the partition. A **marker** is a recorded note on a region or a boundary — an overlay in the sense of R017 — and is neither a region nor a special place.
@@ -546,3 +548,7 @@ Before use, the units of a substrate edition are cleaned as one polygonal covera
 ### R064 — Land the substrate does not draw [accepted; D081; amended by D083]
 
 Land that the pinned land source draws and that no substrate unit (after R063's cleaning) and no own geometry covers is added, piece by piece, to the region with which the piece shares the longest border. A piece that borders no region takes the region that the land source's country code for it maps to. A piece matched to no region either way is listed in the release with its land source code, a point inside it and its area, and is decided by hand; until then it is a reported gap (V001). The register's facts (R047) and own geometries come first. Added land is shipped as geometry with its source and licence (R059). A piece smaller than 0.01 km² is not added: it stays land no region holds, left to the consumer's nearest-region rule, and the release counts such pieces and reports those near a catalogue point (amended by D083). It serves R060 (4) and V001.
+
+### R065 — The view of a state that is not a party: breakaway entities [accepted; D084]
+
+For a region of kind `de_facto_state` whose holder is the entity itself, which has no ISO 3166-1 entry, and which exactly one country claims: under the point of view of a state that is not a party to the dispute and does not recognise the entity (it never did, or withdrew its recognition), the region belongs to the claiming country. The release marks this attribution as inferred from non-recognition and gives the source for the non-recognition. The rule changes no boundary. How other facts about a state's position turn into its view, and what a view shows where nothing is known, is Q023.

@@ -4,7 +4,7 @@ Updated: 2026-12-22.
 
 ## Focus
 
-A first Stage 1 release of the canon for Track Your Regions. The rules for Stage 1 are decided (D038–D083 in [decisions.md](decisions.md), R045–R064 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
+A first Stage 1 release of the canon for Track Your Regions. The rules for Stage 1 are decided (D038–D084 in [decisions.md](decisions.md), R045–R065 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
 
 **The first release is the 2026 edition** (owner, 2026-12-22): the latest facts we have, cutoff 2026-12-31; the next edition is the end of 2027 (D049). The draft's manifest still says 2025-12-31 and is corrected at the next build. The goal is a release TYR can implement points of view on.
 
@@ -37,7 +37,7 @@ Track Your Regions now works with the canon directly: its session for the revise
 
 ## Waiting for the owner
 
-- How recognitions, votes and statements of a state that is not a party turn into its view of a disputed region, and what a view shows where nothing is known.
+- Q023: how recognitions, votes and statements of a state that is not a party turn into its view, and what a view shows where nothing is known. D084 / R065 settles one case: a state that does not recognise a breakaway entity counts it as the claiming country, marked as inferred. The build does not apply it yet.
 - The open questions that remain: Q015, Q016, Q018, Q019, Q020, Q013.
 - Bir Tawil: whether a party's stated boundary attributes land to a neighbour under its view (TYR no longer needs it).
 - Stable keys for the five de facto states and for retired ISO codes (TYR request 6). TYR uses `x-abkhazia` … and `x-cs-1993` meanwhile.

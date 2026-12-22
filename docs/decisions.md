@@ -1,8 +1,8 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.13-draft. Date: 2026-11-23. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.14-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
-The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D053: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
+The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D084: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
 ## How to read the log
 
@@ -786,3 +786,12 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: an islet under 0.01 km² (about 100 m by 100 m) near an international border may be nearer to the other country's unit than to its own; there the nearest-region rule gives the wrong country. The release report lists the pieces under the floor near catalogue points, so such a case is seen and can be fixed by an own geometry. The value 0.01 km² is judgement on one sample.
 - Status: accepted.
 - Basis: owner decision in the conversation of 2026-11-23 ("если это не создаст проблем нигде, то ок"), on the proposal revised after TYR's objection.
+
+### D084 — A state that does not recognise a breakaway entity counts its region as the country it broke away from
+
+- Decision: under the point of view of a state that is not a party to the dispute and does not recognise the entity, the region of a breakaway entity belongs to the country that claims it. A breakaway entity is a region of kind `de_facto_state` in the register whose holder is the entity itself, which has no ISO 3166-1 entry, and which exactly one country claims. The attribution is marked as inferred from non-recognition; it is not a statement of that state. Ever having recognised the entity does not matter if the recognition was withdrawn.
+- Rationale: until now such a view repeated whoever holds the region, so Spain's view showed Kosovo as a country of its own although Spain does not recognise it. Who recognises whom is known from sources for every UN member ([state positions](../data/state-positions/README.md)); a state that does not accept the separation leaves the region where it was before it.
+- Rules: R065; R045 (amended); Q023 (new) for what this decision leaves open.
+- Counterarguments: not recognising an entity is not saying whose its land is — a state may be silent or leave the status open — so the mark is part of the rule. The complete lists rest on a secondary source. On the register of 2026-12-22 the predicate selects Kosovo, Abkhazia, South Ossetia, Transnistria, Northern Cyprus and Somaliland. It does not select Taiwan, which has an ISO entry and where a state may recognise Beijing without a view on the island, nor Western Sahara, which is not held by the entity states recognise and where not recognising that entity does not mean accepting Morocco's claim.
+- Status: accepted.
+- Basis: owner decision in the conversation of 2026-12-22 ("Да, принимаем"), on the question asked with Spain and Kosovo as the example and those six territories named.
