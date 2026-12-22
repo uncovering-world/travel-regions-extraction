@@ -72,7 +72,16 @@ Limits: the result needs a large map. At 1200 × 800 Shaksgam measures 18.4 px, 
 
 ## Conclusion
 
-2,500 km², outline known, claim pressed. Adopted as [D089](../../docs/decisions.md) (R069). It selects Shaksgam today. The earlier proposals (1,000, 500, 2,000) are withdrawn.
+2,500 km², outline known, claim pressed. Adopted by the owner as [D089](../../docs/decisions.md) (R069), 2026-12-23.
+
+The decision, step by step:
+
+1. **What the rule is for.** Land where nobody lives normally stays with its holder and gets a point on the map. For a very large place that makes the map wrong for the country that claims it.
+2. **What size changes, and what it does not.** Of the large places with an outline none holds a catalogue point, so no count of visited places changes. Only the map does. The right threshold is therefore the one that makes the fewest visible mistakes on it.
+3. **The mistakes, counted.** A low threshold adds territories nobody can see (18 at 1 km², 5 at 100 km²). Too high a threshold loses Shaksgam (4 mistakes at 5,000 km²). The fewest, 3, are made anywhere between 1,410 and 4,577 km², and those 3 places have no checked outline, so no number would let them in.
+4. **One number from the interval.** The nearest place that must stay out measures 1,409 km², the one that must come in 4,577 km². Sources disagree about areas, by 16% for Shaksgam, so the number should be equally far from both in proportion. That is 2,539 km², rounded to 2,500.
+5. **When to look again.** When one of the three places gets a checked outline, when a new claim above 1,000 km² appears, or when Track Your Regions frames countries differently: run `optimum.py` again.
+ It selects Shaksgam today. The earlier proposals (1,000, 500, 2,000) are withdrawn.
 
 ## Status
 
