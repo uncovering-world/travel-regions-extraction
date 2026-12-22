@@ -1,0 +1,20 @@
+region,world_polygons,lon,lat,why
+MW,ZM,33.3048,-11.9611,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+IN,CN,78.8016,31.3235,"Register area india-china-middle-sector: India holds these pockets, China claims them (line_position); the land stays with its holder."
+TJ,UZ,68.8569,40.0162,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+TJ,UZ,68.9045,39.9533,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+TJ,KG,70.877,40.173,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+TJ,UZ,70.6356,40.956,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+AM,AZ,45.4849,40.6627,"GADM's copy of the exclave of Artsvashen: the own outline artsvashen.geojson moves it, and the leftover goes to Azerbaijan by D072 (remnants_to), which this check does not compute."
+NP,IN,83.845,27.4216,"Register area susta: Nepal administers it, India claims it (line_position); the land stays with its holder."
+NP,IN,83.8864,27.3688,"Register area susta: Nepal administers it, India claims it (line_position); the land stays with its holder."
+BE,NL,4.9396,51.4415,Baarle-Hertog: the Belgian enclaves inside the Netherlands (inputs/known_fragments.csv). GADM merges parcels that World Polygons draws one by one.
+UZ,KG,71.0416,40.2422,Two sources draw this land border differently at 2.6 km²; GADM's line stays. Not checked against a treaty.
+AR,CL,-72.5339,-48.493,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+VE,CO,-71.3748,11.8357,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+VE,CO,-71.3549,11.8444,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+CD,BI,29.2205,-3.3208,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+CD,BI,29.2371,-3.2798,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+UA,PL,23.9853,50.421,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+BJ,NG,2.7172,6.9536,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+GN,GW,-14.9201,11.0611,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."

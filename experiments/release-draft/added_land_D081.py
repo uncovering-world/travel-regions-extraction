@@ -133,12 +133,92 @@ def own_geometries():
     return outlines, land
 
 
+def feature_line(r, fields) -> str:
+    feat = {"type": "Feature", "properties": {k: r[k] for k in fields},
+            "geometry": mapping(shapely.set_precision(shapely.from_wkb(r["geometry"]), 1e-9))}
+    return json.dumps(feat, separators=(",", ":"), ensure_ascii=False)
+
+
+def merge(rows, replaced, fields, suffix) -> None:
+    """The last run's files with the pieces near a change replaced by rows; both files stay sorted by piece_id."""
+    path = ROOT / "release" / f"added_land_D081{suffix}"
+    old_csv, old_geo = path.with_suffix(".csv"), path.with_suffix(".geojson")
+    with old_csv.open(encoding="utf-8", newline="") as f:
+        old = list(csv.DictReader(f))
+    missing = replaced - {r["piece_id"] for r in old}
+    if missing:
+        raise SystemExit(f"{len(missing)} pieces of the cache are not in {old_csv.name}: run without --changed")
+    with old_csv.with_suffix(".csv.new").open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
+        w.writeheader()
+        w.writerows(sorted([r for r in old if r["piece_id"] not in replaced] + rows, key=lambda r: r["piece_id"]))
+    new = iter([*((r["piece_id"], feature_line(r, fields)) for r in rows), (None, "")])
+    with old_geo.open(encoding="utf-8") as src, old_geo.with_suffix(".geojson.new").open("w", encoding="utf-8") as f:
+        f.write(next(src))
+        first, (nid, nline) = True, next(new)
+
+        def put(line):
+            nonlocal first
+            f.write(("" if first else ",") + line + "\n")
+            first = False
+        for line in src:
+            if line.startswith("]}"):
+                break
+            line = line.lstrip(",").rstrip("\n")
+            pid = line.split('"piece_id":"', 1)[1].split('"', 1)[0]
+            while nid is not None and nid < pid:
+                put(nline)
+                nid, nline = next(new)
+            if pid not in replaced:
+                put(line)
+        while nid is not None:
+            put(nline)
+            nid, nline = next(new)
+        f.write("]}\n")
+    old_csv.with_suffix(".csv.new").replace(old_csv)
+    old_geo.with_suffix(".geojson.new").replace(old_geo)
+
+
+def write_summary(args, rows, pieces, how, parts_seen, below_n, below_km2, t0) -> None:
+    out = ROOT / "release"
+    sizes = defaultdict(int)
+    for r in rows:
+        a = r["area_km2"]
+        sizes["<0.001" if a < 0.001 else "<0.01" if a < 0.01 else "<0.1" if a < 0.1 else "<1" if a < 1
+              else "<10" if a < 10 else ">=10"] += 1
+    features = sorted({r["region_id"] for r in rows if r["region_id"]})
+    summary = {"bbox": args.bbox, "wp_parts": parts_seen, "pieces": len(pieces),
+               "below_floor": {"floor_km2": FLOOR_KM2, "pieces": below_n, "km2": round(below_km2, 3)},
+               "by_basis": dict(sorted(how.items())),
+               "regions_gaining_land": len(features),
+               "added_km2": round(sum(r["area_km2"] for r in rows if r["region_id"]), 3),
+               "undecided_km2": round(sum(r["area_km2"] for r in rows if not r["region_id"]), 3),
+               "pieces_by_km2": dict(sorted(sizes.items())),
+               "cut_against": "GADM 4.1 units as stored (not coverage-cleaned) and the canon's own land files; "
+                              "edges meet cleaned units within compare_within_deg",
+               "compare_within_deg": SNAP,
+               "snap_deg": SNAP, "tile_deg": TILE, "geos": ".".join(map(str, shapely.geos_version)),
+               "inputs": {"WorldPolygons11_4.gpkg": sha256(WP) if not args.bbox else "(sample)",
+                          "gadm_410.gpkg size": GADM.stat().st_size},
+               "seconds": round(time.time() - t0)}
+    if args.changed:
+        last = json.loads((out / f"added_land_D081{args.out_suffix}.json").read_text())
+        summary["changed_since_full_run"] = sorted({*last.get("changed_since_full_run", []), *args.changed.split(",")})
+    (out / f"added_land_D081{args.out_suffix}.json").write_text(json.dumps(summary, indent=1) + "\n")
+    print(json.dumps(summary, indent=1))
+
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--bbox", help="only World Polygons land in minx,miny,maxx,maxy (a sample run)")
     ap.add_argument("--out-suffix", default="")
     ap.add_argument("--reuse-pieces", action="store_true",
                     help="skip the cut and reuse cache/added_land_pieces<suffix>.pkl from the last run")
+    ap.add_argument("--changed", help="own outlines added or changed since the last full run (place names, comma-separated): "
+                    "only the pieces near them are cut and assigned again, the rest of the last run is kept. The "
+                    "result is the same as a full run's, in a minute instead of three hours")
+    ap.add_argument("--changed-units", default="", help="GADM units whose region changed, with --changed")
     args = ap.parse_args()
     clip_box = box(*map(float, args.bbox.split(","))) if args.bbox else None
     t0 = time.time()
@@ -178,7 +258,37 @@ def main() -> None:
 
     # the cut; pieces are kept as WKB to save memory, and saved so a failed assignment does not redo the cut
     store = ROOT / "cache" / f"added_land_pieces{args.out_suffix}.pkl"
-    if args.reuse_pieces:
+    replaced = set()                                       # with --changed: ids of the last run's pieces to drop
+    if args.changed:
+        everything, below_n, below_km2, parts_seen = pickle.loads(store.read_bytes())
+        spots = [shape(f["geometry"]) for name in args.changed.split(",") for f in json.loads(
+            (REPO / "data" / "custom-geometries" / f"{name}.geojson").read_text())["features"]]
+        for code in filter(None, args.changed_units.split(",")):
+            spots += [unit(fid) for (fid,) in gadm.execute(f"select fid from gadm_410 where GID_{code.count('.')} = ?", (code,))]
+        spots = [q for g in spots for q in polygons(shapely.make_valid(g))]
+        everywhere = shapely.STRtree(shapely.from_wkb([w for w, _ in everything]))
+        near_ids = sorted({int(i) for q in spots for i in everywhere.query(box(*q.bounds).buffer(0.01))})
+        pieces = []
+        for i in near_ids:
+            w, c = everything[i]
+            g = shapely.from_wkb(w)
+            x, y = inner_point(g)
+            replaced.add(f"wp{c or 'none'}-{x:.7f}_{y:.7f}")
+            left = uncovered(g)
+            if g.area - left.area < 1e-12:                 # nothing to cut: keep the piece as it is, vertex for vertex
+                pieces.append((w, c))
+                continue
+            for q in polygons(left):
+                if shapely.buffer(q, -SNAP / 2).is_empty:
+                    continue
+                if km2(q) < FLOOR_KM2:
+                    below_n, below_km2 = below_n + 1, below_km2 + km2(q)
+                else:
+                    pieces.append((shapely.to_wkb(q), c))
+        gone = set(near_ids)
+        kept_pieces = [e for i, e in enumerate(everything) if i not in gone] + pieces
+        del everything, everywhere
+    elif args.reuse_pieces:
         pieces, below_n, below_km2, parts_seen = pickle.loads(store.read_bytes())
     else:
         pieces, edge_pieces = [], defaultdict(list)   # pieces: (wkb, genc_3); edge_pieces: genc_3 -> [wkb]
@@ -316,6 +426,8 @@ def main() -> None:
     for d in decisions:
         pt = shapely.Point(float(d["lon"]), float(d["lat"]))
         hit = [rows[i] for i in tree.query(pt, predicate="intersects") if rows[i]["wp_genc_3"] == d["wp_genc_3"]]
+        if args.changed and not hit:
+            continue                                       # its piece is not near a change: the kept row has it
         if len(hit) != 1:
             raise SystemExit(f"hand decision at {d['lon']},{d['lat']} ({d['wp_genc_3']}) lies in {len(hit)} pieces")
         how[hit[0]["basis"]] -= 1
@@ -327,40 +439,26 @@ def main() -> None:
     licence = "US government work, not subject to US copyright (17 U.S.C. § 105)"
     source = "US Department of State, World Polygons 11.4 (DoS_WP_11_4), minus GADM 4.1 and the canon's own land"
     fields = ["piece_id", "region_id", "basis", "decided_by", "gadm_unit", "wp_genc_3", "lon", "lat", "area_km2"]
+    if args.changed:
+        merge(rows, replaced, fields, args.out_suffix)
+        store.write_bytes(pickle.dumps((kept_pieces, below_n, below_km2, parts_seen)))
+        with (out / f"added_land_D081{args.out_suffix}.csv").open(encoding="utf-8", newline="") as f:
+            rows = [{**r, "area_km2": float(r["area_km2"])} for r in csv.DictReader(f)]
+        pieces = rows
+        how = Counter("hand_decided" if r["basis"] == "hand" else r["basis"] for r in rows)
+        write_summary(args, rows, pieces, how, parts_seen, below_n, below_km2, t0)
+        return
     with (out / f"added_land_D081{args.out_suffix}.geojson").open("w", encoding="utf-8") as f:
         f.write('{"type":"FeatureCollection","source":%s,"licence":%s,"features":[\n'
                 % (json.dumps(source), json.dumps(licence)))
         for k, r in enumerate(rows):
-            feat = {"type": "Feature", "properties": {k2: r[k2] for k2 in fields},
-                    "geometry": mapping(shapely.set_precision(shapely.from_wkb(r["geometry"]), 1e-9))}
-            f.write(("," if k else "") + json.dumps(feat, separators=(",", ":"), ensure_ascii=False) + "\n")
+            f.write(("," if k else "") + feature_line(r, fields) + "\n")
         f.write("]}\n")
     with (out / f"added_land_D081{args.out_suffix}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
-    sizes = defaultdict(int)
-    for r in rows:
-        a = r["area_km2"]
-        sizes["<0.001" if a < 0.001 else "<0.01" if a < 0.01 else "<0.1" if a < 0.1 else "<1" if a < 1
-              else "<10" if a < 10 else ">=10"] += 1
-    features = sorted({r["region_id"] for r in rows if r["region_id"]})
-    summary = {"bbox": args.bbox, "wp_parts": parts_seen, "pieces": len(pieces),
-               "below_floor": {"floor_km2": FLOOR_KM2, "pieces": below_n, "km2": round(below_km2, 3)},
-               "by_basis": dict(sorted(how.items())),
-               "regions_gaining_land": len(features),
-               "added_km2": round(sum(r["area_km2"] for r in rows if r["region_id"]), 3),
-               "undecided_km2": round(sum(r["area_km2"] for r in rows if not r["region_id"]), 3),
-               "pieces_by_km2": dict(sorted(sizes.items())),
-               "cut_against": "GADM 4.1 units as stored (not coverage-cleaned) and the canon's own land files; "
-                              "edges meet cleaned units within compare_within_deg",
-               "compare_within_deg": SNAP,
-               "snap_deg": SNAP, "tile_deg": TILE, "geos": ".".join(map(str, shapely.geos_version)),
-               "inputs": {"WorldPolygons11_4.gpkg": sha256(WP) if not args.bbox else "(sample)",
-                          "gadm_410.gpkg size": GADM.stat().st_size},
-               "seconds": round(time.time() - t0)}
-    (out / f"added_land_D081{args.out_suffix}.json").write_text(json.dumps(summary, indent=1) + "\n")
-    print(json.dumps(summary, indent=1))
+    write_summary(args, rows, pieces, how, parts_seen, below_n, below_km2, t0)
 
 
 if __name__ == "__main__":

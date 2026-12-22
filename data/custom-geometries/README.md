@@ -44,6 +44,8 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | `bir-tawil` → area/bir-tawil, `halaib-triangle` → EG | the political boundary (Egypt's) and the administrative boundary (Sudan's), US DoS | US government work |
 | 2 | `ilemi-triangle` → KE (a special place since D071; the outline moves its land to its holder) | Kenya–South Sudan administrative and provisional boundaries, US DoS | US government work |
 | 2 | 14 islets: `sapodilla-cayes`, `hans-island`, `doumeira-island`, `bassas-da-india`, `europa-island`, `glorioso-islands`, `juan-de-nova`, `matthew-hunter`, `mbanie`, `biot`, `senkaku`, `dokdo`, `scarborough-shoal`, `wake` | the coastline, US DoS | US government work |
+| 2 | `abyei` → area/abyei | the limits of the Abyei Area, US DoS (10,422 km²; GADM's district of that name is 30,160 km²) | US government work |
+| 2 | land GADM files under the wrong country: `big-diomede`, `victoria-island-arctic` → RU; `saint-martins-island` → BD; `surin-islands` → TH; `coco-islands` → MM; `nukumanu`, `bougainville-islets` → PG; `reitoru` → PF; `petit-saint-vincent` → VC; `juncal-islands` → UY; `turtle-islands` → PH; `northwestern-hawaiian-islands` → US; `kinmen-matsu-islets`, `kuril-islets` → their areas | the coastline, US DoS | US government work |
 | 3 | `cyprus-buffer-zone`, `northern-cyprus`, `gornja-siga`, `kuril-islands`, `somaliland`, `kalapani` → IN | OpenStreetMap mappers (`northern-cyprus` from a planet extract of 2026-11-15, input kind `osm-pbf-extract`: put the pinned `.osm.pbf` into `cache/` and the build converts it, with pyosmium) | ODbL 1.0 |
 | 3 | `siachen`, `demchok` → area/indian-jammu-kashmir-ladakh | OSM (`siachen` is a line of control, D066: OSM's India–Pakistan Line of Control ways north of the agreed line, along the Saltoro Ridge to the China border, with the glacier as the holder's point; Demchok is OSM's India-controlled western sector) | ODbL 1.0 |
 | 3 | `bhutan-china-north` → BT | OSM: Bhutan-controlled part of the northern disputed area | ODbL 1.0 |
@@ -52,6 +54,7 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | `artsvashen`, `karki`, `gazakh-exclaves` → their areas | the exclave parts of the State Department's Armenia and Azerbaijan polygons | US government work |
 | 3 | `essequibo`, `la-guera`, `moldovan-held-left-bank`, `lawa-headwaters`, `tigri` → their areas | OSM: Venezuela's claim area; Morocco's commune of La Güera; the communes Moldova holds that Transnistria claims; the Lawa and Tigri areas between both parties' lines | ODbL 1.0 |
 | 3 | `ghajar`, `ankoko-island` → their areas | OSM's village and island outlines intersected with the State Department's Lebanon and Guyana polygons | ODbL 1.0; US government work |
+| 4 | `golan-heights-north` → area/golan-heights | Natural Earth's Golan Heights cut by the State Department's Israel–Lebanon line: Israeli-held land GADM files in Lebanon | public domain; US government work |
 | 4 | `junagadh` → area/junagadh | Natural Earth editors: the princely state of Junagadh with Manavadar, as Pakistan claims it | public domain |
 | 4 | `east-jerusalem`, `shebaa-farms`, `western-sahara-moroccan-controlled` | Natural Earth editors | public domain |
 

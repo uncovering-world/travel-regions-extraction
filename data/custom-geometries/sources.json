@@ -1889,7 +1889,7 @@
   {
    "place": "shebaa-farms",
    "region": "area/shebaa-farms",
-   "donors": "LB",
+   "donors": "LB area/golan-heights",
    "rank": 4,
    "whose_line": "Natural Earth editors",
    "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas)",
@@ -2314,6 +2314,813 @@
    "file": "northern-cyprus.geojson",
    "notes": "Replaces GADM's pseudo-country ZNC, which runs south of the Green Line: in Nicosia it puts the Cyprus Museum and Ledra Street in Northern Cyprus (found by Track Your Regions on its catalogue points, 2026-11-19). The relation includes the territorial sea; only land/northern-cyprus.geojson, its land, is added where GADM has no unit. ZNC is bound to Cyprus, so the land outside this outline and the buffer zone stays with Cyprus.",
    "remnants_to": ""
+  },
+  {
+   "place": "abyei",
+   "region": "area/abyei",
+   "donors": "SD SS",
+   "rank": 2,
+   "whose_line": "the limits of the Abyei Area as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 2",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     2
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ]
+   },
+   "file": "abyei.geojson",
+   "notes": "The Abyei Area. Replaces GADM's district Abyei of West Kurdufan (30,160 km²), nearly three times the Area; the register gives 10,546 km². That the line is the one of the 2009 arbitral award is not verified from the award.",
+   "remnants_to": ""
+  },
+  {
+   "place": "big-diomede",
+   "region": "RU",
+   "donors": "US",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 240",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     240
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      -169.06146,
+      65.77943
+     ]
+    ]
+   },
+   "file": "big-diomede.geojson",
+   "notes": "Big Diomede (Ratmanov Island), Russia. GADM 4.1 files the land under US; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "US>RU"
+  },
+  {
+   "place": "bougainville-islets",
+   "region": "PG",
+   "donors": "SB",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 227",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     227
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      155.84041,
+      -6.85248
+     ],
+     [
+      155.89638,
+      -6.82669
+     ]
+    ]
+   },
+   "file": "bougainville-islets.geojson",
+   "notes": "Islets in Bougainville Strait, Papua New Guinea. GADM 4.1 files the land under SB; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "SB>PG"
+  },
+  {
+   "place": "coco-islands",
+   "region": "MM",
+   "donors": "IN",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 45",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     45
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      93.22468,
+      13.99093
+     ],
+     [
+      93.35796,
+      14.19098
+     ],
+     [
+      93.36524,
+      14.05136
+     ],
+     [
+      93.36654,
+      14.18638
+     ],
+     [
+      93.36906,
+      14.10761
+     ],
+     [
+      93.38222,
+      14.12818
+     ],
+     [
+      93.5502,
+      14.78607
+     ],
+     [
+      93.57049,
+      14.84791
+     ],
+     [
+      93.57077,
+      14.87027
+     ],
+     [
+      93.5711,
+      14.86015
+     ],
+     [
+      93.61943,
+      14.86916
+     ]
+    ]
+   },
+   "file": "coco-islands.geojson",
+   "notes": "The Coco Islands and Preparis, Myanmar. GADM 4.1 files the land under IN; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "IN>MM"
+  },
+  {
+   "place": "golan-heights-north",
+   "region": "area/golan-heights",
+   "donors": "LB",
+   "rank": 4,
+   "whose_line": "Natural Earth editors (the Golan Heights) cut by the US State Department's Israel-Lebanon line",
+   "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas); US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
+   "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_disputed_areas.geojson",
+   "version_or_date": "v5.1.2 (git tag); read 2026-10-04",
+   "licence": "public domain; US government work",
+   "input": "ne-5.1.2-disputed-areas",
+   "feature_id": "NE_ID 1159320905; DoS_WP_11_4 fid 143",
+   "select": {
+    "property": "NE_ID",
+    "values": [
+     1159320905
+    ],
+    "attributes": [
+     "NE_ID",
+     "NAME",
+     "BRK_NAME",
+     "NOTE_BRK",
+     "TYPE",
+     "ADMIN"
+    ],
+    "intersect_with": {
+     "layer": "DoS_WP_11_4",
+     "fids": [
+      143
+     ],
+     "attributes": [
+      "WP_Name",
+      "WP_ID",
+      "Map_Label",
+      "NOTES",
+      "US_Recog",
+      "Show_Disp",
+      "GENC_3"
+     ],
+     "input": "dos-worldpolygons-11.4"
+    }
+   },
+   "file": "golan-heights-north.geojson",
+   "notes": "Israeli-held land between the Shebaa Farms and GADM's unit Golan that GADM files in Lebanon's Hasbaya; both sources put it on the Israeli-held side. Applied before shebaa-farms and ghajar, which keep their own outlines. The file is the source's whole outline; only the land in the donor (LB) is taken.",
+   "remnants_to": ""
+  },
+  {
+   "place": "juncal-islands",
+   "region": "UY",
+   "donors": "AR",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 308",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     308
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      -58.37737,
+      -33.96861
+     ],
+     [
+      -58.26314,
+      -34.17576
+     ]
+    ]
+   },
+   "file": "juncal-islands.geojson",
+   "notes": "Islands at the mouth of the Uruguay River, Uruguay. GADM 4.1 files the land under AR; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "AR>UY"
+  },
+  {
+   "place": "kinmen-matsu-islets",
+   "region": "area/kinmen-matsu",
+   "donors": "CN",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 283",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     283
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      118.15663,
+      24.38077
+     ],
+     [
+      118.16319,
+      24.39028
+     ],
+     [
+      118.23397,
+      24.16157
+     ],
+     [
+      119.45196,
+      24.99191
+     ],
+     [
+      119.47262,
+      24.9823
+     ]
+    ]
+   },
+   "file": "kinmen-matsu-islets.geojson",
+   "notes": "Islets held by Taiwan off the mainland coast. GADM 4.1 files the land under CN; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "CN>area/kinmen-matsu"
+  },
+  {
+   "place": "kuril-islets",
+   "region": "area/kuril-islands",
+   "donors": "RU",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 148",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     148
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      146.6974,
+      43.7269
+     ],
+     [
+      146.71258,
+      43.73379
+     ],
+     [
+      146.7977,
+      43.75253
+     ],
+     [
+      146.84094,
+      43.80028
+     ],
+     [
+      146.85105,
+      43.79046
+     ],
+     [
+      146.91149,
+      43.81821
+     ],
+     [
+      146.97691,
+      44.65184
+     ]
+    ]
+   },
+   "file": "kuril-islets.geojson",
+   "notes": "Islets off the southern Kuril Islands that the OpenStreetMap outline of the four groups leaves out; the State Department draws them in its Japan polygon. GADM 4.1 files the land under RU; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "RU>area/kuril-islands"
+  },
+  {
+   "place": "nukumanu",
+   "region": "PG",
+   "donors": "SB",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 227",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     227
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      159.32029,
+      -4.54416
+     ],
+     [
+      159.35246,
+      -4.58673
+     ],
+     [
+      159.36069,
+      -4.5885
+     ],
+     [
+      159.4032,
+      -4.45442
+     ],
+     [
+      159.40976,
+      -4.465
+     ],
+     [
+      159.42102,
+      -4.47685
+     ],
+     [
+      159.42812,
+      -4.4852
+     ],
+     [
+      159.43523,
+      -4.48959
+     ],
+     [
+      159.44361,
+      -4.49461
+     ],
+     [
+      159.4509,
+      -4.60149
+     ],
+     [
+      159.45319,
+      -4.50155
+     ],
+     [
+      159.45773,
+      -4.59811
+     ],
+     [
+      159.45881,
+      -4.50627
+     ],
+     [
+      159.46228,
+      -4.50949
+     ],
+     [
+      159.48347,
+      -4.55278
+     ]
+    ]
+   },
+   "file": "nukumanu.geojson",
+   "notes": "Nukumanu Atoll, Papua New Guinea. GADM 4.1 files the land under SB; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "SB>PG"
+  },
+  {
+   "place": "petit-saint-vincent",
+   "region": "VC",
+   "donors": "GD",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 249",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     249
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      -61.38384,
+      12.53715
+     ]
+    ]
+   },
+   "file": "petit-saint-vincent.geojson",
+   "notes": "An island north of Carriacou, Saint Vincent and the Grenadines. GADM 4.1 files the land under GD; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "GD>VC"
+  },
+  {
+   "place": "reitoru",
+   "region": "PF",
+   "donors": "KI",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 103",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     103
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      -143.08424,
+      -17.84285
+     ]
+    ]
+   },
+   "file": "reitoru.geojson",
+   "notes": "An atoll of the Tuamotus, French Polynesia. GADM 4.1 files the land under KI; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "KI>PF"
+  },
+  {
+   "place": "saint-martins-island",
+   "region": "BD",
+   "donors": "MM",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 24",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     24
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      92.32492,
+      20.61468
+     ],
+     [
+      92.33625,
+      20.58132
+     ]
+    ]
+   },
+   "file": "saint-martins-island.geojson",
+   "notes": "St. Martin's Island, Bangladesh. GADM 4.1 files the land under MM; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "MM>BD"
+  },
+  {
+   "place": "surin-islands",
+   "region": "TH",
+   "donors": "MM",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 286",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     286
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      97.79995,
+      8.82792
+     ],
+     [
+      97.81165,
+      9.07082
+     ],
+     [
+      97.83228,
+      9.42198
+     ],
+     [
+      97.86555,
+      9.40126
+     ],
+     [
+      97.86623,
+      9.37018
+     ],
+     [
+      97.88658,
+      9.43903
+     ],
+     [
+      97.90433,
+      9.47627
+     ]
+    ]
+   },
+   "file": "surin-islands.geojson",
+   "notes": "The Surin Islands and islets south of them, Thailand. GADM 4.1 files the land under MM; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "MM>TH"
+  },
+  {
+   "place": "victoria-island-arctic",
+   "region": "RU",
+   "donors": "SJ",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 240",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     240
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      36.74816,
+      80.14824
+     ]
+    ]
+   },
+   "file": "victoria-island-arctic.geojson",
+   "notes": "Victoria Island in the Barents Sea, Russia. GADM 4.1 files the land under SJ; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "SJ>RU"
+  },
+  {
+   "place": "turtle-islands",
+   "region": "PH",
+   "donors": "rule/my-sabah",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 232",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     232
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      118.06876,
+      6.2322
+     ],
+     [
+      118.07773,
+      6.28518
+     ],
+     [
+      118.11962,
+      6.18714
+     ],
+     [
+      118.1497,
+      6.20499
+     ],
+     [
+      118.15734,
+      6.20373
+     ],
+     [
+      118.31491,
+      6.0789
+     ],
+     [
+      118.4477,
+      6.10352
+     ]
+    ]
+   },
+   "file": "turtle-islands.geojson",
+   "notes": "The Turtle Islands, Philippines. GADM 4.1 files the land under rule/my-sabah; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "rule/my-sabah>PH"
+  },
+  {
+   "place": "northwestern-hawaiian-islands",
+   "region": "US",
+   "donors": "UM",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 307",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     307
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      -178.29397,
+      28.39282
+     ],
+     [
+      -175.81797,
+      27.78931
+     ],
+     [
+      -175.73771,
+      27.92546
+     ],
+     [
+      -173.96592,
+      26.06395
+     ],
+     [
+      -171.73489,
+      25.76869
+     ]
+    ]
+   },
+   "file": "northwestern-hawaiian-islands.geojson",
+   "notes": "Laysan, Lisianski and Kure, which belong to the State of Hawaii; GADM puts them in its Midway unit. GADM 4.1 files the land under UM; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "UM>US"
   }
  ]
 }

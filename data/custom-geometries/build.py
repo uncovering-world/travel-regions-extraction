@@ -43,6 +43,7 @@ import zlib
 from pathlib import Path
 
 from shapely import make_valid, wkb
+from shapely import clip_by_rect
 from shapely.geometry import LineString, Point, Polygon, mapping, shape
 from shapely.ops import linemerge, polygonize, substring, unary_union
 
@@ -445,6 +446,8 @@ def land_part(geometry: dict, path: Path) -> dict:
     land = [gpkg_geometry(b) for b, in db.execute(
         'select geom from "DoS_WP_11_4" where fid in (select id from "rtree_DoS_WP_11_4_geom" '
         'where maxx>=? and minx<=? and maxy>=? and miny<=?)', (minx, maxx, miny, maxy))]
+    # only the neighbourhood matters: a union of whole countries (Russia and the United States for one island) takes minutes
+    land = [clip_by_rect(g, minx - 0.1, miny - 0.1, maxx + 0.1, maxy + 0.1) for g in land]
     part = make_valid(geom).intersection(unary_union(land)) if land else Polygon()
     part = unary_union([g for g in getattr(part, "geoms", [part]) if g.geom_type in ("Polygon", "MultiPolygon")])
     return json.loads(json.dumps(mapping(part)))

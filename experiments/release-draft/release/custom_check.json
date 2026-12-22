@@ -1,6 +1,19 @@
 {
  "custom_geometries": [
   {
+   "region": "BD",
+   "source": "custom geometry",
+   "unit": "saint-martins-island.geojson",
+   "polygon_km2": 3.68,
+   "on_gadm_land_km2": 3.38,
+   "donors": [
+    "MM"
+   ],
+   "taken_from": {
+    "MM": 3.38
+   }
+  },
+  {
    "region": "BT",
    "source": "custom geometry",
    "unit": "bhutan-china-north.geojson",
@@ -181,6 +194,19 @@
    }
   },
   {
+   "region": "MM",
+   "source": "custom geometry",
+   "unit": "coco-islands.geojson",
+   "polygon_km2": 31.16,
+   "on_gadm_land_km2": 28.4,
+   "donors": [
+    "IN"
+   ],
+   "taken_from": {
+    "IN": 28.4
+   }
+  },
+  {
    "region": "NC",
    "source": "custom geometry",
    "unit": "matthew-hunter.geojson",
@@ -189,6 +215,85 @@
    "donors": [],
    "taken_from": {
     "already its own": 1.26
+   }
+  },
+  {
+   "region": "PF",
+   "source": "custom geometry",
+   "unit": "reitoru.geojson",
+   "polygon_km2": 1.93,
+   "on_gadm_land_km2": 1.91,
+   "donors": [
+    "KI"
+   ],
+   "taken_from": {
+    "already its own": 1.0,
+    "KI": 0.91
+   }
+  },
+  {
+   "region": "PG",
+   "source": "custom geometry",
+   "unit": "bougainville-islets.geojson",
+   "polygon_km2": 1.13,
+   "on_gadm_land_km2": 1.09,
+   "donors": [
+    "SB"
+   ],
+   "taken_from": {
+    "SB": 1.09
+   }
+  },
+  {
+   "region": "PG",
+   "source": "custom geometry",
+   "unit": "nukumanu.geojson",
+   "polygon_km2": 2.82,
+   "on_gadm_land_km2": 2.73,
+   "donors": [
+    "SB"
+   ],
+   "taken_from": {
+    "SB": 2.73
+   }
+  },
+  {
+   "region": "PH",
+   "source": "custom geometry",
+   "unit": "turtle-islands.geojson",
+   "polygon_km2": 3.63,
+   "on_gadm_land_km2": 3.44,
+   "donors": [
+    "rule/my-sabah"
+   ],
+   "taken_from": {
+    "rule/my-sabah": 3.44
+   }
+  },
+  {
+   "region": "RU",
+   "source": "custom geometry",
+   "unit": "big-diomede.geojson",
+   "polygon_km2": 28.56,
+   "on_gadm_land_km2": 27.61,
+   "donors": [
+    "US"
+   ],
+   "taken_from": {
+    "US": 27.61
+   }
+  },
+  {
+   "region": "RU",
+   "source": "custom geometry",
+   "unit": "victoria-island-arctic.geojson",
+   "polygon_km2": 6.16,
+   "on_gadm_land_km2": 2.42,
+   "donors": [
+    "SJ"
+   ],
+   "taken_from": {
+    "SJ": 2.42
    }
   },
   {
@@ -234,6 +339,19 @@
    }
   },
   {
+   "region": "TH",
+   "source": "custom geometry",
+   "unit": "surin-islands.geojson",
+   "polygon_km2": 24.17,
+   "on_gadm_land_km2": 24.01,
+   "donors": [
+    "MM"
+   ],
+   "taken_from": {
+    "MM": 24.01
+   }
+  },
+  {
    "region": "UM",
    "source": "custom geometry",
    "unit": "wake.geojson",
@@ -245,6 +363,45 @@
    }
   },
   {
+   "region": "US",
+   "source": "custom geometry",
+   "unit": "northwestern-hawaiian-islands.geojson",
+   "polygon_km2": 6.66,
+   "on_gadm_land_km2": 5.1,
+   "donors": [
+    "UM"
+   ],
+   "taken_from": {
+    "UM": 5.1
+   }
+  },
+  {
+   "region": "UY",
+   "source": "custom geometry",
+   "unit": "juncal-islands.geojson",
+   "polygon_km2": 8.58,
+   "on_gadm_land_km2": 8.32,
+   "donors": [
+    "AR"
+   ],
+   "taken_from": {
+    "AR": 8.32
+   }
+  },
+  {
+   "region": "VC",
+   "source": "custom geometry",
+   "unit": "petit-saint-vincent.geojson",
+   "polygon_km2": 0.42,
+   "on_gadm_land_km2": 0.34,
+   "donors": [
+    "GD"
+   ],
+   "taken_from": {
+    "GD": 0.34
+   }
+  },
+  {
    "region": "VE",
    "source": "custom geometry",
    "unit": "bird-island.geojson",
@@ -253,6 +410,21 @@
    "donors": [],
    "taken_from": {
     "already its own": 0.04
+   }
+  },
+  {
+   "region": "area/abyei",
+   "source": "custom geometry",
+   "unit": "abyei.geojson",
+   "polygon_km2": 10421.87,
+   "on_gadm_land_km2": 10419.88,
+   "donors": [
+    "SD",
+    "SS"
+   ],
+   "taken_from": {
+    "SD": 10418.29,
+    "SS": 1.59
    }
   },
   {
@@ -436,6 +608,22 @@
    }
   },
   {
+   "region": "area/golan-heights",
+   "source": "custom geometry",
+   "unit": "golan-heights-north.geojson",
+   "polygon_km2": 1178.37,
+   "on_gadm_land_km2": 1178.37,
+   "donors": [
+    "LB"
+   ],
+   "taken_from": {
+    "already its own": 1041.9,
+    "clipped away: IL": 107.92,
+    "LB": 28.08,
+    "clipped away: JO": 0.47
+   }
+  },
+  {
    "region": "area/gornja-siga",
    "source": "custom geometry",
    "unit": "gornja-siga.geojson",
@@ -552,6 +740,19 @@
    }
   },
   {
+   "region": "area/kinmen-matsu",
+   "source": "custom geometry",
+   "unit": "kinmen-matsu-islets.geojson",
+   "polygon_km2": 1.41,
+   "on_gadm_land_km2": 1.39,
+   "donors": [
+    "CN"
+   ],
+   "taken_from": {
+    "CN": 1.39
+   }
+  },
+  {
    "region": "area/koalou",
    "source": "custom geometry",
    "unit": "koalou.geojson",
@@ -592,6 +793,19 @@
    ],
    "taken_from": {
     "RU": 4971.17
+   }
+  },
+  {
+   "region": "area/kuril-islands",
+   "source": "custom geometry",
+   "unit": "kuril-islets.geojson",
+   "polygon_km2": 1.58,
+   "on_gadm_land_km2": 1.51,
+   "donors": [
+    "RU"
+   ],
+   "taken_from": {
+    "RU": 1.51
    }
   },
   {
@@ -689,7 +903,8 @@
    "polygon_km2": 17.94,
    "on_gadm_land_km2": 17.94,
    "donors": [
-    "LB"
+    "LB",
+    "area/golan-heights"
    ],
    "taken_from": {
     "LB": 17.94
@@ -802,9 +1017,81 @@
    "b": "area/northern-cyprus (northern-cyprus.geojson)",
    "km2": 0.002,
    "resolved": "area/cyprus-buffer-zone takes it (the other is its donor)"
+  },
+  {
+   "a": "area/golan-heights (golan-heights-north.geojson)",
+   "b": "area/shebaa-farms (shebaa-farms.geojson)",
+   "km2": 0.0,
+   "resolved": "area/shebaa-farms takes it (the other is its donor)"
+  },
+  {
+   "a": "area/golan-heights (golan-heights-north.geojson)",
+   "b": "area/undof-zone (undof-zone.geojson)",
+   "km2": 0.0,
+   "resolved": "area/undof-zone takes it (the other is its donor)"
   }
  ],
  "leftover_copies_D072": [
+  {
+   "unit": "saint-martins-island.geojson",
+   "pair": "MM>BD",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "coco-islands.geojson",
+   "pair": "IN>MM",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "reitoru.geojson",
+   "pair": "KI>PF",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "bougainville-islets.geojson",
+   "pair": "SB>PG",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "nukumanu.geojson",
+   "pair": "SB>PG",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "turtle-islands.geojson",
+   "pair": "rule/my-sabah>PH",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "big-diomede.geojson",
+   "pair": "US>RU",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "victoria-island-arctic.geojson",
+   "pair": "SJ>RU",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "surin-islands.geojson",
+   "pair": "MM>TH",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "northwestern-hawaiian-islands.geojson",
+   "pair": "UM>US",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "juncal-islands.geojson",
+   "pair": "AR>UY",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "petit-saint-vincent.geojson",
+   "pair": "GD>VC",
+   "result": "no leftover found or no receiver polygon"
+  },
   {
    "unit": "artsvashen.geojson",
    "pair": "AM>AZ",
@@ -816,6 +1103,16 @@
    "pair": "AZ>AM",
    "leftover_km2": 13.08,
    "share_in_receiver_per_source": 0.977
+  },
+  {
+   "unit": "kinmen-matsu-islets.geojson",
+   "pair": "CN>area/kinmen-matsu",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "kuril-islets.geojson",
+   "pair": "RU>area/kuril-islands",
+   "result": "no leftover found or no receiver polygon"
   }
  ]
 }
