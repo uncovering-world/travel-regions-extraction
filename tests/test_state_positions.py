@@ -1,0 +1,132 @@
+import csv
+import importlib.util
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent / "data" / "state-positions"
+spec = importlib.util.spec_from_file_location("state_positions_check", ROOT / "check.py")
+check = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(check)
+
+ROW = {"region_id": "area/crimea", "state": "TR", "position": "belongs_to", "country": "UA",
+       "speaker": "Ministry of Foreign Affairs", "voice": "own", "regime": "same", "stated_on": "2025-03-16",
+       "source_url": "https://www.mfa.gov.tr/x", "quote": "the annexation of Ukraine's Autonomous Republic of Crimea",
+       "evidence": "primary", "read_on": "2026-12-22", "note": ""}
+NOT_FOUND = {**ROW, "position": "not_found", "country": "", "speaker": "", "voice": "", "regime": "", "stated_on": "", "source_url": "",
+             "quote": "", "evidence": "", "note": "searched the foreign ministry site and the UN debate records"}
+PAGE = "... on the annexation of Ukraine’s Autonomous Republic of Crimea by ..."
+
+
+def why(**changes):
+    return check.objection({**ROW, **changes})
+
+
+def test_the_committed_file_is_valid():
+    assert check.problems(check.read(ROOT / "positions.csv")) == []
+
+
+def test_a_sourced_statement_is_accepted():
+    assert why() is None
+
+
+def test_every_statement_needs_its_proof():
+    for field in ("source_url", "quote", "speaker", "voice", "regime", "evidence", "read_on"):
+        assert why(**{field: ""}), field
+
+
+def test_unknown_region_state_country_and_position_are_rejected():
+    assert why(region_id="area/atlantis")
+    assert why(state="ZZ")
+    assert why(country="ZZ")
+    assert why(position="probably")
+
+
+def test_a_de_facto_state_can_be_named_as_the_country():
+    assert why(region_id="area/abkhazia", state="NR", position="recognises", country="area/abkhazia") is None
+
+
+def test_a_vote_names_no_country():
+    vote = {"position": "vote", "note": "A/RES/68/262: yes"}
+    assert why(**vote)
+    assert why(**vote, country="") is None
+    assert why(position="vote", country="", note="")
+
+
+def test_words_that_do_not_say_whose_it_is_name_no_country():
+    assert why(position="unclear", country="") is None
+    assert why(position="unclear")
+
+
+def test_a_statement_of_a_fallen_regime_says_when_it_fell():
+    assert why(regime="fallen")
+    assert why(regime="fallen", note="government overthrown on 2024-12-08, https://example.org") is None
+
+
+def test_a_party_speaking_for_the_state_is_marked():
+    assert why(voice="relayed")
+    assert why(voice="relayed", evidence="secondary") is None
+
+
+def test_only_the_states_own_text_is_primary():
+    assert why(voice="reported")
+    assert why(voice="reported", evidence="secondary") is None
+
+
+def test_wikipedia_needs_a_fixed_revision():
+    assert why(source_url="https://en.wikipedia.org/wiki/Crimea", voice="reported", evidence="secondary")
+
+
+def test_not_found_says_where_it_was_looked_for_and_claims_nothing():
+    assert check.objection(NOT_FOUND) is None
+    assert check.objection({**NOT_FOUND, "note": ""})
+    assert check.objection({**NOT_FOUND, "country": "UA"})
+
+
+def test_not_found_cannot_stand_beside_a_statement():
+    assert check.problems([ROW, NOT_FOUND])
+
+
+def test_not_found_can_stand_beside_a_vote():
+    vote = {**ROW, "position": "vote", "country": "", "note": "A/RES/68/262: yes"}
+    assert check.problems([vote, NOT_FOUND]) == []
+    kept, left_out = check.add([NOT_FOUND], [vote], {ROW["source_url"]: PAGE}.get)
+    assert kept == [vote, NOT_FOUND] and left_out == []
+    kept, left_out = check.add([vote], [NOT_FOUND], {}.get)
+    assert kept == [vote, NOT_FOUND] and left_out == []
+
+
+def test_not_found_can_stand_beside_a_fallen_regimes_words():
+    old = {**ROW, "regime": "fallen", "note": "overthrown on 2024-12-08, https://example.org"}
+    kept, left_out = check.add([old], [NOT_FOUND], {}.get)
+    assert kept == [old, NOT_FOUND] and left_out == [] and check.problems(kept) == []
+
+
+def test_statements_that_conflict_are_both_kept():
+    other = {**ROW, "position": "rejects", "country": "RU"}
+    assert check.problems(sorted([ROW, other], key=check.order)) == []
+
+
+def test_add_takes_a_row_only_when_the_passage_is_on_the_page():
+    pages = {ROW["source_url"]: PAGE}
+    kept, left_out = check.add([], [ROW], pages.get)
+    assert kept == [ROW] and left_out == []
+    kept, left_out = check.add([], [{**ROW, "quote": "Crimea is part of Ukraine, says Ankara"}], pages.get)
+    assert kept == [] and "not on the page" in left_out[0]
+    kept, left_out = check.add([], [ROW], {}.get)
+    assert kept == [] and "could not be read" in left_out[0]
+
+
+def test_add_replaces_not_found_and_never_duplicates():
+    kept, left_out = check.add([NOT_FOUND], [ROW, ROW], {ROW["source_url"]: PAGE}.get)
+    assert kept == [ROW] and len(left_out) == 1
+
+
+def test_add_does_not_replace_a_statement_with_not_found():
+    kept, left_out = check.add([ROW], [NOT_FOUND], {}.get)
+    assert kept == [ROW] and len(left_out) == 1
+
+
+def test_files_are_written_and_read_back(tmp_path):
+    path = tmp_path / "p.csv"
+    check.write(path, [ROW])
+    assert check.read(path) == [ROW]
+    assert next(csv.reader(path.open())) == check.COLUMNS

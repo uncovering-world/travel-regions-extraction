@@ -23,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / "cache" / "pages"
 AGENT = "ctr-disputed-areas/0.1 (https://github.com/uncovering-world/travel-regions-extraction)"
+FAILED: dict[str, str] = {}  # url -> why it could not be read in this run
 
 
 def squash(text: str) -> str:
@@ -49,11 +50,14 @@ def page_text(url: str) -> str | None:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=30) as response:
                 body = response.read()
             if body[:5] == b"%PDF-":  # read the text layer of a PDF, not its bytes
-                done = subprocess.run(["pdftotext", "-layout", "-", "-"], input=body, capture_output=True, timeout=120)
-                raw = html.escape(done.stdout.decode("utf-8", "replace"))
+                # -layout keeps table rows together, the plain order keeps the columns of a page apart: read both
+                done = [subprocess.run(["pdftotext", *how, "-", "-"], input=body, capture_output=True, timeout=120)
+                        for how in (["-layout"], [])]
+                raw = html.escape("\n".join(d.stdout.decode("utf-8", "replace") for d in done))
             else:
                 raw = body.decode("utf-8", "replace")
-    except Exception:  # noqa: BLE001 - any failure to read means "unchecked"
+    except Exception as error:  # noqa: BLE001 - any failure to read means "unchecked"
+        FAILED[url] = str(error) or type(error).__name__
         return None
     text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", raw, flags=re.S)
     text = re.sub(r"<[^>]+>", " ", text)
