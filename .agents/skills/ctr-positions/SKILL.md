@@ -7,6 +7,10 @@ description: Collects and re-checks, with a source and a quoted passage for ever
 
 `data/state-positions/positions.csv` holds one row per **statement a state made**, with its proof. It records what was said; which country a view shows is computed from it elsewhere. A state with no statement stays without one: unknown is an answer.
 
+## What the script already knows
+
+`python3 data/state-positions/collect.py --latest --date <today>` reads who recognises whom (Kosovo, Palestine, the Sahrawi republic, Abkhazia, South Ossetia, Northern Cyprus, Somaliland, Transnistria, Taiwan, North Korea) and the UN roll calls on Crimea, the Golan, East Jerusalem and Georgia into `recognition.csv` and `votes.csv`. Do not collect these by hand; a missing list or resolution is added to `lists.json`. `positions.csv` is for what only reading can give: statements about whose a region is, and statements that contradict or explain a list.
+
 ## One row
 
 | Column | Content |
@@ -18,7 +22,7 @@ description: Collects and re-checks, with a source and a quoted passage for ever
 | `voice` | `own` — a text the state published, or the verbatim record of its speech (UN records); `quoted` — the speaker's words in quotation marks in someone's report; `reported` — a report saying that the state holds this; `relayed` — the same, or a quotation, that reaches you only through a party to the dispute, its officials, media or supporters |
 | `regime` | `fallen` if the regime that spoke was since overthrown or the state replaced (an election is not that); `note` then says when, with the page that says so. Otherwise `same` |
 | `stated_on` | the day of the statement, not of the article about it; `YYYY-MM` or `YYYY` if the source gives no more |
-| `source_url`, `quote` | the page, and the passage copied from its visible text in the original language. Except for a vote, the passage itself shows the state, the region and the position; "we" is not enough. For a vote: the state's entry in the roll call, with its neighbours if it is short; for a line of a list, `note` gives the list's heading; check first whether the sheet prints the mark before or after the name |
+| `source_url`, `quote` | the page, and the passage copied from its visible text in the original language. The passage itself shows the state, the region and the position; "we" is not enough. |
 | `evidence` | `primary` only for `own`; otherwise `secondary` |
 | `read_on`, `note` | the day you read it; anything a reader must know |
 
@@ -32,22 +36,20 @@ description: Collects and re-checks, with a source and a quoted passage for ever
 | took back its recognition of X | `withdraws` | X |
 | says it takes no side, or that the status is open or undetermined | `no_position` | — |
 | speaks about the region's status without saying whose it is or rejecting anyone ("we do not call it an annexation", "our position is unchanged"), or backs a plan for settling it, even one "under X's sovereignty" | `unclear` | — |
-| voted on a resolution about the region | `vote` | — (`note`: resolution and vote) |
-| nothing found, or nothing but votes | `not_found` | — (`note`: where you looked) |
+| nothing found | `not_found` | — (`note`: where you looked) |
 
 - Take the state's position from the speaker's words. In "Merkel said the absorption of *Ukraine's Crimea region* broke international law", the words in italics are the reporter's: this is `rejects` RU.
 - Trade, a visit, a consulate or "territorial integrity" without the region's name gives no row. Name it in `note`.
 - "Supports Serbia's territorial integrity and does not recognise Kosovo" is `rejects` XK: it does not say in terms that Kosovo is Serbia's.
 - A journalist's own sentence about a state's position is `reported`; without a date of the statement, `stated_on` is the article's date and `note` says so.
-- Votes are recorded beside statements, not instead of them: the latest vote the state cast (absence is not a vote), and an earlier one only if it differed. `speaker` is `delegation to the UN`; `voice` is `reported` when the roll call is someone's copy. The roll call need not name the region; `note` names the resolution.
 - When every statement found is `fallen`, add `not_found` for the present government.
 - Two statements that disagree are two rows. Do not choose between them.
 
 ## Work
 
-1. Take one region and about ten states at a time; if you run short of effort, leave states out and name them in the report instead of searching less for each. One list of recognitions or one roll call covers many states at once. Wikipedia's "International recognition of …" and "Political status of …" articles are the way in; follow their footnotes to the state's own text and quote that. Quote Wikipedia (`oldid` link, `reported`) only when the text behind it cannot be opened.
+1. Take one region and about ten states at a time; if you run short of effort, leave states out and name them in the report instead of searching less for each. Read the states' rows in `recognition.csv` and `votes.csv` first. Wikipedia's "International recognition of …" and "Political status of …" articles are the way in; follow their footnotes to the state's own text and quote that. Quote Wikipedia (`oldid` link, `reported`) only when the text behind it cannot be opened.
 2. For each state look for the **latest** statement: after the one you have, search once in English and once in the state's language for anything newer or a withdrawal, then stop. An old statement stays valid until you find another.
-3. `python3 data/state-positions/check.py --show <word> <url> …` prints each page as the checker reads it, or why it cannot be read (quote URLs that contain `?`). "0 hits" on a page whose beginning looks like a robot check means it was not read. The UN's own roll-call pages often cannot be read; UN Watch's copies can. Copy passages from there.
+3. `python3 data/state-positions/check.py --show <word> <url> …` prints each page as the checker reads it, or why it cannot be read (quote URLs that contain `?`). "0 hits" on a page whose beginning looks like a robot check means it was not read. Copy passages from there.
 4. Write your rows to a CSV of your own with the table's header, then
    `python3 data/state-positions/check.py --add <file.csv>`
    It opens every source and takes only the rows whose passage is on the page. For each row left out, fix the passage, find another source, or drop it. Agents working in parallel each pass their own `--table <copy>`; merge with `--add`.
@@ -60,4 +62,4 @@ For the yearly release run `check.py --verify`, then repeat step 2 for rows whos
 
 ## Report
 
-Say how many states have a statement, how many are `not_found`, which rows conflict, which pages refused, and which rows rest on `reported` or `relayed` only. The rows are facts; what a view shows for `recognises`, `rejects`, `vote` or a conflict is the owner's rule (`ctr-decide`).
+Say how many states have a statement, how many are `not_found`, which rows conflict, which pages refused, and which rows rest on `reported` or `relayed` only. The rows are facts; what a view shows for `recognises`, `rejects`, a vote or a conflict is the owner's rule (`ctr-decide`).

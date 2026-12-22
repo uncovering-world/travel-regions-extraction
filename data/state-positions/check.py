@@ -25,7 +25,7 @@ REPO = ROOT.parent.parent
 COLUMNS = ["region_id", "state", "position", "country", "speaker", "voice", "regime", "stated_on", "source_url",
            "quote", "evidence", "read_on", "note"]
 NAMES_A_COUNTRY = ["belongs_to", "recognises", "rejects", "withdraws"]
-NAMES_NONE = ["no_position", "unclear", "vote"]
+NAMES_NONE = ["no_position", "unclear"]
 POSITIONS = [*NAMES_A_COUNTRY, *NAMES_NONE, "not_found"]
 VOICES = ["own", "quoted", "reported", "relayed"]
 MIN_QUOTE = 15
@@ -67,8 +67,6 @@ def objection(row: dict) -> str | None:
         return f"{row['position']} needs the country it is about"
     if row["position"] in NAMES_NONE and row["country"]:
         return f"{row['position']} names no country"
-    if row["position"] == "vote" and not row["note"]:
-        return "a vote needs the resolution and how the state voted in note"
     if not row["speaker"]:
         return "speaker is missing: who said it for the state"
     if row["voice"] not in VOICES:
@@ -93,8 +91,8 @@ def objection(row: dict) -> str | None:
 
 
 def speaks(row: dict) -> bool:
-    """Is this a statement of the present regime? Votes and a fallen regime's words leave `not_found` possible."""
-    return row["position"] not in ("not_found", "vote") and row["regime"] != "fallen"
+    """Is this a statement of the present regime? A fallen regime's words leave `not_found` possible."""
+    return row["position"] != "not_found" and row["regime"] != "fallen"
 
 
 def problems(rows: list[dict]) -> list[str]:

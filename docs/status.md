@@ -1,10 +1,16 @@
 # Status
 
-Updated: 2026-11-23.
+Updated: 2026-12-22.
 
 ## Focus
 
 A first Stage 1 release of the canon for Track Your Regions. The rules for Stage 1 are decided (D038–D083 in [decisions.md](decisions.md), R045–R064 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
+
+**The first release is the 2026 edition** (owner, 2026-12-22): the latest facts we have, cutoff 2026-12-31; the next edition is the end of 2027 (D049). The draft's manifest still says 2025-12-31 and is corrected at the next build. The goal is a release TYR can implement points of view on.
+
+## Done on 2026-12-22
+
+- Views of states that are not parties: until now they repeated the controller. What those states say is now collected in [data/state-positions](../data/state-positions/README.md): `collect.py` reads who recognises whom (10 entities, 1,943 rows) and four UN roll calls (5 regions, 965 rows); statements only reading can find go into `positions.csv` with the `ctr-positions` skill (empty so far). No view reads them yet: how they turn into a view waits for the owner.
 
 Track Your Regions now works with the canon directly: its session for the revised catalogue model (TYR #2634) sends requests and defects by cross-session message. Its list of requests is local to TYR (`docs/local/research/2634-method/v9/canon-requests.md` in that repository). TYR has adopted D049: a trip's date picks the release of its year, so no dated attribution periods are needed. Catalogue points for R060 are a read-only snapshot under `~/tyr-exports/`; OSM extracts come from the dev stack's keeper (the Syncer session), one batched request per planet pass.
 
@@ -31,6 +37,7 @@ Track Your Regions now works with the canon directly: its session for the revise
 
 ## Waiting for the owner
 
+- How recognitions, votes and statements of a state that is not a party turn into its view of a disputed region, and what a view shows where nothing is known.
 - The open questions that remain: Q015, Q016, Q018, Q019, Q020, Q013.
 - Bir Tawil: whether a party's stated boundary attributes land to a neighbour under its view (TYR no longer needs it).
 - Stable keys for the five de facto states and for retired ISO codes (TYR request 6). TYR uses `x-abkhazia` … and `x-cs-1993` meanwhile.

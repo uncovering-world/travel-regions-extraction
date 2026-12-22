@@ -44,13 +44,6 @@ def test_a_de_facto_state_can_be_named_as_the_country():
     assert why(region_id="area/abkhazia", state="NR", position="recognises", country="area/abkhazia") is None
 
 
-def test_a_vote_names_no_country():
-    vote = {"position": "vote", "note": "A/RES/68/262: yes"}
-    assert why(**vote)
-    assert why(**vote, country="") is None
-    assert why(position="vote", country="", note="")
-
-
 def test_words_that_do_not_say_whose_it_is_name_no_country():
     assert why(position="unclear", country="") is None
     assert why(position="unclear")
@@ -83,15 +76,6 @@ def test_not_found_says_where_it_was_looked_for_and_claims_nothing():
 
 def test_not_found_cannot_stand_beside_a_statement():
     assert check.problems([ROW, NOT_FOUND])
-
-
-def test_not_found_can_stand_beside_a_vote():
-    vote = {**ROW, "position": "vote", "country": "", "note": "A/RES/68/262: yes"}
-    assert check.problems([vote, NOT_FOUND]) == []
-    kept, left_out = check.add([NOT_FOUND], [vote], {ROW["source_url"]: PAGE}.get)
-    assert kept == [vote, NOT_FOUND] and left_out == []
-    kept, left_out = check.add([vote], [NOT_FOUND], {}.get)
-    assert kept == [vote, NOT_FOUND] and left_out == []
 
 
 def test_not_found_can_stand_beside_a_fallen_regimes_words():
@@ -130,3 +114,34 @@ def test_files_are_written_and_read_back(tmp_path):
     check.write(path, [ROW])
     assert check.read(path) == [ROW]
     assert next(csv.reader(path.open())) == check.COLUMNS
+
+
+spec = importlib.util.spec_from_file_location("state_positions_collect", ROOT / "collect.py")
+collect = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(collect)
+
+
+def test_a_cell_that_spans_rows_is_repeated():
+    body = "<tr><td rowspan=\"2\">a</td><td>b</td></tr><tr><td>c</td></tr><tr><td>d</td><td>e</td></tr>"
+    assert [[collect.bare(c) for c in cells] for _, cells in collect.grid(body)] == [["a", "b"], ["a", "c"], ["d", "e"]]
+
+
+def test_the_last_date_of_a_cell_is_taken_at_its_own_precision():
+    assert collect.dates("1 March 1976 16 June 2008") == "2008-06-16"
+    assert collect.dates("April 1998") == "1998-04"
+    assert collect.dates("1989") == "1989"
+    assert collect.dates("unclear") == ""
+
+
+def test_the_collected_files_are_whole():
+    recognition, votes = check.read(ROOT / "recognition.csv"), check.read(ROOT / "votes.csv")
+    assert {r["status"] for r in recognition} == {"recognises", "withdrew", "not_recognised"}
+    assert {v["vote"] for v in votes} == {"yes", "no", "abstain", "absent"}
+    for rows, key in ((recognition, "entity"), (votes, "region_id")):
+        pairs = [(r[key], r["state"]) for r in rows]
+        assert len(pairs) == len(set(pairs))
+        assert {k for k, _ in pairs} <= check.REGIONS | {"XK"} and {s for _, s in pairs} <= check.STATES
+        assert all(r["source_url"] and r["read_on"] for r in rows)
+    for region in {v["region_id"] for v in votes}:
+        assert sum(v["region_id"] == region for v in votes) == 193
+    assert all(r["quote"] and (r["listed_under"] or len(r["quote"]) >= check.MIN_QUOTE) for r in recognition)
