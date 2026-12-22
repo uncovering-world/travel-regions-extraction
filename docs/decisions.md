@@ -1,8 +1,8 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.14-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.15-draft. Date: 2026-12-22. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
-The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D084: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
+The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D086: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
 ## How to read the log
 
@@ -795,3 +795,21 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: not recognising an entity is not saying whose its land is — a state may be silent or leave the status open — so the mark is part of the rule. The complete lists rest on a secondary source. On the register of 2026-12-22 the predicate selects Kosovo, Abkhazia, South Ossetia, Transnistria, Northern Cyprus and Somaliland. It does not select Taiwan, which has an ISO entry and where a state may recognise Beijing without a view on the island, nor Western Sahara, which is not held by the entity states recognise and where not recognising that entity does not mean accepting Morocco's claim.
 - Status: accepted.
 - Basis: owner decision in the conversation of 2026-12-22 ("Да, принимаем"), on the question asked with Spain and Kosovo as the example and those six territories named.
+
+### D085 — How statements, recognitions and votes of a third state become its view
+
+- Decision: a vote for a UN resolution whose title names the country a region belongs to counts as the voting state's position, marked as from a vote. A vote against, an abstention or an absence says nothing. A direct statement of the state outranks a vote. By the delegation below: recognising the entity that holds a region, or whose own ISO entry the region is, gives the region to that entity; the order is statement, recognition, non-recognition (D084), vote; the latest statement counts; words of a fallen regime, or known only through a party to the dispute, do not count; where nothing applies the view is unknown, never the holder.
+- Rationale: the International Law Commission's [conclusions on customary law (2018)](https://legal.un.org/ilc/reports/2018/english/chp5.pdf), commentary to the conclusion on resolutions, read 2026-12-22, treat consent to a resolution's text as something that "may be understood as an acceptance of the validity of the rule or set of rules declared by the resolution", warn that a state's attitude to a resolution "is often motivated by political or other non-legal considerations", and call explanations of vote especially relevant. They concern rules of law, not title to land; the reading is carried over by analogy. States do qualify their votes: New Zealand voted for Palestine's observer status "without prejudice to New Zealand's position on its recognition of Palestine" ([Ronen](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/05FDEB4C28CA84B34BE7B42C6D952694/9781107360075c13_p229-247_CBO.pdf/recognition_of_the_state_of_palestine.pdf), read 2026-12-22). Hence the mark on a vote and the priority of a statement.
+- Rules: R066 (new); R045 (amended); Q023 narrowed.
+- Counterarguments: explanations of vote are not collected, so a qualified "yes" passes as a plain one until a statement is entered. A title names an owner more bluntly than the text may. Recognising a state is not accepting all its claims; therefore recognition reaches only land the entity holds or its own ISO entry, not land it merely claims, and Western Sahara west of the berm stays unknown for states that recognise the Sahrawi republic.
+- Status: accepted.
+- Basis: owner decision in the conversation of 2026-12-22 on votes ("Да, засчитываем"); the owner then delegated such questions of interpretation to the agent, to be settled by common sense and published practice (same conversation). The rest of the rule is made under that delegation.
+
+### D086 — A release names no country of its own for a disputed region
+
+- Decision: for a region whose country differs between points of view a release states who controls it, who else claims it, and whose it is under each state's view with the basis of that view. It states no country of its own and offers no default or neutral view; what to show a user who has chosen none is the consumer's matter.
+- Rationale: the canon's task is the division into regions on which views are built. Controlling an area is a fact; whose it is depends on who is asked.
+- Rules: R067 (new); R059 (amended). R049 still decides who the controller column names and which regions exist.
+- Counterarguments: the import tree needs a place for every region, so a disputed one stands under its controller there; the tree's position says nothing about whose it is. A consumer that reads only `country_code` loses these regions until it reads the new columns.
+- Status: accepted.
+- Basis: owner statements in the conversation of 2026-12-22 (the task is to separate the units on which views are built, not to assign them; no notion of a default view); the column format is the agent's.

@@ -4,13 +4,14 @@ Updated: 2026-12-22.
 
 ## Focus
 
-A first Stage 1 release of the canon for Track Your Regions. The rules for Stage 1 are decided (D038–D084 in [decisions.md](decisions.md), R045–R065 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
+A first Stage 1 release of the canon for Track Your Regions. The rules for Stage 1 are decided (D038–D086 in [decisions.md](decisions.md), R045–R067 in [spec.md](spec.md)); the [draft release package](../experiments/release-draft/README.md) is built from them and can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Stage 2 comes after the first release (#28).
 
 **The first release is the 2026 edition** (owner, 2026-12-22): the latest facts we have, cutoff 2026-12-31; the next edition is the end of 2027 (D049). The goal is a release TYR can implement points of view on.
 
 ## Done on 2026-12-22
 
-- Views of states that are not parties: until now they repeated the controller. What those states say is now collected in [data/state-positions](../data/state-positions/README.md): `collect.py` reads who recognises whom (10 entities, 1,943 rows) and four UN roll calls (5 regions, 965 rows); statements only reading can find go into `positions.csv` with the `ctr-positions` skill (so far six claims of parties). No view reads them yet: how they turn into a view waits for the owner.
+- Views of states that are not parties: until now they repeated the controller. What those states say is now collected in [data/state-positions](../data/state-positions/README.md): `collect.py` reads who recognises whom (10 entities, 1,943 rows) and four UN roll calls (5 regions, 965 rows); statements only reading can find go into `positions.csv` with the `ctr-positions` skill (so far six claims of parties). The build turns them into views (D085 / R066): 2,089 known views of disputed regions in `release/views.csv`, each with its basis; every other pair is unknown instead of repeating the controller. 42 of the 56 disputed regions have only the parties' own views so far.
+- A disputed region has no country of the canon's own (D086 / R067): `regions.csv` gives `controller` and `claimants`. TYR must read these and `views.csv`.
 - Views corrected from sourced claims: Western Sahara east of the berm is Morocco's under Morocco's view; the Sahrawi republic (EH) has a view, both parts its own; the Spratly Islands are China's, Taiwan's and Viet Nam's under theirs (the Philippines, Malaysia and Brunei claim a part or only sea: no country; Brunei has no view of its own any more); the Cyprus buffer zone is Cyprus's under its view.
 - `manifest.json`: cutoff 2026-12-31, and `left_out` names the one GADM unit no region takes (the Caspian Sea).
 
@@ -39,7 +40,6 @@ Track Your Regions now works with the canon directly: its session for the revise
 
 ## Waiting for the owner
 
-- Q023: how recognitions, votes and statements of a state that is not a party turn into its view, and what a view shows where nothing is known. D084 / R065 settles one case: a state that does not recognise a breakaway entity counts it as the claiming country, marked as inferred. The build does not apply it yet.
 - The open questions that remain: Q015, Q016, Q018, Q019, Q020, Q013.
 - Bir Tawil: whether a party's stated boundary attributes land to a neighbour under its view (TYR no longer needs it).
 - Stable keys for the five de facto states and for retired ISO codes (TYR request 6). TYR uses `x-abkhazia` … and `x-cs-1993` meanwhile.

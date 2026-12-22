@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.14-draft. Date: 2026-12-22. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.15-draft. Date: 2026-12-22. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -378,7 +378,7 @@ Amended by D068: a claim counts until the claimant renounces it by an explicit a
 
 Amended by D069: a party the canon already treats as a country (a region attributed to itself under R049) has a point of view like an ISO 3166-1 country.
 
-Amended by D084: a state that is not a party to a dispute may have a view of it too, built from its sourced position; the first rule for this is R065, the rest is Q023.
+Amended by D084: a state that is not a party to a dispute may have a view of it too, built from its sourced position; the rules are R065 and R066 (D085).
 
 ### R046 — Special places and markers [accepted; D041]
 
@@ -527,7 +527,7 @@ An area that no state claims is a region attributed to no country; its outline i
 
 ### R059 — Release package [accepted; D060]
 
-A release consists of: TYR's world-view import tree (`canon.json`: country, then region, with names and Wikidata ids); `regions.csv` (one row per region: identifier, name, Wikidata id, basis, country under each declared perspective); `membership.csv` (one row per region and substrate unit: region, substrate and version, unit identifier); `geometry/` (the canon's own geometries, R047, with source and licence); and `manifest.json` (release identifier, cutoff date, rule and registry versions, input hashes, correspondence to the previous release). Files are sorted and deterministic.
+A release consists of: TYR's world-view import tree (`canon.json`: country, then region, with names and Wikidata ids); `regions.csv` (one row per region: identifier, name, Wikidata id, basis, country under each declared perspective); `membership.csv` (one row per region and substrate unit: region, substrate and version, unit identifier); `geometry/` (the canon's own geometries, R047, with source and licence); and `manifest.json` (release identifier, cutoff date, rule and registry versions, input hashes, correspondence to the previous release). Files are sorted and deterministic. Amended by D086: `views.csv` (one row per disputed region and state whose view is known: country, basis, evidence, source) is part of the package, and `regions.csv` gives a disputed region its controller and claimants instead of a country.
 
 ### R060 — Precision work on small pieces of geometry [accepted; D074]
 
@@ -551,4 +551,19 @@ Land that the pinned land source draws and that no substrate unit (after R063's 
 
 ### R065 — The view of a state that is not a party: breakaway entities [accepted; D084]
 
-For a region of kind `de_facto_state` whose holder is the entity itself, which has no ISO 3166-1 entry, and which exactly one country claims: under the point of view of a state that is not a party to the dispute and does not recognise the entity (it never did, or withdrew its recognition), the region belongs to the claiming country. The release marks this attribution as inferred from non-recognition and gives the source for the non-recognition. The rule changes no boundary. How other facts about a state's position turn into its view, and what a view shows where nothing is known, is Q023.
+For a region of kind `de_facto_state` whose holder is the entity itself, which has no ISO 3166-1 entry, and which exactly one country claims: under the point of view of a state that is not a party to the dispute and does not recognise the entity (it never did, or withdrew its recognition), the region belongs to the claiming country. The release marks this attribution as inferred from non-recognition and gives the source for the non-recognition. The rule changes no boundary. Other facts about a state's position are R066.
+
+### R066 — The view of a state that is not a party: order of evidence [accepted; D085]
+
+Under the point of view of a state that is not a party to the dispute, a disputed region belongs to the country given by the first of these that applies:
+
+1. *statement*: the state's latest statement on whose the region is. A latest statement that it takes no side makes the view unknown. A statement of a fallen regime, or one known only through a party to the dispute, does not count;
+2. *recognises*: the state recognises the entity that holds the region, or whose own ISO 3166-1 entry the region is: that entity;
+3. *not_recognised*: R065. Where the only claimant is an entity that has no ISO 3166-1 entry and the state does not recognise it, the region belongs to its holder;
+4. *vote*: in the latest roll call on the matter the state voted for a UN resolution whose title names the country the region belongs to: that country. A vote against, an abstention and an absence give nothing.
+
+Otherwise the view is unknown; it never falls back to the holder. The release gives the basis, the evidence level and the source with each view. The rule changes no boundary.
+
+### R067 — A disputed region has no country of the canon's own [accepted; D086]
+
+A region is *disputed* in a release when a party's point of view puts it in another country than its holder's, or than none. For such a region the release gives the controller, the claimants and each known view; its own country field is `none` with the reason `disputed` (or the reason that already applied). The controller is the attribution of R048, R049 and R050–R054. A release offers no default view.
