@@ -3158,6 +3158,462 @@
    "file": "abyei-south-sudan-side.geojson",
    "notes": "South Sudan beside the Abyei Area: without it a strip GADM files in Sudan would lie between the Area and South Sudan, because the two sources draw the southern limit of the Area differently. The box only limits the file to GADM's district Abyei, whose land it sorts.",
    "remnants_to": ""
+  },
+  {
+   "place": "campione-ditalia",
+   "region": "IT",
+   "donors": "CH",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 144",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     144
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      8.9695,
+      45.9729
+     ]
+    ]
+   },
+   "file": "campione-ditalia.geojson",
+   "notes": "Campione d'Italia, the Italian town inside Switzerland; R060 (1). GADM 4.1 does not cut it out. Found by TYR and by experiments/release-draft/check_countries.py (World Polygons against the regions).",
+   "remnants_to": ""
+  },
+  {
+   "place": "dhekelia-enclaves",
+   "region": "CY",
+   "donors": "area/akrotiri-dhekelia",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 76",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     76
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      33.7769,
+      34.9937
+     ],
+     [
+      33.7427,
+      35.0168
+     ],
+     [
+      33.74588,
+      34.98014
+     ],
+     [
+      33.74424,
+      34.9847
+     ]
+    ]
+   },
+   "file": "dhekelia-enclaves.geojson",
+   "notes": "The villages Ormidhia and Xylotymbou and two smaller parts on the coast south of them, land of the Republic of Cyprus inside the Dhekelia base area; R060 (1). GADM 4.1 does not cut it out. Found by TYR and by experiments/release-draft/check_countries.py (World Polygons against the regions).",
+   "remnants_to": ""
+  },
+  {
+   "place": "sankovo-medvezhye",
+   "region": "RU",
+   "donors": "BY",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 240",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     240
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      31.5708,
+      52.4744
+     ]
+    ]
+   },
+   "file": "sankovo-medvezhye.geojson",
+   "notes": "Sankovo-Medvezhye, a Russian exclave of 4.5 km² inside Belarus. GADM 4.1 does not cut it out. Found by TYR and by experiments/release-draft/check_countries.py (World Polygons against the regions).",
+   "remnants_to": ""
+  },
+  {
+   "place": "baarle-belgian-parcels",
+   "region": "BE",
+   "donors": "NL",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 28",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     28
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     4.88,
+     51.4,
+     4.97,
+     51.46
+    ]
+   },
+   "file": "baarle-belgian-parcels.geojson",
+   "notes": "The Belgian parcels of Baarle-Hertog. GADM draws them as one block, so the Dutch town lay in Belgium; R060 (1). The box only limits the file to the two towns.",
+   "remnants_to": ""
+  },
+  {
+   "place": "baarle-dutch-parcels",
+   "region": "NL",
+   "donors": "BE",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 209",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     209
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     4.88,
+     51.4,
+     4.97,
+     51.46
+    ]
+   },
+   "file": "baarle-dutch-parcels.geojson",
+   "notes": "The Dutch land of Baarle-Nassau between and inside the Belgian parcels; the counterpart of baarle-belgian-parcels.",
+   "remnants_to": ""
+  },
+  {
+   "place": "macao-bridge-port",
+   "region": "MO",
+   "donors": "CN",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 179",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     179
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      113.5761,
+      22.2005
+     ]
+    ]
+   },
+   "file": "macao-bridge-port.geojson",
+   "notes": "The Macao half of the port island of the Hong Kong-Zhuhai-Macao Bridge, a border crossing; R060 (2). GADM files the whole island under China. OpenStreetMap (read 2026-12-22) names it the Macao Port Administration Area.",
+   "remnants_to": ""
+  },
+  {
+   "place": "gorizia-slovenian-side",
+   "region": "SI",
+   "donors": "IT",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 267",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     267
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     13.59,
+     45.9,
+     13.68,
+     46.0
+    ]
+   },
+   "file": "gorizia-slovenian-side.geojson",
+   "notes": "Solkan and the hill of Kostanjevica in Nova Gorica, which GADM's coarse line leaves in Italy; catalogue points Solkan Bridge and Kostanjevica Monastery. OpenStreetMap (read 2026-12-22) also puts the catalogue point there; R060 (3). The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
+   "place": "tornio",
+   "region": "FI",
+   "donors": "SE",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 100",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     100
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     24.1,
+     65.8,
+     24.19,
+     65.88
+    ]
+   },
+   "file": "tornio.geojson",
+   "notes": "The centre of the Finnish town of Tornio with its church, which GADM's coarse line leaves in Sweden; R060 (1). OpenStreetMap (read 2026-12-22) puts the church in Finland. The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
+   "place": "solinka-polish-side",
+   "region": "PL",
+   "donors": "SK",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 234",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     234
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     22.5,
+     49.06,
+     22.6,
+     49.12
+    ]
+   },
+   "file": "solinka-polish-side.geojson",
+   "notes": "The Polish side of the ridge in the Bieszczady; catalogue point Border Ridge and Gorna Solinka valley. OpenStreetMap (read 2026-12-22) also puts the catalogue point there; R060 (3). The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
+   "place": "rozok-slovak-side",
+   "region": "SK",
+   "donors": "UA",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 266",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     266
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     22.42,
+     48.93,
+     22.52,
+     49.01
+    ]
+   },
+   "file": "rozok-slovak-side.geojson",
+   "notes": "The Slovak side at the Rožok beech forest; catalogue point Rožok (Poloniny). OpenStreetMap (read 2026-12-22) also puts the catalogue point there; R060 (3). The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
+   "place": "jolfa-iranian-bank",
+   "region": "IR",
+   "donors": "rule/az-nakhchivan",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 139",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     139
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     45.42,
+     38.9,
+     45.62,
+     39.07
+    ]
+   },
+   "file": "jolfa-iranian-bank.geojson",
+   "notes": "The Iranian bank of the Aras, which GADM's coarse line leaves in Nakhchivan; three catalogue points (Darresham Chapel, Chupan Chapel, Khājeh Nazar). OpenStreetMap (read 2026-12-22) also puts the catalogue point there; R060 (3). The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
+   "place": "hamat-gader",
+   "region": "IL",
+   "donors": "JO",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-22",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 143",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     143
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     35.64,
+     32.67,
+     35.678,
+     32.7
+    ]
+   },
+   "file": "hamat-gader.geojson",
+   "notes": "Hamat Gader (al-Hamma), on the Israeli-held bank of the Yarmouk, which GADM's coarse line leaves in Jordan; catalogue point Hamat Gader. Given to IL and not to the Golan Heights: the 1923 boundary put al-Hamma in Mandatory Palestine (English Wikipedia, Hamat Gader, read 2026-12-22), and OpenStreetMap puts it in the Emek HaYarden council. Syria also claims it (same article); the release does not show that claim. The box only limits the file to this stretch.",
+   "remnants_to": ""
   }
  ]
 }

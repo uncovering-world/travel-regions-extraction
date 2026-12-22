@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Which of TYR's catalogue points fall in another country in the release than in World Polygons 11.4?
+
+These are the places where the precision of a border matters to a traveller (R060 (3)). A row is a question, not an
+error: a bridge or a tunnel stands on the line by nature, and the point itself may be off by hundreds of metres.
+
+The points are read from a tab-separated file "id, name, lon, lat" outside the repository. It was written on 2026-12-22
+from TYR's development database, read only:
+    select id, name, st_x(g), st_y(g) from (select id, name, st_pointonsurface(coalesce(pin, location)) g
+      from experiences where coalesce(pin, location) is not null and not coalesce(gone, false) and merged_into_id is null) t
+
+Writes release/points_check.csv. Run from the repository root (about 10 seconds; needs shapely, pyproj):
+    python experiments/release-draft/check_points.py <points.tsv>
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sqlite3
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from multiprocessing import get_context
+from pathlib import Path
+
+import shapely
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from added_land_D081 import GADM, ROOT, WP, gpkg_geometry, own_geometries, regions_of_rows  # noqa: E402
+
+TREE = None                # the points; the workers get them by fork
+
+
+def rows_over_points(span: tuple[int, int]) -> list:
+    db = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
+    out = []
+    for fid, blob in db.execute("select fid, geom from gadm_410 where fid > ? and fid <= ?", span):
+        geometry = gpkg_geometry(blob)
+        if len(TREE.query(geometry)):
+            out += [(int(i), fid) for i in TREE.query(geometry, predicate="contains")]
+    return out
+
+
+def main() -> int:
+    global TREE
+    rows = [r for r in csv.reader(open(sys.argv[1], encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE) if len(r) == 4]
+    points = shapely.points([[float(r[2]), float(r[3])] for r in rows])
+    TREE = shapely.STRtree(points)
+    gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
+    region_of, _ = regions_of_rows(gadm)
+    top = gadm.execute("select max(fid) from gadm_410").fetchone()[0]
+    step = top // 24 + 1
+    with ProcessPoolExecutor(3, mp_context=get_context("fork")) as pool:
+        held = {i: region_of.get(fid, "") for chunk in
+                pool.map(rows_over_points, [(i, i + step) for i in range(0, top, step)]) for i, fid in chunk}
+    clip = {}                  # an own outline wins only over the regions it may take land from
+    for m in csv.DictReader((ROOT / "release" / "membership.csv").open(encoding="utf-8")):
+        if m["source"] == "custom geometry":
+            clip.setdefault(m["region_id"], set()).update(m["clip_to"].split())
+    for outline, region in own_geometries()[0]:
+        for i in TREE.query(outline, predicate="contains"):
+            if held.get(int(i), "") in clip.get(region, set()) | {""}:
+                held[int(i)] = region
+    alpha2 = {c["alpha_3"]: c["alpha_2"] for c in
+              json.loads(Path("/usr/share/iso-codes/json/iso_3166-1.json").read_text())["3166-1"]}
+    country = {r["region_id"]: {r["controller"], r["country_code"], r["region_id"], *r["claimants"].split()}
+               for r in csv.DictReader((ROOT / "release" / "regions.csv").open(encoding="utf-8"))}
+    state = {"AX": "FI", "EH": "MA", "SJ": "NO"}   # drawn by World Polygons as a part of its state
+
+    out = []
+    wp = sqlite3.connect(f"file:{WP}?mode=ro", uri=True)
+    for code, blob in wp.execute("select GENC_3, geom from DoS_WP_11_4"):
+        code = alpha2.get(code, "")
+        for part in gpkg_geometry(blob).geoms if code else []:
+            for i in TREE.query(part, predicate="contains"):
+                region = held.get(int(i), "")
+                if region and code not in country.get(region, set()) | {state.get(region, "")}:
+                    metres = round(part.exterior.distance(points[i]) * 111_000)     # rough: degrees, not projected
+                    out.append([rows[i][0], rows[i][1], rows[i][2], rows[i][3], region, code, metres])
+    out.sort(key=lambda r: (r[4], r[5], -r[6], r[0]))
+    with (ROOT / "release" / "points_check.csv").open("w", encoding="utf-8", newline="") as handle:
+        w = csv.writer(handle, lineterminator="\n")
+        w.writerow(["place_id", "name", "lon", "lat", "region", "world_polygons", "about_m_inside"])
+        w.writerows(out)
+    print(json.dumps({"points": len(rows), "in_a_region": len(held), "in_another_country": len(out)}))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

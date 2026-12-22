@@ -1,23 +1,23 @@
 {
  "bbox": null,
  "wp_parts": 352608,
- "pieces": 554344,
+ "pieces": 554337,
  "below_floor": {
   "floor_km2": 0.01,
-  "pieces": 1773896,
-  "km2": 3040.238
+  "pieces": 1773897,
+  "km2": 3040.239
  },
  "by_basis": {
   "country_code": 79827,
   "hand_decided": 4,
-  "longest_border": 474509,
+  "longest_border": 474502,
   "undecided": 4
  },
  "regions_gaining_land": 236,
- "added_km2": 155767.356,
+ "added_km2": 155767.115,
  "undecided_km2": 48.04,
  "pieces_by_km2": {
-  "<0.1": 429801,
+  "<0.1": 429794,
   "<1": 107874,
   "<10": 15241,
   ">=10": 1428
@@ -35,19 +35,32 @@
  "changed_since_full_run": [
   "abyei",
   "abyei-south-sudan-side",
+  "baarle-belgian-parcels",
+  "baarle-dutch-parcels",
   "big-diomede",
   "bougainville-islets",
+  "campione-ditalia",
   "coco-islands",
+  "dhekelia-enclaves",
   "golan-heights-north",
+  "gorizia-slovenian-side",
+  "hamat-gader",
+  "jolfa-iranian-bank",
   "juncal-islands",
   "kinmen-matsu-islets",
   "kuril-islets",
+  "macao-bridge-port",
+  "medurecje",
   "northwestern-hawaiian-islands",
   "nukumanu",
   "petit-saint-vincent",
   "reitoru",
+  "rozok-slovak-side",
   "saint-martins-island",
+  "sankovo-medvezhye",
+  "solinka-polish-side",
   "surin-islands",
+  "tornio",
   "turtle-islands",
   "victoria-island-arctic"
  ]

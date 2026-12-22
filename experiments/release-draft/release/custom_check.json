@@ -14,6 +14,20 @@
    }
   },
   {
+   "region": "BE",
+   "source": "custom geometry",
+   "unit": "baarle-belgian-parcels.geojson",
+   "polygon_km2": 9.19,
+   "on_gadm_land_km2": 9.19,
+   "donors": [
+    "NL"
+   ],
+   "taken_from": {
+    "already its own": 6.23,
+    "NL": 2.96
+   }
+  },
+  {
    "region": "BT",
    "source": "custom geometry",
    "unit": "bhutan-china-north.geojson",
@@ -68,6 +82,19 @@
    }
   },
   {
+   "region": "CY",
+   "source": "custom geometry",
+   "unit": "dhekelia-enclaves.geojson",
+   "polygon_km2": 3.72,
+   "on_gadm_land_km2": 3.67,
+   "donors": [
+    "area/akrotiri-dhekelia"
+   ],
+   "taken_from": {
+    "area/akrotiri-dhekelia": 3.67
+   }
+  },
+  {
    "region": "ER",
    "source": "custom geometry",
    "unit": "doumeira-island.geojson",
@@ -84,6 +111,20 @@
    "on_gadm_land_km2": 0.0,
    "donors": [],
    "taken_from": {}
+  },
+  {
+   "region": "FI",
+   "source": "custom geometry",
+   "unit": "tornio.geojson",
+   "polygon_km2": 17.43,
+   "on_gadm_land_km2": 17.29,
+   "donors": [
+    "SE"
+   ],
+   "taken_from": {
+    "already its own": 14.69,
+    "SE": 2.6
+   }
   },
   {
    "region": "GB",
@@ -119,6 +160,21 @@
    }
   },
   {
+   "region": "IL",
+   "source": "custom geometry",
+   "unit": "hamat-gader.geojson",
+   "polygon_km2": 6.33,
+   "on_gadm_land_km2": 6.33,
+   "donors": [
+    "JO"
+   ],
+   "taken_from": {
+    "JO": 2.93,
+    "clipped away: area/golan-heights": 2.36,
+    "already its own": 1.05
+   }
+  },
+  {
    "region": "IN",
    "source": "custom geometry",
    "unit": "cooch-behar-former-enclaves.geojson",
@@ -141,6 +197,33 @@
    "donors": [],
    "taken_from": {
     "already its own": 20.81
+   }
+  },
+  {
+   "region": "IR",
+   "source": "custom geometry",
+   "unit": "jolfa-iranian-bank.geojson",
+   "polygon_km2": 163.31,
+   "on_gadm_land_km2": 163.31,
+   "donors": [
+    "rule/az-nakhchivan"
+   ],
+   "taken_from": {
+    "already its own": 146.56,
+    "rule/az-nakhchivan": 16.76
+   }
+  },
+  {
+   "region": "IT",
+   "source": "custom geometry",
+   "unit": "campione-ditalia.geojson",
+   "polygon_km2": 2.64,
+   "on_gadm_land_km2": 2.64,
+   "donors": [
+    "CH"
+   ],
+   "taken_from": {
+    "CH": 2.64
    }
   },
   {
@@ -207,6 +290,19 @@
    }
   },
   {
+   "region": "MO",
+   "source": "custom geometry",
+   "unit": "macao-bridge-port.geojson",
+   "polygon_km2": 0.77,
+   "on_gadm_land_km2": 0.71,
+   "donors": [
+    "CN"
+   ],
+   "taken_from": {
+    "CN": 0.71
+   }
+  },
+  {
    "region": "NC",
    "source": "custom geometry",
    "unit": "matthew-hunter.geojson",
@@ -215,6 +311,20 @@
    "donors": [],
    "taken_from": {
     "already its own": 1.26
+   }
+  },
+  {
+   "region": "NL",
+   "source": "custom geometry",
+   "unit": "baarle-dutch-parcels.geojson",
+   "polygon_km2": 32.6,
+   "on_gadm_land_km2": 32.6,
+   "donors": [
+    "BE"
+   ],
+   "taken_from": {
+    "already its own": 29.27,
+    "BE": 3.33
    }
   },
   {
@@ -271,6 +381,21 @@
    }
   },
   {
+   "region": "PL",
+   "source": "custom geometry",
+   "unit": "solinka-polish-side.geojson",
+   "polygon_km2": 22.59,
+   "on_gadm_land_km2": 22.58,
+   "donors": [
+    "SK"
+   ],
+   "taken_from": {
+    "already its own": 21.88,
+    "SK": 0.64,
+    "clipped away: UA": 0.07
+   }
+  },
+  {
    "region": "RU",
    "source": "custom geometry",
    "unit": "big-diomede.geojson",
@@ -286,6 +411,19 @@
   {
    "region": "RU",
    "source": "custom geometry",
+   "unit": "sankovo-medvezhye.geojson",
+   "polygon_km2": 4.54,
+   "on_gadm_land_km2": 4.54,
+   "donors": [
+    "BY"
+   ],
+   "taken_from": {
+    "BY": 4.54
+   }
+  },
+  {
+   "region": "RU",
+   "source": "custom geometry",
    "unit": "victoria-island-arctic.geojson",
    "polygon_km2": 6.16,
    "on_gadm_land_km2": 2.42,
@@ -294,6 +432,34 @@
    ],
    "taken_from": {
     "SJ": 2.42
+   }
+  },
+  {
+   "region": "SI",
+   "source": "custom geometry",
+   "unit": "gorizia-slovenian-side.geojson",
+   "polygon_km2": 46.99,
+   "on_gadm_land_km2": 46.99,
+   "donors": [
+    "IT"
+   ],
+   "taken_from": {
+    "already its own": 36.67,
+    "IT": 10.32
+   }
+  },
+  {
+   "region": "SK",
+   "source": "custom geometry",
+   "unit": "rozok-slovak-side.geojson",
+   "polygon_km2": 31.01,
+   "on_gadm_land_km2": 31.01,
+   "donors": [
+    "UA"
+   ],
+   "taken_from": {
+    "already its own": 26.31,
+    "UA": 4.71
    }
   },
   {
@@ -1014,6 +1180,12 @@
   }
  ],
  "overlaps_between_regions": [
+  {
+   "a": "IL (hamat-gader.geojson)",
+   "b": "area/golan-heights (golan-heights-north.geojson)",
+   "km2": 3.358,
+   "resolved": "no: neither is the other's donor"
+  },
   {
    "a": "area/armistice-no-mans-lands (armistice-no-mans-lands.geojson)",
    "b": "area/east-jerusalem (east-jerusalem.geojson)",

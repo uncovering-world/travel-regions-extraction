@@ -1,60 +1,111 @@
-region,world_polygons,share,km2,lon,lat,gadm_unit,name,known
-MW,ZM,0.59,236.935,33.3048,-11.9611,MWI.17.6_1,TA Chindi,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-IN,CN,0.79,86.614,78.8016,31.3235,Z09.13.5_1,Kinnaur,"Register area india-china-middle-sector: India holds these pockets, China claims them (line_position); the land stays with its holder."
-TJ,UZ,0.82,66.783,68.8569,40.0162,TJK.4.6_1,Istaravshan,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-TJ,UZ,0.63,34.042,68.9045,39.9533,TJK.4.6_1,Istaravshan,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-TJ,KG,0.69,28.491,70.877,40.173,TJK.4.5_1,Isfara,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-TJ,UZ,0.63,23.798,70.6356,40.956,TJK.4.1_1,Asht,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-AM,AZ,0.66,20.35,45.4849,40.6627,ARM.5_1,Gegharkunik,"GADM's copy of the exclave of Artsvashen: the own outline artsvashen.geojson moves it, and the leftover goes to Azerbaijan by D072 (remnants_to), which this check does not compute."
-NP,IN,0.62,16.864,83.845,27.4216,NPL.5.3_1,Lumbini,"Register area susta: Nepal administers it, India claims it (line_position); the land stays with its holder."
-NP,IN,0.69,10.455,83.8864,27.3688,NPL.5.3_1,Lumbini,"Register area susta: Nepal administers it, India claims it (line_position); the land stays with its holder."
-BE,NL,0.69,4.564,4.9396,51.4415,BEL.2.1_1,Antwerpen,Baarle-Hertog: the Belgian enclaves inside the Netherlands (inputs/known_fragments.csv). GADM merges parcels that World Polygons draws one by one.
-UZ,KG,0.81,2.591,71.0416,40.2422,UZB.3.12_1,So’x,Two sources draw this land border differently at 2.6 km²; GADM's line stays. Not checked against a treaty.
-AR,CL,0.58,1.996,-72.5339,-48.493,ARG.20.7_1,Rió Chico,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-VE,CO,0.96,1.142,-71.3748,11.8357,VEN.25.7_1,Guajira,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-CD,BI,0.93,0.776,29.2205,-3.3208,COD.22.11_1,Uvira,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
-UA,PL,1.0,0.716,23.9853,50.421,UKR.14.18_1,Sokal's'kyi,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
-BJ,NG,1.0,0.655,2.7172,6.9536,BEN.11.4_1,Pobè,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
-GN,GW,1.0,0.59,-14.9201,11.0611,GIN.1.2_1,Boké,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
-CD,BI,0.61,0.574,29.2371,-3.2798,COD.22.11_1,Uvira,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
-VE,CO,1.0,0.572,-71.3549,11.8444,VEN.25.7_1,Guajira,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-SA,BH,0.73,0.478,50.3207,26.1846,SAU.8.5_1,Al Khubar,
-MA,DZ,0.9,0.468,-3.6398,31.1576,MAR.9.2_1,Errachidia,
-TH,MM,0.87,0.42,98.4837,9.931,THA.51.5_1,Muang Ranong,
-KG,UZ,0.98,0.418,71.2083,39.9382,KGZ.1.1_1,Batken,
-GN,GW,0.55,0.358,-14.9826,10.9682,GIN.1.2_1,Boké,
-GN,GW,1.0,0.327,-14.9157,11.0718,GIN.1.2_1,Boké,
-KE,UG,0.9,0.262,34.2241,0.6304,KEN.4.6_1,Teso North,
-FI,RU,1.0,0.243,27.7651,60.4677,FIN.4.2_1,Kymenlaakso,
-FI,RU,0.8,0.242,27.7958,60.5396,FIN.4.2_1,Kymenlaakso,
-BR,BO,0.94,0.229,-66.6107,-9.897,BRA.1.1_2,Acrelândia,
-BR,BO,0.92,0.224,-63.5872,-12.4929,BRA.22.17_2,Costa Marques,
-FI,RU,0.74,0.208,27.9929,60.6685,FIN.4.2_1,Kymenlaakso,
-AE,SA,0.94,0.207,51.5028,24.3951,ARE.1.3_1,Al Gharbia,
-CL,AR,0.67,0.206,-67.032,-54.9507,CHL.11.1_1,Antártica Chilena,
-BH,QA,0.72,0.192,50.7346,25.5594,BHR.5_1,Southern,
-DZ,MA,0.86,0.183,-3.6506,31.0851,DZA.7.8_1,Erg Ferradj,
-SB,PG,0.76,0.173,159.3936,-4.4477,SLB.7.23_1,Pelau,
-CD,RW,0.83,0.167,29.5994,-1.3897,COD.19.9_1,Rutshuru,
-RU,MN,1.0,0.162,107.7036,49.957,RUS.83.17_1,Krasnochikoyskiy rayon,
-CL,AR,0.63,0.14,-67.0061,-54.9559,CHL.11.1_1,Antártica Chilena,
-rule/my-sabah,PH,0.91,0.126,119.1469,4.7196,MYS.13.19_1,Semporna,
-DZ,MA,0.59,0.122,-3.7054,31.1488,DZA.7.8_1,Erg Ferradj,
-UA,MD,1.0,0.122,30.1579,46.419,UKR.17.7_1,Bilia‹vs'kyi,
-YE,SA,1.0,0.121,43.1855,17.0286,YEM.18.5_1,Ghamr,
-SB,PG,0.68,0.108,159.4145,-4.5933,SLB.7.23_1,Pelau,
-IN,BD,1.0,0.102,88.8839,26.2428,IND.36.10_1,Koch Bihar,
-rule/my-sabah,PH,0.86,0.1,119.2364,4.7269,MYS.13.19_1,Semporna,
-YE,ER,0.83,0.099,42.6092,13.5247,YEM.5.7_1,Al Khawkhah,
-rule/my-sabah,PH,0.68,0.086,119.0315,4.7099,MYS.13.19_1,Semporna,
-CF,CM,0.56,0.084,15.3064,3.6517,CAF.8.3_1,Gamboula,
-AE,SA,1.0,0.082,51.5833,24.2527,ARE.1.3_1,Al Gharbia,
-SB,PG,0.65,0.078,159.3834,-4.5893,SLB.7.23_1,Pelau,
-IN,BD,1.0,0.074,89.0241,26.2419,IND.36.10_1,Koch Bihar,
-CH,IT,1.0,0.071,10.2257,46.6137,CHE.10.5_1,Inn,
-SE,FI,0.86,0.069,24.1698,65.6979,SWE.10.6_1,Haparanda,
-rule/my-sabah,PH,0.8,0.068,119.2074,4.6696,MYS.13.19_1,Semporna,
-IN,NP,1.0,0.065,87.2586,27.8477,IND.5.35_1,Sitamarhi,
-HN,NI,1.0,0.062,-84.9265,14.7523,HND.9.6_1,Wampusirpi,
-RS,BG,1.0,0.062,22.6839,44.2093,SRB.1.4_1,Negotin,
-TH,MM,0.74,0.052,98.5143,9.9254,THA.51.5_1,Muang Ranong,
+piece_of,region,world_polygons,share,km2,lon,lat,gadm_unit,name,known
+GADM,MW,ZM,0.59,236.935,33.3048,-11.9611,MWI.17.6_1,TA Chindi,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+World Polygons,MZ,MW,0.96,95.893,34.6198,-12.0296,MOZ.8.2_1,Lago,"The waters round Chizumulu Island, which World Polygons draws as land. The island itself is a GADM unit of Malawi and is in MW."
+GADM,IN,CN,0.79,86.614,78.8016,31.3235,Z09.13.5_1,Kinnaur,"Register area india-china-middle-sector: India holds these pockets, China claims them (line_position); the land stays with its holder."
+GADM,TJ,UZ,0.82,66.783,68.8569,40.0162,TJK.4.6_1,Istaravshan,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+GADM,TJ,UZ,0.63,34.042,68.9045,39.9533,TJK.4.6_1,Istaravshan,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+GADM,TJ,KG,0.69,28.491,70.877,40.173,TJK.4.5_1,Isfara,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+World Polygons,KE,SS,0.99,24.31,35.6763,4.6062,KEN.43.4_1,Turkana North,"The Ilemi Triangle's edge: two drawings of the line; the land goes to its holder, Kenya, by the outline ilemi-triangle. OpenStreetMap (read 2026-12-22) puts the point in Kenya."
+GADM,TJ,UZ,0.63,23.798,70.6356,40.956,TJK.4.1_1,Asht,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+GADM,AM,AZ,0.66,20.35,45.4849,40.6627,ARM.5_1,Gegharkunik,"GADM's copy of the exclave of Artsvashen: the own outline artsvashen.geojson moves it, and the leftover goes to Azerbaijan by D072 (remnants_to), which this check does not compute."
+GADM,NP,IN,0.62,16.864,83.845,27.4216,NPL.5.3_1,Lumbini,"Register area susta: Nepal administers it, India claims it (line_position); the land stays with its holder."
+GADM,NP,IN,0.69,10.455,83.8864,27.3688,NPL.5.3_1,Lumbini,"Register area susta: Nepal administers it, India claims it (line_position); the land stays with its holder."
+World Polygons,PK,IN,1.0,6.13,68.1734,23.7633,PAK.8.1_1,Hyderabad,"Coast by the Rann of Kutch: two sources draw the India-Pakistan border differently; OpenStreetMap (read 2026-12-22) puts the point in Pakistan. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,PK,IN,1.0,6.045,68.5158,23.9602,PAK.8.1_1,Hyderabad,"Rann of Kutch: two sources draw the India-Pakistan border differently; OpenStreetMap (read 2026-12-22) puts the point in India. GADM's line stays. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,IN,PK,1.0,2.861,68.2826,23.8991,IND.11.16_1,Kachchh,"Rann of Kutch: two sources draw the India-Pakistan border differently; OpenStreetMap (read 2026-12-22) puts the point in India. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,KG,UZ,0.83,2.853,71.0328,40.2469,KGZ.1.1_1,Batken,"Chong-Kara, transferred from Uzbekistan to Kyrgyzstan in 2026 (R054): the own outline chong-kara gives it to KG; World Polygons 11.4 is of 2025."
+GADM,UZ,KG,0.81,2.591,71.0416,40.2422,UZB.3.12_1,So’x,Two sources draw this land border differently at 2.6 km²; GADM's line stays. Not checked against a treaty.
+World Polygons,SR,GF,0.9,2.222,-54.0134,5.6078,SUR.4.1_1,Albina,"An island in the border river that the two sources give to different states; OpenStreetMap (read 2026-12-22) puts the point in French Guiana. GADM's line stays. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,UZ,KG,0.64,2.027,72.7666,40.6679,UZB.1.11_1,Qo'rg'ontepa,"Barak, transferred from Kyrgyzstan to Uzbekistan in April 2024 (https://timesca.com/kyrgyzstan-completes-resettlement-of-residents-from-exclave-in-uzbekistan/, as given by a web search on 2026-12-22); OpenStreetMap (read 2026-12-22) has it in Uzbekistan too. World Polygons still draws the exclave."
+GADM,AR,CL,0.58,1.996,-72.5339,-48.493,ARG.20.7_1,Rió Chico,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+GADM,VE,CO,0.96,1.142,-71.3748,11.8357,VEN.25.7_1,Guajira,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+World Polygons,UY,BR,0.97,1.05,-53.281,-32.9076,URY.19.4_2,Rincón,"A small piece that the two sources give to different states; OpenStreetMap (read 2026-12-22) puts the point in Brazil. GADM's line stays. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,SR,GF,0.65,1.039,-54.0112,5.575,SUR.4.1_1,Albina,"An island in the border river that the two sources give to different states; OpenStreetMap (read 2026-12-22) puts the point in Suriname. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,CO,VE,0.73,1.037,-71.3266,11.8419,COL.19.12_2,Uribía,"Two drawings of the border at the coast; OpenStreetMap (read 2026-12-22) puts the point in Venezuela. GADM's line stays. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,KG,TJ,1.0,0.907,69.546,40.0674,KGZ.1.3_1,Lailak,Two drawings of one land border; OpenStreetMap (read 2026-12-22) puts the point in Kyrgyzstan.
+World Polygons,FI,RU,1.0,0.879,27.7642,60.4681,FIN.4.2_1,Kymenlaakso,"An islet under 1 km² that GADM files under Finland; OpenStreetMap (read 2026-12-22) puts the point in Russia. Left under R060. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+GADM,CD,BI,0.93,0.776,29.2205,-3.3208,COD.22.11_1,Uvira,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+GADM,UA,PL,1.0,0.716,23.9853,50.421,UKR.14.18_1,Sokal's'kyi,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+World Polygons,GT,BZ,1.0,0.69,-88.9246,15.8911,GTM.9.2_1,Livingston,"A piece under 1 km² at the border; OpenStreetMap (read 2026-12-22) puts the point in Belize. Left under R060. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,KG,UZ,1.0,0.682,71.6654,40.2027,KGZ.1.2_1,Kadamjai,"Tash-Tobo (Jangail), transferred from Uzbekistan to Kyrgyzstan in 2026 with Chong-Kara; World Polygons 11.4 is of 2025."
+GADM,BJ,NG,1.0,0.655,2.7172,6.9536,BEN.11.4_1,Pobè,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+World Polygons,PK,IN,1.0,0.623,68.321,23.9385,PAK.8.1_1,Hyderabad,"Rann of Kutch: two sources draw the India-Pakistan border differently; OpenStreetMap (read 2026-12-22) puts the point in Pakistan. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+GADM,GN,GW,1.0,0.59,-14.9201,11.0611,GIN.1.2_1,Boké,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+GADM,CD,BI,0.61,0.574,29.2371,-3.2798,COD.22.11_1,Uvira,"Two drawings of one land border, under 1 km²; GADM's line stays under R060. Not checked for people or a road: OpenStreetMap was unavailable on 2026-12-22."
+GADM,VE,CO,1.0,0.572,-71.3549,11.8444,VEN.25.7_1,Guajira,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
+GADM,SA,BH,0.73,0.478,50.3207,26.1846,SAU.8.5_1,Al Khubar,
+GADM,MA,DZ,0.9,0.468,-3.6398,31.1576,MAR.9.2_1,Errachidia,
+World Polygons,TZ,MZ,1.0,0.448,40.4125,-10.4991,TZA.15.3_1,Mtwara Rural,
+GADM,TH,MM,0.87,0.42,98.4837,9.931,THA.51.5_1,Muang Ranong,
+GADM,KG,UZ,0.98,0.418,71.2083,39.9382,KGZ.1.1_1,Batken,
+World Polygons,TH,MM,1.0,0.373,98.4836,9.9311,THA.51.5_1,Muang Ranong,
+GADM,GN,GW,0.55,0.358,-14.9826,10.9682,GIN.1.2_1,Boké,
+GADM,GN,GW,1.0,0.327,-14.9157,11.0718,GIN.1.2_1,Boké,
+World Polygons,IN,PK,1.0,0.305,68.3501,23.9414,IND.11.16_1,Kachchh,
+World Polygons,AE,SA,1.0,0.27,51.5026,24.3956,ARE.1.3_1,Al Gharbia,
+GADM,KE,UG,0.9,0.262,34.2241,0.6304,KEN.4.6_1,Teso North,
+GADM,FI,RU,1.0,0.243,27.7651,60.4677,FIN.4.2_1,Kymenlaakso,"An islet under 1 km² that GADM files under Finland; OpenStreetMap (read 2026-12-22) puts the point in Russia. Left under R060. Not checked for people. No TYR catalogue point within 1 km (22,834 points, 2026-12-22)."
+World Polygons,FI,RU,1.0,0.243,27.7949,60.5398,FIN.4.2_1,Kymenlaakso,
+GADM,FI,RU,0.8,0.242,27.7958,60.5396,FIN.4.2_1,Kymenlaakso,
+GADM,BR,BO,0.94,0.229,-66.6107,-9.897,BRA.1.1_2,Acrelândia,
+World Polygons,SE,FI,1.0,0.229,24.169,65.6983,SWE.10.6_1,Haparanda,
+GADM,BR,BO,0.92,0.224,-63.5872,-12.4929,BRA.22.17_2,Costa Marques,
+World Polygons,SR,GF,1.0,0.21,-54.1472,5.3567,SUR.4.1_1,Albina,
+GADM,FI,RU,0.74,0.208,27.9929,60.6685,FIN.4.2_1,Kymenlaakso,
+GADM,AE,SA,0.94,0.207,51.5028,24.3951,ARE.1.3_1,Al Gharbia,
+GADM,CL,AR,0.67,0.206,-67.032,-54.9507,CHL.11.1_1,Antártica Chilena,
+World Polygons,GN,GW,1.0,0.199,-14.9836,10.9673,GIN.1.2_1,Boké,
+GADM,BH,QA,0.72,0.192,50.7346,25.5594,BHR.5_1,Southern,
+GADM,DZ,MA,0.86,0.183,-3.6506,31.0851,DZA.7.8_1,Erg Ferradj,
+World Polygons,SR,GF,1.0,0.18,-54.1421,5.3622,SUR.4.1_1,Albina,
+World Polygons,SR,GF,0.99,0.175,-54.1541,5.3499,SUR.4.4_1,Moengotapoe,
+GADM,SB,PG,0.76,0.173,159.3936,-4.4477,SLB.7.23_1,Pelau,
+GADM,CD,RW,0.83,0.167,29.5994,-1.3897,COD.19.9_1,Rutshuru,
+GADM,RU,MN,1.0,0.162,107.7036,49.957,RUS.83.17_1,Krasnochikoyskiy rayon,
+World Polygons,BH,QA,1.0,0.161,50.735,25.5591,BHR.5_1,Southern,
+World Polygons,TZ,MZ,1.0,0.156,40.4025,-10.5071,TZA.15.3_1,Mtwara Rural,
+World Polygons,CL,AR,1.0,0.151,-67.0307,-54.9507,CHL.11.1_1,Antártica Chilena,
+GADM,CL,AR,0.63,0.14,-67.0061,-54.9559,CHL.11.1_1,Antártica Chilena,
+World Polygons,LR,CI,1.0,0.139,-7.5317,4.3633,LBR.10.2_1,Pleebo/Sodeken,
+World Polygons,rule/my-sabah,PH,1.0,0.137,119.1471,4.7196,MYS.13.19_1,Semporna,
+World Polygons,LT,RU,1.0,0.136,21.2649,55.2445,LTU.3.5_1,Šilutės,
+GADM,rule/my-sabah,PH,0.91,0.126,119.1469,4.7196,MYS.13.19_1,Semporna,
+GADM,DZ,MA,0.59,0.122,-3.7054,31.1488,DZA.7.8_1,Erg Ferradj,
+GADM,UA,MD,1.0,0.122,30.1579,46.419,UKR.17.7_1,Bilia‹vs'kyi,
+World Polygons,GF,SR,0.99,0.121,-54.1899,5.3253,GUF.2.7_1,Saint-Laurent (du Maroni),
+GADM,YE,SA,1.0,0.121,43.1855,17.0286,YEM.18.5_1,Ghamr,
+World Polygons,YE,ER,1.0,0.117,42.6086,13.5249,YEM.5.7_1,Al Khawkhah,
+World Polygons,GF,SR,1.0,0.111,-54.0991,5.4311,GUF.2.7_1,Saint-Laurent (du Maroni),
+World Polygons,GF,SR,1.0,0.108,-54.1843,5.3292,GUF.2.7_1,Saint-Laurent (du Maroni),
+GADM,SB,PG,0.68,0.108,159.4145,-4.5933,SLB.7.23_1,Pelau,
+GADM,IN,BD,1.0,0.102,88.8839,26.2428,IND.36.10_1,Koch Bihar,
+World Polygons,UM,US,1.0,0.1,-166.2845,23.8703,UMI.6_1,Midway,
+GADM,rule/my-sabah,PH,0.86,0.1,119.2364,4.7269,MYS.13.19_1,Semporna,
+GADM,YE,ER,0.83,0.099,42.6092,13.5247,YEM.5.7_1,Al Khawkhah,
+World Polygons,UY,BR,1.0,0.096,-53.2828,-32.8992,URY.19.4_2,Rincón,
+World Polygons,CL,AR,1.0,0.093,-67.007,-54.9559,CHL.11.1_1,Antártica Chilena,
+World Polygons,PK,IN,1.0,0.091,68.3356,23.9743,PAK.8.1_1,Hyderabad,
+World Polygons,rule/my-sabah,PH,1.0,0.091,119.2363,4.727,MYS.13.19_1,Semporna,
+GADM,rule/my-sabah,PH,0.68,0.086,119.0315,4.7099,MYS.13.19_1,Semporna,
+World Polygons,BZ,MX,1.0,0.085,-87.8668,18.1929,BLZ.3_1,Corozal,
+GADM,CF,CM,0.56,0.084,15.3064,3.6517,CAF.8.3_1,Gamboula,
+GADM,AE,SA,1.0,0.082,51.5833,24.2527,ARE.1.3_1,Al Gharbia,
+GADM,SB,PG,0.65,0.078,159.3834,-4.5893,SLB.7.23_1,Pelau,
+World Polygons,SB,PG,1.0,0.078,159.3926,-4.4467,SLB.7.23_1,Pelau,
+World Polygons,rule/my-sabah,PH,1.0,0.075,119.2073,4.6699,MYS.13.19_1,Semporna,
+GADM,IN,BD,1.0,0.074,89.0241,26.2419,IND.36.10_1,Koch Bihar,
+World Polygons,SB,PG,1.0,0.074,159.4145,-4.5933,SLB.7.23_1,Pelau,
+GADM,CH,IT,1.0,0.071,10.2257,46.6137,CHE.10.5_1,Inn,
+GADM,SE,FI,0.86,0.069,24.1698,65.6979,SWE.10.6_1,Haparanda,
+World Polygons,SB,PG,1.0,0.068,159.3966,-4.4488,SLB.7.23_1,Pelau,
+GADM,rule/my-sabah,PH,0.8,0.068,119.2074,4.6696,MYS.13.19_1,Semporna,
+World Polygons,rule/my-sabah,PH,1.0,0.067,119.0314,4.7105,MYS.13.19_1,Semporna,
+GADM,IN,NP,1.0,0.065,87.2586,27.8477,IND.5.35_1,Sitamarhi,
+World Polygons,SI,HR,1.0,0.063,15.3043,45.6942,SVN.3.6_1,Metlika,
+World Polygons,YE,ER,1.0,0.063,42.6185,13.5354,YEM.5.7_1,Al Khawkhah,
+GADM,HN,NI,1.0,0.062,-84.9265,14.7523,HND.9.6_1,Wampusirpi,
+World Polygons,IN,MM,1.0,0.062,93.65,14.9328,IND.1.2_1,North and Middle Andaman,
+GADM,RS,BG,1.0,0.062,22.6839,44.2093,SRB.1.4_1,Negotin,
+World Polygons,SB,PG,1.0,0.055,159.3859,-4.5894,SLB.7.23_1,Pelau,
+GADM,TH,MM,0.74,0.052,98.5143,9.9254,THA.51.5_1,Muang Ranong,
+World Polygons,SR,GF,1.0,0.05,-54.138,5.3668,SUR.4.1_1,Albina,
