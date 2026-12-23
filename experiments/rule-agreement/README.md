@@ -149,6 +149,8 @@ Second agent (I), also from an empty folder: 344 places, 6 lists, 249 countries 
 
 **Closed uninhabited islands.** Reader I listed 44 places that are closed or open by permit for everybody as a reserve or military land. Our edition has three such: Macquarie Island, Clipperton Island, Jan Mayen. The rule has to treat all alike. Within 40 km the catalogue of Track Your Regions has a place on six of the islands (Macquarie, Cocos Island, Auckland, Antipodes, Snares, Aldabra), and none at Jan Mayen, Clipperton, Kermadec or the Prince Edward Islands. **Open, for the owner.**
 
+**Azad Kashmir and Gilgit-Baltistan** stay two territories (owner, 2026-12-23). They have the same holder, claimant and views, and readers who start from nothing join them; joining them here would be work that the travel canon probably undoes. Such a difference in division is not counted as a disagreement.
+
 **Zanzibar** stays, with weak evidence: several travel guides describe an immigration check on arrival from the mainland, others say that none is needed, and no official text was found. The insurance does not count (R056, item 5), and by British travel advice the mainland asks for one too.
 
 **Found by a reader of step 3 (L):** Armenia's prime minister said in August 2026 that Karki, Barkhudarli and Yukhari Askipara are Azerbaijani and Artsvashen Armenian, by the principle both sides agreed on (caliber.az, 2026-08-20). Done the same day: a holder that says it does not claim the land is no party to it (`inputs/holder_does_not_claim.csv`), and Armenia's view of Karki is Azerbaijan (`data/state-positions/positions.csv`). Artsvashen is unchanged: Armenia counts it as its own. An exchange was proposed in October 2026; no agreement was found.

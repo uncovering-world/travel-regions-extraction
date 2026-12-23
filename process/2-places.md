@@ -27,7 +27,7 @@ Leave out:
 
 Land for which a treaty in force sets all claims aside is one place, whatever the claims overlap.
 
-**One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. A part for which 6 is true is a place of its own, also inside another place. Of an entry of `countries.csv`, list the parts for which something above is true, not the rest that remains.
+**One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. If there is an edition before this one, keep its division: do not join or split its territories unless a fact about them has changed. Without one, a different division of land with the same holder and the same claimants is no error, because every point of view shows both the same. A part for which 6 is true is a place of its own, also inside another place. Of an entry of `countries.csv`, list the parts for which something above is true, not the rest that remains.
 
 ## How to search
 

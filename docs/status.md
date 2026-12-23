@@ -18,8 +18,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 ## Waiting for the owner
 
 - The word that the package is released: then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
-- Whether Azad Kashmir and Gilgit-Baltistan are one territory: same holder, same claimant, no entry rule of their own (asked on 2026-12-23).
-- Whether an uninhabited island that nobody may enter without a permit is a territory for that reason alone. The candidate has three (Macquarie, Clipperton, Jan Mayen) and leaves out about 40 like them ([rule agreement](../experiments/rule-agreement/README.md)). To be asked after the first.
+- Whether an uninhabited island that nobody may enter without a permit is a territory for that reason alone. The candidate has three (Macquarie, Clipperton, Jan Mayen) and leaves out about 40 like them ([rule agreement](../experiments/rule-agreement/README.md)).
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
