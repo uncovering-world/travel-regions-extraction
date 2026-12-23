@@ -4,7 +4,9 @@
     python3 4-decide.py facts.csv --day 2030-01-01 > decided.csv
     python3 4-decide.py --check facts.csv
 
-Each place gets `territory` or `no`, and the rule that decided it. The same facts always give the same answer.
+Each place gets `territory` or `no`, the rule that decided it, and for a disputed place that is no territory: whose land
+it is drawn with. Such a place is not lost: it stays in the list as a special place, with its holder and claimants.
+The same facts always give the same answer.
 """
 from __future__ import annotations
 
@@ -42,6 +44,24 @@ def load(path: str) -> tuple[dict, list[str]]:
     return facts, errors
 
 
+def drawn_with(f: dict) -> str:
+    """Whose land a disputed place without a territory of its own is drawn with; "" if the facts do not say.
+
+    Its holder's, if the holder says that it is its own, or if nobody else says so. If the holder itself does not claim
+    it: the only claimant's, or, if several claim it, the neighbouring territory that the same ones claim.
+    """
+    one = lambda k: (f.get(k) or [""])[0]
+    holder, claimants = one("holder"), [c for c in one("claimants").split() if c not in ("none", "unknown")]
+    if holder in ("", "none", "split", "unknown"):
+        return ""
+    owner = one("owner")
+    if owner not in ("", "-", "unknown", holder):
+        return owner
+    if holder in claimants or not claimants:
+        return holder
+    return claimants[0] if len(claimants) == 1 else "the neighbour claimed by " + " ".join(sorted(claimants))
+
+
 def decide(f: dict, year: int) -> tuple[str, str]:
     one = lambda k: (f.get(k) or [""])[0]
     lives = one("civilians") == "yes"
@@ -55,18 +75,18 @@ def decide(f: dict, year: int) -> tuple[str, str]:
         pressed = sorted(c for c in others if len(acted[c]) >= ACTS)
         if one("line") != "yes":
             place = ("no", "nobody can draw its edge; the land stays with its holder")
+        elif one("zone") == "yes":
+            place = ("territory", "a zone of its own, and people live there") if lives else ("no", "a zone where nobody is known to live")
         elif one("claimants") == "none":
             place = ("territory", "no state claims it")
-        elif one("zone") == "yes":
-            place = ("territory", "a zone of its own, and people live there") if lives else ("no", "a zone where nobody lives")
         elif one("owner") not in ("", "-", "unknown", one("holder")):
-            place = ("territory", "run by another state than its owner, and people live there") if lives else ("no", "leased, and nobody lives there")
+            place = ("territory", "run by another state than its owner, and people live there") if lives else ("no", "leased, and nobody is known to live there")
         elif pressed and lives:
             place = ("territory", "claimed by " + " ".join(pressed) + ", and people live there")
         elif pressed and float(one("area_km2") or 0) >= LARGE_KM2:
             place = ("territory", "claimed by " + " ".join(pressed) + ", uninhabited but large")
         elif pressed:
-            place = ("no", "claimed, but nobody lives there and it is small")
+            place = ("no", "claimed, but nobody is known to live there and it is small")
         elif others:
             place = ("no", "the claim is not kept up")
         else:
@@ -98,9 +118,10 @@ def main() -> int:
     if not args.day:
         ap.error("--day is needed")
     out = csv.writer(sys.stdout, lineterminator="\n")
-    out.writerow(["place", "decision", "because"])
+    out.writerow(["place", "decision", "because", "drawn_with"])
     for place, f in facts.items():
-        out.writerow([place, *decide(f, int(args.day[:4]))])
+        decision = decide(f, int(args.day[:4]))
+        out.writerow([place, *decision, drawn_with(f) if decision[0] == "no" else ""])
     return 0
 
 

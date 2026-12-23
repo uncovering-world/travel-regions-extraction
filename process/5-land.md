@@ -23,8 +23,8 @@ Go through every row of `places.csv`:
 |---|---|
 | is all the land of an entry of `countries.csv` | a row in `land.csv` with `source` = `entry` and the code in `to`; no outline |
 | is a territory by `decided.csv` | an outline; `to` = the place's name |
-| is not, "claimed, but nobody lives there and it is small" | an outline, to measure it; `to` = the place's name |
-| is not, for another reason, and the base map gives its land to somebody else than its holder | an outline; `to` = the code of the holder |
+| is not, "claimed, but nobody is known to live there and it is small" | an outline, to measure it; `to` = the place's name |
+| is not, for another reason, and the base map gives its land to somebody else than `drawn_with` in `decided.csv` says | an outline; `to` = that code |
 | any other | nothing |
 
 Take the outline from the first of these that has a polygon of the place:
@@ -48,7 +48,7 @@ Save each as `outlines/<file>.geojson`, one feature, unchanged except that parts
 
 ## 3. Measure
 
-`python3 process/8-build.py measure` writes `areas.csv`. For each place that `decided.csv` calls small, add its area to `facts.csv` as a row with the field `area_km2`, and run step 4 again. If a place is not a territory now, set `to` in `land.csv` to the code of its holder.
+`python3 process/8-build.py measure` writes `areas.csv`. For each place that `decided.csv` calls small, add its area to `facts.csv` as a row with the field `area_km2`, and run step 4 again. If a place is not a territory now, set `to` in `land.csv` to what `drawn_with` says.
 
 ## Check
 

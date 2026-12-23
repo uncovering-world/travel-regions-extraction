@@ -47,3 +47,15 @@ def test_entry(change, expected):
 
 def test_a_place_with_both_may_become_a_territory_by_its_entry_rule():
     assert answer({**CLAIMED, **RULE}, act=[]) == "territory"
+
+
+@pytest.mark.parametrize("holder,claimants,owner,expected", [
+    ("AA", "AA BB", "-", "AA"),                                  # the holder says that it is its own
+    ("AA", "AA", "-", "AA"),
+    ("AA", "BB", "-", "BB"),                                     # the holder itself says that it is the other's
+    ("AA", "BB CC", "-", "the neighbour claimed by BB CC"),      # the holder does not claim it, several others do
+    ("AA", "none", "BB", "BB"),                                  # leased
+    ("split", "AA BB", "-", ""),
+])
+def test_whose_land_a_special_place_is_drawn_with(holder, claimants, owner, expected):
+    assert step.drawn_with({"holder": [holder], "claimants": [claimants], "owner": [owner]}) == expected

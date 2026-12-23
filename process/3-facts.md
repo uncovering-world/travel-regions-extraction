@@ -21,7 +21,7 @@ Write one row for each place and field.
 - Two of them, each in a part of its own: `split`, and name the parts in `doubt`. This is also the answer for a pass, a line or a zone that each side runs up to the middle or up to where the other side stands.
 - Two of them in the same part, or nobody ever: `none`. You found no source that says who is there: `unknown`.
 
-**`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is one of them if it says so. Codes in alphabetical order, separated by spaces; `none` if there is none.
+**`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is one of them if it says so. The holder is among them only if it says so itself: some states run land that they do not claim. Codes in alphabetical order, separated by spaces; `none` if there is none.
 
 - To claim means to say "this is our territory". Owning a road or a building there is not a claim.
 - A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one.

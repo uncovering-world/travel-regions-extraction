@@ -134,8 +134,16 @@ First of two agents (J), from an empty folder: 270 places, 8 lists with every ro
 
 **Found by a reader of step 3 (L):** Armenia's prime minister said in August 2026 that Karki, Barkhudarli and Yukhari Askipara are Azerbaijani and Artsvashen Armenian, by the principle both sides agreed on (caliber.az, 2026-08-20). Our edition gives Armenia's view of the first three as Armenia. The register rows `gazakh-exclaves`, `karki` and `artsvashen` have to be read again, and the rules lack a case: the holder itself says that the land is the other's, without a lease.
 
+### Round 3, 2026-12-23: the corrected page
+
+26 places not used before, two readers (`outputs/round3_differences.csv`). **Territory or not: 26 of 26.** Holder 17 of 18, claimants 16, civilians 15, line, owner and zone 18; rule, in force and unit 8 of 8, since 5 of 8. The goal of 95% is reached on this sample; with 26 places the true share may still lie some points lower.
+
+Against our edition both readers differ on La Güera and the Gazakh exclaves (uninhabited land taken by force, the open question above) and on the Tort-Kocho road, a neutral strip that the script took for unclaimed land; a zone is now asked for before that. Taiwan and the Chagos Archipelago are territories in the edition as ISO entries.
+
+**Whose land a special place is drawn with.** "With its holder" (R051) fails where the holder does not claim the land itself: Mauritania holds La Güera and says it has no claim to it, Armenia holds the Gazakh exclaves and its prime minister calls them Azerbaijani. The script now says (`drawn_with`): the holder, if it says that the land is its own; else the only claimant; else the neighbouring territory that the same states claim. **A proposal, not adopted.** On the 24 disputed places of rounds 2 and 3 that are no territories it gives the same answer for both readers wherever both name one holder.
+
 ## Status
 
-Running since 2026-12-23: a second agent does steps 1 and 2 on the changed pages; two others do step 3 with 26 places not used before, one of them is done (`inputs/round3_*`). The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Running since 2026-12-23: a second agent does steps 1 and 2 on the changed pages; the third round of step 3 is done. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.

@@ -1,0 +1,50 @@
+{
+ "civilians": {
+  "compared": 18,
+  "agree": 15
+ },
+ "holder": {
+  "compared": 18,
+  "agree": 17
+ },
+ "claimants": {
+  "compared": 18,
+  "agree": 16
+ },
+ "line": {
+  "compared": 18,
+  "agree": 18
+ },
+ "owner": {
+  "compared": 18,
+  "agree": 18
+ },
+ "zone": {
+  "compared": 18,
+  "agree": 18
+ },
+ "rule": {
+  "compared": 8,
+  "agree": 8
+ },
+ "in_force": {
+  "compared": 8,
+  "agree": 8
+ },
+ "since": {
+  "compared": 8,
+  "agree": 5
+ },
+ "unit": {
+  "compared": 8,
+  "agree": 8
+ },
+ "pressing claimants": {
+  "compared": 18,
+  "agree": 16
+ },
+ "decision": {
+  "compared": 26,
+  "agree": 26
+ }
+}
