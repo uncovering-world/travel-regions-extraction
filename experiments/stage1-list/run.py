@@ -202,7 +202,8 @@ def main() -> None:
                 place("claimed on paper but not pressed: official steps in fewer than two of the last ten years (D070, D071)")
             elif lives == "yes":
                 region("residents; " + ("points of view differ" if kind == "paper_claim" else "no single holder" if kind == "own_regime" else "islet group"),
-                       "none" if kind == "own_regime" else "holder", "" if kind == "own_regime" else "who holds it")
+                       "none" if kind == "own_regime" else "holder",
+                       "" if kind == "own_regime" or claims.get(a["area_id"], {}).get("holder", "unclear") != "unclear" else "who holds it")
             elif lives in ("no", "garrison_only"):
                 place("no resident civilians")
             else:
@@ -236,8 +237,9 @@ def main() -> None:
                     whose, pending = f"held by {h['holder']} since {h['holder_since']}", "quiet years not counted"
                     gap("the UCDP conflict about the area, or a year in holder_since", "whether the holder is accepted or the area is still unsettled")
             else:
-                whose, pending = "by the settling rule", "who holds it and since when"
-                gap("who holds the area and since when", "the country it is listed under")
+                unknown = "since when it is held" if "holder" in h else "who holds it and since when"
+                whose, pending = "by the settling rule", unknown
+                gap(unknown, "the country it is listed under")
             moving = h.get("stated_outline", "").startswith("none")
             # for an area another party holds, the holder's own entry rule is the witness; the test for units of
             # one country (top-level, or detached with its own rule) is not applied to it
@@ -249,6 +251,40 @@ def main() -> None:
                 region("registry: points of view differ" if differ else "entry rule of the holder", whose, pending)
             else:
                 markers.append({"area_id": a["area_id"], "name": a["name"], "marker": "no witness, no boundary: no claim of another party and no entry rule recorded, so it stays inside its region; " + whose})
+
+    # R049: a release says whether an area taken by force is settled, who holds it since when, the quiet years counted
+    # and whether the conflict is active. One row per such area that is a region, and per part of a region that is
+    # unsettled or fought over.
+    made = {r["id"] for r in regions}
+    control = []
+    for a in areas:
+        aid = a["area_id"]
+        h, c = held.get(aid, {}), claims.get(aid, {})
+        if a["kind"] not in BY_CONTROL or "holder" not in h:
+            continue
+        since = re.search(r"(1[5-9]\d\d|20[0-2]\d)", h.get("holder_since", ""))
+        ids_ = conflicts.get(aid)
+        fighting = set().union(*(fight_years[i] for i in ids_)) if ids_ else set()
+        active = "unknown" if ids_ is None else "yes" if known_until in fighting else "no"
+        accepted, quiet = None, ""
+        if since and ids_ is not None:
+            accepted, _ = settling.simulate(int(since.group(1)), None, fighting, WAIT, known_until)
+            quiet = "" if accepted else known_until - max([y for y in fighting if y >= int(since.group(1))] + [int(since.group(1))])
+        whole = "area/" + aid in made
+        if not whole and accepted and active != "yes":
+            continue                                          # a settled part of a region says nothing new
+        if not whole and (links.get(aid, {}).get("iso") or links.get(aid, {}).get("part_of")):
+            continue                                          # it goes with the ISO entry or the area it is part of
+        losers = [x for x in c.get("claimants", "").split() if x not in c.get("renounced", "").split()]
+        if not whole and len(losers) != 1:
+            raise SystemExit(f"{aid}: part of which region? claimants: {losers}")
+        control.append({"region_id": "area/" + aid if whole else losers[0], "area_id": aid, "name": a["name"],
+                        "extent": "whole" if whole else "part", "state": "settled" if accepted else "unsettled",
+                        # an actor without a point of view (D069) has no code: the text names it
+                        "holder": "" if c.get("other_actors") and h["holder"].startswith(c["other_actors"]) else c.get("holder", ""),
+                        "holder_text": h["holder"],
+                        "held_since": since.group(1) if since else "", "settled_in": accepted or "",
+                        "quiet_years": quiet, "active_conflict": active, "conflict_data_until": known_until})
 
     for cid, c in registry.items():
         if cid not in used_cells:
@@ -271,7 +307,7 @@ def main() -> None:
     out = ROOT / "outputs"
     out.mkdir(exist_ok=True)
     for name, rows in (("regions", regions), ("special_places", places), ("markers", markers), ("gaps", gaps),
-                       ("natural_earth_lead", lead)):
+                       ("control", control), ("natural_earth_lead", lead)):
         with (out / f"{name}.csv").open("w", encoding="utf-8", newline="") as handle:
             fields = list(rows[0]) if rows else ["area_id", "name", "kind", "natural_earth", "claimants", "finding"]
             writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")

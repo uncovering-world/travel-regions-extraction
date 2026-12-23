@@ -259,6 +259,7 @@ area/artsvashen,Artsvashen (Bashkend),registry,,,,no GADM unit named ['artsvashe
 area/arunachal-pradesh,Arunachal Pradesh,residents,Z07,GID_0,GADM pseudo-country,GADM NAME_0 Arunachal Pradesh
 area/azad-kashmir,Azad Jammu and Kashmir,residents,Z06.1_1,GID_1,reviewed,GADM's pseudo-country Z06 also holds Gilgit-Baltistan (Z06.6_1); Azad Kashmir is Z06.1_1
 area/baikonur,Baikonur Cosmodrome and city,leased area held by the lessee,,,reviewed,no GADM unit named for Baikonur: custom geometry
+area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),residents,,,,no GADM unit named ['belize south sibun river']
 area/bir-tawil,Bir Tawil,unclaimed land,,,,no GADM unit named ['bir tawil']
 area/ceuta,Ceuta,residents,ESP.7.1_1,GID_2,exact name,"searched ['ceuta']; country not known, all searched"
 area/crimea,Crimea and Sevastopol,registry,UKR.4_1 UKR.20_1,GID_1,reviewed,GADM's units Crimea and Sevastopol' (attributed to Ukraine)
@@ -273,6 +274,7 @@ area/golan-heights,Golan Heights,registry,ISR.1_1,GID_1,reviewed,GADM's unit Gol
 area/gornja-siga,Gornja Siga and other west-bank pockets,unclaimed land,,,,no GADM unit named ['gornja siga and other west bank pockets']
 area/guantanamo-bay,Guantanamo Bay Naval Base,leased area held by the lessee,,,reviewed,the base is not a GADM unit (it lies in Guantánamo province): custom geometry
 area/halaib-triangle,Hala'ib Triangle,residents,,,,no GADM unit named ['hala ib triangle']
+area/ilemi-triangle,Ilemi Triangle,residents,,,,no GADM unit named ['ilemi triangle']
 area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),residents,Z01,GID_0,GADM pseudo-country,GADM NAME_0 Jammu and Kashmir
 area/junagadh,Junagadh and Manavadar,residents,,,,no GADM unit named ['junagadh and manavadar']
 area/kafia-kingi,Kafia Kingi enclave,registry,,,,no GADM unit named ['kafia kingi enclave']
@@ -291,12 +293,15 @@ area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița a
 area/northern-cyprus,Turkish Republic of Northern Cyprus,registry,,,,no GADM unit named ['turkish republic northern cyprus']
 area/paracel-islands,Paracel Islands,residents,XPI,GID_0,GADM pseudo-country,GADM NAME_0 Paracel Islands
 area/rincon-de-artigas,Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz,residents,,,,no GADM unit named ['rincon de artigas']
+area/sakteng,Sakteng Wildlife Sanctuary,residents,,,,no GADM unit named ['sakteng wildlife sanctuary']
+area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),large uninhabited claim,,,,no GADM unit named ['trans karakoram tract']
 area/shebaa-farms,Shebaa Farms and Kfarchouba hills,registry,,,,no GADM unit named ['shebaa farms and kfarchouba hills']
 area/somaliland,Somaliland,registry,,,reviewed,"no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions"
 area/south-ossetia,South Ossetia,registry,,,reviewed,no GADM unit: custom geometry
 area/spratly-islands,Spratly Islands,residents,XSP,GID_0,GADM pseudo-country,GADM NAME_0 Spratly Islands
 area/tigri,New River Triangle (Tigri),residents,,,,no GADM unit named ['new river triangle']
 area/transnistria,Transnistria (including Bender),registry,MDA.36_1 MDA.4_1,GID_1,reviewed,"GADM's Transnistria plus Bender (MDA.4_1), which GADM keeps as a separate unit of Moldova; Bender's holder: Wikipedia, Bender, Moldova, oldid 1377486422 (read 2026-10-04): 'a city within the internationally recognized borders of Moldova under de facto control of the unrecognized Pridnestrovian Moldavian Republic (Transnistria) (PMR) since 1992'. The left-bank villages Moldova holds lie inside MDA.36_1 and are not cut out (no unit, no outline found)"
+area/tunbs,Greater and Lesser Tunb,residents,IRN.11.7_1 IRN.11.12_1,GID_2,reviewed,GADM keeps the islands Greater Tonb and Lesser Tonb as units of Hormozgan; both contain the islands' points of World Polygons 11.4 feature 1
 area/undof-zone,UNDOF area of separation,residents,,,,no GADM unit named ['undof area separation']
 area/western-sahara-moroccan-controlled,Western Sahara west of the berm,registry,,,reviewed,GADM's units of Western Sahara are not cut at the berm: custom geometry
 rule/au-macquarie-island,Macquarie Island (Macquarie Island Nature Reserve),entry rule,AUS.9.22_1,GID_2,reviewed,GADM's unit Macquarie Island (Tasmania)
@@ -324,6 +329,7 @@ rule/sh-ascension,Ascension Island,entry rule,SHN.1_1,GID_1,exact name,searched 
 rule/sh-saint-helena,Saint Helena,entry rule,SHN.2_1,GID_1,exact name,searched ['saint helena']
 rule/sh-tristan-da-cunha,Tristan da Cunha,entry rule,SHN.3_1,GID_1,exact name,searched ['tristan da cunha']
 rule/sj-jan-mayen,Jan Mayen,entry rule,SJM.1_1,GID_1,exact name,searched ['jan mayen']
+rule/so-puntland,Puntland,entry rule,,,,no GADM unit named ['puntland']
 rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),entry rule,TJK.2_1,GID_1,exact name,searched ['gorno badakhshan']
 rule/tw-penghu,Penghu County,entry rule,TWN.7.10_1,GID_2,exact name,searched ['penghu']
 rule/tz-zanzibar,Zanzibar,entry rule,TZA.18_1 TZA.19_1 TZA.28_1 TZA.29_1 TZA.30_1,GID_1,reviewed,GADM's five regions of Unguja and Pemba

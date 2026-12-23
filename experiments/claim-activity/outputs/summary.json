@@ -1,7 +1,8 @@
 {
  "population": 36,
- "claims_with_a_dated_step": 34,
+ "claims_with_a_dated_step": 33,
  "undated": [
+  "estonia-russia-border",
   "libya-algeria-claim",
   "libya-niger-tummo"
  ],
@@ -9,7 +10,7 @@
  "by_N": {
   "3": {
    "regions_at_2025": 27,
-   "status_changes_2005_2025": 66,
+   "status_changes_2005_2025": 64,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -18,7 +19,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -35,8 +35,8 @@
    ]
   },
   "5": {
-   "regions_at_2025": 32,
-   "status_changes_2005_2025": 43,
+   "regions_at_2025": 31,
+   "status_changes_2005_2025": 42,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -45,7 +45,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -61,14 +60,13 @@
    ]
   },
   "10": {
-   "regions_at_2025": 32,
-   "status_changes_2005_2025": 17,
+   "regions_at_2025": 31,
+   "status_changes_2005_2025": 16,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -80,14 +78,13 @@
    ]
   },
   "15": {
-   "regions_at_2025": 33,
-   "status_changes_2005_2025": 10,
+   "regions_at_2025": 32,
+   "status_changes_2005_2025": 9,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -96,14 +93,13 @@
    ]
   },
   "20": {
-   "regions_at_2025": 33,
-   "status_changes_2005_2025": 11,
+   "regions_at_2025": 32,
+   "status_changes_2005_2025": 10,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -116,7 +112,7 @@
  "frequency_test": {
   "N3_K1": {
    "pressed_at_2025": 27,
-   "status_changes_2005_2025": 66,
+   "status_changes_2005_2025": 64,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -125,7 +121,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -154,7 +149,7 @@
   },
   "N3_K2": {
    "pressed_at_2025": 20,
-   "status_changes_2005_2025": 70,
+   "status_changes_2005_2025": 68,
    "claims_that_change": [
     "abu-musa",
     "aksai-chin",
@@ -166,7 +161,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "melilla",
     "moldovan-held-left-bank",
     "north-korea-claimed-by-rok",
@@ -284,8 +278,8 @@
    ]
   },
   "N5_K1": {
-   "pressed_at_2025": 32,
-   "status_changes_2005_2025": 43,
+   "pressed_at_2025": 31,
+   "status_changes_2005_2025": 42,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -294,7 +288,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -309,6 +302,7 @@
     "sool-sanaag-cayn"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
@@ -317,7 +311,7 @@
   },
   "N5_K2": {
    "pressed_at_2025": 23,
-   "status_changes_2005_2025": 42,
+   "status_changes_2005_2025": 40,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -326,7 +320,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "junagadh",
     "kangwane-ingwavuma",
     "melilla",
@@ -436,14 +429,13 @@
    ]
   },
   "N10_K1": {
-   "pressed_at_2025": 32,
-   "status_changes_2005_2025": 17,
+   "pressed_at_2025": 31,
+   "status_changes_2005_2025": 16,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -454,6 +446,7 @@
     "sool-sanaag-cayn"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
@@ -461,15 +454,14 @@
    ]
   },
   "N10_K2": {
-   "pressed_at_2025": 29,
-   "status_changes_2005_2025": 27,
+   "pressed_at_2025": 28,
+   "status_changes_2005_2025": 26,
    "claims_that_change": [
     "al-fashaga",
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "junagadh",
     "kangwane-ingwavuma",
     "melilla",
@@ -482,6 +474,7 @@
     "sool-sanaag-cayn"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "libya-algeria-claim",
@@ -567,14 +560,13 @@
    ]
   },
   "N15_K1": {
-   "pressed_at_2025": 33,
-   "status_changes_2005_2025": 10,
+   "pressed_at_2025": 32,
+   "status_changes_2005_2025": 9,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -582,20 +574,20 @@
     "sakteng"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "libya-algeria-claim",
     "libya-niger-tummo",
     "noktundo"
    ]
   },
   "N15_K2": {
-   "pressed_at_2025": 32,
-   "status_changes_2005_2025": 16,
+   "pressed_at_2025": 31,
+   "status_changes_2005_2025": 15,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "ilemi-triangle",
     "junagadh",
     "kangwane-ingwavuma",
@@ -608,6 +600,7 @@
     "saudi-uae-border"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
@@ -683,14 +676,13 @@
    ]
   },
   "N20_K1": {
-   "pressed_at_2025": 33,
-   "status_changes_2005_2025": 11,
+   "pressed_at_2025": 32,
+   "status_changes_2005_2025": 10,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "junagadh",
@@ -699,20 +691,20 @@
     "sakteng"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "libya-algeria-claim",
     "libya-niger-tummo",
     "noktundo"
    ]
   },
   "N20_K2": {
-   "pressed_at_2025": 32,
-   "status_changes_2005_2025": 14,
+   "pressed_at_2025": 31,
+   "status_changes_2005_2025": 13,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "ilemi-triangle",
     "junagadh",
     "kangwane-ingwavuma",
@@ -724,6 +716,7 @@
     "saudi-uae-border"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
@@ -795,6 +788,6 @@
   }
  },
  "inputs_sha256": {
-  "inputs/steps.csv": "b6b693ec9cc72327ffb9408592ad2bdc8b662cd1a4cd4809c004d18d887912ce"
+  "inputs/steps.csv": "8233688b8bee24ca8fc9745de144ce1171dd98ab4f05a7d23b178fb8e901c8b0"
  }
 }

@@ -42,7 +42,7 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | `undof-zone` → area/undof-zone | 1974 disengagement lines A and B, US DoS | US government work |
 | 2 | `guantanamo-bay` → area/guantanamo-bay | lease boundary, US DoS | US government work |
 | 2 | `bir-tawil` → area/bir-tawil, `halaib-triangle` → EG | the political boundary (Egypt's) and the administrative boundary (Sudan's), US DoS | US government work |
-| 2 | `ilemi-triangle` → KE (a special place since D071; the outline moves its land to its holder) | Kenya–South Sudan administrative and provisional boundaries, US DoS | US government work |
+| 2 | `ilemi-triangle` → area/ilemi-triangle (a territory of its own again in the 2026 edition: South Sudan pressed the claim in 2021 and 2026, D071) | Kenya–South Sudan administrative and provisional boundaries, US DoS | US government work |
 | 2 | 14 islets: `sapodilla-cayes`, `hans-island`, `doumeira-island`, `bassas-da-india`, `europa-island`, `glorioso-islands`, `juan-de-nova`, `matthew-hunter`, `mbanie`, `biot`, `senkaku`, `dokdo`, `scarborough-shoal`, `wake` | the coastline, US DoS | US government work |
 | 2 | `abyei` → area/abyei | the limits of the Abyei Area, US DoS (10,422 km²; GADM's district of that name is 30,160 km²) | US government work |
 | 2 | `abyei-south-sudan-side` → SS | South Sudan beside the Abyei Area, US DoS: land GADM files in Sudan between the Area and South Sudan | US government work |
@@ -51,6 +51,9 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | stretches where GADM's coarse border puts a town or a catalogue point in the next country (R060): `tornio` → FI; `gorizia-slovenian-side` → SI; `solinka-polish-side` → PL; `rozok-slovak-side` → SK; `jolfa-iranian-bank` → IR; `hamat-gader` → IL | the border as drawn by US DoS, inside a box | US government work |
 | 3 | `cyprus-buffer-zone`, `northern-cyprus`, `gornja-siga`, `kuril-islands`, `somaliland`, `kalapani` → IN | OpenStreetMap mappers (`northern-cyprus` from a planet extract of 2026-11-15, input kind `osm-pbf-extract`: put the pinned `.osm.pbf` into `cache/` and the build converts it, with pyosmium) | ODbL 1.0 |
 | 3 | `siachen`, `demchok` → area/indian-jammu-kashmir-ladakh | OSM (`siachen` is a line of control, D066: OSM's India–Pakistan Line of Control ways north of the agreed line, along the Saltoro Ridge to the China border, with the glacier as the holder's point; Demchok is OSM's India-controlled western sector) | ODbL 1.0 |
+| 3 | `belize-south-of-sibun` → area/belize-guatemala-claim | OSM: the northern limit of Guatemala's land claim (30 ways of relation 13573970), a line that divides Belize (D066); the claim to the islands has no line in any source, so the cayes stay Belize's | ODbL 1.0 |
+| 3 | `sakteng` → area/sakteng | OSM: the wildlife sanctuary (relation 7094760) | ODbL 1.0 |
+| 3 | `puntland` → rule/so-puntland | OSM: the state (relation 13702728): Bari and Nugaal; the north of Mudug, which Puntland also holds in part, is not in it | ODbL 1.0 |
 | 3 | `bhutan-china-north` → BT | OSM: Bhutan-controlled part of the northern disputed area | ODbL 1.0 |
 | 3 | `bajo-nuevo`, `serranilla` → CO; `penon-de-alhucemas` → ES; `rockall` → GB; `bird-island` → VE | OSM coastlines | ODbL 1.0 |
 | 1 | `kafia-kingi` → area/kafia-kingi | the land both parties' lines include: South Sudan's 1956 line as the State Department draws it, and Sudan's official boundary (COD-AB), as for Koalou (D061) | US government work; CC BY-IGO |

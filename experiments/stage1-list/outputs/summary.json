@@ -9,8 +9,8 @@
     "unclaimed land": 2,
     "large uninhabited claim": 1
   },
-  "regions_with_nothing_open": 314,
-  "regions_with_an_open_point": 22,
+  "regions_with_nothing_open": 335,
+  "regions_with_an_open_point": 1,
   "special_places": 111,
   "special_places_by_kind": {
     "line_position": 40,
@@ -22,12 +22,11 @@
     "occupied_or_annexed": 1
   },
   "markers": 116,
-  "gaps": 16,
+  "gaps": 11,
   "gaps_by_missing_fact": {
-    "whether civilians live there": 8,
     "who holds the area": 6,
-    "who holds the area and since when": 1,
-    "whether the unit is a top-level unit of its country": 1
+    "whether civilians live there": 4,
+    "since when it is held": 1
   },
   "register_areas": 216,
   "register_areas_linked": 72,

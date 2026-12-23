@@ -200,6 +200,27 @@
      2514541
     ]
    }
+  },
+  "osm-2026-12-22-claims": {
+   "kind": "osm-overpass",
+   "endpoints": [
+    "https://overpass-api.de/api/interpreter"
+   ],
+   "date": "2026-12-22T00:00:00Z",
+   "elements": {
+    "relation": [
+     7094760,
+     13573970,
+     13702728
+    ]
+   },
+   "cache_file": "osm_claims_2026-12-22T000000Z.json",
+   "sha256": "17a4ff813ef360c895a314a3ca444b08cfd0322522da9109bbcdc7c7d43e60d9",
+   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header is dropped)",
+   "publisher": "OpenStreetMap contributors (Overpass API attic query)",
+   "version": "OpenStreetMap as of 2026-12-22T00:00:00Z",
+   "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+   "retrieved": "2026-12-23"
   }
  },
  "places": [
@@ -1056,8 +1077,8 @@
   },
   {
    "place": "ilemi-triangle",
-   "region": "KE",
-   "donors": "SS",
+   "region": "area/ilemi-triangle",
+   "donors": "SS KE",
    "rank": 2,
    "whose_line": "the Kenya–South Sudan administrative and provisional boundaries bounding the triangle, as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -1083,7 +1104,7 @@
     ]
    },
    "file": "ilemi-triangle.geojson",
-   "notes": "Union of DoS 'Ilemi Triangle (Kenya)' and 'Ilemi Triangle (South Sudan)', bounded by lines LSIB labels 'Administrative Boundary' and 'Provisional Boundary'. Rank 2 on the same reading as Bir Tawil, not verified. OpenStreetMap relation 192797 is a different line (differs by about 1,000 km²). HDX COD-AB Kenya is 'not an official administrative layer from the National authorities'. Since D071 (2026-10-05) the area is a special place, South Sudan's claim not being pressed; its land goes with its holder, Kenya, so this outline moves the land GADM gives to South Sudan into Kenya's region.",
+   "notes": "Union of DoS 'Ilemi Triangle (Kenya)' and 'Ilemi Triangle (South Sudan)', bounded by lines LSIB labels 'Administrative Boundary' and 'Provisional Boundary'. Rank 2 on the same reading as Bir Tawil, not verified. OpenStreetMap relation 192797 is a different line (differs by about 1,000 km²). HDX COD-AB Kenya is 'not an official administrative layer from the National authorities'. Since D071 (2026-10-05) the area is a special place, South Sudan's claim not being pressed; its land goes with its holder, Kenya, so this outline moves the land GADM gives to South Sudan into Kenya's region. A political territory again since the 2026 edition: South Sudan took official steps in 2021 and 2026 (D071).",
    "remnants_to": ""
   },
   {
@@ -3613,6 +3634,159 @@
    },
    "file": "hamat-gader.geojson",
    "notes": "Hamat Gader (al-Hamma), on the Israeli-held bank of the Yarmouk, which GADM's coarse line leaves in Jordan; catalogue point Hamat Gader. Given to IL and not to the Golan Heights: the 1923 boundary put al-Hamma in Mandatory Palestine (English Wikipedia, Hamat Gader, read 2026-12-22), and OpenStreetMap puts it in the Emek HaYarden council. Syria also claims it (same article); the release does not show that claim. The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
+   "place": "belize-south-of-sibun",
+   "region": "area/belize-guatemala-claim",
+   "donors": "BZ",
+   "rank": 3,
+   "whose_line": "OpenStreetMap mappers: the northern limit of Guatemala's claim, along the Sibun River and on to the Guatemalan border",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/relation/13573970",
+   "version_or_date": "snapshot 2026-12-22T00:00:00Z (Overpass attic query); relation 13573970 v20 (2026-02-25T02:57:01Z)",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-22-claims",
+   "feature_id": "relation 13573970 v20, all its 30 ways",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      13573970,
+      20
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level",
+     "place",
+     "claimed_by",
+     "controlled_by",
+     "disputed_by",
+     "source",
+     "ne_id"
+    ],
+    "control_line": {
+     "ways": [
+      1482734216,
+      1056882255,
+      1482734218,
+      1056882254,
+      1206302159,
+      1206302160,
+      31955806,
+      1056540285,
+      1056539646,
+      1482733596,
+      1056540943,
+      1458897904,
+      36921144,
+      36921145,
+      36921149,
+      662984764,
+      1286754838,
+      662984765,
+      1056536237,
+      1056536236,
+      1056536235,
+      1056536242,
+      1056536241,
+      1056536234,
+      749330090,
+      749330091,
+      749330092,
+      29372718,
+      143209444,
+      504330770
+     ],
+     "prolong_deg": 0.02
+    },
+    "holder_point": {
+     "lonlat": [
+      -88.81,
+      16.2
+     ],
+     "source": "a point inland of Punta Gorda in Toledo District (GADM 4.1 BLZ.6_1), between the Sibun and the Sarstoon; it only says which side of the line is meant"
+    }
+   },
+   "file": "belize-south-of-sibun.geojson",
+   "notes": "A dividing line, not an outline: the consumer splits Belize's units by it and gives the side with the point, down to the Sarstoon, to the area. From the river's headwaters to the border OSM draws a straight line. The land south of it is 10,562 km² in GADM 4.1; the register gives 12,272 km² for the claim. Natural Earth draws a smaller area (7,957 km²) along another branch in the west. The claim also covers islands (the case is 'territorial, insular and maritime'), but no line that says which was found: the cayes stay Belize's.",
+   "remnants_to": ""
+  },
+  {
+   "place": "sakteng",
+   "region": "area/sakteng",
+   "donors": "BT",
+   "rank": 3,
+   "whose_line": "OpenStreetMap mappers: the Sakteng Wildlife Sanctuary",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/relation/7094760",
+   "version_or_date": "snapshot 2026-12-22T00:00:00Z (Overpass attic query); relation 7094760 v10 (2026-10-23T09:45:16Z)",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-22-claims",
+   "feature_id": "relation 7094760",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      7094760,
+      10
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level",
+     "place",
+     "claimed_by",
+     "controlled_by",
+     "disputed_by",
+     "source",
+     "ne_id"
+    ]
+   },
+   "file": "sakteng.geojson",
+   "notes": "China named the sanctuary as disputed at the GEF Council in June 2020 and published no line; the sanctuary's own boundary is used. 741 km²; the register gives 742.46 km². GADM's gewogs Merag and Sagteng (911 km²) do not follow it.",
+   "remnants_to": ""
+  },
+  {
+   "place": "puntland",
+   "region": "rule/so-puntland",
+   "donors": "SO",
+   "rank": 3,
+   "whose_line": "OpenStreetMap mappers: the federal member state of Puntland",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/relation/13702728",
+   "version_or_date": "snapshot 2026-12-22T00:00:00Z (Overpass attic query); relation 13702728 v11 (2026-10-06T17:14:36Z)",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-22-claims",
+   "feature_id": "relation 13702728",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      13702728,
+      11
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level",
+     "place",
+     "claimed_by",
+     "controlled_by",
+     "disputed_by",
+     "source",
+     "ne_id"
+    ]
+   },
+   "file": "puntland.geojson",
+   "notes": "116,039 km²: GADM's Bari and Nugaal without the west of Garoowe district. OSM leaves out the north of Mudug (Galkayo) and the parts of Sanaag and Sool that Puntland claims; who runs them is not checked here.",
    "remnants_to": ""
   }
  ]
