@@ -23,7 +23,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 ## Next step
 
 1. Look once more at the news on 31 December: Puntland's entry rule, Kafia Kingi, the ceasefire talks in Ukraine.
-2. After the release, additions that break no loader: special places with their shapes and holders, markers, Olivenza's outline, the table from the previous release (#46).
+2. After the release, additions that break no loader: special places with their shapes and holders, markers, Olivenza's outline (first), the table from the previous release ([#48](https://github.com/uncovering-world/travel-regions-extraction/issues/48)).
 
 ## Good to know
 
