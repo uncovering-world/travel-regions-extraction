@@ -224,8 +224,8 @@
  "places": [
   {
    "place": "ankoko-island",
-   "region": "area/ankoko-island",
-   "donors": "VE GY",
+   "region": "VE",
+   "donors": "GY",
    "rank": 3,
    "whose_line": "OSM mappers (the island's coastline) cut by the US State Department's Guyana-Venezuela line (the 1899 award, demarcated 1905)",
    "publisher": "OpenStreetMap contributors; US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
@@ -267,7 +267,7 @@
     }
    },
    "file": "ankoko-island.geojson",
-   "notes": "Guyana's side of the island, which Venezuela holds and Guyana claims. GADM puts 8.04 km² of the island in Venezuela's Sifontes.",
+   "notes": "Guyana's side of the island, which Venezuela holds and Guyana claims. GADM puts 8.04 km² of the island in Venezuela's Sifontes. A special place, not a territory of its own; whose land it is drawn with: R070 (D090).",
    "remnants_to": ""
   },
   {
@@ -825,7 +825,7 @@
   },
   {
    "place": "gazakh-exclaves",
-   "region": "area/gazakh-exclaves",
+   "region": "AZ",
    "donors": "AM AZ",
    "rank": 2,
    "whose_line": "the US State Department's international boundaries (World Polygons 11.4)",
@@ -861,13 +861,13 @@
     ]
    },
    "file": "gazakh-exclaves.geojson",
-   "notes": "Held by Armenia since 1992; Azerbaijan claims them. Sofulu lies inside the Barkhudarli exclave, so there are two polygons. GADM's exclave parts overlap these outlines by only 6-7 km² each.",
+   "notes": "Held by Armenia since 1992; Azerbaijan claims them. Sofulu lies inside the Barkhudarli exclave, so there are two polygons. GADM's exclave parts overlap these outlines by only 6-7 km² each. A special place, not a territory of its own; whose land it is drawn with: R070 (D090).",
    "remnants_to": "AZ>AM"
   },
   {
    "place": "ghajar",
    "region": "area/ghajar",
-   "donors": "LB area/shebaa-farms area/golan-heights",
+   "donors": "LB area/golan-heights",
    "rank": 3,
    "whose_line": "OSM mappers (Ghajar local council, from Israel's Ministry of Interior) cut by the US State Department's Israel-Lebanon line",
    "publisher": "OpenStreetMap contributors; US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
@@ -1376,8 +1376,8 @@
   },
   {
    "place": "la-guera",
-   "region": "area/la-guera",
-   "donors": "EH MR",
+   "region": "EH",
+   "donors": "MR",
    "rank": 3,
    "whose_line": "OSM mappers: Morocco's commune of La Güera (HCP code 12.066.01.03), the unit the claimant names",
    "publisher": "OpenStreetMap contributors",
@@ -1408,7 +1408,7 @@
     ]
    },
    "file": "la-guera.geojson",
-   "notes": "Held by Mauritania, claimed by Morocco. Whether Mauritania's policing covers the whole commune is not stated; the register's 87.8 km² is unexplained (the commune is 243.7 km²).",
+   "notes": "Held by Mauritania, claimed by Morocco. Whether Mauritania's policing covers the whole commune is not stated; the register's 87.8 km² is unexplained (the commune is 243.7 km²). A special place, not a territory of its own; whose land it is drawn with: R070 (D090).",
    "remnants_to": ""
   },
   {
@@ -1907,8 +1907,8 @@
   },
   {
    "place": "shebaa-farms",
-   "region": "area/shebaa-farms",
-   "donors": "LB area/golan-heights",
+   "region": "area/golan-heights",
+   "donors": "LB",
    "rank": 4,
    "whose_line": "Natural Earth editors",
    "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas)",
@@ -1932,7 +1932,7 @@
     ]
    },
    "file": "shebaa-farms.geojson",
-   "notes": "No line stated by the parties (register); the UN's 2007 definition by its former cartographer Miklos Pinther is not available as data. No DoS or OSM polygon. HDX COD-AB Lebanon was 'prepared by ITOS to match the UN GIS boundaries' and has no separate unit.",
+   "notes": "No line stated by the parties (register); the UN's 2007 definition by its former cartographer Miklos Pinther is not available as data. No DoS or OSM polygon. HDX COD-AB Lebanon was 'prepared by ITOS to match the UN GIS boundaries' and has no separate unit. A special place, not a territory of its own; whose land it is drawn with: R070 (D090).",
    "remnants_to": ""
   },
   {
@@ -2569,7 +2569,7 @@
     }
    },
    "file": "golan-heights-north.geojson",
-   "notes": "Israeli-held land between the Shebaa Farms and GADM's unit Golan that GADM files in Lebanon's Hasbaya; both sources put it on the Israeli-held side. Applied before shebaa-farms and ghajar, which keep their own outlines. The file is the source's whole outline; only the land in the donor (LB) is taken.",
+   "notes": "Israeli-held land between the Shebaa Farms and GADM's unit Golan that GADM files in Lebanon's Hasbaya; both sources put it on the Israeli-held side. Ghajar keeps its own outline. The file is the source's whole outline; only the land in the donor (LB) is taken.",
    "remnants_to": ""
   },
   {
@@ -3717,43 +3717,6 @@
    },
    "file": "belize-south-of-sibun.geojson",
    "notes": "A dividing line, not an outline: the consumer splits Belize's units by it and gives the side with the point, down to the Sarstoon, to the area. From the river's headwaters to the border OSM draws a straight line. The land south of it is 10,562 km² in GADM 4.1; the register gives 12,272 km² for the claim. Natural Earth draws a smaller area (7,957 km²) along another branch in the west. The claim also covers islands (the case is 'territorial, insular and maritime'), but no line that says which was found: the cayes stay Belize's.",
-   "remnants_to": ""
-  },
-  {
-   "place": "sakteng",
-   "region": "area/sakteng",
-   "donors": "BT",
-   "rank": 3,
-   "whose_line": "OpenStreetMap mappers: the Sakteng Wildlife Sanctuary",
-   "publisher": "OpenStreetMap contributors",
-   "source_url": "https://www.openstreetmap.org/relation/7094760",
-   "version_or_date": "snapshot 2026-12-22T00:00:00Z (Overpass attic query); relation 7094760 v10 (2026-10-23T09:45:16Z)",
-   "licence": "ODbL 1.0",
-   "input": "osm-2026-12-22-claims",
-   "feature_id": "relation 7094760",
-   "select": {
-    "elements": [
-     [
-      "relation",
-      7094760,
-      10
-     ]
-    ],
-    "attributes": [
-     "name",
-     "name:en",
-     "boundary",
-     "admin_level",
-     "place",
-     "claimed_by",
-     "controlled_by",
-     "disputed_by",
-     "source",
-     "ne_id"
-    ]
-   },
-   "file": "sakteng.geojson",
-   "notes": "China named the sanctuary as disputed at the GEF Council in June 2020 and published no line; the sanctuary's own boundary is used. 741 km²; the register gives 742.46 km². GADM's gewogs Merag and Sagteng (911 km²) do not follow it.",
    "remnants_to": ""
   },
   {

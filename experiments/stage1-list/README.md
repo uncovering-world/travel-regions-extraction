@@ -157,6 +157,10 @@ Outlines for the new regions, 2026-10-04: three agents searched the ranked sourc
 
 Pressed claims under D070 and D071, 2026-10-05: a paper claim with residents is a region only if the claimant took official steps in at least two distinct years of the last ten (`experiments/claim-activity/inputs/steps.csv`). Olivenza and the Ilemi Triangle become special places; Heglig, Noktundo and the Libyan claims were special places or notes already. Result: 330 regions in the list (329 in the release, Saint Helena's entry having no land of its own).
 
+Small uninhabited disputed land under D090, 2026-12-23: the residents test holds for land taken by force too. Ankoko Island, the Shebaa Farms, the Gazakh exclaves and La Güera become special places; `outputs/special_places.csv` has a column `drawn_with`, the code of the land a place is drawn with, empty where no single holder is recorded (Q016). `inputs/holder_does_not_claim.csv` lists the holders that do not claim the land themselves.
+
+Steps that do not name the area (D071), applied evenly the same day: Sakteng keeps one year (2020) and becomes a special place. Ilemi loses 2021 and gains November 2023, when South Sudan's First Vice President called it South Sudan; it stays. Result: 331 regions in the list, 116 special places.
+
 ## Status
 
 Running again under D064-D069 (2026-10-04): points of view from claims; outlines of the new regions pending.

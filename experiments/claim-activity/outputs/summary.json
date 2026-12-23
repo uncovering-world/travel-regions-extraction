@@ -6,7 +6,7 @@
   "libya-algeria-claim",
   "libya-niger-tummo"
  ],
- "steps": 682,
+ "steps": 683,
  "by_N": {
   "3": {
    "regions_at_2025": 27,
@@ -35,8 +35,8 @@
    ]
   },
   "5": {
-   "regions_at_2025": 31,
-   "status_changes_2005_2025": 42,
+   "regions_at_2025": 30,
+   "status_changes_2005_2025": 43,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -61,7 +61,7 @@
   },
   "10": {
    "regions_at_2025": 31,
-   "status_changes_2005_2025": 16,
+   "status_changes_2005_2025": 18,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
@@ -139,17 +139,17 @@
     "ceuta",
     "estonia-russia-border",
     "heglig",
-    "ilemi-triangle",
     "libya-algeria-claim",
     "libya-niger-tummo",
     "melilla",
     "noktundo",
-    "roc-legacy-claims"
+    "roc-legacy-claims",
+    "sakteng"
    ]
   },
   "N3_K2": {
    "pressed_at_2025": 20,
-   "status_changes_2005_2025": 68,
+   "status_changes_2005_2025": 66,
    "claims_that_change": [
     "abu-musa",
     "aksai-chin",
@@ -166,7 +166,6 @@
     "north-korea-claimed-by-rok",
     "roc-legacy-claims",
     "sabah",
-    "sakteng",
     "saudi-uae-border",
     "sool-sanaag-cayn"
    ],
@@ -278,8 +277,8 @@
    ]
   },
   "N5_K1": {
-   "pressed_at_2025": 31,
-   "status_changes_2005_2025": 42,
+   "pressed_at_2025": 30,
+   "status_changes_2005_2025": 43,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -306,12 +305,13 @@
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
-    "noktundo"
+    "noktundo",
+    "sakteng"
    ]
   },
   "N5_K2": {
-   "pressed_at_2025": 23,
-   "status_changes_2005_2025": 40,
+   "pressed_at_2025": 22,
+   "status_changes_2005_2025": 39,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -328,7 +328,6 @@
     "olivenza",
     "roc-legacy-claims",
     "sabah",
-    "sakteng",
     "saudi-uae-border",
     "sool-sanaag-cayn"
    ],
@@ -345,12 +344,13 @@
     "noktundo",
     "north-korea-claimed-by-rok",
     "olivenza",
-    "roc-legacy-claims"
+    "roc-legacy-claims",
+    "sakteng"
    ]
   },
   "N5_K3": {
    "pressed_at_2025": 20,
-   "status_changes_2005_2025": 31,
+   "status_changes_2005_2025": 29,
    "claims_that_change": [
     "abu-musa",
     "al-fashaga",
@@ -365,7 +365,6 @@
     "north-korea-claimed-by-rok",
     "roc-legacy-claims",
     "sabah",
-    "sakteng",
     "saudi-uae-border",
     "sool-sanaag-cayn"
    ],
@@ -430,7 +429,7 @@
   },
   "N10_K1": {
    "pressed_at_2025": 31,
-   "status_changes_2005_2025": 16,
+   "status_changes_2005_2025": 18,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
@@ -454,8 +453,8 @@
    ]
   },
   "N10_K2": {
-   "pressed_at_2025": 28,
-   "status_changes_2005_2025": 26,
+   "pressed_at_2025": 27,
+   "status_changes_2005_2025": 25,
    "claims_that_change": [
     "al-fashaga",
     "arunachal-pradesh",
@@ -469,7 +468,6 @@
     "north-korea-claimed-by-rok",
     "olivenza",
     "sabah",
-    "sakteng",
     "saudi-uae-border",
     "sool-sanaag-cayn"
    ],
@@ -481,12 +479,13 @@
     "libya-niger-tummo",
     "noktundo",
     "north-korea-claimed-by-rok",
-    "olivenza"
+    "olivenza",
+    "sakteng"
    ]
   },
   "N10_K3": {
-   "pressed_at_2025": 23,
-   "status_changes_2005_2025": 26,
+   "pressed_at_2025": 22,
+   "status_changes_2005_2025": 25,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -501,7 +500,6 @@
     "north-korea-claimed-by-rok",
     "olivenza",
     "sabah",
-    "sakteng",
     "saudi-uae-border",
     "sool-sanaag-cayn"
    ],
@@ -518,6 +516,7 @@
     "noktundo",
     "north-korea-claimed-by-rok",
     "olivenza",
+    "sakteng",
     "saudi-uae-border"
    ]
   },
@@ -581,8 +580,8 @@
    ]
   },
   "N15_K2": {
-   "pressed_at_2025": 31,
-   "status_changes_2005_2025": 15,
+   "pressed_at_2025": 30,
+   "status_changes_2005_2025": 14,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
@@ -596,7 +595,6 @@
     "north-korea-claimed-by-rok",
     "olivenza",
     "sabah",
-    "sakteng",
     "saudi-uae-border"
    ],
    "not_pressed_at_2025": [
@@ -604,12 +602,13 @@
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
-    "noktundo"
+    "noktundo",
+    "sakteng"
    ]
   },
   "N15_K3": {
-   "pressed_at_2025": 28,
-   "status_changes_2005_2025": 25,
+   "pressed_at_2025": 27,
+   "status_changes_2005_2025": 24,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -625,7 +624,6 @@
     "north-korea-claimed-by-rok",
     "olivenza",
     "sabah",
-    "sakteng",
     "saudi-uae-border",
     "sool-sanaag-cayn"
    ],
@@ -637,7 +635,8 @@
     "libya-niger-tummo",
     "noktundo",
     "north-korea-claimed-by-rok",
-    "olivenza"
+    "olivenza",
+    "sakteng"
    ]
   },
   "N15_K4": {
@@ -698,8 +697,8 @@
    ]
   },
   "N20_K2": {
-   "pressed_at_2025": 31,
-   "status_changes_2005_2025": 13,
+   "pressed_at_2025": 30,
+   "status_changes_2005_2025": 12,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
@@ -712,7 +711,6 @@
     "moldovan-held-left-bank",
     "north-korea-claimed-by-rok",
     "sabah",
-    "sakteng",
     "saudi-uae-border"
    ],
    "not_pressed_at_2025": [
@@ -720,12 +718,13 @@
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
-    "noktundo"
+    "noktundo",
+    "sakteng"
    ]
   },
   "N20_K3": {
-   "pressed_at_2025": 30,
-   "status_changes_2005_2025": 21,
+   "pressed_at_2025": 29,
+   "status_changes_2005_2025": 20,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -741,7 +740,6 @@
     "north-korea-claimed-by-rok",
     "olivenza",
     "sabah",
-    "sakteng",
     "saudi-uae-border",
     "sool-sanaag-cayn"
    ],
@@ -751,7 +749,8 @@
     "ilemi-triangle",
     "libya-algeria-claim",
     "libya-niger-tummo",
-    "noktundo"
+    "noktundo",
+    "sakteng"
    ]
   },
   "N20_K4": {
@@ -788,6 +787,6 @@
   }
  },
  "inputs_sha256": {
-  "inputs/steps.csv": "8233688b8bee24ca8fc9745de144ce1171dd98ab4f05a7d23b178fb8e901c8b0"
+  "inputs/steps.csv": "e4d5a6ad5a36ae564a5e7cd3376de6b5d6a0305e740b46ac30d67dcc0b2124bf"
  }
 }

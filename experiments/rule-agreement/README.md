@@ -55,7 +55,7 @@ Limits: both readers are the same model, so they can share an error; the agents 
 
 Others that did not change the outcome this time: no rule for sources that contradict each other (Artsvashen: abandoned or settled), nor for one place held by two parties at once.
 
-**The kind is not needed.** The rules use ten kinds, whose definitions overlap ("choose by what a person standing there would meet"). [process/3-facts.md](../../process/3-facts.md) asks plain questions instead, and [process/4-decide.py](../../process/4-decide.py) decides from them. On the register's own facts it gives the present list for 190 of 194 areas (`against_register.py`; claims other than paper claims taken as kept up, because their acts were not collected). The four others are places taken by force where no resident is known: Ankoko Island, the Gazakh exclaves, La Güera, the Shebaa Farms. Today they are territories, because the residents test is not applied to land taken by force. Whether it should be is the owner's decision.
+**The kind is not needed.** The rules use ten kinds, whose definitions overlap ("choose by what a person standing there would meet"). [process/3-facts.md](../../process/3-facts.md) asks plain questions instead, and [process/4-decide.py](../../process/4-decide.py) decides from them. On the register's own facts it gave the list of that day for 190 of 194 areas, and gives the list since R070 for all 194 (`against_register.py`; claims other than paper claims taken as kept up, because their acts were not collected). The four others are places taken by force where no resident is known: Ankoko Island, the Gazakh exclaves, La Güera, the Shebaa Farms. Today they are territories, because the residents test is not applied to land taken by force. Whether it should be is the owner's decision.
 
 **What the readers found that the register lacks:** the International Court of Justice gave judgment on the Sapodilla Cayes on 2026-03-19; the register still calls the case pending. Tonga is the last to have enforced its rule on Minerva Reefs (2011), where the register knows no holder.
 
@@ -95,7 +95,7 @@ That last rule does not agree with our edition everywhere: Azad Kashmir and Gilg
 
 **Where both readers agree against our edition:**
 
-- *Sakteng* is a territory with us because China's claim was counted as kept up in 2020, 2021 and 2023. The acts of 2021 and 2023 are talks about the whole border that do not name it. Our own rule (R051 as amended by D071) does not count such acts, and two talks of the same kind in 2024 and 2026 are already marked so. By the rule it is a special place. It is the only area whose status rests on such acts.
+- *Sakteng* is a territory with us because China's claim was counted as kept up in 2020, 2021 and 2023. The acts of 2021 and 2023 are talks about the whole border that do not name it. Our own rule (R051 as amended by D071) does not count such acts, and two talks of the same kind in 2024 and 2026 are already marked so. By the rule it is a special place. Corrected on 2026-12-23: it is a special place now. Ilemi rested on such an act too; another year was found for it (2023), and it stays.
 - *Shebaa Farms*: the open question about uninhabited land taken by force, above.
 - *Antarctica* and the overlapping claims there: the guide lacked a word on treaties that set claims aside; added.
 - *KaNgwane and Ingwavuma*: the readers took the border of the former homeland for the edge of the claim; the page now says that the claimed land counts.
@@ -149,7 +149,7 @@ Second agent (I), also from an empty folder: 344 places, 6 lists, 249 countries 
 
 Against our edition both readers differ on La Güera and the Gazakh exclaves (uninhabited land taken by force, the open question above) and on the Tort-Kocho road, a neutral strip that the script took for unclaimed land; a zone is now asked for before that. Taiwan and the Chagos Archipelago are territories in the edition as ISO entries.
 
-**Whose land a special place is drawn with.** "With its holder" (R051) fails where the holder does not claim the land itself: Mauritania holds La Güera and says it has no claim to it, Armenia holds the Gazakh exclaves and its prime minister calls them Azerbaijani. The script now says (`drawn_with`): the holder, if it says that the land is its own; else the only claimant; else the neighbouring territory that the same states claim. **A proposal, not adopted.** On the 24 disputed places of rounds 2 and 3 that are no territories it gives the same answer for both readers wherever both name one holder.
+**Whose land a special place is drawn with.** "With its holder" (R051) fails where the holder does not claim the land itself: Mauritania holds La Güera and says it has no claim to it, Armenia holds the Gazakh exclaves and its prime minister calls them Azerbaijani. The script now says (`drawn_with`): the holder, if it says that the land is its own; else the only claimant; else the neighbouring territory that the same states claim. Adopted the same day as R070 (D090), together with the answer to the open question: uninhabited land taken by force is a special place like any other. On the 24 disputed places of rounds 2 and 3 that are no territories it gives the same answer for both readers wherever both name one holder.
 
 ## Status
 

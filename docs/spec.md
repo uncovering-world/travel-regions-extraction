@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.19-draft. Date: 2026-12-23. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.20-draft. Date: 2026-12-23. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -384,6 +384,8 @@ Amended by D069: a party the project already treats as a country (a political te
 
 Amended by D084: a state that is not a party to a dispute may have a view of it too, built from its sourced position; the rules are R065 and R066 (D085).
 
+Amended by D090: a disputed area to which R070 applies is a special place, not a political territory, even where a declared perspective puts it in another country.
+
 ### R046 — Special places and markers [accepted; D041]
 
 A **special place** is an object with its own location or outline that is not a region. It is tickable, it is shown with the region that holds its land (its parent region), it is not counted as a region, and it does not change the partition. A **marker** is a recorded note on a region or a boundary — an overlay in the sense of R017 — and is neither a region nor a special place.
@@ -437,6 +439,8 @@ There is no original or rightful holder: a party that retakes an area the projec
 
 **First release.** The attribution of each contested area is found by applying this rule to its record: the holder whose control the other side last stopped contesting. Only the last settled holder is needed.
 
+Amended by D090: an area taken by force without known resident civilians and smaller than 2,500 km² falls under R070. The states and the clock above still apply to it as facts of the special place.
+
 ### R050 — Disputes about where a border line runs [accepted; D044]
 
 An area whose register `kind` is `line_position` is not a cell. Its land belongs to the political territory of its holder (R048), and the dispute is a special place (R046). Where its holders' line of control is not published, D066 (R047) says how the land is divided.
@@ -460,6 +464,8 @@ Amended by D070: a paper claim with resident civilians is a political territory 
 Amended by D071: the claim is pressed at a release if the claimant took such steps in at least two distinct calendar years of the ten years up to the release; a step its government disowned, or one that does not name the area, does not count.
 
 Amended by D089: without residents, a large claimed area is a political territory under R069.
+
+Amended by D090: whose land a special place is drawn with is R070 (2), which replaces "its land goes with its holder" where the holder does not claim the land itself.
 
 ### R052 — Zones with no single holder [accepted; D046]
 
@@ -617,3 +623,13 @@ An area of kind `line_position` or `paper_claim` without resident civilians (`in
 4. that outline, as the release draws it, measures at least **2,500 km²** on the WGS84 ellipsoid. Separate pieces are measured one by one.
 
 Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not covered; none known today reaches this size.
+
+### R070 — Small uninhabited disputed land [accepted; D090]
+
+1. *No territory.* A disputed area is not a political territory when it has no known resident civilians (the register's `inhabited` is not `yes`) and its outline measures less than 2,500 km² (R069), however its holder came to hold it. It is a special place (R046) and is always listed, with holder, claimants and sources. An area with an ISO 3166-1 entry of its own is not concerned.
+2. *Whose land it is drawn with.* The first that applies:
+   1. the holder says that the land is its own, or no source says that it does not: the holder's land beside it;
+   2. the holder itself does not claim it, and exactly one other party does: that party's land;
+   3. the holder itself does not claim it, and several others do: the neighbouring political territory that the same parties claim.
+
+   That the holder does not claim the land is a fact with a source and a quoted passage. Leased land follows R053; an area with no single holder is Q016.

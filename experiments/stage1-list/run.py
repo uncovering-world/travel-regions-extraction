@@ -25,7 +25,7 @@ NOT_A_WITNESS = {"none", "customs_or_tax_only", "transit_only"}
 CITED = {"confirmed_primary", "cited_secondary"}
 GROUP_ONLY = re.compile(r"in approved tour groups|^tour groups", re.I)   # a rule for organised groups only is not a witness
 RELEASE_YEAR = 2026                                           # an entry rule must hold at the ends of 2025 and 2026 (R055)
-LARGE_KM2 = 2500                                              # D089: an uninhabited claim of this size gets a territory
+LARGE_KM2 = 2500                                              # D089, D090: uninhabited disputed land gets a territory from this size
 WAIT = 3                                                      # quiet years before a new holder is accepted
 
 
@@ -44,6 +44,8 @@ def main() -> None:
     no_outline = {r["area_id"] for r in read(ROOT / "inputs" / "no_outline.csv")}   # R047: no stated line, no cell
     # D089: outlines of uninhabited claimed areas large enough to be looked at, measured on the outline the release uses
     outline_km2 = {r["area_id"]: float(r["outline_area_km2"]) for r in read(ROOT / "inputs" / "large_uninhabited.csv")}
+    # D090: holders that do not claim the land they hold, and whose land the special place is drawn with then
+    disclaimed = {r["area_id"]: r["drawn_with"] for r in read(ROOT / "inputs" / "holder_does_not_claim.csv")}
     # D064-D069: a point of view is a party's sourced claims; inputs/claims.csv reads the register's facts into codes
     claims = {r["area_id"]: r for r in read(ROOT / "inputs" / "claims.csv")}
 
@@ -156,7 +158,9 @@ def main() -> None:
                             "evidence": a["weakest_evidence"] or "none", "open": pending})
 
         def place(why: str) -> None:
-            places.append({"id": "place/" + a["area_id"], "name": a["name"], "kind": kind, "why": why})
+            holder = claims.get(a["area_id"], {}).get("holder", "")
+            whose = disclaimed.get(a["area_id"]) or ("" if holder in ("none", "unclear") or holder.startswith("split") else holder)
+            places.append({"id": "place/" + a["area_id"], "name": a["name"], "kind": kind, "why": why, "drawn_with": whose})
 
         whole = link.get("part_of", "")
         if whole.startswith("rule/"):
@@ -247,6 +251,8 @@ def main() -> None:
                 and rule_facts.get(rule, {}).get("in_force", census[rule]["in_force_2026"]) == "yes"
             if moving:
                 markers.append({"area_id": a["area_id"], "name": a["name"], "marker": "the line is moving: a flag on the regions it touches; " + whose})
+            elif (differ or witness) and lives != "yes" and outline_km2.get(a["area_id"], 0) < LARGE_KM2:
+                place("no resident civilians known; taken by force; " + whose)          # D090
             elif differ or witness:
                 region("registry: points of view differ" if differ else "entry rule of the holder", whose, pending)
             else:
