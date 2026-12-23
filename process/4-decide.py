@@ -18,8 +18,8 @@ LARGE_KM2 = 2500          # an uninhabited piece of claimed land becomes a terri
 YEARS, ACTS = 10, 2       # a claim counts if its claimant acted in this many different years of the last ten
 A = {"civilians": {"yes", "no", "unknown"}, "line": {"yes", "no", "unknown"}, "zone": {"yes", "no", "unknown"},
      "holder": None, "claimants": None, "owner": None}
-B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown"},
-     "since": None, "unit": {"top", "detached", "several", "other", "unknown"}}
+B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown", "-"},
+     "since": None, "unit": {"top", "detached", "other", "unknown", "-"}}
 
 
 def load(path: str) -> tuple[dict, list[str]]:

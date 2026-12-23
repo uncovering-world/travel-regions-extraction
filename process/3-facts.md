@@ -12,27 +12,32 @@ Write one row for each place and field.
 
 - `yes`: a census, an official count or a report by someone who was there names residents, or a village that is lived in, in the last ten years.
 - `no`: a source says that the place is uninhabited, abandoned or under water; or it names only people who are there for their work: soldiers, police, scientists, rangers, lighthouse keepers, crews and workers on shifts, however long they stay.
+- Families that are there only as long as one of them works there count with the workers. Somebody who stays on without such work, for instance after retiring, has a home there.
 - No source says anything about it: `unknown`. Do not conclude `no` from silence.
 
 **`holder`**: who runs it? The state or authority whose police, soldiers, border guards or officials are on the land; if nobody is there, the one that last sent its officials or ships to enforce its rule. Code of ISO 3166-1 (two letters); an authority without a code by its usual English name.
 
 - Peacekeepers and observers sent by an international organisation are not a holder.
-- Two of them, each in a part of its own: `split`, and name the parts in `doubt`. Two of them in the same part, or nobody ever: `none`.
+- Two of them, each in a part of its own: `split`, and name the parts in `doubt`. This is also the answer for a pass, a line or a zone that each side runs up to the middle or up to where the other side stands.
+- Two of them in the same part, or nobody ever: `none`. You found no source that says who is there: `unknown`.
 
 **`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is one of them if it says so. Codes in alphabetical order, separated by spaces; `none` if there is none.
+
+- To claim means to say "this is our territory". Owning a road or a building there is not a claim.
+- A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one.
 
 - A claim ends only by a treaty in force, by a law, or by a judgment that decides whose the land is, once that is binding on the claimant. Remarks by a politician do not end it.
 - A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
 
-**`act`**: for each claimant that is not the holder: when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. If you do not find them after one search with the name of the place and the claimant's foreign ministry, one with the United Nations, one in the claimant's language, stop too, and write the acts that you found.
+**`act`**: for each claimant except a sole holder (if `holder` is `split`, `none` or `unknown`: for every claimant): when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. If you do not find them after one search with the name of the place and the claimant's foreign ministry, one with the United Nations, one in the claimant's language, stop too, and write the acts that you found.
 
-- An act is: a law, decree or official map issued in that year; an application, written pleading or hearing before an international court, each in its year; a letter, note or speech to another state or an international organisation; a statement or press release of the head of state, the government, the foreign ministry, or a resolution of parliament.
-- It names the place, or a wider piece of land that the place is part of. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
+- An act is: a law, decree or official map issued in that year; an application, written pleading or hearing before an international court, each in its year; a letter, note or speech to another state or an international organisation; a statement or press release of the head of state, the government, any ministry or government agency speaking for it, or a resolution of parliament. A draft that was not adopted is none, nor is a word of somebody not yet in office.
+- It names the place, or a wider piece of land that the place is part of and that it claims. Talks "about the border" that do not name the place are none. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
 
-**`line`**: could you draw the edge of the place on a map? `yes` or `no`.
+**`line`**: could you draw the edge of the claimed land on a map? `yes` or `no`. What counts is the land that is claimed, not a park, district or former state that has a similar name.
 
-- `yes`: the place is an island, a rock or a reef (its shore is the edge); or a treaty, a ceasefire, an official map or an administrative border gives the edge; or each side states a line of its own and the place is the land between them.
-- `no`: sources give only a name, a direction or a size; or the edge is a front that still moves.
+- `yes`: the place is an island, a rock or a reef (its shore is the edge); or a treaty, a ceasefire, an official map or the borders of administrative units that the claimant names give the edge; or each side states a line of its own and the place is the land between them.
+- `no`: sources give only a name, a direction or a size; or the edge is a front that still moves and the claim names no other.
 - If only a part of the place has such an edge, answer for the whole and name the part in `doubt`.
 
 **`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`.
@@ -41,14 +46,14 @@ Write one row for each place and field.
 
 ## B. Who may enter
 
-**`rule`**: what does an ordinary foreign visitor, travelling alone, need for this part of the country that they do not need for the rest, or need not have although the rest asks for it? One of `visa`, `permit`, `visa_free`, `stay_limit`, `closed`, `none`.
+**`rule`**: what does an ordinary foreign visitor, travelling alone, need for this part of the country that they do not need for the rest, or need not have although the rest asks for it? One of `closed`, `visa`, `permit`, `visa_free`, `stay_limit`, `none`; if several are true, the first of them in this order. With `none`, write `-` for the other three.
 
 - `none` if it concerns only: a fee; customs or tax; people in transit; organised groups; residents of the border area; residents or workers; one's own citizens.
 - A place that can be reached only by booking with a tour company is `permit`.
 
-**`in_force`**: `yes` if a source of the last twelve months, or the text of the law as it stands today, has the rule; else `no`. **`since`**: the year in which it began.
+**`in_force`**: `yes` if a source of the last twelve months, or the text of the law as it stands today, has the rule; else `no`. **`since`**: the year in which it began; if it was lifted for more than a year and came back, the year in which it came back. `unknown` if no source says.
 
-**`unit`**: which part of the country does the rule cover? `top` if it is exactly one whole unit of the first level below the state; `detached` if it is a smaller unit that is an island or has no land connection with the rest of the country, and the rule is made for it by name, not for a list of such places; `several` if it is several units of the first level; `other` for everything else.
+**`unit`**: what is the place that you were given? Look at this place only, even if other places have the same rule. `top` if it is one whole unit of the first level below the state and the rule holds in all of it; `detached` if it is a smaller unit that is an island or has no land connection with the rest of the country, and the rule is made for it by name, not for a list of such places; `other` for everything else.
 
 ## Sources
 

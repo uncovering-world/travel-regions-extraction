@@ -25,6 +25,8 @@ Leave out:
 - a claim that no government makes, only a party, a movement or a person;
 - single buildings, embassies and airports.
 
+Land for which a treaty in force sets all claims aside is one place, whatever the claims overlap.
+
 **One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. A part for which 6 is true is a place of its own, also inside another place.
 
 ## How to search

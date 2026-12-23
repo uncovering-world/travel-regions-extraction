@@ -1,0 +1,18 @@
+field,place,area,reader_a,reader_b,territory_now
+civilians,p03,shebaa-farms,unknown,no,yes
+holder,p04,three-pagodas-pass,TH,split,no
+holder,p10,mont-blanc-summit,none,FR,no
+holder,p11,bukit-jeli,none,unknown,no
+holder,p15,sool-sanaag-cayn,split,SO,no
+holder,p16,ethiopia-somalia-provisional-line,split,ET,no
+claimants,p09,palanca-road,MD,MD UA,no
+line,p15,sool-sanaag-cayn,yes,no,no
+line,p16,ethiopia-somalia-provisional-line,no,yes,no
+rule,p18,ec-galapagos,stay_limit,permit,yes
+since,p18,ec-galapagos,2015,2007,yes
+since,p24,ir-kish,unknown,1994,no
+unit,p20,my-sabah,top,several,yes
+pressing claimants,p01,korean-dmz,,KR,yes
+pressing claimants,p02,antarctica,AR AU CL GB,AR AU CL GB NZ,no
+decision,p15,sool-sanaag-cayn,"territory: claimed by Somaliland, and people live there",no: nobody can draw its edge; the land stays with its holder,no
+decision,p20,my-sabah,territory: entry rule of its own,no: the entry rule does not cover a whole unit,yes

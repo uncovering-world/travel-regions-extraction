@@ -39,7 +39,7 @@ def test_whose(change, expected):
 
 
 @pytest.mark.parametrize("change, expected", [
-    ({}, "territory"), ({"unit": "detached"}, "territory"), ({"unit": "several"}, "no"), ({"unit": "other"}, "no"),
+    ({}, "territory"), ({"unit": "detached"}, "territory"), ({"unit": "other"}, "no"),
     ({"in_force": "no"}, "no"), ({"since": "2030"}, "no"), ({"since": "unknown"}, "no"), ({"rule": "none"}, "no")])
 def test_entry(change, expected):
     assert answer(RULE, **change) == expected

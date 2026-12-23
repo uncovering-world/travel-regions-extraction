@@ -77,6 +77,29 @@ Changed in [process/2-places.md](../../process/2-places.md): entry rules are loo
 
 That last rule does not agree with our edition everywhere: Azad Kashmir and Gilgit-Baltistan have the same holder and the same claimant and hang together, and are two territories; Jammu and Kashmir and Ladakh are in the same position and are one. One of the two must change; open.
 
+### Round 2, 2026-12-23: plain questions instead of the kind
+
+26 other places, two readers who got the folder `process/` and "do step 3" (`outputs/round2_differences.csv`).
+
+| Field | The two readers agree |
+|---|---|
+| civilians, claimants | 19 of 20 each |
+| line | 18 of 20 |
+| owner, zone | 20 of 20 |
+| holder | 15 of 20 |
+| which claimants keep their claim up | 18 of 20 |
+| rule, in force, since, unit | 5, 6, 4 and 5 of 6 |
+| **territory or not** | **24 of 26** |
+
+92%, after 88%; still under 95%. Samples of this size cannot tell the two apart; the causes can be named, and that is what counts. The outcome differed for Sool, Sanaag and Cayn (is the edge that of the claimed provinces or the front?) and for Sabah (is the rule asked about, which covers two states, or the place, which is one?). `holder` differs most, on passes and lines that each side runs in part; it decided nothing here. All are answered on the page now.
+
+**Where both readers agree against our edition:**
+
+- *Sakteng* is a territory with us because China's claim was counted as kept up in 2020, 2021 and 2023. The acts of 2021 and 2023 are talks about the whole border that do not name it. Our own rule (R051 as amended by D071) does not count such acts, and two talks of the same kind in 2024 and 2026 are already marked so. By the rule it is a special place. It is the only area whose status rests on such acts.
+- *Shebaa Farms*: the open question about uninhabited land taken by force, above.
+- *Antarctica* and the overlapping claims there: the guide lacked a word on treaties that set claims aside; added.
+- *KaNgwane and Ingwavuma*: the readers took the border of the former homeland for the edge of the claim; the page now says that the claimed land counts.
+
 ## Status
 
-Round 2 is running: other places, the pages of `process/`, and as the whole task "do step 3".
+Next: two agents do steps 1 and 2 from an empty folder; then step 3 on the changed page, with other places.
