@@ -154,8 +154,10 @@ def overpass(endpoints: list, query: str) -> dict:
 
 
 def osm_canonical(data: dict, date: str) -> bytes:
-    """The cached form of an Overpass answer: its elements, sorted, without the server's run-time header."""
-    elements = sorted(data["elements"], key=lambda e: (e["type"], e["id"]))
+    """The cached form of an Overpass answer: its elements, sorted, without the server's run-time header and without who
+    made the last edit: contributors rename their accounts, and an old state is then answered with the new name."""
+    elements = sorted(({k: v for k, v in e.items() if k not in ("user", "uid")} for e in data["elements"]),
+                      key=lambda e: (e["type"], e["id"]))
     doc = {"overpass_date": date, "copyright": data.get("osm3s", {}).get("copyright"), "elements": elements}
     return (json.dumps(doc, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode()
 

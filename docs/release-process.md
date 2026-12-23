@@ -133,7 +133,7 @@ When the checks pass, `make from-scratch` on a clean clone gives the committed p
 
 ## When a source has changed or gone
 
-Every download is pinned by its sha256. A publisher can replace the file or move it; then the script stops and names the file. Never replace the checksum just to go on.
+Every download is pinned by its sha256. A publisher can replace the file or move it; then the script stops and names the file. Never replace the checksum just to go on. For OpenStreetMap the checksum is of the elements without their last contributor's name: people rename their accounts, and an old state is then answered with the new name (seen on 2026-12-23).
 
 1. **Same file elsewhere?** Look at the publisher's page for the version, then for an archived copy (`https://web.archive.org/cdx/search/cdx?url=<address>&output=json`; status 200, not 302). If the sha256 is the pinned one, change only the address.
 2. **A newer version of it.** Download it to a temporary folder. Codes and property names may have changed, so find the features by name. Compare every outline we take from it with the one in the repository: the area of the symmetric difference, and where it lies.
