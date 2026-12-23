@@ -19,3 +19,7 @@ data/entry-rules/cache/
 data/state-positions/cache/
 experiments/release-draft/release/added_land_D081.geojson
 experiments/release-draft/release/added_land_D081.csv
+
+# Downloads of the name lists (data/names/lists.py)
+data/names/cache/
+data/custom-geometries/cache/

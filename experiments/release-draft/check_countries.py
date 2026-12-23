@@ -31,6 +31,8 @@ from pathlib import Path
 import shapely
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "data" / "names"))
+import lists  # noqa: E402
 from added_land_D081 import GADM, ROOT, WP, gpkg_geometry, km2, own_geometries, regions_of_rows  # noqa: E402
 
 FLOOR_KM2 = 0.05           # smaller pieces are not reported ...
@@ -132,7 +134,7 @@ def main() -> int:
         for i in tree.query(outline, predicate="contains"):
             own[i] = region
     alpha2 = {c["alpha_3"]: c["alpha_2"] for c in
-              json.loads((ROOT.parents[1] / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
+              lists.iso()}
     country = {}               # the region's country; for a disputed area also the claimants: another source may side with them
     for r in csv.DictReader((ROOT / "release" / "regions.csv").open(encoding="utf-8")):
         country[r["region_id"]] = {r["controller"], r["country_code"]}

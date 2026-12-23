@@ -96,7 +96,6 @@
   },
   "crw_share_of_baseline": 0.0855,
   "inputs": {
-    "iso3166-1.csv": "40a46573ba3d50459162730ad61cf68ea3ce5e1be0cb6a0859f924033ca81d09",
     "ne_10m_admin_0_countries.geojson": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
     "ne_10m_admin_0_disputed_areas.geojson": "9cafef8b7dfb6b164dc58f218f981f4ace9f716f6c03795d4c62d1ac9f3d50f5"
   },

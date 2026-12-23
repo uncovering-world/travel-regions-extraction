@@ -17,6 +17,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parents[1] / "data" / "names"))
+import lists  # noqa: E402
+
 CACHE, INPUTS, OUTPUTS = ROOT / "cache", ROOT / "inputs", ROOT / "outputs"
 
 # National points of view published by Natural Earth as ADM0_A3_<POV> columns.
@@ -49,7 +52,7 @@ def fetch(name: str, meta: dict) -> dict:
             path.write_bytes(response.read())
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     if digest != meta["sha256"]:
-        print(f"WARNING: {name} sha256 {digest} differs from recorded {meta['sha256']}", file=sys.stderr)
+        raise SystemExit(f"{name}: sha256 {digest}, pinned {meta['sha256']}")
     return json.loads(path.read_text())
 
 
@@ -171,7 +174,7 @@ def crw_cells(rows: list[dict], profile: str, registry: list[dict]) -> list[dict
 
 def main() -> int:
     sources = load_sources()
-    iso = read_csv(INPUTS / "iso3166-1.csv")
+    iso = sorted(({k: r[k] for k in ("alpha_2", "alpha_3", "name")} for r in lists.iso()), key=lambda r: r["alpha_2"])
     countries = features(fetch("ne_10m_admin_0_countries.geojson", sources["ne_10m_admin_0_countries.geojson"]))
     disputed = features(fetch("ne_10m_admin_0_disputed_areas.geojson", sources["ne_10m_admin_0_disputed_areas.geojson"]))
     crw_path = INPUTS / "crw_scopes.csv"

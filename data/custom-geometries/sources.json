@@ -28,25 +28,18 @@
    "licence": "public domain (https://www.naturalearthdata.com/about/terms-of-use/)",
    "retrieved": "2026-10-04"
   },
-  "cod-ab-geo": {
-   "kind": "geojson-zip",
-   "url": "https://data.humdata.org/dataset/3ee95199-2dfe-40fc-b9bd-b44cc8c91024/resource/e5f2125c-d2aa-49ee-a7d1-1fa27fb030df/download/geo_admin_boundaries.geojson.zip",
-   "cache_file": "geo_admin_boundaries.geojson.zip",
-   "sha256": "a746ea99257e3e949eb519c01fd4423464ab0236471e8e671358ec0329a0bc73",
-   "publisher": "National Statistics Office of Georgia, via OCHA's COD-AB on HDX (dataset cod-ab-geo, 'modifications by OCHA')",
-   "version": "COD-AB Georgia v01, valid_on 2019-10-18; HDX resource last_modified 2026-01-26",
-   "licence": "CC BY-IGO (HDX license_title)",
-   "retrieved": "2026-10-04"
-  },
   "cod-ab-yem": {
    "kind": "geojson-zip",
-   "url": "https://data.humdata.org/dataset/6b2656e2-b915-4671-bfed-468d5edcd80a/resource/c79a3728-44cd-4d20-8ea4-ecfab88c1450/download/yem_admin_boundaries.geojson.zip",
-   "cache_file": "yem_admin_boundaries.geojson.zip",
-   "sha256": "4529c4450f4ef6e4728c80ab010a6bdc1ed9c4644294c14717fdddf6c2528972",
+   "cache_file": "yem_admin_boundaries_2026-12-18.geojson.zip",
+   "sha256": "bf74256250bc6daf1a37de2fe7422c0a3d4a8a3e73aa24bca36eed1511b73d07",
    "publisher": "Central Statistical Organization (CSO) of Yemen, via OCHA's COD-AB on HDX (dataset cod-ab-yem)",
-   "version": "COD-AB Yemen v01, valid_on 2019-11-22; HDX resource last_modified 2026-01-26",
+   "version": "COD-AB Yemen, edition of 2026-12-18 (version 1, valid_from 2019-11-22)",
    "licence": "CC BY-IGO (HDX license_title)",
-   "retrieved": "2026-10-04"
+   "retrieved": "2026-12-23",
+   "hdx": {
+    "dataset": "cod-ab-yem",
+    "file": "yem_admin_boundaries.geojson.zip"
+   }
   },
   "osm-2026-10-04": {
    "kind": "osm-overpass",
@@ -155,13 +148,16 @@
   },
   "cod-ab-sdn": {
    "kind": "geojson-zip",
-   "url": "https://data.humdata.org/dataset/a66a4b6c-92de-4507-9546-aa1900474180/resource/018af991-4aa7-4043-a0d5-e429a55851fb/download/sdn_admin_boundaries.geojson.zip",
-   "cache_file": "sdn_admin_boundaries.geojson.zip",
-   "sha256": "75330d4e12e53f966df0e5683e04f0919e9964952fbbf827f3729038e603c95e",
+   "cache_file": "sdn_admin_boundaries_2026-12-18.geojson.zip",
+   "sha256": "6180fb6adf15dc9881c8d1be324d2d9e07bb1146582042ac6107337c06c94e1f",
    "publisher": "Information Management Working Group (IMWG), OCHA (HDX dataset_source), via OCHA's COD-AB on HDX (dataset cod-ab-sdn; organization OCHA FISS; read 2026-11-22)",
-   "version": "COD-AB Sudan v03; HDX resource last_modified 2026-01-26",
+   "version": "COD-AB Sudan, edition of 2026-12-18 (version 1, valid_from 2020-08-31)",
    "licence": "CC BY-IGO (HDX license_title)",
-   "retrieved": "2026-10-04"
+   "retrieved": "2026-12-23",
+   "hdx": {
+    "dataset": "cod-ab-sdn",
+    "file": "sdn_admin_boundaries.geojson.zip"
+   }
   },
   "osm-2026-10-04-transfers": {
    "kind": "osm-overpass",
@@ -183,24 +179,6 @@
     ]
    }
   },
-  "osm-2026-11-15-northern-cyprus": {
-   "kind": "osm-pbf-extract",
-   "extract_file": "osm-northern-cyprus-2026-11-15.osm.pbf",
-   "extract_sha256": "8e68d0f5275bf99432072f0914c4aa1b7ec6af271724d4c801a071b4326950a2",
-   "extract_how": "osmium getid -r of relation 2514541 from the OpenStreetMap planet of 2026-11-15 (replication sequence 5177), cut by the Track Your Regions dev stack",
-   "cache_file": "osm_northern_cyprus_2026-11-15.json",
-   "sha256": "b854e7fd0f193d760cb6991bc282e38aa09c92236f9222c45795b6c6c4d1712c",
-   "sha256_of": "the canonical cache file written from the extract by osm_pbf_canonical (relations with tags, version, timestamp and their way members' geometry; JSON with sorted keys)",
-   "publisher": "OpenStreetMap contributors (planet extract)",
-   "version": "OpenStreetMap planet of 2026-11-15, replication sequence 5177",
-   "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
-   "retrieved": "2026-11-19",
-   "elements": {
-    "relation": [
-     2514541
-    ]
-   }
-  },
   "osm-2026-12-22-claims": {
    "kind": "osm-overpass",
    "endpoints": [
@@ -216,6 +194,26 @@
    },
    "cache_file": "osm_claims_2026-12-22T000000Z.json",
    "sha256": "17a4ff813ef360c895a314a3ca444b08cfd0322522da9109bbcdc7c7d43e60d9",
+   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header is dropped)",
+   "publisher": "OpenStreetMap contributors (Overpass API attic query)",
+   "version": "OpenStreetMap as of 2026-12-22T00:00:00Z",
+   "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+   "retrieved": "2026-12-23"
+  },
+  "osm-2026-12-22-lines": {
+   "kind": "osm-overpass",
+   "endpoints": [
+    "https://overpass-api.de/api/interpreter"
+   ],
+   "date": "2026-12-22T00:00:00Z",
+   "elements": {
+    "relation": [
+     1152717,
+     2514541
+    ]
+   },
+   "cache_file": "osm_lines_2026-12-22T000000Z.json",
+   "sha256": "17ed4ba2e6cb0030ab8c972ad3e319187469ffaaa26085cfb9dda13173612f96",
    "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header is dropped)",
    "publisher": "OpenStreetMap contributors (Overpass API attic query)",
    "version": "OpenStreetMap as of 2026-12-22T00:00:00Z",
@@ -1176,7 +1174,7 @@
    "whose_line": "the land both parties' lines include: South Sudan's as the State Department draws it, and Sudan's official boundary (COD-AB)",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4); Information Management Working Group (IMWG), OCHA, via OCHA's COD-AB on HDX (dataset cod-ab-sdn)",
    "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
-   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-10-04",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; COD-AB Sudan, edition of 2026-12-18; read 2026-12-23",
    "licence": "US government work; CC BY-IGO",
    "input": "dos-worldpolygons-11.4",
    "feature_id": "DoS_WP_11_4 fid 272 (South Sudan) ∩ COD-AB Sudan admin0, the part containing Kafia Kingi",
@@ -1194,12 +1192,12 @@
      "member": "sdn_admin0.geojson",
      "property": "adm0_pcode",
      "values": [
-      "SD"
+      "SDN"
      ],
      "attributes": [
       "adm0_name",
       "adm0_pcode",
-      "valid_on"
+      "valid_from"
      ]
     },
     "part_at": [
@@ -2031,31 +2029,37 @@
    "place": "south-ossetia",
    "region": "area/south-ossetia",
    "donors": "GE",
-   "rank": 1,
-   "whose_line": "Georgia's official administrative unit 'Provisional Administration' (დროებითი ადმინისტრაცია, adm1 GE48)",
-   "publisher": "National Statistics Office of Georgia, via OCHA's COD-AB on HDX (cod-ab-geo, 'modifications by OCHA')",
-   "source_url": "https://data.humdata.org/dataset/3ee95199-2dfe-40fc-b9bd-b44cc8c91024/resource/e5f2125c-d2aa-49ee-a7d1-1fa27fb030df/download/geo_admin_boundaries.geojson.zip",
-   "version_or_date": "COD-AB Georgia v01, valid_on 2019-10-18; HDX resource last_modified 2026-01-26; read 2026-10-04",
-   "feature_id": "geo_admin1.geojson adm1_pcode GE48",
-   "licence": "CC BY-IGO",
-   "input": "cod-ab-geo",
+   "rank": 3,
+   "whose_line": "OpenStreetMap mappers: the South Ossetia boundary",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/relation/1152717",
+   "version_or_date": "snapshot 2026-12-22T00:00:00Z (Overpass attic query); relation 1152717 v159 (2026-10-14T20:51:01Z)",
+   "feature_id": "relation 1152717",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-22-lines",
    "select": {
-    "member": "geo_admin1.geojson",
-    "property": "adm1_pcode",
-    "values": [
-     "GE48"
+    "elements": [
+     [
+      "relation",
+      1152717,
+      159
+     ]
     ],
     "attributes": [
-     "adm1_name",
-     "adm1_name1",
-     "adm1_pcode",
-     "valid_on",
-     "version",
-     "area_sqkm"
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level",
+     "place",
+     "claimed_by",
+     "controlled_by",
+     "disputed_by",
+     "source",
+     "ne_id"
     ]
    },
    "file": "south-ossetia.geojson",
-   "notes": "South Ossetia's own line (it also claims Georgian-held Truso and other gorges, register area eastern-ossetia-claim) was not found as data. OSM relation 1152717 agrees with this outline to about 100 km².",
+   "notes": "South Ossetia's own line (it also claims Georgian-held Truso and other gorges, register area eastern-ossetia-claim) was not found as data. Until 2026-12-23 this was Georgia's official unit 'Provisional Administration' (GE48) from COD-AB Georgia; the edition of 2026-12-18 has no such unit. The two outlines differ by 101 of 3,860 km².",
    "remnants_to": ""
   },
   {
@@ -2193,24 +2197,24 @@
    "region": "rule/ye-socotra",
    "donors": "YE",
    "rank": 1,
-   "whose_line": "Yemen's official governorate of Socotra (adm1 YE32)",
+   "whose_line": "Yemen's official governorate of Socotra (adm1 YEM.022)",
    "publisher": "Central Statistical Organization (CSO) of Yemen, via OCHA's COD-AB on HDX (cod-ab-yem)",
-   "source_url": "https://data.humdata.org/dataset/6b2656e2-b915-4671-bfed-468d5edcd80a/resource/c79a3728-44cd-4d20-8ea4-ecfab88c1450/download/yem_admin_boundaries.geojson.zip",
-   "version_or_date": "COD-AB Yemen v01, valid_on 2019-11-22; HDX resource last_modified 2026-01-26; read 2026-10-04",
-   "feature_id": "yem_admin1.geojson adm1_pcode YE32",
+   "source_url": "https://data.humdata.org/dataset/cod-ab-yem",
+   "version_or_date": "COD-AB Yemen, edition of 2026-12-18; read 2026-12-23",
+   "feature_id": "yem_admin1.geojson adm1_pcode YEM.022",
    "licence": "CC BY-IGO",
    "input": "cod-ab-yem",
    "select": {
     "member": "yem_admin1.geojson",
     "property": "adm1_pcode",
     "values": [
-     "YE32"
+     "YEM.022"
     ],
     "attributes": [
      "adm1_name",
      "adm1_name1",
      "adm1_pcode",
-     "valid_on",
+     "valid_from",
      "version",
      "area_sqkm"
     ]
@@ -2307,9 +2311,9 @@
    "whose_line": "OpenStreetMap mappers: the Northern Cyprus boundary (relation 2514541, its southern edge along the buffer zone)",
    "publisher": "OpenStreetMap contributors",
    "source_url": "https://www.openstreetmap.org/relation/2514541",
-   "version_or_date": "planet 2026-11-15 (sequence 5177); relation 2514541 v216 (2026-11-12T23:05:31Z)",
+   "version_or_date": "snapshot 2026-12-22T00:00:00Z (Overpass attic query); relation 2514541 v216 (2026-11-12T23:05:31Z)",
    "licence": "ODbL 1.0",
-   "input": "osm-2026-11-15-northern-cyprus",
+   "input": "osm-2026-12-22-lines",
    "feature_id": "relation 2514541",
    "select": {
     "elements": [

@@ -31,6 +31,8 @@ import xml.etree.ElementTree as ElementTree
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parent / "names"))
+import lists  # noqa: E402
 CACHE = ROOT / "cache" / "html"
 AGENT = "ctr-state-positions/0.1 (https://github.com/uncovering-world/travel-regions-extraction)"
 COLUMNS = ["entity", "state", "status", "since", "withdrawn_on", "source_url", "listed_under", "quote", "read_on"]
@@ -115,8 +117,7 @@ def tables(markup: str) -> list[tuple[str, list[str], list[tuple[str, list[str]]
 
 class Codes:
     def __init__(self, config: dict):
-        cldr = json.loads((ROOT.parent / "names" / "cldr-48.0.0-en-territories.json").read_text(encoding="utf-8"))
-        names = cldr["main"]["en"]["localeDisplayNames"]["territories"]
+        names = lists.cldr()
         self.known = {self.key(n): c[:2] for c, n in names.items() if re.match(r"[A-Z]{2}(-|$)", c)}
         self.known |= {self.key(n): c for n, c in config["names"].items()}
 
@@ -229,8 +230,7 @@ def roll_calls(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
     codes, rows, notes = Codes(config), [], []
     un_table = max(tables(page(config["revisions"][config["un_members"]["article"]])), key=lambda t: len(t[2]))
     members = {codes(bare(cells[0])) for _, cells in un_table[2]}
-    with (ROOT.parents[1] / "experiments" / "stage1-world-draft" / "inputs" / "iso3166-1.csv").open(encoding="utf-8") as handle:
-        alpha2 = {r["alpha_3"]: r["alpha_2"] for r in csv.DictReader(handle)}
+    alpha2 = {r["alpha_3"]: r["alpha_2"] for r in lists.iso()}
     for spec in config["votes"]:
         kept = CACHE / (spec["resolution"].replace("/", "-") + ".xml")
         if fresh or not kept.exists():

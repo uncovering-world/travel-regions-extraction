@@ -46,7 +46,7 @@ def fetch(key: str) -> bytes:
     data = path.read_bytes()
     digest = hashlib.sha256(data).hexdigest()
     if digest != source["sha256"]:
-        print(f"WARNING: {key} sha256 {digest} differs from the recorded one", file=sys.stderr)
+        raise SystemExit(f"{key}: sha256 {digest}, pinned {source['sha256']}: the publisher's file changed")
     return data
 
 

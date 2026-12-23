@@ -22,6 +22,14 @@ The current normative Stage 1 production profile is **`S1-core-v1`**, containing
 - `experiments/q001/stage1-core-adoption.md` — CR-W adoption, residual questions, accepted-regression gaps and the separate current evaluator input contract.
 - [Source-to-explanation pilot](experiments/source-pilot/README.md) — readable Denmark/Greenland, France/Reunion and Tibet dossiers, fresh source observations, exceptions and precise research gaps; not production certificates.
 
+## Build the political territory set
+
+```bash
+make from-scratch   # downloads the sources, runs every step, compares the result with the committed package
+```
+
+[docs/release-process.md](docs/release-process.md) tells what it needs, how the next edition is prepared, and what to do when a source has changed or gone. The repository holds no downloaded data: links with checksums, tables of facts with their sources, and scripts.
+
 ## Working toward the travel canon
 
 The owner and coding agents work in conversation: each question gets the means it needs — a decision, a discussion, desk research, an experiment or code. Results land in fixed places with fixed markings; see [docs/workflow.md](docs/workflow.md). Normative documents change only through an explicit owner decision. Stage 2 design and experiments are allowed; no Stage 2 rule is adopted yet. Start from [docs/status.md](docs/status.md).

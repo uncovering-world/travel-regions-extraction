@@ -33,8 +33,7 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 
 | Rank | Place → political territory | Whose line | Licence |
 |---|---|---|---|
-| 1 | `south-ossetia` → area/south-ossetia | Georgia's official unit "Provisional Administration" (GE48), COD-AB | CC BY-IGO |
-| 1 | `ye-socotra` → rule/ye-socotra | Yemen's governorate of Socotra (YE32), COD-AB | CC BY-IGO |
+| 1 | `ye-socotra` → rule/ye-socotra | Yemen's governorate of Socotra (YEM.022), COD-AB | CC BY-IGO |
 | 1 | `koalou` → area/koalou | Burkina Faso's and Benin's national outlines: the land both include (D061) | CC BY-IGO |
 | 1 | `baikonur` → area/baikonur | the lease treaty's Appendix 2 (Plot No. 1, 31 boundary points, as restated in 2017), transcribed in `documents/`; river edges along OSM's Syr Darya | official treaty text; river edges ODbL 1.0 |
 | 2 | `armistice-no-mans-lands` → area/armistice-no-mans-lands | 1949 armistice lines, US DoS | US government work |
@@ -49,7 +48,7 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | land GADM files under the wrong country: `big-diomede`, `victoria-island-arctic` → RU; `saint-martins-island` → BD; `surin-islands` → TH; `coco-islands` → MM; `nukumanu`, `bougainville-islets` → PG; `reitoru` → PF; `petit-saint-vincent` → VC; `juncal-islands` → UY; `turtle-islands` → PH; `northwestern-hawaiian-islands` → US; `kinmen-matsu-islets`, `kuril-islets` → their areas | the coastline, US DoS | US government work |
 | 2 | towns and exclaves GADM never cut out: `campione-ditalia` → IT; `dhekelia-enclaves` (Ormidhia, Xylotymbou) → CY; `sankovo-medvezhye` → RU; `baarle-belgian-parcels` → BE, `baarle-dutch-parcels` → NL; `macao-bridge-port` → MO | the border nobody contests, US DoS | US government work |
 | 2 | stretches where GADM's coarse border puts a town or a catalogue point in the next country (R060): `tornio` → FI; `gorizia-slovenian-side` → SI; `solinka-polish-side` → PL; `rozok-slovak-side` → SK; `jolfa-iranian-bank` → IR; `hamat-gader` → IL | the border as drawn by US DoS, inside a box | US government work |
-| 3 | `cyprus-buffer-zone`, `northern-cyprus`, `gornja-siga`, `kuril-islands`, `somaliland`, `kalapani` → IN | OpenStreetMap mappers (`northern-cyprus` from a planet extract of 2026-11-15, input kind `osm-pbf-extract`: put the pinned `.osm.pbf` into `cache/` and the build converts it, with pyosmium) | ODbL 1.0 |
+| 3 | `cyprus-buffer-zone`, `northern-cyprus`, `south-ossetia`, `gornja-siga`, `kuril-islands`, `somaliland`, `kalapani` → IN | OpenStreetMap mappers (`northern-cyprus` and `south-ossetia` as of 2026-12-22) | ODbL 1.0 |
 | 3 | `siachen`, `demchok` → area/indian-jammu-kashmir-ladakh | OSM (`siachen` is a line of control, D066: OSM's India–Pakistan Line of Control ways north of the agreed line, along the Saltoro Ridge to the China border, with the glacier as the holder's point; Demchok is OSM's India-controlled western sector) | ODbL 1.0 |
 | 3 | `belize-south-of-sibun` → area/belize-guatemala-claim | OSM: the northern limit of Guatemala's land claim (30 ways of relation 13573970), a line that divides Belize (D066); the claim to the islands has no line in any source, so the cayes stay Belize's | ODbL 1.0 |
 | 3 | `sakteng` → area/sakteng | OSM: the wildlife sanctuary (relation 7094760) | ODbL 1.0 |
@@ -68,9 +67,9 @@ Each row of `sources.csv` gives the publisher, URL, version, feature ids and not
 
 ### Licences
 
-- **ODbL 1.0** (OpenStreetMap contributors; share-alike — a database made from these files must stay under ODbL): `bajo-nuevo`, `bhutan-china-north`, `bird-island`, `cyprus-buffer-zone`, `demchok`, `gornja-siga`, `kalapani`, `kuril-islands`, `penon-de-alhucemas`, `rockall`, `serranilla`, `siachen`, `somaliland`; the river edges of `baikonur`.
+- **ODbL 1.0** (OpenStreetMap contributors; share-alike — a database made from these files must stay under ODbL): `bajo-nuevo`, `bhutan-china-north`, `bird-island`, `cyprus-buffer-zone`, `demchok`, `gornja-siga`, `kalapani`, `kuril-islands`, `penon-de-alhucemas`, `rockall`, `serranilla`, `siachen`, `south-ossetia`, `somaliland`; the river edges of `baikonur`.
 - **US government work**, not subject to US copyright (17 U.S.C. § 105; World Polygons metadata): the 21 rank-2 files.
-- **CC BY-IGO** (HDX COD-AB; attribution required): `south-ossetia`, `ye-socotra`, `koalou`.
+- **CC BY-IGO** (HDX COD-AB; attribution required): `ye-socotra`, `kafia-kingi`, `koalou`.
 - **Official treaty text**, no licence stated: the boundary points of `baikonur`.
 - **Public domain** (Natural Earth): `east-jerusalem`, `shebaa-farms`, `western-sahara-moroccan-controlled`.
 

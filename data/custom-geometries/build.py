@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Rebuild the canon's own geometries from the pinned inputs listed in sources.json.
 
-Every place in sources.json names one input and the features of it that draw the place. The input is taken from
-archive/ (committed copies of the small inputs) or downloaded, put into cache/ (gitignored) and checked against its
-pinned sha256; the selected features are written to the place's
+Every place in sources.json names one input and the features of it that draw the place. The input is downloaded
+into cache/ (gitignored) and checked against its pinned sha256; the selected features are written to the place's
 GeoJSON file unmodified, except that several source features of one place are merged by a plain union, and that an
 OpenStreetMap relation is assembled from its member ways (outer rings minus inner rings). An input of kind
 "document-points" is a committed transcription (documents/) of the boundary points a cited document lists: its ring
@@ -29,7 +28,6 @@ Environment:
 """
 import argparse
 import csv
-import gzip
 import hashlib
 import io
 import json
@@ -51,7 +49,6 @@ from shapely.ops import linemerge, polygonize, substring, unary_union
 
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache"
-ARCHIVE = HERE / "archive"            # copies of the small inputs, since a publisher can take its file away
 USER_AGENT = "travel-regions-extraction custom-geometries build (https://github.com/uncovering-world/travel-regions-extraction)"
 CSV_COLUMNS = ["place", "region", "donors", "remnants_to", "rank", "whose_line", "publisher", "source_url", "version_or_date",
                "feature_id", "licence", "file", "notes"]
@@ -207,10 +204,6 @@ def ensure_input(key: str, spec: dict) -> Path:
         return src
     if spec["kind"] == "document-points":
         path = HERE / spec["path"]
-    elif not path.exists() and (ARCHIVE / spec["cache_file"]).exists():
-        path.write_bytes((ARCHIVE / spec["cache_file"]).read_bytes())
-    elif not path.exists() and (ARCHIVE / (spec["cache_file"] + ".gz")).exists():
-        path.write_bytes(gzip.decompress((ARCHIVE / (spec["cache_file"] + ".gz")).read_bytes()))
     elif not path.exists():
         print(f"fetching {key} …", file=sys.stderr)
         if spec["kind"] == "worldpolygons-gpkg":
@@ -225,12 +218,16 @@ def ensure_input(key: str, spec: dict) -> Path:
             q = "".join(f"{t}(id:{','.join(str(i) for i in ids)});" for t, ids in spec["elements"].items())
             query = f'[out:json][timeout:800][date:"{spec["date"]}"];({q});out meta geom;'
             path.write_bytes(osm_canonical(overpass(spec["endpoints"], query), spec["date"]))
+        elif "hdx" in spec:                 # HDX gives every new edition a new address; the dataset and the file keep theirs
+            found = json.loads(http(f"https://data.humdata.org/api/3/action/package_show?id={spec['hdx']['dataset']}"))
+            path.write_bytes(http(next(r["url"] for r in found["result"]["resources"] if r["name"] == spec["hdx"]["file"])))
         else:
             path.write_bytes(http(spec["url"]))
     digest = sha256_file(path)
     if digest != spec["sha256"]:
         raise SystemExit(f"{key}: {path} has sha256 {digest}, pinned {spec['sha256']}. "
-                         "The publisher's file changed: review it and re-pin in sources.json.")
+                         "The publisher's file changed: compare the outlines it gives and re-pin it in sources.json "
+                         "(docs/release-process.md, When a source has changed).")
     return path
 
 

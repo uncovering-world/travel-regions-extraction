@@ -7,7 +7,7 @@ Framing as in Track Your Regions (`smartFitBounds`): the claimant's country fitt
 Legible: a published minimum legible area, 0.25 cm2 (Vink) or 0.4 cm2 (Cornell), at 96 CSS px to the inch.
 Run from the repository root; needs shapely and pyproj; reads TYR's GADM copy next to this repository.
 """
-import csv, json, math, sqlite3, statistics, struct
+import csv, json, math, sqlite3, statistics, struct, sys
 from collections import defaultdict
 from pathlib import Path
 import shapely
@@ -21,7 +21,9 @@ LEGIBLE = {"Vink 0.25 cm2": math.sqrt(0.25) * PX_PER_CM, "Cornell 0.4 cm2": math
 SCREENS = {"laptop 1200x800": (1200, 800), "large 1600x1000": (1600, 1000), "phone 390x650": (390, 650)}
 merc = lambda la: 6378137 * math.log(math.tan(math.pi / 4 + math.radians(la) / 2))
 
-iso3 = {r["alpha_2"]: r["alpha_3"] for r in csv.DictReader(open(REPO / "experiments/stage1-world-draft/inputs/iso3166-1.csv"))}
+sys.path.insert(0, str(REPO / "data" / "names"))
+import lists  # noqa: E402
+iso3 = {r["alpha_2"]: r["alpha_3"] for r in lists.iso()}
 db = sqlite3.connect(f"file:{REPO.parent}/track-your-regions/deployment/gadm_410.gpkg?mode=ro", uri=True)
 
 

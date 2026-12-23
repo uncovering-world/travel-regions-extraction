@@ -1,0 +1,169 @@
+# How an edition of the political territory set is made
+
+For a person or an agent who has only this repository. Two jobs:
+
+- **[Build](#build-the-edition-that-is-in-the-repository)** the edition the repository describes. Scripts only: one command.
+- **[Prepare](#prepare-the-next-edition)** the next edition. Reading, searching and judging: done by a person or an agent, step by step, before the same command.
+
+```
+published sources ──(links + checksums)──┐
+                                         ├── make ──> package ──> checks ──> release
+tables of facts and judgements ──────────┘
+   ^ found by search, each row with its source and a quoted passage
+```
+
+The repository holds no downloaded data: only links with checksums, tables of what was found and decided, and scripts.
+
+## Build the edition that is in the repository
+
+You need Linux or macOS, Python 3.14 (the pinned versions in `requirements.txt` were tested with it), 12 GB of free disk, 8 GB of free memory and a connection that can download 4 GB. No accounts, no keys.
+
+```bash
+git clone https://github.com/uncovering-world/travel-regions-extraction
+cd travel-regions-extraction
+make from-scratch
+```
+
+It creates `.venv`, deletes every derived file, downloads the sources, runs all steps and compares the result with the committed one. Success is the last line, `N of N derived files are byte for byte the committed ones`, and exit code 0. A line `differs: <file>` names what came out differently. One step, the added land, takes most of the time: about three hours of one processor core, shared by the worker processes (`make from-scratch ARGS="--workers 2"` for a small machine; each worker takes about 1 GB of memory).
+
+| Command | What it does |
+|---|---|
+| `make package` | the same build over what is there; downloads already made are used again |
+| `make compare` | builds nothing; compares what is on disk with the committed package |
+| `make check` | tests, and the package against its [schema](../schemas/political-territory-set/README.md) |
+| `make map` | the built map in a browser (needs Node.js) |
+
+GADM 4.1 is read from `$GADM_GPKG` if you already have `gadm_410.gpkg`. Each step's log is in `experiments/release-draft/cache/make/`. The steps and their order are the list `STEPS` in [make.py](../experiments/release-draft/make.py).
+
+The package is `experiments/release-draft/release/`. `added_land_D081.geojson` (1 GB) is built there but is not in git: it is derived from GADM, whose terms forbid redistribution, so everybody builds it for themselves.
+
+If a download fails or its checksum does not fit, go to [When a source has changed or gone](#when-a-source-has-changed-or-gone).
+
+## Prepare the next edition
+
+Work through the steps in this order; later steps use the results of earlier ones. After each step run the commands named there, look at `git diff`, and commit the tables together with what was regenerated from them. Two rules hold everywhere:
+
+- **Nothing from memory.** A fact is entered only with a source that was opened for this purpose and a passage copied from it. No source: the fact stays out, and the gap is visible.
+- **A rule is not changed on the way.** When a case does not fit the rules of [spec.md](spec.md), write down the case and ask the owner (skill `ctr-decide`).
+
+| | Step | What you judge | How |
+|---|---|---|---|
+| 1 | **Set the day** the edition describes | the day itself (owner) | `RELEASE_YEAR` in `experiments/stage1-list/run.py`, `cutoff` and `release` in `experiments/release-draft/build.py` |
+| 2 | **Newer versions of the sources** | whether to move: never automatic, a decision per source (R045) | the [table of downloads](#where-each-download-is-pinned) |
+| 3 | **Disputed areas**: new ones, ended ones, who holds them, whether people live there, access | every fact | [data/disputed-areas/UPDATING.md](../data/disputed-areas/UPDATING.md) |
+| 4 | **Entry rules** for a part of a country | whether a passage is such a rule and is in force | [data/entry-rules/UPDATING.md](../data/entry-rules/UPDATING.md) |
+| 5 | **Is a claim on paper still pressed?** | which acts of a state count | [below](#5-is-a-claim-still-pressed) |
+| 6 | **The list of territories** | ties between the tables; every line of `outputs/gaps.csv` | [below](#6-the-list-of-territories) |
+| 7 | **What states say** about disputed territories | position and country behind each statement | skill `ctr-positions` ([SKILL.md](../.agents/skills/ctr-positions/SKILL.md)) |
+| 8 | **Land of each territory**: units of GADM, or an outline of our own | the units; the source of the outline | [below](#8-land-of-each-territory) |
+| 9 | **Names, countries, leases, points** | names of places without an ISO code | [below](#9-names-countries-leases-points) |
+| 10 | **Build** | | `make package` |
+| 11 | **Look at the findings of the checks, and at the map** | whether each finding is an error or a fact | [below](#11-findings-and-the-map) |
+| 12 | **Compare with the previous edition** | whether every change has a reason you can name | `git diff <tag of the previous edition> -- experiments/release-draft/release` |
+| 13 | **Release** | the owner's word | [below](#13-release) |
+
+### 5. Is a claim still pressed?
+
+A claim on inhabited land that only stands on paper gives a territory while the claimant raises it: official steps in at least two different years of the last ten (R055). The steps are in `experiments/claim-activity/inputs/steps.csv`.
+
+For every area of kind `paper_claim` in the register: search the claimant's own publications (foreign ministry, parliament, government gazette, official maps), its letters and speeches at the United Nations, and court pleadings, for the years since the last row. One row per step: date, `kind`, `actor` (the office), `what`, `source_url`, `quote`, `evidence`. A step counts when an organ of the state names this land and claims it. Set `use` to the reason when a step is on record but does not count: a personal remark, a party statement, a remark the government disowned, talks that do not name the area. Stop searching a claim when two different years are found; for a claim with fewer, search once more in the claimant's language before leaving it.
+
+`python3 experiments/claim-activity/run.py`
+
+### 6. The list of territories
+
+`python3 experiments/stage1-list/run.py` applies the rules to the tables and writes `outputs/regions.csv`, `special_places.csv`, `markers.csv` and `gaps.csv`. Each line of `gaps.csv` names a missing fact: find it (step 3, 4 or 5) or leave it open. The tables you maintain by hand, all in `experiments/stage1-list/inputs/`:
+
+| Table | Row | From |
+|---|---|---|
+| `links.csv` | a register area is the same place as an ISO entry, a Natural Earth cell or an entry rule | the names and notes of both records; `basis` says which |
+| `claims.csv` | who holds the area, who claims it, who gave its claim up | read from the register's `parties`, `holder` and `contest_ended_by`; `basis_text` is that text. A new or changed register row needs its row here |
+| `no_outline.csv` | the parties state no line, so there is nothing to draw (R047, R058) | the source named in `basis` |
+| `lease_holders.csv` | who runs a leased area | the register |
+| `large_uninhabited.csv` | an uninhabited disputed place of 2,500 km² or more with a known outline (R069) | its area, measured on the outline |
+| `not_a_witness.csv` | an entry rule that does not count | the rule named in `basis` |
+
+`experiments/expedition-regions/inputs/` holds the facts for the mark "expedition" (R060): residents, transport, permits, one source and quote each.
+
+### 8. Land of each territory
+
+`python3 experiments/gadm-binding/run.py` binds a territory to units of GADM by ISO code or by an exact name. Its report lists what it could not bind. For those, and for every name match, read GADM's own names (`NAME_0` to `NAME_5`) at that place:
+
+- the units are the territory: a row in `experiments/gadm-binding/inputs/reviewed.csv` with the units and what you read;
+- a unit also holds land that belongs elsewhere: finer units in `experiments/release-draft/inputs/binding_overrides.csv`;
+- GADM has no such unit: an outline of our own.
+
+**Choosing an outline.** The first of these that has a polygon of the place (R047, D062):
+
+1. a line that a party itself publishes (an official boundary dataset, the annex of a treaty);
+2. a line the parties agreed, drawn by a neutral publisher: World Polygons;
+3. OpenStreetMap: a boundary relation at a stated moment, never "latest";
+4. Natural Earth.
+
+Compare the candidate with the register: its area against `area_km2`, two or three places that must lie inside or outside. Then add a place, and an input if it is new, to `data/custom-geometries/sources.json`; copy a similar entry and change it. `whose_line` says whose line it is, `donors` whose units it may take land from. Run `python3 data/custom-geometries/build.py`.
+
+A territory without an ISO code also needs its Wikidata item: `experiments/outline-sources/inputs/name_ties.csv` (or `item_overrides.csv` when Natural Earth's own link is wrong). Open the item: it must be the land, not the dispute about it. No such item: leave `item` empty and say so in `label`.
+
+### 9. Names, countries, leases, points
+
+| Table | What a new territory needs |
+|---|---|
+| `data/names/common_names.csv` | a readable name when the register's is a description: the title of the English Wikipedia article on the place |
+| `experiments/release-draft/inputs/attribution.csv` | its country, or `none`, with the rule behind it |
+| `experiments/release-draft/inputs/custom_assignments.csv` | the ties of an own outline to its territory, where the file name does not say it |
+| `experiments/release-draft/inputs/leases.csv` | lessee and end of the lease, with source and quote |
+| `experiments/release-draft/inputs/place_points.csv` | a point inside it, from the Wikidata item |
+
+The build stops and names the row when one of them is missing.
+
+### 11. Findings and the map
+
+The checks stop the build when they find something that no row explains. Look at each place on the map (`make map`) or in a picture (`python3 experiments/release-draft/plot_findings.py`), and in the source of the line. If it is an error, correct the binding or the outline. If the world is like that (an exclave, two sources that draw a border differently), add a row with a point and the reason:
+
+- `inputs/known_countries.csv`: GADM and World Polygons put a piece of land in different countries;
+- `inputs/known_fragments.csv`: a detached piece of a territory beside another territory;
+- `inputs/added_land_hand.csv`, `added_land_codes.csv`, `cut_off_hand.csv`: who gets a piece of land that GADM does not draw, when the nearest neighbour is not the answer.
+
+Then look at every territory that is new or changed, whatever the checks say. Never add a row only to make a check pass.
+
+### 13. Release
+
+When the checks pass, `make from-scratch` on a clean clone gives the committed package, and the owner has said to release: set `status` to `release` in `experiments/release-draft/build.py`, rebuild, commit, tag, and write the release notes from the "Known gaps" of the [package's README](../experiments/release-draft/README.md).
+
+## When a source has changed or gone
+
+Every download is pinned by its sha256. A publisher can replace the file or move it; then the script stops and names the file. Never replace the checksum just to go on.
+
+1. **Same file elsewhere?** Look at the publisher's page for the version, then for an archived copy (`https://web.archive.org/cdx/search/cdx?url=<address>&output=json`; status 200, not 302). If the sha256 is the pinned one, change only the address.
+2. **A newer version of it.** Download it to a temporary folder. Codes and property names may have changed, so find the features by name. Compare every outline we take from it with the one in the repository: the area of the symmetric difference, and where it lies.
+   - no difference: change address, checksum, version, date read and feature ids;
+   - a difference: look at where it is. A better drawing of the same line: re-pin and say so in the place's `notes`. Another line: that is a change of the edition, and it needs a reason other than "the file changed".
+3. **The place is no longer in it, or the source is gone.** Take the next source in the ranking above, compare as in 2, and write in `notes` what stood there before and by how much it differs.
+4. Rebuild, run the checks and look at the place on the map.
+
+Example, 2026-12-23: OCHA republished its boundaries of Yemen, Sudan and Georgia. Socotra was the same line under a new code (`YE32` became `YEM.022`). Sudan's border moved by 137 km² at Kafia Kingi. Georgia's file no longer had South Ossetia as a unit, so its outline now comes from OpenStreetMap; the two differ by 101 of 3,860 km².
+
+### Where each download is pinned
+
+| Source | Pinned in |
+|---|---|
+| GADM 4.1 | `GADM_URL`, `GADM_SHA256` in `experiments/release-draft/make.py` |
+| World Polygons 11.4, OpenStreetMap, OCHA boundaries, Natural Earth disputed areas | `inputs` in `data/custom-geometries/sources.json` |
+| Natural Earth countries and points of view | `experiments/stage1-world-draft/inputs/sources.json`; `NE_URL` in `data/disputed-areas/refresh_machine.py` and `experiments/outline-sources/run.py` |
+| UCDP conflicts | `experiments/settling-rule/inputs/sources.json` |
+| ISO 3166-1, CLDR names | `data/names/lists.py` |
+| Wikipedia revisions, UN votes | `data/state-positions/lists.json`, `data/entry-rules/sources.json`, `WIKIPEDIA_REVISION` in `data/disputed-areas/discover.py` |
+
+The last row is read only while preparing an edition; the build does not need it.
+
+## What cannot be repeated exactly
+
+The build gives the same bytes. The search behind the tables does not: another person or agent finds other pages and words a fact differently. What can be repeated is the check: every fact carries its source and passage, and these commands open the sources again and look for the passages:
+
+```bash
+python3 data/disputed-areas/verify_quotes.py
+python3 data/entry-rules/verify_facts.py
+python3 data/state-positions/check.py --verify
+```
+
+Two checks compare the package with the places of Track Your Regions, whose catalogue is not public: `check_points.py` and `points_outside_gadm.py`. Nothing in the package depends on them, and the build skips them.

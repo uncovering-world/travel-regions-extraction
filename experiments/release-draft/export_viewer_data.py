@@ -19,6 +19,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import release_views  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "data" / "names"))
+import lists  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
@@ -254,7 +256,7 @@ def main() -> None:
     rows = {r["region_id"]: r for r in read(ROOT / "release" / "regions.csv")}
     listed = {r["id"]: r for r in read(REPO / "experiments" / "stage1-list" / "outputs" / "regions.csv")}
     membership = read(ROOT / "release" / "membership.csv")
-    a3 = {c["alpha_2"]: c["alpha_3"] for c in json.loads((REPO / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
+    a3 = {c["alpha_2"]: c["alpha_3"] for c in lists.iso()}
     rules = anchors()
 
     sources = {s["source_id"]: s for s in read(REPO / "data" / "disputed-areas" / "sources.csv")}

@@ -5,8 +5,9 @@
     python experiments/release-draft/make.py              # build over what is there; the caches make it faster
     python experiments/release-draft/make.py --compare    # only compare what is on disk with the committed package
 
-What goes in: the committed tables (facts, judgements), the committed copies of small sources, and four files this
-script or its steps download and check by sha256: GADM 4.1, World Polygons 11.4, Natural Earth 5.1.2, UCDP 26.1.
+What goes in: the committed tables (facts, judgements) and what the steps download and check by sha256: GADM 4.1, World
+Polygons 11.4, Natural Earth 5.1.2, UCDP 26.1, OpenStreetMap, OCHA's boundaries, ISO 3166-1, CLDR. docs/release-process.md
+tells what a person or an agent does before this script, and what to do when a download fails.
 What comes out: release/, the outputs/ of the steps, data/custom-geometries/*.geojson and the schema's sample. At the
 end every derived file is compared with the committed one, byte by byte; added_land_D081.*, which is not in git, by the
 hashes in the committed manifest. Exit code 1: something differs.

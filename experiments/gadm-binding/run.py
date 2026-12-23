@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sqlite3
+import sys
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -23,7 +24,8 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 GADM = Path(os.environ.get("GADM_GPKG", REPO.parent / "track-your-regions" / "deployment" / "gadm_410.gpkg"))
 GADM_SHA256 = "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2"
-ISO = REPO / "data" / "names" / "iso_3166-1.json"
+sys.path.insert(0, str(REPO / "data" / "names"))
+import lists  # noqa: E402
 
 
 def read(path: Path) -> list[dict]:
@@ -52,7 +54,7 @@ def main() -> None:
         for block in iter(lambda: handle.read(1 << 24), b""):
             head.update(block)
     if head.hexdigest() != GADM_SHA256:
-        print(f"WARNING: GADM sha256 {head.hexdigest()} differs from the recorded one")
+        raise SystemExit(f"{GADM} is not the pinned file of GADM 4.1 (sha256 {head.hexdigest()})")
     db = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
     units = db.execute("select distinct GID_0, NAME_0, COUNTRY, GOVERNEDBY, SOVEREIGN, DISPUTEDBY, GID_1, NAME_1, "
                        "VARNAME_1, GID_2, NAME_2, VARNAME_2, GID_3, NAME_3 from gadm_410").fetchall()
@@ -64,7 +66,7 @@ def main() -> None:
             for n in names:
                 if gid and n and fold(n):
                     by_name[(g0, fold(n))].add((f"GID_{level}", gid))
-    alpha3 = {c["alpha_2"]: c["alpha_3"] for c in json.loads(ISO.read_text())["3166-1"]}
+    alpha3 = {c["alpha_2"]: c["alpha_3"] for c in lists.iso()}
 
     regions = read(REPO / "experiments" / "stage1-list" / "outputs" / "regions.csv")
     census = {r["id"]: r for r in read(REPO / "data" / "entry-rules" / "census.csv")}

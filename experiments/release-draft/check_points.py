@@ -25,6 +25,8 @@ from pathlib import Path
 import shapely
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "data" / "names"))
+import lists  # noqa: E402
 from added_land_D081 import GADM, ROOT, WP, gpkg_geometry, own_geometries, regions_of_rows  # noqa: E402
 
 TREE = None                # the points; the workers get them by fork
@@ -61,7 +63,7 @@ def main() -> int:
             if held.get(int(i), "") in clip.get(region, set()) | {""}:
                 held[int(i)] = region
     alpha2 = {c["alpha_3"]: c["alpha_2"] for c in
-              json.loads((ROOT.parents[1] / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
+              lists.iso()}
     country = {r["region_id"]: {r["controller"], r["country_code"], r["region_id"], *r["claimants"].split()}
                for r in csv.DictReader((ROOT / "release" / "regions.csv").open(encoding="utf-8"))}
     state = {"AX": "FI", "EH": "MA", "SJ": "NO"}   # drawn by World Polygons as a part of its state

@@ -61,15 +61,15 @@ INPUTS = [
     "experiments/stage1-list/inputs/claims.csv",
     "data/custom-geometries/sources.json",
     "experiments/expedition-regions/outputs/summary.json",
-    "data/names/cldr-48.0.0-en-territories.json",
     "data/names/common_names.csv",
-    "data/names/iso_3166-1.json",
+    "data/names/lists.py",
     "docs/spec.md",
 ]
 
 
-sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(ROOT), str(REPO / "data" / "names")]
 import check_package  # noqa: E402
+import lists  # noqa: E402
 import positions  # noqa: E402
 
 FORMAT = "1.0.0"
@@ -165,7 +165,7 @@ def main() -> None:
     def single(holder: str) -> bool:
         return holder not in ("", "none", "unclear") and not holder.startswith("split")
     iso_names = {c["alpha_2"]: c.get("common_name", c["name"]) for c in
-                 json.loads((REPO / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
+                 lists.iso()}
     ids = {r["id"] for r in regions}
     gaps = []
 
@@ -365,8 +365,7 @@ def main() -> None:
     (OUT / "political_territory_set.json").write_text(json.dumps(tree, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     # the common name of every region (R062, D076): CLDR for coded regions, else a listed Wikipedia title, else the
     # register name
-    cldr = json.loads((REPO / "data" / "names" / "cldr-48.0.0-en-territories.json").read_text())
-    cldr = cldr["main"]["en"]["localeDisplayNames"]["territories"]
+    cldr = lists.cldr()
     listed = {r["region_id"]: r["common_name"] for r in read("data/names/common_names.csv")}
     for r in table:
         rid = r["region_id"]
