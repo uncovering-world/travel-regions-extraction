@@ -31,6 +31,34 @@ In the whole run from nothing, which comes after these tests, no table is given:
 
 Limits: both readers are the same model, so they can share an error; the agents run in a session that knows the project's name, and they are told not to open it.
 
+## Result
+
+### Round 1, 2026-12-23: the definitions as they stood
+
+24 places, two readers (`outputs/round1_differences.csv`).
+
+| Field | The two readers agree | and with the register |
+|---|---|---|
+| kind (ten values) | 23 of 24 | 18 |
+| inhabited | 21 | 14 |
+| holder | 22 | 15 |
+| claimants | 22 | 18 |
+| pressed | 6 of 7 | 3 |
+| outline | 20 | 16 |
+| **territory or not** | **21** | 20 |
+
+88% agree on the outcome; 95% was asked for. The register looks worse than it is: most of its differences are empty cells ("unknown") that both readers could fill. The three places with a different outcome, and the words that let it happen:
+
+- *Sapodilla Cayes*: "whether civilians live there" did not say whether lighthouse keepers and rangers count.
+- *Mazraat Deir al-Ashayer*: "the parties state a line" did not say whether two competing lines are a line.
+- *Saudi–Emirati border*: "an official step" did not say whether an act about the sea beside the land counts.
+
+Others that did not change the outcome this time: no rule for sources that contradict each other (Artsvashen: abandoned or settled), nor for one place held by two parties at once.
+
+**The kind is not needed.** The rules use ten kinds, whose definitions overlap ("choose by what a person standing there would meet"). [process/3-facts.md](../../process/3-facts.md) asks plain questions instead, and [process/4-decide.py](../../process/4-decide.py) decides from them. On the register's own facts it gives the present list for 190 of 194 areas (`against_register.py`; claims other than paper claims taken as kept up, because their acts were not collected). The four others are places taken by force where no resident is known: Ankoko Island, the Gazakh exclaves, La Güera, the Shebaa Farms. Today they are territories, because the residents test is not applied to land taken by force. Whether it should be is the owner's decision.
+
+**What the readers found that the register lacks:** the International Court of Justice gave judgment on the Sapodilla Cayes on 2026-03-19; the register still calls the case pending. Tonga is the last to have enforced its rule on Minerva Reefs (2011), where the register knows no holder.
+
 ## Status
 
-Running.
+Round 2 is running: other places, the pages of `process/`, and as the whole task "do step 3".

@@ -2,40 +2,66 @@
 
 **Under test** (`experiments/rule-agreement` in the project): the wording changes where two people who followed it came to different results.
 
-For each row of `places.csv` find out the facts below as they stand today.
-## Fields
+For each row of `places.csv` with a number from 1 to 7 in `questions`, answer the questions of part A; for each row with the number 8, those of part B; for a row with both, both.
 
-**kind**: the nature of the situation, one of:
+## A. Whose land
 
-- `own_regime`: a regime on the ground distinct from both sides' ordinary territory: UN buffer zones, demilitarised zones, neutral zones, condominiums.
-- `lease_or_base`: foreign jurisdiction by lease or treaty.
-- `de_facto_state`: a self-governing entity the claimant does not recognise.
-- `occupied_or_annexed`: controlled by one state, widely regarded as another's or as occupied.
-- `paper_claim`: ordinary territory of the administering state that another state claims.
-- `islets_for_maritime_zone`: small islands or reefs disputed mainly for the sea around them.
-- `line_position`: both sides agree a border exists here and disagree where the line runs.
-- `no_agreed_boundary`: a boundary must exist here, between states that each hold territory on their side, but no line has been agreed or defined for this stretch. The area is not unclaimed: it will be somebody's once the line exists.
-- `unclaimed`: no state claims the area.
-- `resolved_recently`: settled since 2015.
+Write one row for each place and field.
 
-When an area fits two kinds, choose by what a person standing there would meet (a distinct regime outranks a claim on paper).
+**`civilians`**: does anybody have a home there? `yes` or `no`.
 
-**inhabited**: `yes`, `no` or `garrison_only`. Whether civilians live there.
+- `yes`: a census, an official count or a report by someone who was there names residents, or a village that is lived in, in the last ten years.
+- `no`: a source says that the place is uninhabited, abandoned or under water; or it names only people who are there for their work: soldiers, police, scientists, rangers, lighthouse keepers, crews and workers on shifts, however long they stay.
+- No source says anything about it: `unknown`. Do not conclude `no` from silence.
 
-**holder**: the party whose officers can in practice admit a civilian to the area, refuse one and remove one. Rules a party issues for the area but cannot enforce there do not count. Where this does not tell the parties apart, the party that provides civil administration to the residents; if there is none, `none`. Where parts are held by different parties: `split`. ISO 3166-1 alpha-2 code; an entity without a code by its name.
+**`holder`**: who runs it? The state or authority whose police, soldiers, border guards or officials are on the land; if nobody is there, the one that last sent its officials or ships to enforce its rule. Code of ISO 3166-1 (two letters); an authority without a code by its usual English name.
 
-**claimants**: every state other than the holder that claims the area or a part of it today, ISO codes separated by spaces, in alphabetical order; empty if none. A claim counts until its state renounces it by an act in force.
+- Peacekeepers and observers sent by an international organisation are not a holder.
+- Two of them, each in a part of its own: `split`, and name the parts in `doubt`. Two of them in the same part, or nobody ever: `none`.
 
-**pressed** (only if kind is `paper_claim`): `yes` if the claimant raised the claim by an official step (a law, an official map, a court case, a protest or letter to an international body, a statement of its government) in at least two different years of the last ten; else `no`.
+**`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is one of them if it says so. Codes in alphabetical order, separated by spaces; `none` if there is none.
 
-**outline**: `yes` if the parties state a line that is the limit of the area (a ceasefire line, a treaty line, an administrative border named in the claim, an island's shore); `no` if not, or if the line is a moving front.
+- A claim ends only by a treaty in force, by a law, or by a judgment that decides whose the land is, once that is binding on the claimant. Remarks by a politician do not end it.
+- A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
 
-## Rules
+**`act`**: for each claimant that is not the holder: when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. If you do not find them after one search with the name of the place and the claimant's foreign ministry, one with the United Nations, one in the claimant's language, stop too, and write the acts that you found.
 
-- Nothing from memory. A value needs a source you opened and a passage copied word for word from its text. No source found: value `unknown`.
-- Sources: the parties' official pages and UN documents first; then Wikipedia (link to the revision you read, with `oldid`); then reputable press or research.
-- A search tool's summary is not a source. Open the page and copy from its text (for example with curl).
+- An act is: a law, decree or official map issued in that year; an application, written pleading or hearing before an international court, each in its year; a letter, note or speech to another state or an international organisation; a statement or press release of the head of state, the government, the foreign ministry, or a resolution of parliament.
+- It names the place, or a wider piece of land that the place is part of. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
+
+**`line`**: could you draw the edge of the place on a map? `yes` or `no`.
+
+- `yes`: the place is an island, a rock or a reef (its shore is the edge); or a treaty, a ceasefire, an official map or an administrative border gives the edge; or each side states a line of its own and the place is the land between them.
+- `no`: sources give only a name, a direction or a size; or the edge is a front that still moves.
+- If only a part of the place has such an edge, answer for the whole and name the part in `doubt`.
+
+**`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`.
+
+**`zone`**: `yes` if an agreement or a resolution of the United Nations, in force today, makes this land a zone in which neither side's ordinary rule applies (buffer, demilitarised, neutral, run jointly). Otherwise `no`.
+
+## B. Who may enter
+
+**`rule`**: what does an ordinary foreign visitor, travelling alone, need for this part of the country that they do not need for the rest, or need not have although the rest asks for it? One of `visa`, `permit`, `visa_free`, `stay_limit`, `closed`, `none`.
+
+- `none` if it concerns only: a fee; customs or tax; people in transit; organised groups; residents of the border area; residents or workers; one's own citizens.
+- A place that can be reached only by booking with a tour company is `permit`.
+
+**`in_force`**: `yes` if a source of the last twelve months, or the text of the law as it stands today, has the rule; else `no`. **`since`**: the year in which it began.
+
+**`unit`**: which part of the country does the rule cover? `top` if it is exactly one whole unit of the first level below the state; `detached` if it is a smaller unit that is an island or has no land connection with the rest of the country, and the rule is made for it by name, not for a list of such places; `several` if it is several units of the first level; `other` for everything else.
+
+## Sources
+
+1. Use the newest source that speaks about the day of the edition, not the most famous one. Where two sources disagree, the one whose observation is later wins; where both are from the same year, the one that was there or the authority concerned wins over one that repeats others. Name the losing source in `doubt`.
+2. Wikipedia is a way in and may be quoted (with the address of the revision you read, `oldid`), but follow its footnote when the fact decides something and the footnote can be opened.
+3. An old source is better than none: write its year in `doubt`.
 
 ## Result
 
-`facts.csv` with the columns `place,field,value,source_url,quote,doubt`: one row for each place and field. `doubt` is empty, or says in one sentence which other value you considered and which words of this guide left it open.
+`facts.csv`: `place,field,value,source_url,quote,doubt`. `place` is the name in `places.csv`, or its number if it has one.
+
+## Check
+
+- Every place has exactly one row for `civilians`, `holder`, `claimants`, `line`, `owner`, `zone`, and/or for `rule`, `in_force`, `since`, `unit`. `act` may have none or several.
+- Every quote is on the page that its row names: open each page again with a script and look for the passage.
+- `python3 process/4-decide.py --check facts.csv` finds no unknown value.

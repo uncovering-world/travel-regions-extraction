@@ -1,0 +1,48 @@
+field,place,area,reader_a,reader_b,register
+kind,p05,rukwanzi-semliki,line_position,line_position,own_regime
+kind,p06,azad-kashmir,occupied_or_annexed,paper_claim,paper_claim
+kind,p10,sapodilla-cayes,paper_claim,paper_claim,islets_for_maritime_zone
+kind,p11,isla-brasilera,paper_claim,paper_claim,line_position
+kind,p16,point-20,paper_claim,paper_claim,no_agreed_boundary
+kind,p23,mazraat-deir-al-ashayer,line_position,line_position,no_agreed_boundary
+inhabited,p01,doumeira,garrison_only,garrison_only,unknown
+inhabited,p03,artsvashen,no,yes,yes
+inhabited,p04,azerbaijani-held-armenian-border-areas,garrison_only,garrison_only,unknown
+inhabited,p08,moldauhafen,no,no,unknown
+inhabited,p10,sapodilla-cayes,no,yes,no
+inhabited,p15,suleyman-shah-tomb,garrison_only,garrison_only,unknown
+inhabited,p16,point-20,no,no,unknown
+inhabited,p18,ta-muen-thom-emerald-triangle,garrison_only,garrison_only,unknown
+inhabited,p19,doi-lang,garrison_only,unknown,unknown
+inhabited,p24,saudi-uae-border,yes,yes,unknown
+holder,p05,rukwanzi-semliki,split,split,unclear
+holder,p07,abyei,split,split,unclear
+holder,p12,somaliland,Somaliland,Somaliland,area/somaliland
+holder,p17,ladakh-lac-buffer-zones,split,split,unclear
+holder,p18,ta-muen-thom-emerald-triangle,TH,TH,unclear
+holder,p19,doi-lang,TH,split,TH
+holder,p21,spratly-islands,split,split,split:CN TW VN PH MY
+holder,p22,minerva-reefs,TO,TO,unclear
+holder,p23,mazraat-deir-al-ashayer,split,SY,LB
+claimants,p09,aves-island,DM,DM,
+claimants,p18,ta-muen-thom-emerald-triangle,KH,KH,KH TH
+claimants,p19,doi-lang,MM,MM TH,MM
+claimants,p21,spratly-islands,BN CN MY PH TW VN,BN CN MY PH TW VN,CN TW VN
+claimants,p22,minerva-reefs,FJ,FJ,FJ TO
+claimants,p23,mazraat-deir-al-ashayer,LB SY,LB,SY
+pressed,p10,sapodilla-cayes,yes,yes,
+pressed,p11,isla-brasilera,no,no,
+pressed,p16,point-20,no,no,
+pressed,p24,saudi-uae-border,yes,no,yes
+outline,p01,doumeira,yes,no,yes
+outline,p15,suleyman-shah-tomb,no,no,yes
+outline,p17,ladakh-lac-buffer-zones,no,no,yes
+outline,p18,ta-muen-thom-emerald-triangle,yes,no,yes
+outline,p19,doi-lang,yes,no,yes
+outline,p21,spratly-islands,no,no,yes
+outline,p23,mazraat-deir-al-ashayer,yes,no,yes
+outline,p24,saudi-uae-border,yes,yes,no
+territory,p10,sapodilla-cayes,no,yes,no
+territory,p21,spratly-islands,no,no,yes
+territory,p23,mazraat-deir-al-ashayer,yes,no,no
+territory,p24,saudi-uae-border,yes,no,no

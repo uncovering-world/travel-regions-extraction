@@ -1,0 +1,49 @@
+"""Step 4 of the process, on invented places."""
+import importlib.util
+from pathlib import Path
+
+import pytest
+
+SPEC = importlib.util.spec_from_file_location("decide", Path(__file__).resolve().parents[1] / "process" / "4-decide.py")
+step = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(step)
+CLAIMED = {"civilians": "yes", "holder": "XA", "claimants": "XA XB", "line": "yes", "zone": "no", "owner": "-",
+           "act": ["XB 2029-03-01", "XB 2024"]}
+RULE = {"rule": "permit", "in_force": "yes", "since": "2010", "unit": "top"}
+
+
+def answer(base, **change):
+    f = {k: v if isinstance(v, list) else [v] for k, v in {**base, **change}.items()}
+    return step.decide(f, 2030)[0]
+
+
+@pytest.mark.parametrize("change, expected", [
+    ({}, "territory"),
+    ({"civilians": "no"}, "no"),
+    ({"civilians": "unknown"}, "no"),
+    ({"civilians": "no", "area_km2": "2500"}, "territory"),
+    ({"line": "no"}, "no"),
+    ({"act": ["XB 2029-03-01", "XB 2029-08-01"]}, "no"),       # two acts in one year
+    ({"act": ["XB 2029", "XB 2020"]}, "no"),                   # the older one is out of the ten years
+    ({"act": ["XB 2029", "XB 2021"]}, "territory"),
+    ({"act": ["XB 2029", "XC 2024"], "claimants": "XA XB XC"}, "no"),   # each claimant for itself
+    ({"claimants": "XA", "act": []}, "no"),
+    ({"claimants": "none", "holder": "none", "civilians": "no", "act": []}, "territory"),
+    ({"zone": "yes", "holder": "none", "act": []}, "territory"),
+    ({"zone": "yes", "holder": "none", "civilians": "no"}, "no"),
+    ({"owner": "XC", "claimants": "XC", "act": []}, "territory"),
+    ({"owner": "XC", "claimants": "XC", "act": [], "civilians": "no"}, "no"),
+])
+def test_whose(change, expected):
+    assert answer(CLAIMED, **change) == expected
+
+
+@pytest.mark.parametrize("change, expected", [
+    ({}, "territory"), ({"unit": "detached"}, "territory"), ({"unit": "several"}, "no"), ({"unit": "other"}, "no"),
+    ({"in_force": "no"}, "no"), ({"since": "2030"}, "no"), ({"since": "unknown"}, "no"), ({"rule": "none"}, "no")])
+def test_entry(change, expected):
+    assert answer(RULE, **change) == expected
+
+
+def test_a_place_with_both_may_become_a_territory_by_its_entry_rule():
+    assert answer({**CLAIMED, **RULE}, act=[]) == "territory"
