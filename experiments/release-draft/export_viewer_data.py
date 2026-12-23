@@ -254,7 +254,7 @@ def main() -> None:
     rows = {r["region_id"]: r for r in read(ROOT / "release" / "regions.csv")}
     listed = {r["id"]: r for r in read(REPO / "experiments" / "stage1-list" / "outputs" / "regions.csv")}
     membership = read(ROOT / "release" / "membership.csv")
-    a3 = {c["alpha_2"]: c["alpha_3"] for c in json.loads(Path("/usr/share/iso-codes/json/iso_3166-1.json").read_text())["3166-1"]}
+    a3 = {c["alpha_2"]: c["alpha_3"] for c in json.loads((REPO / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
     rules = anchors()
 
     sources = {s["source_id"]: s for s in read(REPO / "data" / "disputed-areas" / "sources.csv")}

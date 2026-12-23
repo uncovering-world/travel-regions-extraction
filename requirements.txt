@@ -1,0 +1,7 @@
+# What the release was built with, on Python 3.14. shapely's wheel carries GEOS 3.14.1 and pyproj's PROJ 9.8.1: another
+# GEOS may round a cut differently, and the comparison at the end of make.py would show it.
+shapely==2.2.0
+pyproj==3.8.0
+numpy==2.5.5
+matplotlib==3.11.2
+pytest==9.2.0

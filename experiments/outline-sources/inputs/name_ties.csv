@@ -3,6 +3,7 @@ area/abu-musa,Abu Musa,Q167217,Abu Musa Island,"Disputed territory in the persia
 area/ankoko-island,Ankoko Island,Q2711269,Ankoko Island,Island located at the confluence of the Cuyuni River and Wenamu River,2026-11-21
 area/artsvashen,Artsvashen,Q514729,Artsvashen,village in the Gegharkunik Province of Armenia,2026-11-21
 area/baikonur,Baikonur Cosmodrome and city,Q165413,Baikonur,"city in Kazakhstan, administered by Russia (the lease also covers the cosmodrome, Q177477)",2026-10-04
+area/belize-guatemala-claim,Belize south of the Sibun River,,,no item for the land; Q4883000 is the dispute,2026-12-23
 area/diego-garcia,Diego Garcia base,Q184851,Diego Garcia,Chagos atoll in the Indian Ocean,2026-10-04
 area/essequibo,Guayana Esequiba,Q816253,Guayana Esequiba,"Territory west of the Essequibo River, controlled by Guyana; claimed by Venezuela",2026-11-21
 area/gazakh-exclaves,"Barkhudarli, Sofulu and Yukhari Askipara",,,no item covers the region (searched 2026-11-21),2026-11-21
@@ -23,10 +24,12 @@ area/moldauhafen,Moldauhafen and Saalehafen,Q280224,Moldauhafen,lot in the port 
 area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",,,no item covers the region (searched 2026-11-21),2026-11-21
 area/rukwanzi-semliki,Rukwanzi Island,Q1714359,Rukwanzi Island,island in Democratic Republic of the Congo,2026-10-04
 area/russian-ranges-kazakhstan,Russian-leased military test ranges in Kazakhstan,Q782082,Sary Shagan,one of the ranges,2026-10-04
+area/sakteng,Sakteng Wildlife Sanctuary,Q4405530,Sakteng Wildlife Sanctuary,wildlife and yeti sanctuary in Bhutan,2026-12-23
 area/tigri,New River Triangle,Q5671580,Tigri Area,disputed area between Guyana and Suriname,2026-11-21
 area/tiwinza,Tiwinza,Q124045778,Tiwinza area,,2026-10-04
 area/transnistria,Transnistria,Q907112,Transnistria,unrecognized state in the international borders of Moldova,2026-10-04
 area/transnistria-security-zone,Dniester Security Zone,,,no item found,2026-10-04
+area/tunbs,Greater and Lesser Tunb,Q1475754,Greater and Lesser Tunbs,two islands in the Persian Gulf,2026-12-23
 area/undof-zone,UNDOF area of separation,,,no item found,2026-10-04
 area/varosha,Varosha,Q75666,Varosha,human settlement in Cyprus,2026-10-04
 rule/au-macquarie-island,Macquarie Island,Q46650,Macquarie Island,sub-Antarctic island of Australia,2026-10-04
@@ -54,6 +57,7 @@ rule/sh-ascension,Ascension Island,Q46197,Ascension Island,"equatorial island in
 rule/sh-saint-helena,Saint Helena,Q34497,Saint Helena,island in the South Atlantic Ocean,2026-10-04
 rule/sh-tristan-da-cunha,Tristan da Cunha,Q220982,Tristan da Cunha,South Atlantic island group,2026-10-04
 rule/sj-jan-mayen,Jan Mayen,Q14056,Jan Mayen,"island in the Arctic Ocean, part of Norway",2026-10-04
+rule/so-puntland,Puntland,Q485112,Puntland,semi-autonomous state that considers itself to be part of Somalia,2026-12-23
 rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast,Q207319,Gorno-Badakhshan Autonomous Region,autonomous region of Tajikistan,2026-10-04
 rule/tw-penghu,Penghu County,Q198525,Penghu County,county of Taiwan,2026-10-04
 rule/tz-zanzibar,Zanzibar,Q1774,Zanzibar Islands,semi-autonomous part of Tanzania,2026-10-04

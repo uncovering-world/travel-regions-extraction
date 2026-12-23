@@ -61,7 +61,7 @@ def main() -> int:
             if held.get(int(i), "") in clip.get(region, set()) | {""}:
                 held[int(i)] = region
     alpha2 = {c["alpha_3"]: c["alpha_2"] for c in
-              json.loads(Path("/usr/share/iso-codes/json/iso_3166-1.json").read_text())["3166-1"]}
+              json.loads((ROOT.parents[1] / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
     country = {r["region_id"]: {r["controller"], r["country_code"], r["region_id"], *r["claimants"].split()}
                for r in csv.DictReader((ROOT / "release" / "regions.csv").open(encoding="utf-8"))}
     state = {"AX": "FI", "EH": "MA", "SJ": "NO"}   # drawn by World Polygons as a part of its state

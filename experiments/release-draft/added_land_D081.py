@@ -29,6 +29,8 @@ import pickle
 import sqlite3
 import time
 from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
+from multiprocessing import get_context
 from pathlib import Path
 
 import shapely
@@ -214,13 +216,140 @@ def write_summary(args, rows, pieces, how, parts_seen, below_n, below_km2, t0) -
                "snap_deg": SNAP, "tile_deg": TILE, "geos": ".".join(map(str, shapely.geos_version)),
                "inputs": {"WorldPolygons11_4.gpkg": sha256(WP) if not args.bbox else "(sample)",
                           "gadm_410.gpkg size": GADM.stat().st_size},
-               "seconds": round(time.time() - t0)}
+               }
     if args.changed:
         last = json.loads((out / f"added_land_D081{args.out_suffix}.json").read_text())
         summary["changed_since_full_run"] = sorted({*last.get("changed_since_full_run", []), *args.changed.split(",")})
     (out / f"added_land_D081{args.out_suffix}.json").write_text(json.dumps(summary, indent=1) + "\n")
-    print(json.dumps(summary, indent=1))
+    print(json.dumps(summary, indent=1), f"{time.time() - t0:.0f} s")
 
+
+
+class Land:
+    """GADM, World Polygons and the own outlines, opened once in every process."""
+
+    def __init__(self, region_of, region_of_country, outlines, own_land):
+        self.gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
+        self.region_of, self.region_of_country = region_of, region_of_country
+        self.outlines, self.own_land = outlines, own_land
+        self.outline_tree = shapely.STRtree([g for g, _ in outlines])
+        self.land_tree = shapely.STRtree(own_land)
+        self.cache = {}
+        self.wp_codes = {}
+
+    def unit(self, fid):
+        if fid not in self.cache:
+            if len(self.cache) > 400:
+                self.cache.clear()
+            self.cache[fid] = shapely.make_valid(gpkg_geometry(
+                self.gadm.execute("select geom from gadm_410 where fid = ?", (fid,)).fetchone()[0]))
+        return self.cache[fid]
+
+    def units_meeting(self, g):
+        x0, y0, x1, y1 = g.bounds
+        fids = [fid for (fid,) in self.gadm.execute(
+            "select id from rtree_gadm_410_geom where minx <= ? and maxx >= ? and miny <= ? and maxy >= ?",
+            (x1, x0, y1, y0))]
+        return [(fid, self.unit(fid)) for fid in fids]
+
+    @staticmethod
+    def clipped(g, bounds, pad=1e-4):
+        """g cut to a box around bounds: a huge unit (Antarctica, Russia) is never used whole."""
+        x0, y0, x1, y1 = bounds
+        return shapely.clip_by_rect(g, x0 - pad, y0 - pad, x1 + pad, y1 + pad)
+
+    def uncovered(self, part):
+        cover = [u for _, u in self.units_meeting(part)] + [self.own_land[i] for i in self.land_tree.query(part)]
+        cover = [c for c in (self.clipped(u, part.bounds) for u in cover) if not c.is_empty and c.intersects(part)]
+        return shapely.difference(part, shapely.union_all(cover)) if cover else part
+
+    # assign each piece (D081); the finest GADM unit it attaches to, within its region, by the same rule
+    def gid(self, fid):
+        return next(g for g in reversed(self.gadm.execute(
+            "select GID_0, GID_1, GID_2, GID_3, GID_4, GID_5 from gadm_410 where fid = ?", (fid,)).fetchone()) if g)
+
+    def nearest_unit(self, p, reg):
+        for pad in (0.05, 0.5, 2.0, 8.0):
+            near = [(shapely.distance(p, u), ufid) for ufid, u in self.units_meeting(p.buffer(pad))
+                    if self.region_of.get(ufid) == reg]
+            if near:
+                return min(near)[1]
+        return None
+
+    def code_region(self, c, p):
+        if c in self.region_of_country:
+            return self.region_of_country[c], "country_code", c
+        if c in self.wp_codes and self.wp_codes[c][1].intersects(p.representative_point()):
+            return self.wp_codes[c][0], "country_code", self.wp_codes[c][2]
+        return None
+
+
+LAND: Land                 # the workers' own copy, set by start()
+
+
+def start(*args) -> None:
+    global LAND
+    LAND = Land(*args)
+    for c, (region, wkb, how) in WP_CODES.items():
+        feature = shapely.from_wkb(wkb)
+        shapely.prepare(feature)
+        LAND.wp_codes[c] = (region, feature, how)
+
+
+WP_CODES = {}
+
+
+def cut(job):
+    """What no GADM unit and no own land covers of one tile of a World Polygons part."""
+    wkb, tag = job
+    return tag, [shapely.to_wkb(p) for p in polygons(LAND.uncovered(shapely.from_wkb(wkb)))
+                 if not shapely.buffer(p, -SNAP / 2).is_empty]     # narrower than the snapping distance: one line drawn twice
+
+
+def assign(piece) -> dict:
+    """The region of a piece of land (D081), and the GADM unit it attaches to."""
+    wkb, c = piece
+    p = shapely.from_wkb(wkb)
+    lat = p.representative_point().y
+    edge = p.boundary
+    near = edge.buffer(EDGE)
+    border, unit_border = defaultdict(float), defaultdict(float)
+    own_near = LAND.outline_tree.query(near)
+    for i in own_near:
+        g, reg = LAND.outlines[i]
+        g = LAND.clipped(g, p.bounds)
+        border[reg] += metres(shapely.intersection(edge, g.buffer(EDGE)).length, lat)
+    inside_own = (shapely.union_all([LAND.clipped(LAND.outlines[i][0], p.bounds) for i in own_near])
+                  if len(own_near) else None)
+    for ufid, u in LAND.units_meeting(near):
+        if ufid not in LAND.region_of:
+            continue
+        u = LAND.clipped(u, p.bounds)
+        if u.is_empty or not u.intersects(near):
+            continue
+        shared = shapely.intersection(edge, u.boundary.buffer(EDGE))
+        if inside_own is not None:
+            shared = shapely.difference(shared, inside_own)
+        m = metres(shared.length, lat)
+        if m > 0:
+            border[LAND.region_of[ufid]] += m
+            unit_border[ufid] = m
+    best = sorted(((r, m) for r, m in border.items() if m > 0), key=lambda kv: (-kv[1], kv[0]))
+    ufid = None
+    if best and (len(best) == 1 or best[0][1] > best[1][1]):
+        holder, basis, decided_by = best[0][0], "longest_border", f"{best[0][1]:.1f} m"
+        mine = sorted(((m, f) for f, m in unit_border.items() if LAND.region_of[f] == holder), reverse=True)
+        ufid = mine[0][1] if mine else None
+    elif not best and LAND.code_region(c, p):
+        holder, basis, decided_by = LAND.code_region(c, p)
+        ufid = LAND.nearest_unit(p, holder)
+    else:
+        holder, basis = "", "undecided"
+        decided_by = ("tied: " + "; ".join(f"{r} {m:.1f} m" for r, m in best)) if best else f"no region for {c}"
+    x, y = inner_point(p)
+    return {"piece_id": f"wp{c or 'none'}-{x:.7f}_{y:.7f}", "region_id": holder, "basis": basis,
+                 "decided_by": decided_by, "gadm_unit": LAND.gid(ufid) if ufid else "",
+                 "wp_genc_3": c or "", "lon": x, "lat": y, "area_km2": round(km2(p), 6), "geometry": wkb}
 
 
 def main() -> None:
@@ -231,8 +360,9 @@ def main() -> None:
                     help="skip the cut and reuse cache/added_land_pieces<suffix>.pkl from the last run")
     ap.add_argument("--changed", help="own outlines added or changed since the last full run (place names, comma-separated): "
                     "only the pieces near them are cut and assigned again, the rest of the last run is kept. The "
-                    "result is the same as a full run's, in a minute instead of three hours")
+                    "result is the same as a full run's, in a minute")
     ap.add_argument("--changed-units", default="", help="GADM units whose region changed, with --changed")
+    ap.add_argument("--workers", type=int, default=6, help="processes; about 1 GB of memory each")
     args = ap.parse_args()
     clip_box = box(*map(float, args.bbox.split(","))) if args.bbox else None
     t0 = time.time()
@@ -241,34 +371,20 @@ def main() -> None:
     wp = sqlite3.connect(f"file:{WP}?mode=ro", uri=True)
     region_of, region_of_country = regions_of_rows(gadm)
     outlines, own_land = own_geometries(gadm, region_of)
-    outline_tree = shapely.STRtree([g for g, _ in outlines])
-    land_tree = shapely.STRtree(own_land)
-    cache = {}
-
-    def unit(fid):
-        if fid not in cache:
-            if len(cache) > 1500:
-                cache.clear()
-            cache[fid] = shapely.make_valid(gpkg_geometry(
-                gadm.execute("select geom from gadm_410 where fid = ?", (fid,)).fetchone()[0]))
-        return cache[fid]
-
-    def units_meeting(g):
-        x0, y0, x1, y1 = g.bounds
-        fids = [fid for (fid,) in gadm.execute(
-            "select id from rtree_gadm_410_geom where minx <= ? and maxx >= ? and miny <= ? and maxy >= ?",
-            (x1, x0, y1, y0))]
-        return [(fid, unit(fid)) for fid in fids]
-
-    def clipped(g, bounds, pad=1e-4):
-        """g cut to a box around bounds: a huge unit (Antarctica, Russia) is never used whole."""
-        x0, y0, x1, y1 = bounds
-        return shapely.clip_by_rect(g, x0 - pad, y0 - pad, x1 + pad, y1 + pad)
-
-    def uncovered(part):
-        cover = [u for _, u in units_meeting(part)] + [own_land[i] for i in land_tree.query(part)]
-        cover = [c for c in (clipped(u, part.bounds) for u in cover) if not c.is_empty and c.intersects(part)]
-        return shapely.difference(part, shapely.union_all(cover)) if cover else part
+    # World Polygons codes that are not GADM GID_0 codes, mapped by hand with evidence (inputs/added_land_codes.csv);
+    # keyed by code, and the piece must lie in that World Polygons feature (two features have no code: Spain and the
+    # Caspian Sea)
+    for d in csv.DictReader((ROOT / "inputs" / "added_land_codes.csv").open()):
+        blob, name = wp.execute("select geom, WP_Name from DoS_WP_11_4 where fid = ?", (int(d["wp_fid"]),)).fetchone()
+        if name != d["wp_name"]:
+            raise SystemExit(f"inputs/added_land_codes.csv: feature {d['wp_fid']} is {name!r}, not {d['wp_name']!r}")
+        WP_CODES[d["genc_3"] or None] = (d["region_id"], shapely.to_wkb(gpkg_geometry(blob)), f"{d['genc_3'] or d['wp_name']} (hand map)")
+    # the workers cut and assign piece by piece; their answers come back in the order of the questions, so the result
+    # does not depend on their number
+    pool = ProcessPoolExecutor(args.workers, mp_context=get_context("fork"), initializer=start,
+                               initargs=(region_of, region_of_country, outlines, own_land))
+    start(region_of, region_of_country, outlines, own_land)
+    unit, uncovered = LAND.unit, LAND.uncovered
 
     # the cut; pieces are kept as WKB to save memory, and saved so a failed assignment does not redo the cut
     store = ROOT / "cache" / f"added_land_pieces{args.out_suffix}.pkl"
@@ -318,7 +434,7 @@ def main() -> None:
                 pieces.append((shapely.to_wkb(p), c))
 
         for fid, blob, genc3 in wp.execute("select fid, geom, GENC_3 from DoS_WP_11_4 order by fid"):
-            g = gpkg_geometry(blob)
+            g, jobs = gpkg_geometry(blob), []
             for part in polygons(g):
                 if clip_box is not None:
                     if not part.intersects(clip_box):
@@ -328,15 +444,14 @@ def main() -> None:
                         continue
                 parts_seen += 1
                 tiles = split(part)
-                for piece_src in tiles:
-                    for p in polygons(uncovered(piece_src)):
-                        if shapely.buffer(p, -SNAP / 2).is_empty:
-                            continue   # narrower than the snapping distance: one line drawn twice
-                        if len(tiles) > 1:
-                            edge_pieces[genc3].append(shapely.to_wkb(p))
-                        else:
-                            keep(p, genc3)
+                jobs += [(shapely.to_wkb(t), len(tiles) > 1) for t in tiles]
             del g
+            for tiled, found in pool.map(cut, jobs, chunksize=16):
+                if tiled:
+                    edge_pieces[genc3] += found
+                else:
+                    for w in found:
+                        keep(shapely.from_wkb(w), genc3)
             print(f"wp fid {fid}: {len(pieces)} pieces kept, {below_n} below the floor, "
                   f"{sum(map(len, edge_pieces.values()))} tiled, {time.time() - t0:.0f} s", flush=True)
         # join pieces a tile edge cut, within one World Polygons country
@@ -350,84 +465,13 @@ def main() -> None:
     print(f"{len(pieces)} pieces at or above {FLOOR_KM2} km2 ({below_n} below, {below_km2:.3f} km2), "
           f"{time.time() - t0:.0f} s", flush=True)
 
-    # assign each piece (D081); the finest GADM unit it attaches to, within its region, by the same rule
-    def gid(fid):
-        return next(g for g in reversed(gadm.execute(
-            "select GID_0, GID_1, GID_2, GID_3, GID_4, GID_5 from gadm_410 where fid = ?", (fid,)).fetchone()) if g)
-
-    def nearest_unit(p, reg):
-        for pad in (0.05, 0.5, 2.0, 8.0):
-            near = [(shapely.distance(p, u), ufid) for ufid, u in units_meeting(p.buffer(pad))
-                    if region_of.get(ufid) == reg]
-            if near:
-                return min(near)[1]
-        return None
-
-    # World Polygons codes that are not GADM GID_0 codes, mapped by hand with evidence (inputs/added_land_codes.csv);
-    # keyed by code, and the piece must lie in that World Polygons feature (two features have no code: Spain and the
-    # Caspian Sea)
-    wp_codes = {}
-    for d in csv.DictReader((ROOT / "inputs" / "added_land_codes.csv").open()):
-        blob, name = wp.execute("select geom, WP_Name from DoS_WP_11_4 where fid = ?", (int(d["wp_fid"]),)).fetchone()
-        if name != d["wp_name"]:
-            raise SystemExit(f"inputs/added_land_codes.csv: feature {d['wp_fid']} is {name!r}, not {d['wp_name']!r}")
-        feature = gpkg_geometry(blob)
-        shapely.prepare(feature)
-        wp_codes[d["genc_3"] or None] = (d["region_id"], feature, f"{d['genc_3'] or d['wp_name']} (hand map)")
-
-    def code_region(c, p):
-        if c in region_of_country:
-            return region_of_country[c], "country_code", c
-        if c in wp_codes and wp_codes[c][1].intersects(p.representative_point()):
-            return wp_codes[c][0], "country_code", wp_codes[c][2]
-        return None
-
     rows, how = [], defaultdict(int)
-    for k, (wkb, c) in enumerate(pieces):
-        p = shapely.from_wkb(wkb)
-        if k % 20000 == 0:
+    for k, row in enumerate(pool.map(assign, pieces, chunksize=200)):
+        if k % 50000 == 0:
             print(f"assigned {k}, {time.time() - t0:.0f} s", flush=True)
-        lat = p.representative_point().y
-        edge = p.boundary
-        near = edge.buffer(EDGE)
-        border, unit_border = defaultdict(float), defaultdict(float)
-        own_near = outline_tree.query(near)
-        for i in own_near:
-            g, reg = outlines[i]
-            g = clipped(g, p.bounds)
-            border[reg] += metres(shapely.intersection(edge, g.buffer(EDGE)).length, lat)
-        inside_own = (shapely.union_all([clipped(outlines[i][0], p.bounds) for i in own_near])
-                      if len(own_near) else None)
-        for ufid, u in units_meeting(near):
-            if ufid not in region_of:
-                continue
-            u = clipped(u, p.bounds)
-            if u.is_empty or not u.intersects(near):
-                continue
-            shared = shapely.intersection(edge, u.boundary.buffer(EDGE))
-            if inside_own is not None:
-                shared = shapely.difference(shared, inside_own)
-            m = metres(shared.length, lat)
-            if m > 0:
-                border[region_of[ufid]] += m
-                unit_border[ufid] = m
-        best = sorted(((r, m) for r, m in border.items() if m > 0), key=lambda kv: (-kv[1], kv[0]))
-        ufid = None
-        if best and (len(best) == 1 or best[0][1] > best[1][1]):
-            holder, basis, decided_by = best[0][0], "longest_border", f"{best[0][1]:.1f} m"
-            mine = sorted(((m, f) for f, m in unit_border.items() if region_of[f] == holder), reverse=True)
-            ufid = mine[0][1] if mine else None
-        elif not best and code_region(c, p):
-            holder, basis, decided_by = code_region(c, p)
-            ufid = nearest_unit(p, holder)
-        else:
-            holder, basis = "", "undecided"
-            decided_by = ("tied: " + "; ".join(f"{r} {m:.1f} m" for r, m in best)) if best else f"no region for {c}"
-        how[basis] += 1
-        x, y = inner_point(p)
-        rows.append({"piece_id": f"wp{c or 'none'}-{x:.7f}_{y:.7f}", "region_id": holder, "basis": basis,
-                     "decided_by": decided_by, "gadm_unit": gid(ufid) if ufid else "",
-                     "wp_genc_3": c or "", "lon": x, "lat": y, "area_km2": round(km2(p), 6), "geometry": wkb})
+        how[row["basis"]] += 1
+        rows.append(row)
+    pool.shutdown()
     rows.sort(key=lambda r: r["piece_id"])
     ids = [r["piece_id"] for r in rows]
     if len(set(ids)) != len(ids):
@@ -440,8 +484,8 @@ def main() -> None:
     for d in decisions:
         pt = shapely.Point(float(d["lon"]), float(d["lat"]))
         hit = [rows[i] for i in tree.query(pt, predicate="intersects") if rows[i]["wp_genc_3"] == d["wp_genc_3"]]
-        if args.changed and not hit:
-            continue                                       # its piece is not near a change: the kept row has it
+        if (args.changed or args.bbox) and not hit:
+            continue                                       # its piece is not near a change (the kept row has it) or not in the sample
         if len(hit) != 1:
             raise SystemExit(f"hand decision at {d['lon']},{d['lat']} ({d['wp_genc_3']}) lies in {len(hit)} pieces")
         how[hit[0]["basis"]] -= 1

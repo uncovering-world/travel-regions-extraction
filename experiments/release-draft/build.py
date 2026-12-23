@@ -9,7 +9,10 @@ Membership semantics: a region is the union of its `include` rows minus its `exc
 geometry (Natural Earth feature or a file in data/custom-geometries) take precedence over GADM units, i.e. land in
 a custom geometry belongs to the region the geometry is assigned to, whatever GADM unit it lies in.
 
-Run from the repository root: python3 experiments/release-draft/build.py
+Run from the repository root, usually by make.py, which runs every step of a release in order:
+    python3 experiments/release-draft/build.py [--first-pass]
+--first-pass writes regions.csv, membership.csv and geometry/ only: the added land, the map and the checks need them
+before the package can be finished.
 """
 from __future__ import annotations
 
@@ -44,7 +47,7 @@ INPUTS = [
     "experiments/stage1-list/outputs/regions.csv",
     "experiments/stage1-list/outputs/control.csv",
     "experiments/gadm-binding/outputs/bindings.csv",
-    "experiments/outline-sources/outputs/regions.csv",
+    "experiments/outline-sources/outputs/items.csv",
     "data/entry-rules/census.csv",
     "experiments/release-draft/inputs/attribution.csv",
     "experiments/release-draft/inputs/leases.csv",
@@ -60,6 +63,7 @@ INPUTS = [
     "experiments/expedition-regions/outputs/summary.json",
     "data/names/cldr-48.0.0-en-territories.json",
     "data/names/common_names.csv",
+    "data/names/iso_3166-1.json",
     "docs/spec.md",
 ]
 
@@ -151,7 +155,7 @@ def main() -> None:
     # evidence): the units left out fall back to the country that includes their GADM ancestor
     for r in read("experiments/release-draft/inputs/binding_overrides.csv"):
         bindings[r["region"]] = {**bindings[r["region"]], "gadm_units": r["gadm_units"], "level": r["level"]}
-    items = {r["region"]: r["item"] for r in read("experiments/outline-sources/outputs/regions.csv")}
+    items = {r["region"]: r["item"] for r in read("experiments/outline-sources/outputs/items.csv")}
     census = {r["id"]: r for r in read("data/entry-rules/census.csv")}
     attribution = {r["region"]: r for r in read("experiments/release-draft/inputs/attribution.csv")}
     # a leased region's lessee and the lease's end (D047, D057; TYR request 11): from the register, see inputs/leases.csv
@@ -161,7 +165,7 @@ def main() -> None:
     def single(holder: str) -> bool:
         return holder not in ("", "none", "unclear") and not holder.startswith("split")
     iso_names = {c["alpha_2"]: c.get("common_name", c["name"]) for c in
-                 json.loads(Path("/usr/share/iso-codes/json/iso_3166-1.json").read_text())["3166-1"]}
+                 json.loads((REPO / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
     ids = {r["id"] for r in regions}
     gaps = []
 
@@ -390,6 +394,9 @@ def main() -> None:
               ["region_id", "view", "country", "basis", "evidence", "source_url"])
     write_csv(OUT / "membership.csv", membership, ["region_id", "source", "unit", "role", "precedence", "clip_to", "remnants_to"])
     write_csv(OUT / "gaps.csv", gaps, ["item", "missing"])
+    if "--first-pass" in sys.argv[1:]:
+        print(f"first pass: {len(table)} territories, {len(membership)} membership rows")
+        return
     spec_version = re.search(r"^Version: (\S+)\.", (REPO / "docs" / "spec.md").read_text(), re.M).group(1)
     last_d = max(re.findall(r"^### (D\d+)", (REPO / "docs" / "decisions.md").read_text(), re.M))
     manifest = {

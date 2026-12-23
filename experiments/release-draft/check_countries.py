@@ -132,7 +132,7 @@ def main() -> int:
         for i in tree.query(outline, predicate="contains"):
             own[i] = region
     alpha2 = {c["alpha_3"]: c["alpha_2"] for c in
-              json.loads(Path("/usr/share/iso-codes/json/iso_3166-1.json").read_text())["3166-1"]}
+              json.loads((ROOT.parents[1] / "data" / "names" / "iso_3166-1.json").read_text())["3166-1"]}
     country = {}               # the region's country; for a disputed area also the claimants: another source may side with them
     for r in csv.DictReader((ROOT / "release" / "regions.csv").open(encoding="utf-8")):
         country[r["region_id"]] = {r["controller"], r["country_code"]}

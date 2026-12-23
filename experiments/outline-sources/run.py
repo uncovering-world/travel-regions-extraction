@@ -6,7 +6,13 @@ feature's WIKIDATAID, the register's wikidata_id), otherwise by a name search wh
 inputs/name_ties.csv for review. For each item the run reads its OpenStreetMap relation (P402), GADM id (P8714)
 and ISO 3166-2 code (P300), and whether a Natural Earth 10m admin-0 or admin-1 feature carries it.
 
-Run from the repository root: python3 experiments/outline-sources/run.py
+outputs/items.csv, the only file the package reads, comes from the pinned files alone and is the same on every run; a
+region with no tie in inputs/ is searched for by name and its answer recorded there for review. The rest asks Wikidata
+as it is today, so it changes from run to run.
+
+Run from the repository root:
+    python3 experiments/outline-sources/run.py --items    # outputs/items.csv only
+    python3 experiments/outline-sources/run.py
 """
 from __future__ import annotations
 
@@ -23,8 +29,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 DRAFT_CACHE = REPO / "experiments" / "stage1-world-draft" / "cache"
-NE_ADMIN1 = {"url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/"
-                    "ne_10m_admin_1_states_provinces.geojson", "file": "ne_10m_admin_1_states_provinces.geojson"}
+NE_URL = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/"
+NE_SHA256 = {
+    "ne_10m_admin_0_countries.geojson": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+    "ne_10m_admin_0_map_units.geojson": "57da82be755f4afccd8f3b14251bb2752f5df1395f47d2d86f817470c4a48862",
+    "ne_10m_admin_0_disputed_areas.geojson": "9cafef8b7dfb6b164dc58f218f981f4ace9f716f6c03795d4c62d1ac9f3d50f5",
+    "ne_10m_admin_1_states_provinces.geojson": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+}
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 AGENT = "ctr-outline-sources/0.1 (https://github.com/uncovering-world/travel-regions-extraction)"
 PROPS = {"P402": "osm_relation", "P8714": "gadm_id", "P300": "iso_3166_2", "P3896": "commons_geoshape"}
@@ -52,14 +63,15 @@ def api(params: dict) -> dict:
     raise RuntimeError("Wikidata did not answer")
 
 
-def ne(name: str, url: str | None = None) -> list[dict]:
+def ne(name: str) -> list[dict]:
     path = DRAFT_CACHE / name if (DRAFT_CACHE / name).exists() else ROOT / "cache" / name
     if not path.exists():
         path.parent.mkdir(exist_ok=True)
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=300) as r:
+        with urllib.request.urlopen(urllib.request.Request(NE_URL + name, headers={"User-Agent": AGENT}), timeout=300) as r:
             path.write_bytes(r.read())
     data = path.read_bytes()
-    print(f"  {name}: sha256 {hashlib.sha256(data).hexdigest()}", file=sys.stderr)
+    if hashlib.sha256(data).hexdigest() != NE_SHA256[name]:
+        raise SystemExit(f"{path}: not the pinned file of Natural Earth 5.1.2")
     return [f["properties"] for f in json.loads(data)["features"]]
 
 
@@ -70,7 +82,7 @@ def main() -> None:
     census = {r["id"]: r for r in read(REPO / "data" / "entry-rules" / "census.csv")}
     admin0 = ne("ne_10m_admin_0_map_units.geojson") + ne("ne_10m_admin_0_countries.geojson")
     disputed = ne("ne_10m_admin_0_disputed_areas.geojson")
-    admin1 = ne(NE_ADMIN1["file"], NE_ADMIN1["url"])
+    admin1 = ne("ne_10m_admin_1_states_provinces.geojson")
     by_iso: dict[str, str] = {}
     for p in admin0:
         for code in (p.get("ISO_A2"), p.get("ISO_A2_EH")):
@@ -122,6 +134,14 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(sorted(name_ties.values(), key=lambda x: x["region"]))
 
+    (ROOT / "outputs").mkdir(exist_ok=True)
+    with (ROOT / "outputs" / "items.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=["region", "item", "tied_by"], extrasaction="ignore", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    if "--items" in sys.argv[1:]:
+        return
+
     claims: dict[str, dict] = {}
     items = sorted({r["item"] for r in rows if r["item"]})
     for i in range(0, len(items), 50):
@@ -140,7 +160,6 @@ def main() -> None:
                                    ("OpenStreetMap", r["osm_relation"]), ("Commons map", r["commons_geoshape"])) if ok]
         r["outline_sources"] = " + ".join(sources) or "none"
 
-    (ROOT / "outputs").mkdir(exist_ok=True)
     with (ROOT / "outputs" / "regions.csv").open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()

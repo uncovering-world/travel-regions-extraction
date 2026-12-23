@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 GADM = Path(os.environ.get("GADM_GPKG", REPO.parent / "track-your-regions" / "deployment" / "gadm_410.gpkg"))
 GADM_SHA256 = "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2"
-ISO = Path("/usr/share/iso-codes/json/iso_3166-1.json")
+ISO = REPO / "data" / "names" / "iso_3166-1.json"
 
 
 def read(path: Path) -> list[dict]:
