@@ -2,7 +2,7 @@
 
 **Under test** (`experiments/rule-agreement` in the project): the wording changes where two people who followed it came to different results.
 
-For each row of `places.csv` with a number from 1 to 7 in `questions`, answer the questions of part A; for each row with the number 8, those of part B; for a row with both, both.
+For each row of `places.csv` with a number from 1 to 5 in `questions`, answer the questions of part A; for each row with the number 6, those of part B; for a row with both, both. Places whose status is `settled` need part A too: it shows whether the claims have really ended.
 
 ## A. Whose land
 

@@ -59,6 +59,24 @@ Others that did not change the outcome this time: no rule for sources that contr
 
 **What the readers found that the register lacks:** the International Court of Justice gave judgment on the Sapodilla Cayes on 2026-03-19; the register still calls the case pending. Tonga is the last to have enforced its rule on Minerva Reefs (2011), where the register knows no holder.
 
+### The list of places, 2026-12-23, first version of the guide
+
+Two agents, each from nothing: 390 and 327 places, every row of their 13 and 11 lists accounted for (`answers/places1_*`). Matching is by name and distance (`compare_places.py`), so the figures are close, not exact.
+
+| | Reader C | Reader D |
+|---|---|---|
+| Places about whose land it is (guide's questions 1 to 7) | 239 | 242 |
+| of them not in the other list | 9 | 4 |
+| Places with entry rules only (question 8) | 151 | 85 |
+| of them not in the other list | 55 | 7 |
+| Our 87 territories without an ISO entry that the list has | about 75 | about 75 |
+
+*Whose land it is* works: 96% and 98% of the places are in both lists, and the others are three border temples listed as one or as three, or land that is demilitarised but run as usual. *Entry rules* do not work. Both readers took lists of what one nationality needs, which seldom name parts of a country; both miss Zanzibar, Easter Island, Labuan, Lakshadweep, Nakhchivan and Puntland, and one filled its list with closed towns that can never be a territory. Both also miss La Güera.
+
+Changed in [process/2-places.md](../../process/2-places.md): entry rules are looked for country by country, and only for parts that the rules can make a territory; "taken against the will" is dropped, since such land is claimed anyway; a rule says when land is one place and when several.
+
+That last rule does not agree with our edition everywhere: Azad Kashmir and Gilgit-Baltistan have the same holder and the same claimant and hang together, and are two territories; Jammu and Kashmir and Ladakh are in the same position and are one. One of the two must change; open.
+
 ## Status
 
 Round 2 is running: other places, the pages of `process/`, and as the whole task "do step 3".

@@ -1,0 +1,14 @@
+list,url,version,rows,why_chosen
+Wikipedia territorial disputes,https://en.wikipedia.org/wiki/List_of_territorial_disputes,revision 1392874301 (2026-12-22),343,"Questions 1-7. Whole world, one row per dispute, sources cited per row, edited the day before reading. The page carries a maintenance tag asking for more citations."
+State Dept World Polygons,https://geodata.state.gov/geonetwork/srv/api/records/a3dfdc5a-9524-4a55-8e66-774690c45d73,"v11.4 (2025-02-24), generalised WMS layer",322,"Questions 1-7. Official dataset with map features, whole world, made independently of Wikipedia; separate polygons for disputed and special areas. 321 named entities plus one row for all 9759 unnamed polygons."
+State Dept LSIB,https://data.geodata.state.gov/LSIB.gpkg,v11.4 (2025-02-24),395,"Questions 1, 5, 7. Every land boundary line of the world with its status; companion of the World Polygons, so not counted as independent of it."
+World Bank NDLSA,https://datacatalog.worldbank.org/search/dataset/0038272,"v3, file updated 2026-10-21",24,"Questions 1-7. Dataset with map features listing areas of non-determined legal status; another publisher, updated this year."
+Wikipedia visa requirements (US citizens),https://en.wikipedia.org/wiki/Visa_requirements_for_United_States_citizens,revision 1392472619 (2026-12-20),275,Question 8. Goes through all countries and has a section on territories and parts of countries with different visa rules (81 rows; main table 194 rows).
+GOV.UK travel advice,https://www.gov.uk/foreign-travel-advice,"read 2026-12-23, last update 2026-12-22",226,"Question 8. Official entry requirements and regional permits, one page for each country or territory, updated continuously."
+Wikipedia limited recognition,https://en.wikipedia.org/wiki/List_of_states_with_limited_recognition,read 2026-12-23,15,Follow-up search for question 2.
+Wikipedia military occupations,https://en.wikipedia.org/wiki/List_of_military_occupations,revision 1392405686,186,"Follow-up search for question 3 (18 ongoing, 168 historical rows)."
+Wikipedia concessions and leases,https://en.wikipedia.org/wiki/Concessions_and_leases_in_international_relations,revision 1360903884,71,Follow-up search for question 4.
+Wikipedia demilitarized zones,https://en.wikipedia.org/wiki/Demilitarized_zone,revision 1390824238,29,Follow-up search for question 5.
+Wikipedia condominiums,https://en.wikipedia.org/wiki/Condominium_(international_law),revision 1389950825,61,"Follow-up search for question 5, land run by two states together."
+Wikipedia terra nullius,https://en.wikipedia.org/wiki/Terra_nullius,revision 1390696803,21,Follow-up search for question 6.
+Wikipedia closed cities,https://en.wikipedia.org/wiki/Closed_city,revision 1389767499,78,Follow-up search for question 8: names the closed towns that the visa list only refers to as a group.

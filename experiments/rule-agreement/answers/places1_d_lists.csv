@@ -1,0 +1,12 @@
+list,url,version,rows,why_chosen
+Wikipedia: List of territorial disputes,https://en.wikipedia.org/wiki/List_of_territorial_disputes,read 2026-12-23,358,"whole world, source per row, edited in 2026; for questions 1-7"
+US State Department LSIB,https://data.geodata.state.gov/LSIB.gpkg,"11.4, 24 Feb 2025, file modified 12 Sep 2025",395,"map dataset of all land borders of the world, made independently by the US State Department from treaties, maps and court decisions; for questions 1-7"
+World Bank NDLSA,https://datacatalog.worldbank.org/search/dataset/0038272,"version 3, file of 21 Oct 2026",24,"map dataset of disputed areas of the world, made independently by the World Bank; for questions 1-7"
+Wikipedia: Visa requirements for United States citizens,https://en.wikipedia.org/wiki/Visa_requirements_for_United_States_citizens,read 2026-12-23,305,"goes through all countries and then through parts with their own rule, sources per row; for question 8"
+Wikipedia: Visa requirements for British citizens,https://en.wikipedia.org/wiki/Visa_requirements_for_British_citizens,read 2026-12-23,297,a second list of the same kind that names other parts; for question 8
+Wikipedia: List of states with limited recognition,https://en.wikipedia.org/wiki/List_of_states_with_limited_recognition,read 2026-12-23,56,list for question 2 alone
+Wikipedia: List of military occupations,https://en.wikipedia.org/wiki/List_of_military_occupations,read 2026-12-23,199,list for question 3 alone
+Wikipedia: Concessions and leases in international relations,https://en.wikipedia.org/wiki/Concessions_and_leases_in_international_relations,read 2026-12-23,77,list for question 4 alone
+Wikipedia: Demilitarized zone,https://en.wikipedia.org/wiki/Demilitarized_zone,read 2026-12-23,44,list for question 5 alone: demilitarised zones
+Wikipedia: Condominium (international law),https://en.wikipedia.org/wiki/Condominium_(international_law),read 2026-12-23,73,list for question 5 alone: land run by two states together
+Wikipedia: Terra nullius,https://en.wikipedia.org/wiki/Terra_nullius,read 2026-12-23,82,list for question 6 alone; its sections and bullets are the rows
