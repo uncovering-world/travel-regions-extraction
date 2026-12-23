@@ -125,7 +125,15 @@
   },
   {
    "name": "Belize",
-   "wikidataId": "Q242"
+   "children": [
+    {
+     "name": "Belize",
+     "wikidataId": "Q242"
+    },
+    {
+     "name": "Belize south of the Sibun River (and Belize as a whole)"
+    }
+   ]
   },
   {
    "name": "Benin",
@@ -137,7 +145,15 @@
   },
   {
    "name": "Bhutan",
-   "wikidataId": "Q917"
+   "children": [
+    {
+     "name": "Bhutan",
+     "wikidataId": "Q917"
+    },
+    {
+     "name": "Sakteng Wildlife Sanctuary"
+    }
+   ]
   },
   {
    "name": "Bolivia",
@@ -255,6 +271,9 @@
     {
      "name": "Tibet Autonomous Region",
      "wikidataId": "Q17269"
+    },
+    {
+     "name": "Trans-Karakoram Tract (Shaksgam Valley)"
     }
    ]
   },
@@ -622,6 +641,9 @@
     {
      "name": "Abu Musa",
      "wikidataId": "Q167217"
+    },
+    {
+     "name": "Greater and Lesser Tunb"
     }
    ]
   },
@@ -709,7 +731,15 @@
   },
   {
    "name": "Kenya",
-   "wikidataId": "Q114"
+   "children": [
+    {
+     "name": "Kenya",
+     "wikidataId": "Q114"
+    },
+    {
+     "name": "Ilemi Triangle"
+    }
+   ]
   },
   {
    "name": "Kiribati",
@@ -1154,7 +1184,15 @@
   },
   {
    "name": "Somalia",
-   "wikidataId": "Q1045"
+   "children": [
+    {
+     "name": "Somalia",
+     "wikidataId": "Q1045"
+    },
+    {
+     "name": "Puntland"
+    }
+   ]
   },
   {
    "name": "Somaliland",

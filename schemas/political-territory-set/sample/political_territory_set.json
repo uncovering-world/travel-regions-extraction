@@ -1,0 +1,141 @@
+{
+ "name": "World",
+ "children": [
+  {
+   "name": "Bangladesh",
+   "wikidataId": "Q902"
+  },
+  {
+   "name": "Belgium",
+   "wikidataId": "Q31"
+  },
+  {
+   "name": "Belize",
+   "children": [
+    {
+     "name": "Belize",
+     "wikidataId": "Q242"
+    },
+    {
+     "name": "Belize south of the Sibun River (and Belize as a whole)"
+    }
+   ]
+  },
+  {
+   "name": "China",
+   "children": [
+    {
+     "name": "Trans-Karakoram Tract (Shaksgam Valley)"
+    }
+   ]
+  },
+  {
+   "name": "Colombia",
+   "children": [
+    {
+     "name": "Colombia",
+     "wikidataId": "Q739"
+    }
+   ]
+  },
+  {
+   "name": "Cuba",
+   "children": [
+    {
+     "name": "Cuba",
+     "wikidataId": "Q241"
+    },
+    {
+     "name": "Guantanamo Bay Naval Base",
+     "wikidataId": "Q762570"
+    }
+   ]
+  },
+  {
+   "name": "Egypt",
+   "children": [
+    {
+     "name": "Egypt",
+     "wikidataId": "Q79"
+    }
+   ]
+  },
+  {
+   "name": "India",
+   "children": [
+    {
+     "name": "India",
+     "wikidataId": "Q668"
+    }
+   ]
+  },
+  {
+   "name": "Myanmar",
+   "wikidataId": "Q836"
+  },
+  {
+   "name": "Netherlands",
+   "wikidataId": "Q55"
+  },
+  {
+   "name": "North Korea",
+   "wikidataId": "Q423"
+  },
+  {
+   "name": "Russian Federation",
+   "children": [
+    {
+     "name": "Crimea and Sevastopol",
+     "wikidataId": "Q7835"
+    }
+   ]
+  },
+  {
+   "name": "South Korea",
+   "children": [
+    {
+     "name": "South Korea",
+     "wikidataId": "Q884"
+    },
+    {
+     "name": "Jeju Province",
+     "wikidataId": "Q41164"
+    }
+   ]
+  },
+  {
+   "name": "South Sudan",
+   "wikidataId": "Q958"
+  },
+  {
+   "name": "Sudan",
+   "children": [
+    {
+     "name": "Sudan",
+     "wikidataId": "Q1049"
+    },
+    {
+     "name": "Kafia Kingi enclave",
+     "wikidataId": "Q844262"
+    }
+   ]
+  },
+  {
+   "name": "Ukraine",
+   "wikidataId": "Q212"
+  },
+  {
+   "name": "No country",
+   "children": [
+    {
+     "name": "Bir Tawil",
+     "wikidataId": "Q620634"
+    },
+    {
+     "name": "Korean Demilitarized Zone",
+     "wikidataId": "Q331990"
+    }
+   ]
+  }
+ ]
+}

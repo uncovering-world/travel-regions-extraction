@@ -29,6 +29,9 @@ from shapely import wkb
 from shapely.geometry import mapping, shape
 from shapely.ops import split
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import release_views  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 GADM = Path(os.environ.get("GADM_GPKG", REPO.parent / "track-your-regions" / "deployment" / "gadm_410.gpkg"))
@@ -404,13 +407,14 @@ def cut_off(geoms, start, outlines, mains=None, hand=()):
             if not shared:
                 continue
             to = max(sorted(shared), key=lambda n: shared[n])
-            to = next((region for point, region in hand if region in geoms and p.intersects(point)), to)
+            decided = next((region for point, region in hand if region in geoms and p.intersects(point)), None)
+            to = decided or to
             if any(r != to and r.startswith("area/") and shapely.intersection(o, p).area > 0.01 * p.area
                    for r, o, _ in outlines):
                 log(f"  D073: part of {d} at {c.x:.4f},{c.y:.4f} lies in another register area's outline; kept")
                 continue
             r = inner_radius_m(p)
-            if r > RIM_MAX_RADIUS_M:
+            if r > RIM_MAX_RADIUS_M and not decided:        # a decision by hand holds for a wide part too
                 kept.append((d, p, r))
                 log(f"  D073: part of {d} at {c.x:.4f},{c.y:.4f} ({km2(p):.3g} km², {r:.0f} m inside) is land, not a rim; kept")
                 continue
@@ -452,12 +456,13 @@ def write(geoms, regions, membership, tolerance, zones=None, detail=None):
     missing = sorted(set(regions) - set(geoms))
     OUT.mkdir(parents=True, exist_ok=True)
     written = 0
+    party_views = release_views.by_party(ROOT / "release")
     with (OUT / "regions.js").open("w", encoding="utf-8") as out:
         out.write('window.REGIONS = {"type": "FeatureCollection", "features": [\n')
         for rid in sorted(geoms):
             geom = geoms.pop(rid)
             r = regions.get(rid, {"name": rid})
-            povs = {k[5:]: v for k, v in r.items() if k.startswith("view_") and v}
+            povs = party_views.get(rid, {})
             majority = max(set(povs.values()), key=list(povs.values()).count) if povs else ""
             differing = {k: v for k, v in povs.items() if v != majority}
             simple = displayed(geom, shapely.make_valid(geom.simplify(tolerance, preserve_topology=False)), zones,

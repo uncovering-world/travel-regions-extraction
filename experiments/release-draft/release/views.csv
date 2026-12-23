@@ -463,6 +463,8 @@ area/arunachal-pradesh,CN,CN,party,,
 area/arunachal-pradesh,IN,IN,party,,
 area/azad-kashmir,IN,IN,party,,
 area/azad-kashmir,PK,PK,party,,
+area/belize-guatemala-claim,BZ,BZ,party,,
+area/belize-guatemala-claim,GT,GT,party,,
 area/ceuta,ES,ES,party,,
 area/ceuta,MA,MA,party,,
 area/crimea,AD,UA,vote,secondary,https://digitallibrary.un.org/record/4136253
@@ -864,6 +866,8 @@ area/golan-heights,ZA,SY,vote,secondary,https://digitallibrary.un.org/record/413
 area/golan-heights,ZW,SY,vote,secondary,https://digitallibrary.un.org/record/4135035
 area/halaib-triangle,EG,EG,party,,
 area/halaib-triangle,SD,SD,party,,
+area/ilemi-triangle,KE,KE,party,,
+area/ilemi-triangle,SS,SS,party,,
 area/indian-jammu-kashmir-ladakh,IN,IN,party,,
 area/indian-jammu-kashmir-ladakh,PK,PK,party,,
 area/junagadh,IN,IN,party,,
@@ -1500,6 +1504,10 @@ area/paracel-islands,TW,TW,party,,
 area/paracel-islands,VN,VN,party,,
 area/rincon-de-artigas,BR,BR,party,,
 area/rincon-de-artigas,UY,UY,party,,
+area/sakteng,BT,BT,party,,
+area/sakteng,CN,CN,party,,
+area/shaksgam,CN,CN,party,,
+area/shaksgam,IN,IN,party,,
 area/shebaa-farms,IL,IL,party,,
 area/shebaa-farms,LB,LB,party,,
 area/somaliland,AD,SO,not_recognised,secondary,https://en.wikipedia.org/w/index.php?title=International_recognition_of_Somaliland&oldid=1390992206
@@ -2093,6 +2101,8 @@ area/transnistria,ZW,MD,not_recognised,secondary,https://en.wikipedia.org/w/inde
 area/transnistria,abkhazia,transnistria,recognises,secondary,https://en.wikipedia.org/w/index.php?title=List_of_states_with_limited_recognition&oldid=1391695182
 area/transnistria,south-ossetia,transnistria,recognises,secondary,https://en.wikipedia.org/w/index.php?title=List_of_states_with_limited_recognition&oldid=1391695182
 area/transnistria,transnistria,transnistria,party,,
+area/tunbs,AE,AE,party,,
+area/tunbs,IR,IR,party,,
 area/undof-zone,IL,IL,party,,
 area/undof-zone,SY,SY,party,,
 area/western-sahara-moroccan-controlled,EH,EH,party,,

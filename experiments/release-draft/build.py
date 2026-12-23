@@ -42,6 +42,7 @@ ADDED = "added land (D081)"
 ADDED_FILE = "added_land_D081.geojson"
 INPUTS = [
     "experiments/stage1-list/outputs/regions.csv",
+    "experiments/stage1-list/outputs/control.csv",
     "experiments/gadm-binding/outputs/bindings.csv",
     "experiments/outline-sources/outputs/regions.csv",
     "data/entry-rules/census.csv",
@@ -64,7 +65,10 @@ INPUTS = [
 
 
 sys.path.insert(0, str(ROOT))
+import check_package  # noqa: E402
 import positions  # noqa: E402
+
+FORMAT = "1.0.0"
 
 
 def read(rel: str) -> list[dict]:
@@ -117,6 +121,16 @@ def cldr_name(cldr, code):
     if "SAR" in plain or " - " in plain or re.search(r" \([^)]*\)$", plain):
         return cldr.get(code + "-alt-short") or cldr.get(code + "-alt-variant") or plain
     return plain
+
+
+def rule_of(basis: str) -> str:
+    """The rule of docs/spec.md that makes a region, from the list's basis (R057: a boundary states its rule)."""
+    for start, rule in (("ISO 3166-1 entry", "R045"), ("registry", "R045"), ("residents; points of view differ (line dispute)", "R050"),
+                        ("residents; no single holder", "R052"), ("residents", "R051"), ("large uninhabited claim", "R069"),
+                        ("leased area", "R053"), ("unclaimed land", "R058"), ("entry rule", "R056")):
+        if basis.startswith(start):
+            return rule
+    raise SystemExit(f"no rule for the basis {basis!r}")
 
 
 def no_country_basis(rid, country, attribution):
@@ -178,7 +192,7 @@ def main() -> None:
             country, code = "", ""
             gaps.append({"item": rid, "missing": "country attribution"})
         table.append({"region_id": rid, "name": r["name"], "wikidata_id": items.get(rid, ""),
-                      "basis": r["basis"].split(":")[0].split(";")[0], "country": country, "country_code": code,
+                      "basis": r["basis"].split(":")[0].split(";")[0], "rule": rule_of(r["basis"]), "country": country, "country_code": code,
                       "no_country_basis": no_country_basis(rid, country, attribution),
                       "lessee": leases[rid]["lessee"] if r["basis"].startswith("leased") else "",
                       "lease_until": leases.get(rid, {}).get("lease_until", ""),
@@ -248,8 +262,6 @@ def main() -> None:
                 if country != "unknown":
                     views.append({"region_id": rid, "view": view_name.get(viewer, viewer), "country": country,
                                   "basis": basis, "evidence": evidence, "source_url": source})
-            if viewer in view_name:
-                r[f"view_{view_name[viewer]}"] = country
         # R067 (D086): a region whose views differ has no country of the canon's own; who controls it is a fact
         r["controller"] = canon if disputed and canon != "none" else ""
         r["claimants"] = " ".join(sorted(view_name.get(p, p) for p, v in sides.items() if view_name.get(v, v) != canon)) if disputed else ""
@@ -365,9 +377,15 @@ def main() -> None:
         r["access_evidence"] = (f"{v}; experiments/expedition-regions" if v and not v.startswith("undecided")
                                 else "unverified")
     write_csv(OUT / "regions.csv", sorted(table, key=lambda r: r["region_id"]),
-              ["region_id", "name", "common_name", "wikidata_id", "basis", "country", "country_code", "no_country_basis", "controller", "claimants", "lessee", "lease_until", "evidence", "open", "access",
-               "access_evidence"]
-              + [f"view_{view_name[p]}" for p in parties])
+              ["region_id", "name", "common_name", "wikidata_id", "basis", "rule", "country", "country_code", "no_country_basis", "controller", "claimants", "lessee", "lease_until", "evidence", "open", "access",
+               "access_evidence"])
+    # R049: the state of every area taken by force, and of a part of a region that is unsettled or fought over
+    control = read("experiments/stage1-list/outputs/control.csv")
+    for c in control:
+        c["holder"] = c["holder"].removeprefix("area/")          # the code its point of view has in views.csv
+        if c["region_id"] not in ids:
+            raise SystemExit(f"control.csv: {c['area_id']} is said to lie in {c['region_id']}, which is no region")
+    write_csv(OUT / "control.csv", sorted(control, key=lambda c: (c["region_id"], c["area_id"])), list(control[0]))
     write_csv(OUT / "views.csv", sorted(views, key=lambda v: (v["region_id"], v["view"])),
               ["region_id", "view", "country", "basis", "evidence", "source_url"])
     write_csv(OUT / "membership.csv", membership, ["region_id", "source", "unit", "role", "precedence", "clip_to", "remnants_to"])
@@ -375,6 +393,8 @@ def main() -> None:
     spec_version = re.search(r"^Version: (\S+)\.", (REPO / "docs" / "spec.md").read_text(), re.M).group(1)
     last_d = max(re.findall(r"^### (D\d+)", (REPO / "docs" / "decisions.md").read_text(), re.M))
     manifest = {
+        # the version of the package's format (schemas/political-territory-set): see the README there for what changes it
+        "format": FORMAT,
         # status: "draft" (a consumer loads it for checks and never publishes it) or "release" (TYR request 31)
         "release": "draft-2026-12-22", "status": "draft",
         "cutoff": "2026-12-31",
@@ -415,6 +435,8 @@ def main() -> None:
         "views": "views.csv: whose a disputed region (one with claimants in regions.csv) is under each state's view, "
                  "with its basis; a pair not listed is unknown for a disputed region, never the controller, and the "
                  "region's own country (or none, if unclaimed) for every other region",
+        # every state or authority that is a party to a dispute here, by its code in views.csv and regions.csv
+        "parties": sorted(view_name.values()),
         # substrate units no region takes, each with the reason (TYR refuses to publish while one is unexplained)
         "left_out": [{"source": GADM, "unit": r["gid_0"], "reason": r["basis"]}
                      for r in read("experiments/release-draft/inputs/gadm_leftovers.csv")
@@ -426,6 +448,9 @@ def main() -> None:
     }
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(manifest["counts"]), "gaps:", [g["item"] for g in gaps])
+    problems = check_package.check(OUT, building=True)
+    if problems:
+        raise SystemExit("the package does not fit its schema:\n  " + "\n  ".join(problems[:40]))
 
 
 if __name__ == "__main__":

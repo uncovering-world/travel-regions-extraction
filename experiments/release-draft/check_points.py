@@ -56,7 +56,7 @@ def main() -> int:
     for m in csv.DictReader((ROOT / "release" / "membership.csv").open(encoding="utf-8")):
         if m["source"] == "custom geometry":
             clip.setdefault(m["region_id"], set()).update(m["clip_to"].split())
-    for outline, region in own_geometries()[0]:
+    for outline, region in own_geometries(gadm, region_of)[0]:
         for i in TREE.query(outline, predicate="contains"):
             if held.get(int(i), "") in clip.get(region, set()) | {""}:
                 held[int(i)] = region

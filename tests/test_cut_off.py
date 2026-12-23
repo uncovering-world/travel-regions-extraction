@@ -46,3 +46,16 @@ def test_a_hand_decision_overrides_the_longest_border():
         return [to for _, to, *_ in render_map.cut_off(geoms, start, outlines, None, hand)[0]]
     assert run([(shapely.Point(1.5, 0.995), "BR")]) == ["BR"]
     assert run([(shapely.Point(1.5, 0.5), "BR")]) != ["BR"]
+
+
+def test_a_hand_decision_holds_for_a_wide_part():
+    """Ilemi: a wide part cut off between two drawings of one line goes where the decision says; without one it stays."""
+    main, wide = box(0, 0, 3, 1), box(0, 2, 3, 2.1)
+    outline, above = box(0, 1, 3, 2), box(0, 2.1, 3, 3)
+    start = {"KE": shapely.union_all([main, outline, wide]), "SS": above}
+    outlines = [("area/i", outline, ["KE"])]
+    def run(hand):
+        geoms = {"KE": shapely.MultiPolygon([main, wide]), "SS": above, "area/i": outline}
+        return [to for _, to, *_ in render_map.cut_off(geoms, start, outlines, None, hand)[0]]
+    assert run([]) == []
+    assert run([(shapely.Point(1.5, 2.05), "SS")]) == ["SS"]

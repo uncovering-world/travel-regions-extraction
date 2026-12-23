@@ -1,0 +1,1446 @@
+{
+ "name": "political-territory-set",
+ "title": "Package of the political territory set",
+ "version": "1.0.0",
+ "profile": "data-package",
+ "homepage": "https://github.com/uncovering-world/travel-regions-extraction",
+ "description": "The format of a release of the political territory set: Frictionless Data Package descriptor (specs.frictionlessdata.io). Properties that start with x- are ours: x-role is data (a consumer needs the file) or report (what our checks found; nothing depends on it), x-list describes a cell that holds a list, x-optional marks a file that may be absent. What a descriptor cannot say is in README.md beside this file.",
+ "resources": [
+  {
+   "name": "manifest",
+   "path": "manifest.json",
+   "x-role": "data",
+   "format": "json",
+   "encoding": "utf-8",
+   "description": "Version of the format, status (draft or release), cutoff date, versions and hashes of the inputs, how to put the pieces together.",
+   "x-required-keys": [
+    "format",
+    "release",
+    "status",
+    "cutoff",
+    "rules",
+    "registry",
+    "substrate",
+    "substrate_cleaning",
+    "membership",
+    "added_land",
+    "views",
+    "parties",
+    "left_out",
+    "counts",
+    "inputs",
+    "correspondence"
+   ]
+  },
+  {
+   "name": "tree",
+   "path": "political_territory_set.json",
+   "x-role": "data",
+   "format": "json",
+   "encoding": "utf-8",
+   "description": "The territories as a tree of names for the consumer's world-view import: World, country, territory. A disputed territory stands under its controller, which says nothing about whose it is."
+  },
+  {
+   "name": "regions",
+   "path": "regions.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "One row per political territory.",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "Stable identifier: an ISO 3166-1 alpha-2 code, area/<slug> for a disputed or special-status area, rule/<slug> for a unit with its own entry rule. Never reused with another meaning.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$",
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source that defines it: ISO 3166-1, the register of disputed areas or the census of entry rules.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "common_name",
+      "type": "string",
+      "description": "The name to show to people.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "wikidata_id",
+      "type": "string",
+      "description": "Wikidata item, where one is known to describe this territory.",
+      "constraints": {
+       "pattern": "^Q[0-9]+$"
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Why it is a territory of its own.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "ISO 3166-1 entry",
+        "registry",
+        "residents",
+        "entry rule",
+        "leased area held by the lessee",
+        "unclaimed land",
+        "large uninhabited claim"
+       ]
+      }
+     },
+     {
+      "name": "rule",
+      "type": "string",
+      "description": "The rule of docs/spec.md behind the basis.",
+      "constraints": {
+       "required": true,
+       "pattern": "^R[0-9]{3}$"
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Name of the country it belongs to; none when the views differ or nobody holds it alone (see no_country_basis).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "country_code",
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 code of that country. Empty exactly when country is none.",
+      "constraints": {
+       "pattern": "^[A-Z]{2}$"
+      }
+     },
+     {
+      "name": "no_country_basis",
+      "type": "string",
+      "description": "Why it has no country. Empty when it has one.",
+      "constraints": {
+       "enum": [
+        "disputed",
+        "own_regime",
+        "unclaimed",
+        "several_holders"
+       ]
+      }
+     },
+     {
+      "name": "controller",
+      "type": "string",
+      "description": "Code of the state or authority that controls a disputed territory; a territory with its own ISO 3166-1 entry has its own code here (FK, not GB). Empty when nobody holds it alone, and for a territory that is not disputed.",
+      "constraints": {
+       "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "claimants",
+      "type": "string",
+      "description": "Codes of the others that count it their own, separated by spaces. Not empty exactly for a disputed territory: the ones views.csv speaks of.",
+      "x-list": {
+       "separator": " ",
+       "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "lessee",
+      "type": "string",
+      "description": "Code of the state that leases and holds it.",
+      "constraints": {
+       "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "lease_until",
+      "type": "string",
+      "description": "Year the lease ends, or: no fixed end."
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "The weakest evidence among the facts it rests on.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "registry",
+        "confirmed_primary",
+        "cited_secondary",
+        "secondary",
+        "unconfirmed",
+        "conflicted"
+       ]
+      }
+     },
+     {
+      "name": "open",
+      "type": "string",
+      "description": "A fact still missing, in words. Empty when nothing is. Whether the holder is settled is in control.csv, not here."
+     },
+     {
+      "name": "access",
+      "type": "string",
+      "description": "How a traveller gets there.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "ordinary",
+        "expedition",
+        "closed"
+       ]
+      }
+     },
+     {
+      "name": "access_evidence",
+      "type": "string",
+      "description": "What the access mark rests on; unverified when it was not checked.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": "region_id",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "views",
+   "path": "views.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Whose a disputed territory is in the eyes of a state. A pair that is not listed is unknown; never read it as the controller.",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "The disputed political territory.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "view",
+      "type": "string",
+      "description": "Code of the state or authority whose view this is.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Code of the state or authority it counts the territory to; for a territory with its own ISO 3166-1 entry that may be the entry itself (FK in the view of GB).",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "party: it holds or claims the territory itself; recognises, not_recognised: its recognition of an entity; vote: its vote on a resolution; statement: what it said.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "party",
+        "recognises",
+        "not_recognised",
+        "vote",
+        "statement"
+       ]
+      }
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "Kind of source. Empty for a party.",
+      "constraints": {
+       "enum": [
+        "primary",
+        "secondary"
+       ]
+      }
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "The source. Empty for a party.",
+      "constraints": {
+       "pattern": "^https?://"
+      }
+     }
+    ],
+    "primaryKey": [
+     "region_id",
+     "view"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "region_id",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "control",
+   "path": "control.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Areas taken by force (R049): one row per such area that is a territory, and per part of a territory that is unsettled or fought over.",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "The territory: the area itself, or the one whose part it is. A part has no outline of its own in the package.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "area_id",
+      "type": "string",
+      "description": "Identifier in the register of disputed areas.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^[a-z0-9-]+$"
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name of the area.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "extent",
+      "type": "string",
+      "description": "whole: the area is the territory; part: it lies inside it.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "whole",
+        "part"
+       ]
+      }
+     },
+     {
+      "name": "state",
+      "type": "string",
+      "description": "settled: the holder is accepted under R049; unsettled: not yet, or it is not known since when it holds the area.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "settled",
+        "unsettled"
+       ]
+      }
+     },
+     {
+      "name": "holder",
+      "type": "string",
+      "description": "Code of who holds it. Empty for an actor without a point of view of its own, which holder_text names.",
+      "constraints": {
+       "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "holder_text",
+      "type": "string",
+      "description": "Who holds it, in words.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "held_since",
+      "type": "year",
+      "description": "Year it was taken."
+     },
+     {
+      "name": "settled_in",
+      "type": "year",
+      "description": "Year the holder was accepted. Empty while unsettled."
+     },
+     {
+      "name": "quiet_years",
+      "type": "integer",
+      "description": "Full calendar years without active conflict counted so far; three are needed. Empty once settled or when held_since is not known.",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 2
+      }
+     },
+     {
+      "name": "active_conflict",
+      "type": "string",
+      "description": "Whether the conflict over the area had 25 or more battle-related deaths in the last year the data cover.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "no",
+        "unknown"
+       ]
+      }
+     },
+     {
+      "name": "conflict_data_until",
+      "type": "year",
+      "description": "That last year.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": "area_id",
+    "foreignKeys": [
+     {
+      "fields": "region_id",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "areas",
+   "path": "areas.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "The area of each political territory as the build made it.",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "The political territory.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$",
+       "unique": true
+      }
+     },
+     {
+      "name": "area_km2",
+      "type": "number",
+      "description": "Its area on the WGS 84 ellipsoid: gadm_km2 with moved_km2 and added_km2.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "gadm_km2",
+      "type": "number",
+      "description": "Its GADM units.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "gadm_water_km2",
+      "type": "number",
+      "description": "The part of gadm_km2 in units GADM itself calls water (lakes, lagoons, reservoirs). They stay with the territory whose units they are.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "moved_km2",
+      "type": "number",
+      "description": "What the own outlines and the cut-off pieces gave it or, below zero, took away. Good to a few per cent.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "added_km2",
+      "type": "number",
+      "description": "Its added land.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     }
+    ],
+    "primaryKey": "region_id",
+    "foreignKeys": [
+     {
+      "fields": "region_id",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "membership",
+   "path": "membership.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "What each political territory is made of. The manifest's membership text says how the rows are put together.",
+   "schema": {
+    "fields": [
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "The political territory.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Where the piece comes from.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "custom geometry",
+        "GADM 4.1",
+        "added land (D081)"
+       ]
+      }
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "GADM 4.1: the identifier of a unit at any level (GID_0 to GID_5), with all the units under it. custom geometry: a file of geometry/. added land: the file of added pieces.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "description": "exclude takes a unit out of a larger one that the same territory includes.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "include",
+        "exclude"
+       ]
+      }
+     },
+     {
+      "name": "precedence",
+      "type": "integer",
+      "description": "Where pieces overlap the lower number wins: 1 custom geometry, 2 GADM, 3 added land.",
+      "constraints": {
+       "required": true,
+       "minimum": 1,
+       "maximum": 3
+      }
+     },
+     {
+      "name": "clip_to",
+      "type": "string",
+      "description": "custom geometry: the territories it may take land from, separated by spaces. Empty: it takes none and only its land file counts.",
+      "x-list": {
+       "separator": " ",
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "remnants_to",
+      "type": "string",
+      "description": "custom geometry: donor>receiver, where the donor's leftover copy of the same land goes.",
+      "constraints": {
+       "pattern": "^[^ >]+>[^ >]+$"
+      }
+     }
+    ],
+    "primaryKey": [
+     "region_id",
+     "source",
+     "unit",
+     "role"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "region_id",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "cut_off",
+   "path": "cut_off_D073.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Pieces of a donor that an own outline cut off from its main land, and where they go (R059, D073). Applied last.",
+   "schema": {
+    "fields": [
+     {
+      "name": "donor",
+      "type": "string",
+      "description": "The territory the piece was cut from.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "receiver",
+      "type": "string",
+      "description": "The territory it goes to when outcome is moved.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "A point inside the piece.",
+      "constraints": {
+       "required": true,
+       "minimum": -180,
+       "maximum": 180
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "A point inside the piece.",
+      "constraints": {
+       "required": true,
+       "minimum": -90,
+       "maximum": 90
+      }
+     },
+     {
+      "name": "area_km2",
+      "type": "number",
+      "description": "Area of the piece.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "radius_m",
+      "type": "number",
+      "description": "Radius of the largest circle inside it.",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "outcome",
+      "type": "string",
+      "description": "Only moved rows change land.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "moved",
+        "kept: wider than a rim"
+       ]
+      }
+     }
+    ],
+    "primaryKey": [
+     "donor",
+     "lon",
+     "lat"
+    ],
+    "foreignKeys": [
+     {
+      "fields": "donor",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     },
+     {
+      "fields": "receiver",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "added_land",
+   "path": "added_land_D081.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Land that GADM lacks (R064): one row per piece of added_land_D081.geojson, without the shape.",
+   "schema": {
+    "fields": [
+     {
+      "name": "piece_id",
+      "type": "string",
+      "description": "Stable while the piece does not change.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "The territory that gets it. Empty only when basis is undecided.",
+      "constraints": {
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "How the territory was found.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "longest_border",
+        "country_code",
+        "hand",
+        "undecided"
+       ]
+      }
+     },
+     {
+      "name": "decided_by",
+      "type": "string",
+      "description": "The length, code or reason that decided.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "gadm_unit",
+      "type": "string",
+      "description": "The GADM unit it is attached to within that territory.",
+      "constraints": {
+       "pattern": "^[A-Z0-9]{3}([0-9]+)?(\\.[0-9]+|\\.[A-Z]{3})*(_[0-9]+)?$"
+      }
+     },
+     {
+      "name": "wp_genc_3",
+      "type": "string",
+      "description": "Country code in World Polygons."
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "A point inside the piece.",
+      "constraints": {
+       "required": true,
+       "minimum": -180,
+       "maximum": 180
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "A point inside the piece.",
+      "constraints": {
+       "required": true,
+       "minimum": -90,
+       "maximum": 90
+      }
+     },
+     {
+      "name": "area_km2",
+      "type": "number",
+      "description": "Area of the piece.",
+      "constraints": {
+       "required": true,
+       "minimum": 0.01
+      }
+     }
+    ],
+    "primaryKey": "piece_id",
+    "foreignKeys": [
+     {
+      "fields": "region_id",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "added_land_shapes",
+   "path": "added_land_D081.geojson",
+   "x-role": "data",
+   "format": "geojson",
+   "encoding": "utf-8",
+   "description": "The shapes of those pieces, one feature per line, the same columns as properties. Not in git: the manifest gives its size and sha256, and it is handed over on the maintainer's machine.",
+   "x-optional": true
+  },
+  {
+   "name": "geometry_sources",
+   "path": "geometry/sources.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Who drew each file of geometry/, on whose behalf, and its licence.",
+   "schema": {
+    "fields": [
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Name of the outline.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^[a-z0-9-]+$"
+      }
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "The territory it belongs to.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "donors",
+      "type": "string",
+      "description": "As clip_to in membership.csv, but a semicolon or a space separates."
+     },
+     {
+      "name": "remnants_to",
+      "type": "string",
+      "description": "As in membership.csv."
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "Rank of the source (R060): 1 is the best.",
+      "constraints": {
+       "required": true,
+       "minimum": 1,
+       "maximum": 4
+      }
+     },
+     {
+      "name": "whose_line",
+      "type": "string",
+      "description": "Whose line it is.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Who published it.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "Where.",
+      "constraints": {
+       "required": true,
+       "pattern": "^https?://"
+      }
+     },
+     {
+      "name": "version_or_date",
+      "type": "string",
+      "description": "Edition or snapshot.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "feature_id",
+      "type": "string",
+      "description": "Which feature of the source.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "licence",
+      "type": "string",
+      "description": "Its licence.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "file",
+      "type": "string",
+      "description": "File in geometry/; the land part, where there is one, has the same name in geometry/land/.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Remarks."
+     }
+    ],
+    "primaryKey": "place",
+    "foreignKeys": [
+     {
+      "fields": "region",
+      "reference": {
+       "resource": "regions",
+       "fields": "region_id"
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "geometry",
+   "path": [
+    "geometry/*.geojson"
+   ],
+   "x-role": "data",
+   "format": "geojson",
+   "encoding": "utf-8",
+   "description": "Our own outlines: one feature per file, a Polygon or MultiPolygon, or a LineString that divides the land of clip_to (its property holder_point.lonlat lies on the side that goes to the territory). WGS 84."
+  },
+  {
+   "name": "geometry_land",
+   "path": [
+    "geometry/land/*.geojson"
+   ],
+   "x-role": "data",
+   "format": "geojson",
+   "encoding": "utf-8",
+   "description": "The part of an outline that is land. Only this part is added where no GADM unit lies."
+  },
+  {
+   "name": "overlaps",
+   "path": "overlaps_D078.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Pieces that two GADM units of different territories both draw and that cleaning at the stated distance does not remove (R063). Empty in a good release.",
+   "schema": {
+    "fields": [
+     {
+      "name": "unit_a",
+      "type": "string",
+      "description": "GADM unit.",
+      "constraints": {
+       "required": true,
+       "pattern": "^[A-Z0-9]{3}([0-9]+)?(\\.[0-9]+|\\.[A-Z]{3})*(_[0-9]+)?$"
+      }
+     },
+     {
+      "name": "region_a",
+      "type": "string",
+      "description": "Its territory.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "unit_b",
+      "type": "string",
+      "description": "GADM unit.",
+      "constraints": {
+       "required": true,
+       "pattern": "^[A-Z0-9]{3}([0-9]+)?(\\.[0-9]+|\\.[A-Z]{3})*(_[0-9]+)?$"
+      }
+     },
+     {
+      "name": "region_b",
+      "type": "string",
+      "description": "Its territory.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "holder",
+      "type": "string",
+      "description": "The territory that keeps the piece.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "A point inside it.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "A point inside it.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "area_m2",
+      "type": "number",
+      "description": "Area.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "width_m",
+      "type": "number",
+      "description": "Width.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "border_with_a_m",
+      "type": "number",
+      "description": "Shared border.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "border_with_b_m",
+      "type": "number",
+      "description": "Shared border.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "gaps",
+   "path": "gaps.csv",
+   "x-role": "data",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "What could not be filled. A piece of added land named here has no territory.",
+   "schema": {
+    "fields": [
+     {
+      "name": "item",
+      "type": "string",
+      "description": "A region_id, a piece_id or a file.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "missing",
+      "type": "string",
+      "description": "What is missing.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": "item",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "countries_check",
+   "path": "countries_check.csv",
+   "x-role": "report",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Pieces of land that GADM and World Polygons put in different countries, with the explanation of each of 0.5 km² or more. This is how GADM's own errors were read.",
+   "schema": {
+    "fields": [
+     {
+      "name": "piece_of",
+      "type": "string",
+      "description": "Whose piece.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "GADM",
+        "World Polygons"
+       ]
+      }
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "The territory that has it.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "world_polygons",
+      "type": "string",
+      "description": "Its country in World Polygons.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "share",
+      "type": "number",
+      "description": "Share of it there.",
+      "constraints": {
+       "required": true,
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "km2",
+      "type": "number",
+      "description": "Area.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "A point inside.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "A point inside.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "gadm_unit",
+      "type": "string",
+      "description": "GADM unit.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name of that unit.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "known",
+      "type": "string",
+      "description": "The explanation."
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "points_check",
+   "path": "points_check.csv",
+   "x-role": "report",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Catalogue points that lie in another country than World Polygons says.",
+   "schema": {
+    "fields": [
+     {
+      "name": "place_id",
+      "type": "string",
+      "description": "Identifier in the consumer's catalogue.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "The territory it lies in.",
+      "constraints": {
+       "required": true,
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "world_polygons",
+      "type": "string",
+      "description": "Country in World Polygons.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "about_m_inside",
+      "type": "integer",
+      "description": "Distance from the border, metres.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "points_outside_gadm",
+   "path": "points_outside_gadm.csv",
+   "x-role": "report",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Catalogue points that lie in no GADM unit, and what holds them.",
+   "schema": {
+    "fields": [
+     {
+      "name": "location_id",
+      "type": "string",
+      "description": "Identifier in the consumer's catalogue.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "What holds the point.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "added_piece",
+        "own_land",
+        "wp_land_below_floor",
+        "water"
+       ]
+      }
+     },
+     {
+      "name": "piece_id",
+      "type": "string",
+      "description": "The added piece."
+     },
+     {
+      "name": "region_id",
+      "type": "string",
+      "description": "Its territory.",
+      "constraints": {
+       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "As in added_land_D081.csv."
+     },
+     {
+      "name": "gadm_unit",
+      "type": "string",
+      "description": "As there.",
+      "constraints": {
+       "pattern": "^[A-Z0-9]{3}([0-9]+)?(\\.[0-9]+|\\.[A-Z]{3})*(_[0-9]+)?$"
+      }
+     },
+     {
+      "name": "area_km2",
+      "type": "number",
+      "description": "As there."
+     },
+     {
+      "name": "wp_genc_3",
+      "type": "string",
+      "description": "World Polygons code."
+     },
+     {
+      "name": "wp_name",
+      "type": "string",
+      "description": "World Polygons name."
+     }
+    ],
+    "primaryKey": "location_id",
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "areas_summary",
+   "path": "areas.json",
+   "x-role": "report",
+   "format": "json",
+   "encoding": "utf-8",
+   "description": "How many territories of each size, and how many each country or authority holds."
+  },
+  {
+   "name": "cover_check",
+   "path": "cover_check.json",
+   "x-role": "report",
+   "format": "json",
+   "encoding": "utf-8",
+   "description": "Every GADM row falls into one territory."
+  },
+  {
+   "name": "custom_check",
+   "path": "custom_check.json",
+   "x-role": "report",
+   "format": "json",
+   "encoding": "utf-8",
+   "description": "The land each own outline takes, and from whom."
+  },
+  {
+   "name": "added_land_summary",
+   "path": "added_land_D081.json",
+   "x-role": "report",
+   "format": "json",
+   "encoding": "utf-8",
+   "description": "Totals of the added land."
+  },
+  {
+   "name": "overlaps_summary",
+   "path": "overlaps_D078.json",
+   "x-role": "report",
+   "format": "json",
+   "encoding": "utf-8",
+   "description": "Totals of the overlaps."
+  }
+ ]
+}

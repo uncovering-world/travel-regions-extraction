@@ -1,5 +1,6 @@
 """Views of third states on disputed regions (R065-R067; D084-D086): the rule on made-up rows, and the built release."""
 import csv
+import json
 import sys
 from pathlib import Path
 
@@ -65,14 +66,8 @@ def test_release():
         assert v["country"] not in ("", "unknown") and v["basis"], (rid, view)
         assert v["basis"] == "party" or v["source_url"], (rid, view)
         assert regions[rid]["country"] == "none", rid
-    columns = [c for c in next(iter(regions.values())) if c.startswith("view_")]
     for rid, r in regions.items():
-        disputed = bool(r["claimants"])
         assert (r["no_country_basis"] != "") == (r["country"] == "none"), rid
-        for c in columns:
-            known = views.get((rid, c[5:]))
-            expected = (known["country"] if known else "unknown") if disputed else (r["country_code"] or r[c])
-            assert r[c] == expected, (rid, c)
         for party in r["claimants"].split():                 # a claimant's own view is known
             assert (rid, party) in views, (rid, party)
 
@@ -81,8 +76,9 @@ def test_party_spelling():
     """R067: a two-letter code, or the region id without its area/ prefix, everywhere."""
     regions = rows("regions.csv")
     slugs = {r["region_id"].split("/", 1)[1] for r in regions if r["region_id"].startswith("area/")}
-    used = {c[5:] for c in regions[0] if c.startswith("view_")}
+    manifest = json.loads((REPO / "experiments" / "release-draft" / "release" / "manifest.json").read_text())
+    used = set(manifest["parties"])
     used |= {v[k] for v in rows("views.csv") for k in ("view", "country")}
     for r in regions:
-        used |= {r["controller"], *r["claimants"].split()} | {v for c, v in r.items() if c.startswith("view_")}
+        used |= {r["controller"], *r["claimants"].split()}
     assert not {u for u in used - {"", "none", "unknown"} if not (len(u) == 2 and u.isupper()) and u not in slugs}

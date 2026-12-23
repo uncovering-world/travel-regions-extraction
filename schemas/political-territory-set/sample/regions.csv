@@ -1,0 +1,23 @@
+region_id,name,common_name,wikidata_id,basis,rule,country,country_code,no_country_basis,controller,claimants,lessee,lease_until,evidence,open,access,access_evidence
+BD,Bangladesh,Bangladesh,Q902,ISO 3166-1 entry,R045,Bangladesh,BD,,,,,,registry,,ordinary,unverified
+BE,Belgium,Belgium,Q31,ISO 3166-1 entry,R045,Belgium,BE,,,,,,registry,,ordinary,unverified
+BZ,Belize,Belize,Q242,ISO 3166-1 entry,R045,Belize,BZ,,,,,,registry,,ordinary,unverified
+CO,Colombia,Colombia,Q739,ISO 3166-1 entry,R045,Colombia,CO,,,,,,registry,,ordinary,unverified
+CU,Cuba,Cuba,Q241,ISO 3166-1 entry,R045,Cuba,CU,,,,,,registry,,ordinary,unverified
+EG,Egypt,Egypt,Q79,ISO 3166-1 entry,R045,Egypt,EG,,,,,,registry,,ordinary,unverified
+IN,India,India,Q668,ISO 3166-1 entry,R045,India,IN,,,,,,registry,,ordinary,unverified
+KP,"Korea, Democratic People's Republic of",North Korea,Q423,ISO 3166-1 entry,R045,none,,disputed,KP,KR,,,registry,,ordinary,unverified
+KR,"Korea, Republic of",South Korea,Q884,ISO 3166-1 entry,R045,South Korea,KR,,,,,,registry,,ordinary,unverified
+MM,Myanmar,Myanmar,Q836,ISO 3166-1 entry,R045,Myanmar,MM,,,,,,registry,,ordinary,unverified
+NL,Netherlands,Netherlands,Q55,ISO 3166-1 entry,R045,Netherlands,NL,,,,,,registry,,ordinary,unverified
+SD,Sudan,Sudan,Q1049,ISO 3166-1 entry,R045,Sudan,SD,,,,,,registry,,ordinary,unverified
+SS,South Sudan,South Sudan,Q958,ISO 3166-1 entry,R045,South Sudan,SS,,,,,,registry,,ordinary,unverified
+UA,Ukraine,Ukraine,Q212,ISO 3166-1 entry,R045,Ukraine,UA,,,,,,registry,,ordinary,unverified
+area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),Belize south of the Sibun River,,residents,R051,none,,disputed,BZ,GT,,,secondary,,ordinary,unverified
+area/bir-tawil,Bir Tawil,Bir Tawil,Q620634,unclaimed land,R058,none,,unclaimed,,,,,secondary,,ordinary,unverified
+area/crimea,Crimea and Sevastopol,Crimea,Q7835,registry,R045,none,,disputed,RU,UA,,,secondary,,ordinary,unverified
+area/guantanamo-bay,Guantanamo Bay Naval Base,Guantanamo Bay Naval Base,Q762570,leased area held by the lessee,R053,Cuba,CU,,,,US,no fixed end,secondary,,ordinary,unverified
+area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,registry,R045,none,,disputed,SD,SS,,,secondary,since when it is held,ordinary,unverified
+area/korean-dmz,Korean Demilitarized Zone,Korean Demilitarized Zone,Q331990,residents,R052,none,,own_regime,,KP KR,,,secondary,,ordinary,unverified
+area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
+rule/kr-jeju,Jeju Province,Jeju Island,Q41164,entry rule,R056,South Korea,KR,,,,,,cited_secondary,,ordinary,unverified

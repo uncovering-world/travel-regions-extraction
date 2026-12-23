@@ -82,7 +82,7 @@ def reverse(gadm, land, region_of, country, state, known) -> tuple[list, int]:
     picked = [(code, part, area) for code, part in land if code and (area := km2(part)) >= FLOOR_KM2]
     points = [shapely.point_on_surface(shapely.make_valid(part)) for _, part, _ in picked]
     LAND_POINTS = shapely.STRtree(points)
-    outlines = own_geometries()[0]
+    outlines = own_geometries(gadm, region_of)[0]
     own = {}
     for outline, region in outlines:
         for i in LAND_POINTS.query(outline, predicate="contains"):
@@ -128,7 +128,7 @@ def main() -> int:
     tree = shapely.STRtree(points)
     region_of, _ = regions_of_rows(gadm)
     own = {}
-    for outline, region in own_geometries()[0]:
+    for outline, region in own_geometries(gadm, region_of)[0]:
         for i in tree.query(outline, predicate="contains"):
             own[i] = region
     alpha2 = {c["alpha_3"]: c["alpha_2"] for c in

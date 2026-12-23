@@ -238,20 +238,6 @@
    }
   },
   {
-   "region": "KE",
-   "source": "custom geometry",
-   "unit": "ilemi-triangle.geojson",
-   "polygon_km2": 3375.05,
-   "on_gadm_land_km2": 3377.42,
-   "donors": [
-    "SS"
-   ],
-   "taken_from": {
-    "already its own": 3210.19,
-    "SS": 167.22
-   }
-  },
-  {
    "region": "KG",
    "source": "custom geometry",
    "unit": "chong-kara.geojson",
@@ -682,6 +668,20 @@
    }
   },
   {
+   "region": "area/belize-guatemala-claim",
+   "source": "custom geometry",
+   "unit": "belize-south-of-sibun.geojson",
+   "polygon_km2": 10561.66,
+   "on_gadm_land_km2": 10561.66,
+   "donors": [
+    "BZ"
+   ],
+   "taken_from": {
+    "BZ": 10561.66,
+    "clipped away: GT": 0.0
+   }
+  },
+  {
    "region": "area/bir-tawil",
    "source": "custom geometry",
    "unit": "bir-tawil.geojson",
@@ -847,6 +847,21 @@
    }
   },
   {
+   "region": "area/ilemi-triangle",
+   "source": "custom geometry",
+   "unit": "ilemi-triangle.geojson",
+   "polygon_km2": 3375.05,
+   "on_gadm_land_km2": 3377.42,
+   "donors": [
+    "KE",
+    "SS"
+   ],
+   "taken_from": {
+    "KE": 3210.19,
+    "SS": 167.22
+   }
+  },
+  {
    "region": "area/indian-jammu-kashmir-ladakh",
    "source": "custom geometry",
    "unit": "siachen.geojson",
@@ -858,7 +873,8 @@
    "taken_from": {
     "area/gilgit-baltistan": 2812.96,
     "clipped away: CN": 0.0,
-    "already its own": 0.0
+    "already its own": 0.0,
+    "clipped away: area/shaksgam": 0.0
    }
   },
   {
@@ -1077,6 +1093,20 @@
    }
   },
   {
+   "region": "area/sakteng",
+   "source": "custom geometry",
+   "unit": "sakteng.geojson",
+   "polygon_km2": 741.01,
+   "on_gadm_land_km2": 741.01,
+   "donors": [
+    "BT"
+   ],
+   "taken_from": {
+    "BT": 739.25,
+    "clipped away: area/arunachal-pradesh": 1.76
+   }
+  },
+  {
    "region": "area/shebaa-farms",
    "source": "custom geometry",
    "unit": "shebaa-farms.geojson",
@@ -1163,6 +1193,20 @@
    ],
    "taken_from": {
     "EH": 177278.06
+   }
+  },
+  {
+   "region": "rule/so-puntland",
+   "source": "custom geometry",
+   "unit": "puntland.geojson",
+   "polygon_km2": 116038.64,
+   "on_gadm_land_km2": 94808.3,
+   "donors": [
+    "SO"
+   ],
+   "taken_from": {
+    "SO": 94804.42,
+    "clipped away: ET": 3.88
    }
   },
   {

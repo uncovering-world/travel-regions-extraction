@@ -1,0 +1,7 @@
+region_id,area_id,name,extent,state,holder,holder_text,held_since,settled_in,quiet_years,active_conflict,conflict_data_until
+UA,donetsk-occupied,Russian-occupied Donetsk Oblast,part,unsettled,RU,"Russia and its Donetsk People's Republic administration, in part of the oblast (around 55% by June 2022)",2014,,0,yes,2025
+UA,kherson-occupied,Russian-occupied Kherson Oblast (left bank) and Kinburn Spit,part,unsettled,RU,Russia (the areas of Kherson region under Russian control),2022,,0,yes,2025
+UA,luhansk-occupied,Russian-occupied Luhansk Oblast,part,unsettled,RU,Russia (the oblast is almost entirely under Russian occupation),2014,,0,yes,2025
+UA,zaporizhzhia-occupied,Russian-occupied Zaporizhzhia Oblast,part,unsettled,RU,"Russia in the occupied part (Melitopol, Berdiansk, Enerhodar); Ukraine holds the city of Zaporizhzhia",2022,,0,yes,2025
+area/crimea,crimea,Crimea and Sevastopol,whole,settled,RU,Russia,2014,2017,,yes,2025
+area/kafia-kingi,kafia-kingi,Kafia Kingi enclave,whole,unsettled,,Rapid Support Forces (RSF): an RSF commander for the Kafia Kingi area and a police director serving the RSF-led administration ('New Sudan') were reported at a conference there in September 2026,,,,no,2025

@@ -13,8 +13,12 @@ import csv
 import json
 import math
 import re
+import sys
 from collections import defaultdict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import release_views  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
@@ -303,11 +307,12 @@ def main() -> None:
             if other != rid and any(u != t and u.startswith(t + ".") for u in units for t in theirs):
                 carved[other].add(rid)
 
+    party_views = release_views.by_party(ROOT / "release")
     features = []
     for rid, geom in geometry.items():
         r = rows.get(rid, {})
         s = listed.get(rid, {})
-        povs = {k[5:]: v for k, v in r.items() if k.startswith("view_")}   # each party's point of view (D064-D069)
+        povs = dict(party_views.get(rid, {}))   # each party's point of view (D064-D069)
         povs["__canon"] = r.get("controller") or r.get("country_code", "")   # a disputed region: its controller
         basis = s.get("basis", r.get("basis", ""))
         key = "entry rule" if basis.startswith("entry rule:") else basis

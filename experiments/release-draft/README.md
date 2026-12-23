@@ -8,19 +8,23 @@ python3 experiments/release-draft/build.py
 
 ## What goes in
 
-- Political territories: the [Stage 1 list](../stage1-list/README.md) (314 political territories).
+- Political territories: the [Stage 1 list](../stage1-list/README.md).
 - Substrate units: the [GADM binding](../gadm-binding/README.md) (GADM 4.1 unit identifiers; no GADM geometry is copied).
-- The project's own geometries: [data/custom-geometries](../../data/custom-geometries/README.md), 88 places, sources ranked by whose line they draw (D062), each with the political territories it may take land from (`donors`).
+- The project's own geometries: [data/custom-geometries](../../data/custom-geometries/README.md), sources ranked by whose line they draw (D062), each with the political territories it may take land from (`donors`).
 - `inputs/binding_overrides.csv`: a finer GADM binding where a political territory's unit holds land that belongs elsewhere, with evidence. Ceuta and Melilla keep their cities (and Isla del Perejil, own_regime under Q016); GADM files the Peñón de Vélez de la Gomera, the Chafarinas and the Peñón de Alhucemas under them, but these garrison-only plazas are special places whose land goes with Spain under every point of view (R051 (2)), so they fall to ES.
 - Reviewed tables in `inputs/`: `attribution.csv` (the country of each non-ISO political territory under the project's attribution, with its basis) and `gadm_leftovers.csv` (GADM pseudo-countries no political territory claims). `place_points.csv` gives a point for each register area and census record that has one: the Wikidata item it was linked to (by the item's label, description and P31; `link` = `exact` when the item is the place itself, `close` when it is a part, a containing feature, a border or the dispute), its P625 coordinates read on 2026-10-04, and `use` = `no` for four border items whose point lies outside the parties' countries. The points only say which political territory a special place or note lies in, for the viewer; they are not register facts and do not decide a parent political territory in the release.
 
 ## What comes out (`release/`)
 
+Every file and column is described in [schemas/political-territory-set](../../schemas/political-territory-set/README.md), in a file a program reads; `build.py` stops when its output does not fit, and `check_package.py` runs the same check on any package. Below is only what stands behind the columns. The counts are in `manifest.json` and `areas.json`.
+
 - `political_territory_set.json` — TYR's import tree: World → country → political territories (a country with one political territory is a leaf).
-- `regions.csv` — 329 political territories with name, Wikidata id, basis, country, evidence level, and one `view_XX` column per party to a dispute. A disputed political territory (R067) has `country` = `none`, its `controller` and its `claimants`; its `view_XX` cells give the country under that state's view, or `unknown`.
+- `regions.csv` — one row per political territory: name, Wikidata id, basis and the rule behind it, country, evidence level. A disputed political territory (R067) has `country` = `none`, its `controller` and its `claimants`; whose it is under a state's view is only in `views.csv` (until 2026-12-23 `view_XX` columns repeated it here).
+- `control.csv` — R049: which areas taken by force are settled, who holds them since when, the quiet years counted and whether the conflict is active; also the parts of a political territory that are unsettled and have no stated outline (four in Ukraine, positions in Lebanon and Syria, heights in Armenia). From the [Stage 1 list](../stage1-list/README.md); the conflict data end in 2025, and 2026 is unknown, not quiet.
+- `areas.csv`, `areas.json` — the area of each political territory, how many there are of each size, and how many each country or authority holds. From `areas.py`, run after `render_map.py`.
 - `views.csv` — every known view of a disputed political territory, for all states: `region_id`, `view` (the state), `country`, `basis` (`party`, `statement`, `recognises`, `not_recognised`, `vote`; R065, R066), `evidence`, `source_url`. A pair that is not listed is unknown for a disputed political territory (one with `claimants`), and the political territory's own country for every other; how parties are written: R067. Built by `positions.py` from [data/state-positions](../../data/state-positions/README.md).
-- `membership.csv` — 678 rows. A political territory is the union of its `include` rows minus its `exclude` rows; an own geometry (precedence 1), clipped by the consumer to the GADM units of the political territories in `clip_to`, wins over GADM units (precedence 2), so land GADM gives to another country (Siachen, Demchok, Halayib…) goes where the project says, and no geometry reaches into a neighbouring country. Added land (precedence 3, D081 / R064): one row per political territory that gains pieces (236), source `added land (D081)`, unit `added_land_D081.geojson`; the political territory takes the pieces whose `region_id` is its own. The file is regenerated by `added_land_D081.py` and pinned in `manifest.json` (`added_land`: bytes, sha256, pieces).
-- `geometry/` — the 88 own geometries, as in `data/custom-geometries/` (licences per file there; 25 files that use OpenStreetMap are under ODbL).
+- `membership.csv` — a political territory is the union of its `include` rows minus its `exclude` rows; an own geometry (precedence 1), clipped by the consumer to the GADM units of the political territories in `clip_to`, wins over GADM units (precedence 2), so land GADM gives to another country (Siachen, Demchok, Halayib…) goes where the project says, and no geometry reaches into a neighbouring country. Added land (precedence 3, D081 / R064): one row per political territory that gains pieces, source `added land (D081)`, unit `added_land_D081.geojson`; the political territory takes the pieces whose `region_id` is its own. The file is regenerated by `added_land_D081.py` and pinned in `manifest.json` (`added_land`: bytes, sha256, pieces).
+- `geometry/` — the own geometries, as in `data/custom-geometries/` (licences per file there; files that use OpenStreetMap are under ODbL).
 - `regions.csv` `common_name` — the name a traveller reads (R062): CLDR for coded political territories, see [data/names](../../data/names/README.md).
 - `regions.csv` `no_country_basis` — why a political territory whose `country` is `none` has no country (TYR request 20): `unclaimed` (land nobody claims, R058), `own_regime` (a zone with no single holder, R052) or `several_holders` (parts held by several parties with no line between them, or a place they co-manage; Q016, R048 as amended by D055) or `disputed` (R067). Blank where the political territory has a country. From `inputs/attribution.csv`; the build stops if a `none` political territory has no stated reason.
 - `regions.csv` `lessee`, `lease_until` — for a leased political territory (D047, D057; TYR request 11) the holding state's code and the year the lease ends, or `no fixed end`; blank elsewhere. From `inputs/leases.csv`, which gives each value's source, quote, date read and evidence level; the build stops if a leased political territory has no row there.
@@ -40,6 +44,38 @@ An earlier run on Natural Earth's polygons alone had shown how far they were off
 `check_countries.py` (needs shapely and pyproj; about two minutes) takes every separate piece of land in GADM 4.1 (438,031 of at least 0.05 km²) and asks whether World Polygons 11.4 puts more than half of it in another country; then it takes every separate piece of World Polygons (100,413) and asks which political territory holds it, which finds the enclaves GADM never cut out. It writes `release/countries_check.csv` and fails on a piece of 0.5 km² or more that `inputs/known_countries.csv` does not explain. Its first run (2026-12-22) found islands GADM files under the wrong country — St. Martin's Island under Myanmar, the Surin Islands under Myanmar, the Coco Islands under India, Big Diomede under the United States, and others — and led to 15 own outlines. It sees only separate pieces, not a border drawn differently along a large unit.
 
 `check_display.py` (needs shapely and pyproj; run after `render_map.py` and `export_viewer_data.py`) checks the rendered map for what a reader sees: detached fragments of a political territory against another political territory (unless a row of `inputs/known_fragments.csv` explains that one fragment: political territory, neighbour, a point inside it and why, e.g. a real exclave), seams between parts of one political territory, slits narrower than 2 m, and, in the detail zones, overlaps and thin gaps between political territories. It writes `cache/map/display_check.json`, ranking findings of 0.05 km² and more first; `plot_findings.py` (needs matplotlib) draws each from the rendered geometry into `cache/map/findings` for review (a headless browser crashed on the full-precision map). A map change is reviewed with both before it is reported done. `render_map.py` applies D073 after the own geometries: a part of a donor that an outline cut off from the donor's main land moves to the political territory the outline's source puts there, else to the neighbour with the longest shared border, but only if it is a strip (no point more than 2 km from its edge, `RIM_MAX_RADIUS_M`); wider parts are land and stay. Every such part, moved or kept, is a row of `cache/map/cut_off_D073.csv` (donor, receiver, a point, km², inner radius, outcome), taken from the full-precision detail layer, which covers every own geometry, and copied to `release/cut_off_D073.csv` for the consumer; `cut_off_D073_simplified.csv` is the same pass on the simplified full map, kept for comparison (it detaches strips that stay joined to their donor at full precision, such as the Somalia strip along Somaliland's border with Ethiopia). Long runs share the machine: `nice -n 10 flock ~/.cache/tyr-heavy.lock <command>`.
+
+## Sizes
+
+From `areas.json`, the build of 2026-12-23; the file holds the current figures. The median political territory has 22,397 km².
+
+| Area, km² | Political territories |
+|---|---|
+| under 1 | 3 |
+| 1 to 10 | 8 |
+| 10 to 100 | 32 |
+| 100 to 1,000 | 58 |
+| 1,000 to 10,000 | 39 |
+| 10,000 to 100,000 | 83 |
+| 100,000 to 1,000,000 | 81 |
+| 1,000,000 and more | 31 |
+
+The smallest are Migingo (0.01 km²), Ghajar (0.2) and Vatican City (0.5); the largest are Russia, Antarctica and Canada. How many territories one country or authority holds, disputed ones counted with whoever controls them: IN 12, CN 6, IL 6, MY 4, RU 4, AM 3, AZ 3, ES 3, FR 3, GY 3, IR 3, PK 3, TW 3, SH 3; 9 have no holder or several; 26 hold two, and every other one a single territory. The areas include the water that GADM draws as units (494,713 km² in all, most of it the Great Lakes, Lake Victoria and Baikal; `gadm_water_km2` in `areas.csv`), so they are not the official land areas.
+
+## Known gaps of the 2026 edition
+
+For the release notes. Nothing here stops a consumer from loading the package.
+
+- **No holder known:** Minerva Reefs and Imia/Kardak, four pieces of added land, 48 km² in all (`gaps.csv`).
+- **Only partly outlined:** of the Baikonur lease only Plot No. 1; of Puntland Bari and Nugaal, without the north of Mudug; of Guatemala's claim the mainland, without the islands, which stay Belize's.
+- **Kept whole:** Hans Island stands with Greenland until the entry into force of the 2022 agreement is confirmed.
+- **Claims that get no territory of their own,** each with its reason in the [Stage 1 list](../stage1-list/outputs/special_places.csv): the north of the Bhutan–China border (no agreed line, R058, although people live there); al-Fashaga, the land beyond the Durand Line and the Saudi–Emirati border (no stated outline, R047); Ivangorod with Pechory (Estonia's government said in 2020 that it makes no claim, so the claim is not pressed, D071).
+- **Who holds it since when** is not known for Kafia Kingi (`control.csv`).
+- **Borders two sources draw differently** follow GADM; the largest difference is 237 km² between Malawi and Zambia (`countries_check.csv`). The villages near the Okpara River stay on GADM's line.
+- **Single places:** Roca Partida is in none of our sources of land. Two catalogue points are in doubt: the 9/11 Living Memorial Plaza, 152 m from the line between Israel and Palestine, and Malinithan (Arunachal Pradesh for TYR, Assam for GADM).
+- **Codes** that ISO has used for two countries have no key of their own yet; it matters only for releases of earlier years (#30).
+- **Views:** for most disputed territories only the parties' own views are known; every other pair is unknown (`views.csv`).
+- **Special places and markers** are not in the package yet; they stand in the outputs of the Stage 1 list.
 
 ## What is not checked
 - No correspondence table: this is the first draft.
