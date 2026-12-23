@@ -259,7 +259,7 @@ area/artsvashen,Q514729,"name search, reviewed"
 area/arunachal-pradesh,Q1162,Natural Earth disputed-area feature
 area/azad-kashmir,Q200130,reviewed override
 area/baikonur,Q165413,"name search, reviewed"
-area/belize-guatemala-claim,,name search (to be reviewed)
+area/belize-guatemala-claim,,"name search, reviewed"
 area/bir-tawil,Q620634,register wikidata_id
 area/ceuta,Q5823,register wikidata_id
 area/crimea,Q7835,Natural Earth disputed-area feature
@@ -293,7 +293,7 @@ area/moldovan-held-left-bank,,"name search, reviewed"
 area/northern-cyprus,Q23681,Natural Earth disputed-area feature
 area/paracel-islands,Q274388,Natural Earth disputed-area feature
 area/rincon-de-artigas,Q11703222,Natural Earth disputed-area feature
-area/sakteng,Q4405530,name search (to be reviewed)
+area/sakteng,Q4405530,"name search, reviewed"
 area/shaksgam,Q1819167,Natural Earth disputed-area feature
 area/shebaa-farms,Q1133272,Natural Earth disputed-area feature
 area/somaliland,Q34754,Natural Earth disputed-area feature
@@ -301,7 +301,7 @@ area/south-ossetia,Q23427,Natural Earth disputed-area feature
 area/spratly-islands,Q215664,register wikidata_id
 area/tigri,Q5671580,"name search, reviewed"
 area/transnistria,Q907112,"name search, reviewed"
-area/tunbs,Q1475754,name search (to be reviewed)
+area/tunbs,Q1475754,"name search, reviewed"
 area/undof-zone,,"name search, reviewed"
 area/western-sahara-moroccan-controlled,,reviewed override: no item
 rule/au-macquarie-island,Q46650,"name search, reviewed"
@@ -329,7 +329,7 @@ rule/sh-ascension,Q46197,"name search, reviewed"
 rule/sh-saint-helena,Q34497,"name search, reviewed"
 rule/sh-tristan-da-cunha,Q220982,"name search, reviewed"
 rule/sj-jan-mayen,Q14056,"name search, reviewed"
-rule/so-puntland,Q485112,name search (to be reviewed)
+rule/so-puntland,Q485112,"name search, reviewed"
 rule/tj-gbao,Q207319,"name search, reviewed"
 rule/tw-penghu,Q198525,"name search, reviewed"
 rule/tz-zanzibar,Q1774,"name search, reviewed"

@@ -19,5 +19,5 @@ area/crimea,Crimea and Sevastopol,Crimea,Q7835,registry,R045,none,,disputed,RU,U
 area/guantanamo-bay,Guantanamo Bay Naval Base,Guantanamo Bay Naval Base,Q762570,leased area held by the lessee,R053,Cuba,CU,,,,US,no fixed end,secondary,,ordinary,unverified
 area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,registry,R045,none,,disputed,SD,SS,,,secondary,since when it is held,ordinary,unverified
 area/korean-dmz,Korean Demilitarized Zone,Korean Demilitarized Zone,Q331990,residents,R052,none,,own_regime,,KP KR,,,secondary,,ordinary,unverified
-area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
+area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,Q1819167,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
 rule/kr-jeju,Jeju Province,Jeju Island,Q41164,entry rule,R056,South Korea,KR,,,,,,cited_secondary,,ordinary,unverified

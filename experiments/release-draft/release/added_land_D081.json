@@ -4,8 +4,8 @@
  "pieces": 554120,
  "below_floor": {
   "floor_km2": 0.01,
-  "pieces": 1773897,
-  "km2": 3040.239
+  "pieces": 1772242,
+  "km2": 3038.595
  },
  "by_basis": {
   "country_code": 79824,
@@ -30,42 +30,5 @@
  "inputs": {
   "WorldPolygons11_4.gpkg": "55fab422ef09e35eb48d68141b9ece0ace86d4276dfe332a04dfd401c0bfc80c",
   "gadm_410.gpkg size": 2759749632
- },
- "seconds": 16,
- "changed_since_full_run": [
-  "abyei",
-  "abyei-south-sudan-side",
-  "baarle-belgian-parcels",
-  "baarle-dutch-parcels",
-  "belize-south-of-sibun",
-  "big-diomede",
-  "bougainville-islets",
-  "campione-ditalia",
-  "coco-islands",
-  "dhekelia-enclaves",
-  "golan-heights-north",
-  "gorizia-slovenian-side",
-  "hamat-gader",
-  "ilemi-triangle",
-  "jolfa-iranian-bank",
-  "juncal-islands",
-  "kinmen-matsu-islets",
-  "kuril-islets",
-  "macao-bridge-port",
-  "medurecje",
-  "northwestern-hawaiian-islands",
-  "nukumanu",
-  "petit-saint-vincent",
-  "puntland",
-  "reitoru",
-  "rozok-slovak-side",
-  "saint-martins-island",
-  "sakteng",
-  "sankovo-medvezhye",
-  "solinka-polish-side",
-  "surin-islands",
-  "tornio",
-  "turtle-islands",
-  "victoria-island-arctic"
- ]
+ }
 }

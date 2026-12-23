@@ -894,15 +894,15 @@
    "region": "area/kafia-kingi",
    "source": "custom geometry",
    "unit": "kafia-kingi.geojson",
-   "polygon_km2": 12591.12,
-   "on_gadm_land_km2": 12591.12,
+   "polygon_km2": 12686.27,
+   "on_gadm_land_km2": 12686.27,
    "donors": [
     "SD",
     "SS"
    ],
    "taken_from": {
-    "SD": 12507.48,
-    "clipped away: CF": 47.61,
+    "SD": 12580.83,
+    "clipped away: CF": 69.4,
     "SS": 36.03
    }
   },
@@ -1139,14 +1139,14 @@
    "region": "area/south-ossetia",
    "source": "custom geometry",
    "unit": "south-ossetia.geojson",
-   "polygon_km2": 3860.5,
-   "on_gadm_land_km2": 3860.5,
+   "polygon_km2": 3855.2,
+   "on_gadm_land_km2": 3855.2,
    "donors": [
     "GE"
    ],
    "taken_from": {
-    "GE": 3845.34,
-    "clipped away: RU": 15.16
+    "GE": 3841.24,
+    "clipped away: RU": 13.96
    }
   },
   {

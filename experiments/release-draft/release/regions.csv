@@ -273,7 +273,7 @@ area/golan-heights,Golan Heights,Golan Heights,Q83210,registry,R045,none,,disput
 area/gornja-siga,Gornja Siga and other west-bank pockets,Gornja Siga,Q102285156,unclaimed land,R058,none,,unclaimed,,,,,secondary,,ordinary,unverified
 area/guantanamo-bay,Guantanamo Bay Naval Base,Guantanamo Bay Naval Base,Q762570,leased area held by the lessee,R053,Cuba,CU,,,,US,no fixed end,secondary,,ordinary,unverified
 area/halaib-triangle,Hala'ib Triangle,Halaib Triangle,Q796684,residents,R051,none,,disputed,EG,SD,,,secondary,,ordinary,unverified
-area/ilemi-triangle,Ilemi Triangle,Ilemi Triangle,,residents,R051,none,,disputed,KE,SS,,,secondary,,ordinary,unverified
+area/ilemi-triangle,Ilemi Triangle,Ilemi Triangle,Q973527,residents,R051,none,,disputed,KE,SS,,,secondary,,ordinary,unverified
 area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),Jammu and Kashmir and Ladakh (Indian-administered),,residents,R051,none,,disputed,IN,PK,,,secondary,,ordinary,unverified
 area/junagadh,Junagadh and Manavadar,Junagadh and Manavadar,Q19807103,residents,R051,none,,disputed,IN,PK,,,secondary,,ordinary,unverified
 area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,registry,R045,none,,disputed,SD,SS,,,secondary,since when it is held,ordinary,unverified
@@ -292,15 +292,15 @@ area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița a
 area/northern-cyprus,Turkish Republic of Northern Cyprus,Northern Cyprus,Q23681,registry,R045,none,,disputed,northern-cyprus,CY,,,secondary,,ordinary,unverified
 area/paracel-islands,Paracel Islands,Paracel Islands,Q274388,residents,R051,none,,disputed,CN,TW VN,,,secondary,,ordinary,unverified
 area/rincon-de-artigas,Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz,Rincón de Artigas,Q11703222,residents,R050,none,,disputed,BR,UY,,,secondary,,ordinary,unverified
-area/sakteng,Sakteng Wildlife Sanctuary,Sakteng Wildlife Sanctuary,,residents,R051,none,,disputed,BT,CN,,,secondary,,ordinary,unverified
-area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
+area/sakteng,Sakteng Wildlife Sanctuary,Sakteng Wildlife Sanctuary,Q4405530,residents,R051,none,,disputed,BT,CN,,,secondary,,ordinary,unverified
+area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,Q1819167,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
 area/shebaa-farms,Shebaa Farms and Kfarchouba hills,Shebaa Farms,Q1133272,registry,R045,none,,disputed,IL,LB,,,secondary,,ordinary,unverified
 area/somaliland,Somaliland,Somaliland,Q34754,registry,R045,none,,disputed,somaliland,SO,,,secondary,,ordinary,unverified
 area/south-ossetia,South Ossetia,South Ossetia,Q23427,registry,R045,none,,disputed,south-ossetia,GE,,,secondary,,ordinary,unverified
 area/spratly-islands,Spratly Islands,Spratly Islands,Q215664,residents,R051,none,,several_holders,,CN TW VN,,,secondary,,ordinary,unverified
 area/tigri,New River Triangle (Tigri),Tigri Area,Q5671580,residents,R050,none,,disputed,GY,SR,,,secondary,,ordinary,unverified
 area/transnistria,Transnistria (including Bender),Transnistria,Q907112,registry,R045,none,,disputed,transnistria,MD,,,secondary,,ordinary,unverified
-area/tunbs,Greater and Lesser Tunb,Greater and Lesser Tunbs,,residents,R051,none,,disputed,IR,AE,,,secondary,,ordinary,unverified
+area/tunbs,Greater and Lesser Tunb,Greater and Lesser Tunbs,Q1475754,residents,R051,none,,disputed,IR,AE,,,secondary,,ordinary,unverified
 area/undof-zone,UNDOF area of separation,UNDOF Zone,,residents,R052,none,,own_regime,,IL SY,,,secondary,,ordinary,unverified
 area/western-sahara-moroccan-controlled,Western Sahara west of the berm,Western Sahara west of the berm,,registry,R045,none,,disputed,MA,EH,,,secondary,,ordinary,unverified
 rule/au-macquarie-island,Macquarie Island (Macquarie Island Nature Reserve),Macquarie Island,Q46650,entry rule,R056,Australia,AU,,,,,,confirmed_primary,,expedition,expedition (sold expedition landings); experiments/expedition-regions
@@ -328,7 +328,7 @@ rule/sh-ascension,Ascension Island,Ascension Island,Q46197,entry rule,R056,"Sain
 rule/sh-saint-helena,Saint Helena,Saint Helena,Q34497,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,unverified
 rule/sh-tristan-da-cunha,Tristan da Cunha,Tristan da Cunha,Q220982,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,confirmed_primary,,ordinary,ordinary: residents; experiments/expedition-regions
 rule/sj-jan-mayen,Jan Mayen,Jan Mayen,Q14056,entry rule,R056,Svalbard and Jan Mayen,SJ,,,,,,unconfirmed,,expedition,expedition (sold expedition landings); experiments/expedition-regions
-rule/so-puntland,Puntland,Puntland,,entry rule,R056,Somalia,SO,,,,,,cited_secondary,,ordinary,unverified
+rule/so-puntland,Puntland,Puntland,Q485112,entry rule,R056,Somalia,SO,,,,,,cited_secondary,,ordinary,unverified
 rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),Gorno-Badakhshan,Q207319,entry rule,R056,Tajikistan,TJ,,,,,,cited_secondary,,ordinary,unverified
 rule/tw-penghu,Penghu County,Penghu,Q198525,entry rule,R056,Taiwan,TW,,,,,,cited_secondary,,ordinary,unverified
 rule/tz-zanzibar,Zanzibar,Zanzibar,Q1774,entry rule,R056,Tanzania,TZ,,,,,,cited_secondary,,ordinary,unverified
