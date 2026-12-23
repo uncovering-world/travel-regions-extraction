@@ -1,0 +1,7 @@
+list,url,version,rows,why_chosen
+wp-disputes,https://en.wikipedia.org/w/index.php?oldid=1392874301,revision of 2026-12-22,343,"whole world, names its sources, changed this month"
+ne-disputed,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_disputed_areas.geojson,"5.2.0-pre, file of the repository on 2026-12-23",99,"dataset with map features, other publisher; older, so each row was checked for what happened since"
+wp-leases,https://en.wikipedia.org/w/index.php?oldid=1360903884,revision read on 2026-12-23,70,question 2: leases and concessions; rows = the list items under the headings of concessions
+wp-dmz,https://en.wikipedia.org/w/index.php?oldid=1390824238,revision read on 2026-12-23,31,"question 3: buffer and demilitarised zones, current and former; rows = list items"
+wp-condominia,https://en.wikipedia.org/w/index.php?oldid=1389950825,revision read on 2026-12-23,61,"question 3: land that two states run together; rows = table rows, the co-principality and the items on former and proposed condominia"
+wp-terra-nullius,https://en.wikipedia.org/w/index.php?oldid=1390696803,revision read on 2026-12-23,20,"question 4: land that nobody claims; rows = lowest headings under current claims, historical claims and Palestine"

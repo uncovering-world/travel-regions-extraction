@@ -130,6 +130,15 @@ First of two agents (J), from an empty folder: 270 places, 8 lists with every ro
 - Joined with a neighbour: Gilgit-Baltistan with Azad Kashmir, Penghu with Taiwan, Minicoy with Lakshadweep.
 - Not done as the page says: the search per country was made for about 25 countries only, because the search engine refused the program.
 
+Second agent (I), also from an empty folder: 344 places, 6 lists, 249 countries (`answers/places3_i_*`). Of the 87 territories only La Güera and Nakhchivan share no name with a place of its list; Labuan is there. Not read by eye as J's was. It used four helpers and searched for every country.
+
+| The two lists against each other | I has, J has it too | J has, I has it too |
+|---|---|---|
+| Whose land it is | 221 of 232 (95%) | 216 of 224 (96%) |
+| Entry rules only | 48 of 112 (43%) | 43 of 46 (93%) |
+
+*Whose land it is* has reached the goal. *Entry rules* have not, and the reason is one question the page does not answer: does an uninhabited island that is closed, or open by permit only, as a nature reserve count? I listed about 40 of them, J a handful. Our edition has three uninhabited places on entry rules alone: Macquarie Island, Clipperton Island and Jan Mayen. **Open, for the owner.** Smaller open points: rules for "everything but the capital", and one rule over many units.
+
 **Found, and unknown to our census of entry rules:** the Kermadec Islands, the Prince Edward Islands, Iwo Jima, the Desertas Islands, the Tiwi Islands, Groote Eylandt, Oecusse, Isla Apipé, the outer atolls of the Marshall Islands. Our edition has Macquarie Island on the same kind of rule. Each has to be checked against R056 before the release: these are leads, not facts.
 
 **Found by a reader of step 3 (L):** Armenia's prime minister said in August 2026 that Karki, Barkhudarli and Yukhari Askipara are Azerbaijani and Artsvashen Armenian, by the principle both sides agreed on (caliber.az, 2026-08-20). Our edition gives Armenia's view of the first three as Armenia. The register rows `gazakh-exclaves`, `karki` and `artsvashen` have to be read again, and the rules lack a case: the holder itself says that the land is the other's, without a lease.
@@ -144,6 +153,6 @@ Against our edition both readers differ on La Güera and the Gazakh exclaves (un
 
 ## Status
 
-Running since 2026-12-23: a second agent does steps 1 and 2 on the changed pages; the third round of step 3 is done. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+No reader is at work now. Steps 1 to 3 have been through three rounds; facts, and the places about whose land it is, have reached 95%, entry rules have not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.
