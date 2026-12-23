@@ -453,8 +453,6 @@ area/akrotiri-dhekelia,CY,CY,party,,
 area/akrotiri-dhekelia,GB,GB,party,,
 area/aksai-chin,CN,CN,party,,
 area/aksai-chin,IN,IN,party,,
-area/ankoko-island,GY,GY,party,,
-area/ankoko-island,VE,VE,party,,
 area/armistice-no-mans-lands,IL,IL,party,,
 area/armistice-no-mans-lands,PS,PS,party,,
 area/artsvashen,AM,AM,party,,
@@ -704,8 +702,6 @@ area/east-jerusalem,ZA,PS,vote,secondary,https://digitallibrary.un.org/record/41
 area/east-jerusalem,ZW,PS,vote,secondary,https://digitallibrary.un.org/record/4135036
 area/essequibo,GY,GY,party,,
 area/essequibo,VE,VE,party,,
-area/gazakh-exclaves,AM,AM,party,,
-area/gazakh-exclaves,AZ,AZ,party,,
 area/ghajar,IL,IL,party,,
 area/ghajar,LB,LB,party,,
 area/gilgit-baltistan,IN,IN,party,,
@@ -876,7 +872,7 @@ area/kafia-kingi,SD,SD,party,,
 area/kafia-kingi,SS,SS,party,,
 area/kalapani,IN,IN,party,,
 area/kalapani,NP,NP,party,,
-area/karki,AM,AM,party,,
+area/karki,AM,AZ,statement,secondary,https://news.am/en/video/1056586
 area/karki,AZ,AZ,party,,
 area/kinmen-matsu,BZ,TW,recognises,secondary,https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Taiwan&oldid=1391317723
 area/kinmen-matsu,CN,CN,party,,
@@ -1103,8 +1099,6 @@ area/kosovo,south-ossetia,RS,not_recognised,secondary,https://en.wikipedia.org/w
 area/kosovo,transnistria,RS,not_recognised,secondary,https://en.wikipedia.org/w/index.php?title=International_recognition_of_Kosovo&oldid=1390593594
 area/kuril-islands,JP,JP,party,,
 area/kuril-islands,RU,RU,party,,
-area/la-guera,MA,MA,party,,
-area/la-guera,MR,MR,party,,
 area/lawa-headwaters,FR,FR,party,,
 area/lawa-headwaters,SR,SR,party,,
 area/melilla,ES,ES,party,,
@@ -1504,12 +1498,8 @@ area/paracel-islands,TW,TW,party,,
 area/paracel-islands,VN,VN,party,,
 area/rincon-de-artigas,BR,BR,party,,
 area/rincon-de-artigas,UY,UY,party,,
-area/sakteng,BT,BT,party,,
-area/sakteng,CN,CN,party,,
 area/shaksgam,CN,CN,party,,
 area/shaksgam,IN,IN,party,,
-area/shebaa-farms,IL,IL,party,,
-area/shebaa-farms,LB,LB,party,,
 area/somaliland,AD,SO,not_recognised,secondary,https://en.wikipedia.org/w/index.php?title=International_recognition_of_Somaliland&oldid=1390992206
 area/somaliland,AE,SO,not_recognised,secondary,https://en.wikipedia.org/w/index.php?title=International_recognition_of_Somaliland&oldid=1390992206
 area/somaliland,AF,SO,not_recognised,secondary,https://en.wikipedia.org/w/index.php?title=International_recognition_of_Somaliland&oldid=1390992206

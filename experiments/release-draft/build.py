@@ -386,8 +386,12 @@ def main() -> None:
                "access_evidence"])
     # R049: the state of every area taken by force, and of a part of a region that is unsettled or fought over
     control = read("experiments/stage1-list/outputs/control.csv")
+    drawn_in = {m["unit"].removesuffix(".geojson"): m["region_id"] for m in membership
+                if m["source"] == "custom geometry" and m["role"] == "include"}
     for c in control:
         c["holder"] = c["holder"].removeprefix("area/")          # the code its point of view has in views.csv
+        # a part with an outline lies in the territory the outline is given to (R070), not in the one it was taken from
+        c["region_id"] = drawn_in.get(c["area_id"], c["region_id"])
         if c["region_id"] not in ids:
             raise SystemExit(f"control.csv: {c['area_id']} is said to lie in {c['region_id']}, which is no region")
     write_csv(OUT / "control.csv", sorted(control, key=lambda c: (c["region_id"], c["area_id"])), list(control[0]))

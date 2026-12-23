@@ -16,7 +16,7 @@ The repository holds no downloaded data: only links with checksums, tables of wh
 
 ## Build the edition that is in the repository
 
-You need Linux or macOS, Python 3.14 (the pinned versions in `requirements.txt` were tested with it), 12 GB of free disk, 8 GB of free memory and a connection that can download 4 GB. No accounts, no keys.
+You need Linux or macOS, Python 3.14 (the pinned versions in `requirements.txt` were tested with it; on 3.15 they install and the tests pass, but no package was built with it), 12 GB of free disk, 8 GB of free memory and a connection that can download 4 GB. No accounts, no keys.
 
 ```bash
 git clone https://github.com/uncovering-world/travel-regions-extraction

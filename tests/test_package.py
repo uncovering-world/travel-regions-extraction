@@ -54,6 +54,23 @@ def test_a_break_is_named(tmp_path, name, old, new, said):
     assert any(said in p for p in check_package.check(package)), check_package.check(package)
 
 
+def test_a_part_said_to_lie_elsewhere_than_its_outline_is_named(tmp_path):
+    package = tmp_path / "package"
+    shutil.copytree(SAMPLE, package)
+    table = package / "control.csv"
+    with table.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    with (package / "geometry" / "sources.csv").open(encoding="utf-8", newline="") as handle:
+        outline = next(s for s in csv.DictReader(handle) if s["region"].startswith("area/"))
+    wrong = next(r["region_id"] for r in rows if r["region_id"] != outline["region"])
+    rows.append({**rows[0], "area_id": outline["file"].removesuffix(".geojson"), "region_id": wrong, "extent": "part"})
+    with table.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    assert any("its outline is given to" in p for p in check_package.check(package))
+
+
 def test_missing_and_unknown_files_are_named(tmp_path):
     package = tmp_path / "package"
     shutil.copytree(SAMPLE, package)

@@ -1,6 +1,21 @@
 {
  "custom_geometries": [
   {
+   "region": "AZ",
+   "source": "custom geometry",
+   "unit": "gazakh-exclaves.geojson",
+   "polygon_km2": 36.13,
+   "on_gadm_land_km2": 36.13,
+   "donors": [
+    "AM",
+    "AZ"
+   ],
+   "taken_from": {
+    "AM": 23.35,
+    "already its own": 12.79
+   }
+  },
+  {
    "region": "BD",
    "source": "custom geometry",
    "unit": "saint-martins-island.geojson",
@@ -92,6 +107,20 @@
    ],
    "taken_from": {
     "area/akrotiri-dhekelia": 3.67
+   }
+  },
+  {
+   "region": "EH",
+   "source": "custom geometry",
+   "unit": "la-guera.geojson",
+   "polygon_km2": 243.69,
+   "on_gadm_land_km2": 243.61,
+   "donors": [
+    "MR"
+   ],
+   "taken_from": {
+    "already its own": 231.27,
+    "MR": 12.34
    }
   },
   {
@@ -570,6 +599,20 @@
   {
    "region": "VE",
    "source": "custom geometry",
+   "unit": "ankoko-island.geojson",
+   "polygon_km2": 5.63,
+   "on_gadm_land_km2": 5.63,
+   "donors": [
+    "GY"
+   ],
+   "taken_from": {
+    "already its own": 5.44,
+    "GY": 0.19
+   }
+  },
+  {
+   "region": "VE",
+   "source": "custom geometry",
    "unit": "bird-island.geojson",
    "polygon_km2": 0.04,
    "on_gadm_land_km2": 0.04,
@@ -591,21 +634,6 @@
    "taken_from": {
     "SD": 10418.29,
     "SS": 1.59
-   }
-  },
-  {
-   "region": "area/ankoko-island",
-   "source": "custom geometry",
-   "unit": "ankoko-island.geojson",
-   "polygon_km2": 5.63,
-   "on_gadm_land_km2": 5.63,
-   "donors": [
-    "GY",
-    "VE"
-   ],
-   "taken_from": {
-    "VE": 5.44,
-    "GY": 0.19
    }
   },
   {
@@ -758,21 +786,6 @@
    }
   },
   {
-   "region": "area/gazakh-exclaves",
-   "source": "custom geometry",
-   "unit": "gazakh-exclaves.geojson",
-   "polygon_km2": 36.13,
-   "on_gadm_land_km2": 36.13,
-   "donors": [
-    "AM",
-    "AZ"
-   ],
-   "taken_from": {
-    "AM": 23.35,
-    "AZ": 12.79
-   }
-  },
-  {
    "region": "area/ghajar",
    "source": "custom geometry",
    "unit": "ghajar.geojson",
@@ -780,8 +793,7 @@
    "on_gadm_land_km2": 0.21,
    "donors": [
     "LB",
-    "area/golan-heights",
-    "area/shebaa-farms"
+    "area/golan-heights"
    ],
    "taken_from": {
     "LB": 0.21
@@ -801,6 +813,19 @@
     "clipped away: IL": 107.92,
     "LB": 28.08,
     "clipped away: JO": 0.47
+   }
+  },
+  {
+   "region": "area/golan-heights",
+   "source": "custom geometry",
+   "unit": "shebaa-farms.geojson",
+   "polygon_km2": 17.94,
+   "on_gadm_land_km2": 17.94,
+   "donors": [
+    "LB"
+   ],
+   "taken_from": {
+    "LB": 17.94
    }
   },
   {
@@ -1005,21 +1030,6 @@
    }
   },
   {
-   "region": "area/la-guera",
-   "source": "custom geometry",
-   "unit": "la-guera.geojson",
-   "polygon_km2": 243.69,
-   "on_gadm_land_km2": 243.61,
-   "donors": [
-    "EH",
-    "MR"
-   ],
-   "taken_from": {
-    "EH": 231.27,
-    "MR": 12.34
-   }
-  },
-  {
    "region": "area/lawa-headwaters",
    "source": "custom geometry",
    "unit": "lawa-headwaters.geojson",
@@ -1090,34 +1100,6 @@
    "taken_from": {
     "BR": 244.67,
     "clipped away: UY": 22.87
-   }
-  },
-  {
-   "region": "area/sakteng",
-   "source": "custom geometry",
-   "unit": "sakteng.geojson",
-   "polygon_km2": 741.01,
-   "on_gadm_land_km2": 741.01,
-   "donors": [
-    "BT"
-   ],
-   "taken_from": {
-    "BT": 739.25,
-    "clipped away: area/arunachal-pradesh": 1.76
-   }
-  },
-  {
-   "region": "area/shebaa-farms",
-   "source": "custom geometry",
-   "unit": "shebaa-farms.geojson",
-   "polygon_km2": 17.94,
-   "on_gadm_land_km2": 17.94,
-   "donors": [
-    "LB",
-    "area/golan-heights"
-   ],
-   "taken_from": {
-    "LB": 17.94
    }
   },
   {
@@ -1250,18 +1232,18 @@
   },
   {
    "a": "area/golan-heights (golan-heights-north.geojson)",
-   "b": "area/shebaa-farms (shebaa-farms.geojson)",
-   "km2": 0.0,
-   "resolved": "area/shebaa-farms takes it (the other is its donor)"
-  },
-  {
-   "a": "area/golan-heights (golan-heights-north.geojson)",
    "b": "area/undof-zone (undof-zone.geojson)",
    "km2": 0.0,
    "resolved": "area/undof-zone takes it (the other is its donor)"
   }
  ],
  "leftover_copies_D072": [
+  {
+   "unit": "gazakh-exclaves.geojson",
+   "pair": "AZ>AM",
+   "leftover_km2": 13.08,
+   "share_in_receiver_per_source": 0.977
+  },
   {
    "unit": "saint-martins-island.geojson",
    "pair": "MM>BD",
@@ -1327,12 +1309,6 @@
    "pair": "AM>AZ",
    "leftover_km2": 13.39,
    "share_in_receiver_per_source": 1.0
-  },
-  {
-   "unit": "gazakh-exclaves.geojson",
-   "pair": "AZ>AM",
-   "leftover_km2": 13.08,
-   "share_in_receiver_per_source": 0.977
   },
   {
    "unit": "kinmen-matsu-islets.geojson",

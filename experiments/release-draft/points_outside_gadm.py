@@ -11,12 +11,13 @@ per point in no GADM unit:
   wp_genc_3, wp_name: the World Polygons feature the point lies in, if any
 
 Run from the repository root:
-  nice -n 10 uv run --no-project --with shapely python experiments/release-draft/points_outside_gadm.py
+  nice -n 10 uv run --no-project --with shapely python experiments/release-draft/points_outside_gadm.py [points.csv]
 """
 import csv
 import json
 import os
 import sqlite3
+import sys
 from pathlib import Path
 
 import shapely
@@ -26,7 +27,7 @@ REPO = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 GADM = Path(os.environ.get("GADM_GPKG", REPO.parent / "track-your-regions" / "deployment" / "gadm_410.gpkg"))
 WP = REPO / "data" / "custom-geometries" / "cache" / "WorldPolygons11_4.gpkg"
-POINTS = Path.home() / "tyr-exports" / "real-points-2026-11-19.csv"
+POINTS = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "tyr-scratch" / "real-points" / "points.csv"
 ADDED = HERE / "release" / "added_land_D081.geojson"
 OUT = HERE / "release" / "points_outside_gadm.csv"
 

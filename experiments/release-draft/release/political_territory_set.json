@@ -53,9 +53,6 @@
      "wikidataId": "Q399"
     },
     {
-     "name": "Barkhudarli, Sofulu and Yukhari Askipara"
-    },
-    {
      "name": "Karki (Tigranashen)",
      "wikidataId": "Q201557"
     }
@@ -145,16 +142,7 @@
   },
   {
    "name": "Bhutan",
-   "children": [
-    {
-     "name": "Bhutan",
-     "wikidataId": "Q917"
-    },
-    {
-     "name": "Sakteng Wildlife Sanctuary",
-     "wikidataId": "Q4405530"
-    }
-   ]
+   "wikidataId": "Q917"
   },
   {
    "name": "Bolivia",
@@ -692,10 +680,6 @@
     {
      "name": "Golan Heights",
      "wikidataId": "Q83210"
-    },
-    {
-     "name": "Shebaa Farms and Kfarchouba hills",
-     "wikidataId": "Q1133272"
     }
    ]
   },
@@ -852,16 +836,7 @@
   },
   {
    "name": "Mauritania",
-   "children": [
-    {
-     "name": "Mauritania",
-     "wikidataId": "Q1025"
-    },
-    {
-     "name": "La Güera and the western side of Ras Nouadhibou",
-     "wikidataId": "Q1356850"
-    }
-   ]
+   "wikidataId": "Q1025"
   },
   {
    "name": "Mauritius",
@@ -1433,16 +1408,7 @@
   },
   {
    "name": "Venezuela",
-   "children": [
-    {
-     "name": "Venezuela",
-     "wikidataId": "Q717"
-    },
-    {
-     "name": "Ankoko Island",
-     "wikidataId": "Q2711269"
-    }
-   ]
+   "wikidataId": "Q717"
   },
   {
    "name": "Vietnam",

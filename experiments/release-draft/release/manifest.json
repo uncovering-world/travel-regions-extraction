@@ -3,7 +3,7 @@
   "release": "draft-2026-12-22",
   "status": "draft",
   "cutoff": "2026-12-31",
-  "rules": "docs/spec.md 0.4.19-draft (D038-D089)",
+  "rules": "docs/spec.md 0.4.20-draft (D038-D090)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"
@@ -35,8 +35,8 @@
     "table": "added_land_D081.csv",
     "summary": "added_land_D081.json",
     "bytes": 1073514182,
-    "sha256": "177172345b169088403fe9108eee4a28701fd3777d9851a9a4a6ce692e0d42f1",
-    "table_sha256": "8b4cdcd4e357c3c8a1dd5419afcfb1437422b5b72fd2b28ede137136575b5c69",
+    "sha256": "0bb465101b6ce8741917f26ae95b996247534aa1414de069b4e7b4c148e5fb00",
+    "table_sha256": "ce4af860a82301b9993cc5f711c1f8a5cd734060e56482bbfd0e6f4057255de8",
     "pieces": 554120,
     "undecided_pieces": 4
   },
@@ -50,7 +50,6 @@
     "BF",
     "BJ",
     "BR",
-    "BT",
     "BZ",
     "CL",
     "CN",
@@ -75,7 +74,6 @@
     "LB",
     "MA",
     "MD",
-    "MR",
     "MU",
     "MY",
     "NO",
@@ -112,32 +110,32 @@
     }
   ],
   "counts": {
-    "regions": 335,
+    "regions": 330,
     "countries_in_tree": 256,
-    "membership_rows": 687,
+    "membership_rows": 686,
     "gaps": 4
   },
   "inputs": {
-    "experiments/stage1-list/outputs/regions.csv": "b2710d9c84c5dbf156884deeac5e5ed2f35f50a30bdcef8c1dafad1251e5b163",
-    "experiments/stage1-list/outputs/control.csv": "7745624bd78f089f2141164dcb4dc15d468597ab005972d0ee87e10e027b49c0",
-    "experiments/gadm-binding/outputs/bindings.csv": "2828c7dbe23c4e0d9a888b30b11000bb5d4059ed349c751db97ea10d153cefa0",
-    "experiments/outline-sources/outputs/items.csv": "31d9c0314ad6f8e8378c30c2498ff64425d5e58ac46c23dce2009c5e95e11553",
+    "experiments/stage1-list/outputs/regions.csv": "0433d9f5d61ee4777c253eeea87348da4439e82b44c403f5edf0baffea514c54",
+    "experiments/stage1-list/outputs/control.csv": "d0ac13382f47ed851b74056010f5d02c330dc9f2d0cf78ea5a68306bcf58c826",
+    "experiments/gadm-binding/outputs/bindings.csv": "c737668747ff50f7bdf7371a3e19ddc7cffd284bc52747fca4902ad718f7b432",
+    "experiments/outline-sources/outputs/items.csv": "20e0eea186ab12a894efea0b5b748299ad14acabdf837ed446a1926fdf660a53",
     "data/entry-rules/census.csv": "66ef8b50ec73870d0af9033dc88299bc94e5fcee268240a6ffce54db2ae779fb",
-    "experiments/release-draft/inputs/attribution.csv": "73c7519e59a00bcdf06124d4911f19db53f9ffcd270b351c9296b1e1f243dcd9",
+    "experiments/release-draft/inputs/attribution.csv": "96bf4c055087d8009837d584ad9f1a32047a9ca00ca768fa2fed059c51b93410",
     "experiments/release-draft/inputs/leases.csv": "aa710ad12ba69798e3ded00ac1d461497d91b9143196d848c9d6d1524e1d44b2",
     "experiments/release-draft/inputs/binding_overrides.csv": "ef9cd9411bd04112d3562807c6ab2cadb20c89cf0d994919f318961a4350aa57",
     "experiments/release-draft/inputs/gadm_leftovers.csv": "8088b8dbbb1df41e7428f54eb8f671ef16e527e8e2c0cb396d9eb78ef01bfc3a",
     "experiments/release-draft/inputs/cut_off_hand.csv": "26c7f206a7d7a0078686455958f7ac759953ee9a6da99a7a3251cfd3503fb3db",
     "data/state-positions/recognition.csv": "8b3278a82113d17915a17f1b89bf3ed7c5689a0f56aafcbf21869cbcfdd78e06",
     "data/state-positions/votes.csv": "8cd114989c09afca7afd67096036758c20455112a34222979943a07c27219396",
-    "data/state-positions/positions.csv": "ce61ba8c6dfb18d34d0771634d4acba7c33e12afb05a800accb894bbb2a4e09d",
-    "data/custom-geometries/sources.csv": "ba4a2e07cfdd60c6c48809ce47e4cda28b952963add91ee840d9e873f87eabf8",
+    "data/state-positions/positions.csv": "d88842483c072cab27110d38a94ad57ff2b33039d5fbfbdb70cc8b4fa080b46c",
+    "data/custom-geometries/sources.csv": "4a28f3db854d19fd1e16565f3ac64cef9337642451f8ccc0cb09ca9cf33f4e22",
     "experiments/stage1-list/inputs/claims.csv": "7967285c77e674a073f6d6e0c255e2e740737258c5c9f4a2b8203d9ffcc20998",
-    "data/custom-geometries/sources.json": "767529eb2cc7dd62dee5d8cb98c1ac2fcd43261fd32e83518a3310d56e791161",
+    "data/custom-geometries/sources.json": "c55e87f9c612d21c29b48a3138cab3316559d79f1af6d701160f26fc8e10a240",
     "experiments/expedition-regions/outputs/summary.json": "f7450dac76833cece8353d21dbd3e2a4c962e704f338f74265972b41cd2d40ac",
-    "data/names/common_names.csv": "a9f020776876e3584adf6be2bf516f61eba3ae6aa140556eab3055047b4c89a7",
+    "data/names/common_names.csv": "aa9aa3c4f566d480466862361dee7b6bc124c47cb6ba1273bec369aada0445e4",
     "data/names/lists.py": "3327dbaea8921439ad0f794b885d80a39d19c6f0ae7bc5bfe54422b60de13d42",
-    "docs/spec.md": "78444e63dadecbbb8f8da9aa8030f990eaa0dbbbe47d780b6e3e60d8d71e41d1"
+    "docs/spec.md": "975d00ac9ab423ffd46ed480567876fd2ccce8923c6a4ed914f41d37d59554b2"
   },
   "correspondence": "none: first draft"
 }

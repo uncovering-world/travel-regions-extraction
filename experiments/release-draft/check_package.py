@@ -157,6 +157,9 @@ def check(package: Path, hashes: bool = False, building: bool = False) -> list[s
     files = {f.name for f in (package / "geometry").glob("*.geojson")}
     own = [m for m in tables["membership"] if m["source"] == "custom geometry"]
     sources = {s["file"]: s["region"] for s in tables["geometry_sources"]}
+    for c in tables["control"]:
+        if c["extent"] == "part" and (region := sources.get(c["area_id"] + ".geojson", c["region_id"])) != c["region_id"]:
+            problems.append(f"control.csv: {c['area_id']} is said to lie in {c['region_id']}, its outline is given to {region}")
     if {m["unit"] for m in own} != files or set(sources) != files:
         problems.append("geometry/: the files, geometry/sources.csv and the custom geometry rows of membership.csv differ: "
                         + ", ".join(sorted((files ^ set(sources)) | (files ^ {m["unit"] for m in own}))))

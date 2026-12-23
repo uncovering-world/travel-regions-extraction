@@ -252,7 +252,6 @@ area/abu-musa,Abu Musa,Abu Musa,Q167217,residents,R051,none,,disputed,IR,AE,,,se
 area/abyei,Abyei Area,Abyei,Q336494,residents,R052,none,,own_regime,,SD SS,,,secondary,,ordinary,unverified
 area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,Akrotiri and Dhekelia,Q9206745,registry,R045,none,,disputed,GB,CY,,,secondary,,ordinary,unverified
 area/aksai-chin,Aksai Chin,Aksai Chin,Q230830,residents,R051,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
-area/ankoko-island,Ankoko Island,Ankoko Island,Q2711269,registry,R045,none,,disputed,VE,GY,,,secondary,,ordinary,unverified
 area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave","1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",,residents,R051,none,,disputed,IL,PS,,,secondary,,ordinary,unverified
 area/artsvashen,Artsvashen (Bashkend),Artsvashen,Q514729,registry,R045,none,,disputed,AZ,AM,,,secondary,,ordinary,unverified
 area/arunachal-pradesh,Arunachal Pradesh,Arunachal Pradesh,Q1162,residents,R051,none,,disputed,IN,CN,,,secondary,,ordinary,unverified
@@ -266,7 +265,6 @@ area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,UN Buffer Zone in Cyprus,Q11697
 area/demchok,Demchok sector,Demchok,Q1057797,residents,R050,none,,disputed,IN,CN,,,secondary,,ordinary,unverified
 area/east-jerusalem,East Jerusalem,East Jerusalem,Q212938,registry,R045,none,,disputed,IL,PS,,,secondary,,ordinary,unverified
 area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),Guayana Esequiba,Q816253,residents,R051,none,,disputed,GY,VE,,,secondary,,ordinary,unverified
-area/gazakh-exclaves,"Barkhudarli, Sofulu and Yukhari Askipara","Barkhudarli, Sofulu and Yukhari Askipara",,registry,R045,none,,disputed,AM,AZ,,,secondary,,ordinary,ordinary: open land access; experiments/expedition-regions
 area/ghajar,Ghajar (northern part),Ghajar,Q1261045,registry,R045,none,,disputed,IL,LB,,,secondary,,ordinary,unverified
 area/gilgit-baltistan,Gilgit-Baltistan,Gilgit-Baltistan,Q200697,residents,R051,none,,disputed,PK,IN,,,secondary,,ordinary,unverified
 area/golan-heights,Golan Heights,Golan Heights,Q83210,registry,R045,none,,disputed,IL,SY,,,secondary,,ordinary,unverified
@@ -284,7 +282,6 @@ area/koalou,Koalou (Kourou) neutral zone,Koalou,,residents,R052,none,,own_regime
 area/korean-dmz,Korean Demilitarized Zone,Korean Demilitarized Zone,Q331990,residents,R052,none,,own_regime,,KP KR,,,secondary,,ordinary,unverified
 area/kosovo,Kosovo,Kosovo,Q1246,registry,R045,none,,disputed,XK,RS,,,secondary,,ordinary,unverified
 area/kuril-islands,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",South Kuril Islands,Q80389,residents,R051,none,,disputed,RU,JP,,,secondary,,ordinary,unverified
-area/la-guera,La Güera and the western side of Ras Nouadhibou,La Güera,Q1356850,registry,R045,none,,disputed,MR,MA,,,secondary,,ordinary,ordinary: open land access; experiments/expedition-regions
 area/lawa-headwaters,Marouini-Litani area (Lawa headwaters),Marouini-Litani area (Lawa headwaters),,residents,R050,none,,disputed,FR,SR,,,secondary,,ordinary,unverified
 area/melilla,Melilla,Melilla,Q5831,residents,R051,none,,disputed,ES,MA,,,secondary,,ordinary,unverified
 area/migingo,Migingo Island and nearby Lake Victoria islets,Migingo Island,Q1568935,residents,R050,none,,several_holders,,KE UG,,,secondary,,ordinary,unverified
@@ -292,9 +289,7 @@ area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița a
 area/northern-cyprus,Turkish Republic of Northern Cyprus,Northern Cyprus,Q23681,registry,R045,none,,disputed,northern-cyprus,CY,,,secondary,,ordinary,unverified
 area/paracel-islands,Paracel Islands,Paracel Islands,Q274388,residents,R051,none,,disputed,CN,TW VN,,,secondary,,ordinary,unverified
 area/rincon-de-artigas,Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz,Rincón de Artigas,Q11703222,residents,R050,none,,disputed,BR,UY,,,secondary,,ordinary,unverified
-area/sakteng,Sakteng Wildlife Sanctuary,Sakteng Wildlife Sanctuary,Q4405530,residents,R051,none,,disputed,BT,CN,,,secondary,,ordinary,unverified
 area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,Q1819167,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
-area/shebaa-farms,Shebaa Farms and Kfarchouba hills,Shebaa Farms,Q1133272,registry,R045,none,,disputed,IL,LB,,,secondary,,ordinary,unverified
 area/somaliland,Somaliland,Somaliland,Q34754,registry,R045,none,,disputed,somaliland,SO,,,secondary,,ordinary,unverified
 area/south-ossetia,South Ossetia,South Ossetia,Q23427,registry,R045,none,,disputed,south-ossetia,GE,,,secondary,,ordinary,unverified
 area/spratly-islands,Spratly Islands,Spratly Islands,Q215664,residents,R051,none,,several_holders,,CN TW VN,,,secondary,,ordinary,unverified
