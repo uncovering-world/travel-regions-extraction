@@ -8,8 +8,8 @@ You start from `countries.csv` alone. The result is a list of all places in the 
 
 A piece of land counts if at least one of these is true:
 
-1. Two states or authorities say that it is theirs, or one says so about land that another runs. An authority that calls itself a state counts like a state.
-2. A state runs it under a lease or a treaty, and both sides say that it belongs to the other.
+1. Two states or authorities say that it is theirs, or one says so about land that another runs. An authority that calls itself a state counts like a state. Land that a state holds by force although it does not say that it is its own counts too, if the state it was taken from wants it back.
+2. A state runs it under a lease or a treaty, and both sides say that it belongs to the other: it decides who may enter. A base on which the host's own law and officers still decide who may enter the country does not count.
 3. An agreement or a resolution of the United Nations makes it a zone where neither side's ordinary rule applies: a buffer zone, a neutral zone, land that two states run together. Land that one state runs as usual, but may not fortify, does not count.
 4. No state says that it is theirs.
 5. Two states meet there and have not agreed where the border runs on that stretch. The place is the land between their two lines.
@@ -19,7 +19,7 @@ Also list a place for which one of 1 to 5 was true and was settled within the la
 
 Leave out:
 
-- an entry of `countries.csv` as a whole, unless 1 is true for all of its land; a member of the United Nations that only some states do not recognise is not such a case;
+- an entry of `countries.csv` as a whole, unless 1 is true for all of its land (then list it, even if the claim looks like a formality: step 3 finds out whether it is kept up); a member of the United Nations that only some states do not recognise is not such a case;
 - sea and seabed, and reefs that are never above water at high tide, unless a state has built on them;
 - a dispute inside one country between its own parts;
 - a claim that no government makes, only a party, a movement or a person; land held by an armed movement that does not call itself a state;
@@ -34,7 +34,7 @@ Land for which a treaty in force sets all claims aside is one place, whatever th
 **For 1 to 5:**
 
 1. Find lists made by others: at least two that cover the whole world and come from different publishers, one of them a dataset with map features; and one more for each of 2, 3 and 4 alone. Take lists that name their sources. Prefer one changed within the last two years; an older one may serve as the dataset, if you check each of its rows for what happened since.
-2. Go through every row of every list. Each row ends either in `places.csv` or in `left_out.csv` with the reason. Let a script count that no row is lost; judge the rows yourself.
+2. Go through every row of every list. A row that names several places, each with its own location, gives several places; a row that names none ("several islands in the river") gives one. Each row ends either in `places.csv` or in `left_out.csv` with the reason. Let a script count that no row is lost; judge the rows yourself.
 3. For every place that you now have, open one page about it and look whether parts of it have another holder or other claimants, and whether it names similar places nearby that you do not have.
 
 **For 6:** no list is complete, and pages about a whole country often say nothing about its parts. So go country by country, for every row of `countries.csv`:
@@ -50,7 +50,7 @@ Stop when every row of every list and every country is accounted for.
 
 ## Result
 
-- `places.csv`: `name,lat,lon,questions,parties,status,found_in,source_url,doubt`. `name` is the usual English name; `lat`, `lon` a point inside, from a source; if no source gives one, the nearest place that has one, and say so in `doubt`; never leave it empty; `questions` the numbers above that are true; `parties` the states or authorities concerned, ISO 3166-1 alpha-2 codes where they have one, the holder first; `status` is `now` or `settled`; `found_in` the lists that have it.
+- `places.csv`: `name,lat,lon,questions,parties,status,found_in,source_url,doubt`. `name` is the usual English name; `lat`, `lon` a point inside, from a source; if no source gives one, the nearest place that has one, and say so in `doubt`; never leave it empty; `questions` the numbers above that are true, separated by spaces; `parties` the states or authorities concerned, ISO 3166-1 alpha-2 codes where they have one, the holder first, separated by spaces; `status` is `now` or `settled`; `found_in` the lists that have it.
 - `left_out.csv`: `list,row,reason`.
 - `lists.csv`: `list,url,version,rows,why_chosen`.
 - `entry_checked.csv`: `country,pages,parts`; `parts` is `none` or the names.

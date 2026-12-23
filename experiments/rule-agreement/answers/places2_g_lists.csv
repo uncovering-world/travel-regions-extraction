@@ -1,0 +1,8 @@
+list,url,version,rows,why_chosen,doubt
+Wikipedia list,https://en.wikipedia.org/w/index.php?title=List_of_territorial_disputes&oldid=1392874301,"revision 1392874301, 22 December 2026",343,"worldwide, names sources, changed this month",
+World Bank NDLSA,https://services.arcgis.com/iQ1dY19aHwbSDYIF/arcgis/rest/services/World_Bank_Global_Administrative_Divisions/FeatureServer/5,edited 28 August 2026,24,"worldwide, another publisher, a dataset with map features",does not name a source for each row
+LSIB,https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/ngda_intb_v1/FeatureServer/0,"11.4, 24 February 2025; the lines with RANK other than 1",63,"worldwide, a third publisher (US State Department), a dataset with map features","rows are lines, not areas; row numbers are OBJECTID"
+Wikipedia leases,https://en.wikipedia.org/w/index.php?title=Concessions_and_leases_in_international_relations&oldid=1360903884,"revision 1360903884, 24 June 2026",66,for 2,"flagged on its page for original research; does not have Baikonur, Tin Bigha, Tartus and Kwajalein"
+Wikipedia DMZ,https://en.wikipedia.org/w/index.php?title=Demilitarized_zone&oldid=1390824238,"revision 1390824238, 11 December 2026; current zones",12,for 3,
+Wikipedia condominia,https://en.wikipedia.org/w/index.php?title=Condominium_(international_law)&oldid=1389950825,"revision 1389950825, 6 December 2026; current condominia",15,"for 3, land that two states run together",
+Wikipedia terra nullius,https://en.wikipedia.org/w/index.php?title=Terra_nullius&oldid=1390696803,"revision 1390696803, 10 December 2026; current claims",3,for 4,

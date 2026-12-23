@@ -109,10 +109,19 @@ First of two agents (H), from an empty folder: 245 places, 7 lists with every ro
 
 Why the entry rules were missed: the guide asked for a rule for "a foreign visitor", while by R044 and R056 one nationality is enough, the state's own citizens included. Nakhchivan rests on a rule for Iranians, Minicoy for Maldivians, Penghu for citizens of China, Labuan for Malaysians. And the page about a whole country often does not name the part. Both pages of the process say so now, and the island and special units of each country are looked at one by one.
 
+Second agent (G): 240 places, 7 lists, 249 countries. The two lists against each other (`compare_lists.py`, by name and distance, so close and not exact):
+
+| | G has, H has it too | H has, G has it too |
+|---|---|---|
+| Whose land it is | 194 of 206 (94%) | 202 of 217 (93%) |
+| Entry rules only | 25 of 34 (74%) | 26 of 28 (93%) |
+
+Read by eye, about a third to a half of the first row's differences are the same place under another spelling, or Antarctica cut into sectors in different ways; without them it is about 96 to 97%. The page had no word on treaties that set claims aside when these two began; it has now.
+
 **Found in our edition:** Zanzibar rests on its "own immigration checks on arrival from the mainland", which no source in the register supports. What is sourced is an insurance, and by R056 (5) payments do not separate. Looked for on 2026-12-23: Wikivoyage's page on Zanzibar says that a passport is needed "even if you come from mainland Tanzania"; the Immigration Act extends to both parts alike. Open until a better source is found.
 
 ## Status
 
-Running: two agents do steps 1 and 2 from an empty folder. Next: step 3 on the changed page, with other places. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Running since 2026-12-23: two agents do steps 1 and 2 on the changed pages, two others step 3 with 26 places not used before (`inputs/round3_*`). The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.
