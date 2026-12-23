@@ -1,8 +1,12 @@
 """The cached form of an OpenStreetMap download must not depend on anything but the map itself."""
+import hashlib
 import importlib.util
 import json
+import os
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 BUILD = Path(__file__).resolve().parents[1] / "data" / "custom-geometries" / "build.py"
 
@@ -35,6 +39,19 @@ class OsmCanonicalTest(unittest.TestCase):
         self.canonical(data, "d")
         self.assertEqual(data["elements"][0]["user"], "a")
         self.assertNotIn("user", json.loads(self.canonical(data, "d"))["elements"][0])
+
+
+class WorldPolygonsCopyTest(unittest.TestCase):
+    def test_a_copy_given_by_the_environment_is_where_the_other_steps_look_for_it(self):
+        build = load()
+        with tempfile.TemporaryDirectory() as tmp:
+            copy = Path(tmp) / "elsewhere.gpkg"
+            copy.write_bytes(b"polygons")
+            build.CACHE = Path(tmp) / "cache"
+            spec = {"kind": "worldpolygons-gpkg", "cache_file": "W.gpkg", "sha256": hashlib.sha256(b"polygons").hexdigest()}
+            with mock.patch.dict(os.environ, {"CTR_WORLDPOLYGONS_GPKG": str(copy)}):
+                self.assertEqual(build.ensure_input("w", spec), build.CACHE / "W.gpkg")
+            self.assertEqual((build.CACHE / "W.gpkg").read_bytes(), b"polygons")
 
 
 if __name__ == "__main__":

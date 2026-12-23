@@ -203,7 +203,8 @@ def ensure_input(key: str, spec: dict) -> Path:
         src = Path(os.environ["CTR_WORLDPOLYGONS_GPKG"])
         if sha256_file(src) != spec["sha256"]:
             raise SystemExit(f"{src}: sha256 differs from the pinned {spec['sha256']}")
-        return src
+        path.symlink_to(src.resolve())      # the later steps read the file from the cache
+        return path
     if spec["kind"] == "document-points":
         path = HERE / spec["path"]
     elif not path.exists():
