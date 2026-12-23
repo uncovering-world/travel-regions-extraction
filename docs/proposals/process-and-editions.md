@@ -23,7 +23,9 @@ No project was found that builds a world dataset from nothing with agents and ke
 - Two runs do not agree row by row. In a [2026 screening study](https://arxiv.org/abs/2608.26885) the same model on the same 1,131 records "agreed on 1,037 records (91.7%) and disagreed on 94 (8.3%)".
 - Agents code well what is put in front of them. In a [2026 study of political biographies](https://www.songpoyang.com/assets/pdfs/political_fact_extraction_20260305.pdf) they "match or exceed human experts when given curated inputs"; its authors separate collecting the evidence from coding it.
 
-So a run from nothing will not give the same table twice. Three different promises follow (inference):
+**What the owner asks for** (2026-12-23): figures from other fields do not settle it; the rules must be so clear that whoever follows them gets the same result, and where two results differ, the rule is mended. Our own measurement: [experiments/rule-agreement](../../experiments/rule-agreement/README.md).
+
+Until that is shown, a run from nothing cannot be promised to give the same table twice. Three different promises follow (inference):
 
 | | Starts from | Promise |
 |---|---|---|
@@ -33,7 +35,7 @@ So a run from nothing will not give the same table twice. Three different promis
 
 ## Proposal
 
-**1. Two places.** The *process*: rules, skills, scripts, table schemas, tests on invented places. It names no real place, no address and no year, so a run from nothing cannot copy the answer. The *editions*: tables of facts with sources, pinned links with checksums, the package. One tag per edition; the difference between two years is the difference between two tags, published as a table.
+**1. One repository, two parts** (owner, 2026-12-23: a second repository would be too much). The *process*: rules, skills, scripts, table schemas, tests on invented places, in a folder of its own that names no real place, no address and no year. The *edition*: tables of facts with sources, pinned links with checksums, the package. A run from nothing gets a copy of the process folder and nothing else. One tag per edition; the difference between two years is the difference between two tags, published as a table.
 
 **2. Copies of the sources outside git.** An edition lists each source with address and checksum. The files themselves go to an archive (release attachments, or a repository such as Zenodo that gives a DOI) where the licence allows; GADM's does not, so of GADM only the checksum remains. On 2026-12-18 one publisher replaced three of our files, two and a half months after they were pinned.
 
