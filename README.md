@@ -24,6 +24,11 @@ The current normative Stage 1 production profile is **`S1-core-v1`**, containing
 
 ## Build the political territory set
 
+Two ways in, one text for people and agents:
+
+- **From nothing**, knowing nothing about the project: start at [process/README.md](process/README.md) (agents: skill `ctr-build`). Steps 4 to 8 are not written yet.
+- **From the tables that are here**, one command:
+
 ```bash
 make from-scratch   # downloads the sources, runs every step, compares the result with the committed package
 ```

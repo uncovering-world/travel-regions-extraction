@@ -58,6 +58,7 @@ Project skills live in `.agents/skills/` (`.claude/skills` points there).
 | A question needs facts, sources or outside practice | `ctr-research` |
 | Which country a state that is not a party considers a disputed region to belong to | `ctr-positions` |
 | A question depends on how rules behave over many cases or data | `ctr-experiment` |
+| Making the political territory set, from nothing or as the next edition; a source changed or gone | `ctr-build` |
 | Creating, updating, pausing or closing issues; board status | `ctr-issue` |
 
 ## Validation
