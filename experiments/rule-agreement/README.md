@@ -25,6 +25,10 @@ Written before the first run.
 
 Round 1 uses the definitions as they stand in [UPDATING.md](../../data/disputed-areas/UPDATING.md) and in the rules, put together in one page.
 
+**The list of places is a step of its own** and is tested on its own. Two other agents get `guides/places1.md`, which says what counts as a place and how to search, with no list and no address. Their lists are compared with each other and with the register and the census of entry rules. Written before the run: the step is good when each list holds at least 95% of the places that made a territory in our edition, and every place that only one side has can be explained by a sentence of the guide.
+
+In the whole run from nothing, which comes after these tests, no table is given: each step works on the result of the one before.
+
 Limits: both readers are the same model, so they can share an error; the agents run in a session that knows the project's name, and they are told not to open it.
 
 ## Status
