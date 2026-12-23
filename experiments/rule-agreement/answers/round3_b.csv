@@ -1,0 +1,170 @@
+place,field,value,source_url,quote,doubt
+p01,civilians,no,https://en.wikipedia.org/w/index.php?title=Senkaku_Islands&oldid=1392549466,"are a group of uninhabited islands in the East China Sea, administered by Japan",
+p01,holder,JP,https://en.wikipedia.org/w/index.php?title=Senkaku_Islands&oldid=1392549466,"are a group of uninhabited islands in the East China Sea, administered by Japan",
+p01,claimants,CN JP TW,https://en.wikipedia.org/w/index.php?title=Senkaku_Islands&oldid=1392549466,"The islands are the focus of a territorial dispute between Japan, China, and Taiwan.",
+p01,line,yes,https://en.wikipedia.org/w/index.php?title=Senkaku_Islands&oldid=1392549466,are a group of uninhabited islands in the East China Sea,Islands: the shore is the edge.
+p01,owner,-,,,
+p01,zone,no,,,No source read mentions such an agreement.
+p01,act,CN 2026-07-07,https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202607/t20260707_11976961.html,Diaoyu Dao and its affiliated islands have always been part of China’s territory.,
+p01,act,CN 2025-12-01,https://news.cgtn.com/news/2025-12-01/China-rejects-Japan-s-new-evidence-on-Diaoyu-Dao-sovereignty-1IKxidPsEAU/share_amp.html,Lin Jian on Monday reiterated that Diaoyu Dao and its affiliated islets have been China's inherent territory since ancient times,
+p01,act,TW 2022-07-05,https://www.taipeitimes.com/News/front/archives/2022/07/06/2003781226,It is an indisputable fact that the Diaoyutai Islands are an inherent part of the territory of the Republic of China (Taiwan).,
+p01,act,TW 2021-02-18,https://taipeitimes.com/News/taiwan/archives/2021/02/19/2003752506,while reiterating the nation’s sovereignty over the islands,
+p02,civilians,yes,https://dubawa.org/liberia-guinea-border-crisis-what-we-found/,"with a population of over 1,000 people",The count is of the town of Sorlumba; whether all of it lies in the claimed strip is not said.
+p02,holder,split,https://frontpageafricaonline.com/liberia-at-sorlumba-a-fragile-peace-papers-over-an-unresolved-border-crisis/,LIS officers remain at their post; Guinean soldiers have returned to theirs.,"Liberian immigration officers at Sorlumba, Guinean soldiers at their own post by the river; the same article says Guinean troops keep a presence in parts of the contested zone (other answer: none)."
+p02,claimants,GN LR,https://dubawa.org/liberia-guinea-border-crisis-what-we-found/,Guinean authorities further claimed approximately 800 meters from the midpoint of the river extending toward the Liberian side.,
+p02,line,no,https://dubawa.org/liberia-guinea-border-crisis-what-we-found/,approximately 800 meters from the midpoint of the river,"Words ""only a name, a direction or a size"" against ""each side states a line of its own"": a width is given but not which stretch of river. Other answer: yes."
+p02,owner,-,,,
+p02,zone,no,,,No source read mentions such an agreement.
+p02,act,LR 2026-03-24,https://allafrica.com/stories/202603250097.html,to protect our sovereignty and territorial integrity,The passage is about the border situation; the statement as a whole is on Sorlumba and the Makona.
+p02,act,GN 2026-03,https://apanews.net/guinea-bolsters-border-security-amid-tensions-with-neighbors/,an act Guinea denounced as an “illegal occupation.”,"Reported, not read in the original. No act of another year found for either side."
+p03,civilians,yes,https://en.wikipedia.org/w/index.php?title=Gilgit-Baltistan&oldid=1391774551,has a population of 1.7 million people according to the 2023 national census,
+p03,holder,PK,https://en.wikipedia.org/w/index.php?title=Gilgit-Baltistan&oldid=1391774551,is a region administered by Pakistan as an administrative territory,
+p03,claimants,IN,https://en.wikipedia.org/w/index.php?title=Gilgit-Baltistan&oldid=1391774551,The Pakistani government has rejected calls from the territory for provincial status on the grounds that granting such a request would jeopardise Pakistan's demands for the entire Kashmir conflict to be resolved,"""The holder is one of them if it says so"": Pakistan claims Kashmir as a whole but does not say that this land is already its territory. Other answer: IN PK; no effect on the decision. India's claim: see the acts."
+p03,line,yes,https://en.wikipedia.org/w/index.php?title=Gilgit-Baltistan&oldid=1391774551,"covers an area of 72,496 km2",The administrative unit gives the edge.
+p03,owner,-,,,
+p03,zone,no,,,No source read mentions such an agreement.
+p03,act,IN 2026-06-05,https://m.thewire.in/article/south-asia/india-lodges-strong-protest-against-june-7-gilgit-baltistan-elections,"the entire Union Territories of Jammu & Kashmir and Ladakh, including the so-called “Gilgit-Baltistan”, are integral and inalienable parts of India",Day from the page's own metadata; the statement was made the same day.
+p03,act,IN 2020-05-04,https://www.tribuneindia.com/news/nation/pakistan-should-immediately-vacate-all-areas-under-its-illegal-occupation-mea-on-pak-sc-order-on-gilgit-baltistan-80243,"India told Pakistan that the entire J and K and Ladakh, including areas of Gilgit and Baltistan, are integral part of India",
+p04,rule,permit,https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha/entry-requirements,You must have an entry permit to visit St Helena.,"Group: everybody without St Helena status, British citizens included. ""The rest of the country"" read as Ascension and Tristan da Cunha, which issue their own permissions; a separate e-visa for some nationalities would make it visa. No effect on the decision."
+p04,in_force,yes,https://www.sainthelena.gov.sh/st-helena/entry-requirements/,Short-term Entry Permit (for stays on-Island for a period not exceeding 183 days),
+p04,since,2011,https://www.sainthelena.gov.sh/app/uploads/2026/08/ORD-4-Immigration-Amendment-Ordinance-2026.pdf,The Immigration Ordinance 2011 is amended as set out in sections 3 to 38.,Year of the law in force; earlier ordinances may have had the same rule.
+p04,unit,top,https://en.wikipedia.org/w/index.php?title=Saint_Helena&oldid=1392839443,"It is one of the three constituent parts of Saint Helena, Ascension and Tristan da Cunha","The country is taken to be the overseas territory SH, not the United Kingdom."
+p05,rule,permit,https://chaogov.ru/vlast/organy-vlasti/apparat-gubernatora-i-pravitelstva/poryadok-oformleniya-razresheniya-na-vezd/pamyatka-vyezzhayushchemu_en.php,the foreign visitorss need a special permit to enter the territory of the Chukotka Autonomous Region,Group: all foreigners.
+p05,in_force,yes,https://legalacts.ru/doc/postanovlenie-pravitelstva-rf-ot-04071992-n-470/,17. Чукотский автономный округ.,Text of Government Decree 470 as it stands on 23 December 2026.
+p05,since,1997,https://zakonbase.ru/content/base/25050,Включить Чукотский автономный округ в Перечень территорий Российской Федерации с регламентированным посещением для иностранных граждан,Decree 1641 of 27 December 1997.
+p05,unit,top,https://legalacts.ru/doc/postanovlenie-pravitelstva-rf-ot-04071992-n-470/,17. Чукотский автономный округ.,"The list names the whole autonomous okrug, a unit of the first level."
+p06,civilians,unknown,https://24.kg/english/321315_Neutral_status_granted_to_Tort-Kocho_area_on_Kyrgyz-Tajik_border/,"Houses will be removed in the center, about 20 houses are being removed from the Tajik side, and three or four — from ours",Before the road became neutral there were houses; no source says whether the removal is finished or that nobody lives there. Other answer: no.
+p06,holder,none,https://24.kg/english/321315_Neutral_status_granted_to_Tort-Kocho_area_on_Kyrgyz-Tajik_border/,"We will establish posts in Leilek, and you will do the same in Khojai-Alo. There will be a neutral zone in the center.","Posts stand at both ends, none on the road; other answer: split."
+p06,claimants,none,https://24.kg/obschestvo/324173_neytralnyiy_status_gde_ikakie_imenno_novyie_dorogi_poyavyatsya_nagranitsekr_irt/,"Эта дорога нейтральная, она не наша и не их.","DECISIVE. The border treaty is in force since 31 March 2025 (en.fergana.agency/news/137236), so the older claims have ended by a treaty. With ""none"" the script answers ""territory, no state claims it"" for a road of 253 m; with KG TJ it answers ""no""."
+p06,line,yes,https://24.kg/obschestvo/324173_neytralnyiy_status_gde_ikakie_imenno_novyie_dorogi_poyavyatsya_nagranitsekr_irt/,длиной 253 метра,40 m wide according to the same agency.
+p06,owner,-,,,
+p06,zone,yes,https://24.kg/english/321315_Neutral_status_granted_to_Tort-Kocho_area_on_Kyrgyz-Tajik_border/,the 40-meter-wide road has become neutral. It will not belong to either the Kyrgyz or Tajik side.,
+p07,civilians,yes,https://en.wikipedia.org/w/index.php?title=Koalou&oldid=1392252120,"According to the 2019 Burkina Faso census, Niorgou I had a population of 1,796, and Niorgou II had 388.",
+p07,holder,none,https://lanouvelletribune.info/2026/07/terrorisme-le-benin-et-le-burkina-faso-lancent-une-operation-militaire-conjointe-a-koualou/,des unités burkinabè sont arrivées sur place pour opérer aux côtés des Forces armées béninoises dans cette zone,Both in the same part.
+p07,claimants,BF BJ,https://en.wikipedia.org/w/index.php?title=Koalou&oldid=1392252120,"For Benin, the zone is part of the commune of Matéri in the department of Atakora; for Burkina Faso, the zone is part of the department of Pama in the province of Kompienga.",
+p07,line,yes,https://en.wikipedia.org/w/index.php?title=Koalou&oldid=1392252120,The 68 km2 area of land,"Each side states a line and the place is the land between; no map was opened, so this rests on the closed area of 68 km2. Other answer: no. DECISIVE."
+p07,owner,-,,,
+p07,zone,yes,https://en.wikipedia.org/w/index.php?title=Koalou&oldid=1392252120,is a neutral zone jointly administered by Benin and Burkina Faso as a condominium,"Agreement of 2008/2009, pending settlement. No act of either side in 2017-2026 was found."
+p08,civilians,yes,https://en.wikipedia.org/w/index.php?title=Okpara_River&oldid=1358972074,Several villages along the river are disputed between Benin and Nigeria.,"No count and no year; read as ""names a village that is lived in"". Other answer: unknown."
+p08,holder,unknown,,,Only summaries of a 2004 report (some villages run by the other side) were found; its page is gone. Other answer: split.
+p08,claimants,BJ NG,https://en.wikipedia.org/w/index.php?title=Okpara_River&oldid=1358972074,Several villages along the river are disputed between Benin and Nigeria.,
+p08,line,no,https://sovereignlimits.com/?p=1276,"resolve ownership of disputed villages for a number of years, but few details have been made public",No source even names the villages.
+p08,owner,-,,,
+p08,zone,no,,,No source read mentions such an agreement. No act of either side naming the villages was found.
+p09,rule,visa,https://koryogroup.com/country/socotra/faqs,"For Socotra specifically, the visa is separate from a mainland Yemen visa and is valid only for the island.","Group: all foreigners. They may also come with the Yemen visa, and the island visa is to be had only through a tour operator (againstthecompass.com/en/socotra-travel), which would make it permit; visa comes first in the order."
+p09,in_force,yes,https://koryogroup.com/country/socotra/faqs,"Since early 2026, the primary route is via Jeddah, Saudi Arabia","The same page, written in 2026, has the rule."
+p09,since,2021,https://www.aljazeera.net/politics/2021/6/4/%d8%a7%d8%a7-515,الإماراتيين أصدروا تأشيرات خاصة للسياح الأجانب,"DECISIVE. No source names the first year; this is the earliest dated report of special visas found (June 2021). Other answer: unknown, which gives ""no""."
+p09,unit,top,https://en.wikipedia.org/w/index.php?title=Socotra&oldid=1392550052,"in 2013, it became a governorate of its own",
+p10,civilians,no,https://bes.media/news/vitse-ministr-oboroni-ne-smog-nazvat-kakie-raketi-ispitivaet-rf-na-poligone-sari-shagan-4dffd6/,"На этом полигоне нет никаких населённых пунктов и инфраструктуры, сказал он.","DECISIVE. Deputy defence minister, 28 February 2024, on Sary-Shagan only; the body of the article says ""near it"". The lease agreement of 1995 also covers property in the town of Priozersk, where people live; if the town counts as part of the place: yes, and then it is a territory. ""The place"" was read as the leased ranges."
+p10,holder,RU,https://tengrinews.kz/kazakhstan_news/25-dollara-gektar-skolko-poligonov-arenduet-rossiya-529711/amp/,"На территории Республики Казахстан действуют три испытательных полигона, переданные в аренду Российской Федерации",
+p10,claimants,KZ,https://tengrinews.kz/kazakhstan_news/25-dollara-gektar-skolko-poligonov-arenduet-rossiya-529711/amp/,"На территории Республики Казахстан действуют три испытательных полигона, переданные в аренду Российской Федерации",
+p10,line,yes,https://tengrinews.kz/kazakhstan_news/25-dollara-gektar-skolko-poligonov-arenduet-rossiya-529711/amp/,Координаты границ полигонов регламентированы соглашениями между Казахстаном и Россией,
+p10,owner,KZ,https://continent-online.com/Document/?doc_id=1016195,расположенные на территории Республики Казахстан с их движимым и недвижимым имуществом являются собственностью Республики Казахстан,"Agreement of 20 January 1995, signed by Russia."
+p10,zone,no,,,No source read mentions such an agreement.
+p10,act,KZ 2024-03,https://tengrinews.kz/kazakhstan_news/25-dollara-gektar-skolko-poligonov-arenduet-rossiya-529711/amp/,"На территории Республики Казахстан действуют три испытательных полигона, переданные в аренду Российской Федерации",Answer of the Ministry of Defence to a news agency. No act of another year looked for further: the owner rule decides.
+p11,civilians,no,https://en.wikipedia.org/w/index.php?title=Conejo_Island&oldid=1365666330,temporary military personnels only,
+p11,holder,HN,https://www.elheraldo.hn/honduras/isla-conejo-mantiene-viva-vieja-disputa-entre-honduras-y-el-salvador-HNEH1191071,vigilado por seis soldados hondureños armados con fusiles,Source of 2018.
+p11,claimants,HN SV,https://en.wikipedia.org/w/index.php?title=Conejo_Island&oldid=1365666330,is disputed between El Salvador and Honduras,
+p11,line,yes,https://en.wikipedia.org/w/index.php?title=Conejo_Island&oldid=1365666330,lies in the Gulf of Fonseca,An island: the shore is the edge.
+p11,owner,-,,,
+p11,zone,no,,,No source read mentions such an agreement.
+p11,act,SV 2026-07,https://diario.elmundo.sv/politica/canciller-de-honduras-anuncia-proxima-reunion-con-el-salvador-por-isla-conejo,no realizar ejercicios y cualquier otro acto de soberanía,
+p11,act,SV 2018-05,https://www.revistaeyn.com/centroamericaymundo/el-salvador-solicita-a-honduras-la-desocupacion-inmediata-de-la-isla-conejo-PVEN1175596,la desocupación inmediata de la isla Conejo,
+p12,rule,permit,https://www.irrawaddy.com/photo-essay/life-panghsang-chinese-enclave-wa-region.html,All outsiders need approval from both Myanmar and Wa authorities to visit the region.,"Group: everybody from outside, citizens of Myanmar included. Source of 2019."
+p12,in_force,no,,,"No source of the last twelve months with the rule was found in three searches (English, Chinese); the newest is of 2019."
+p12,since,unknown,,,No source read says when the rule began.
+p12,unit,other,https://en.wikipedia.org/w/index.php?title=Wa_State&oldid=1392532920,De facto independent state in Myanmar,"Part of Shan State by law, in two separate pieces; not a unit of the first level."
+p13,rule,permit,https://lawplayer.com/my/act/act-155,a citizen shall not be entitled to enter an East Malaysian State without having obtained a Permit or Pass in that behalf,Group: Malaysian citizens from the other states.
+p13,in_force,yes,https://seasia.co/2026/08/06/why-west-malaysians-need-passports-when-visiting-sarawak-and-sabah,Domestic arrivals from Peninsular Malaysia clear dedicated immigration checks right upon entering either state.,August 2026; the law (Act 155) is shown as in force.
+p13,since,1963,https://seasia.co/2026/08/06/why-west-malaysians-need-passports-when-visiting-sarawak-and-sabah,The internal immigration is based on the Malaysia Agreement 1963 (MA63).,
+p13,unit,top,https://en.wikipedia.org/w/index.php?title=Sarawak&oldid=1392693250,is a state of Malaysia,
+p14,civilians,no,https://en.wikipedia.org/w/index.php?title=La_G%C3%BCera&oldid=1390342908,"is largely abandoned, but there is a small Mauritanian military camp",The same page says that in 2002 a very few Imraguen fishermen lived there; nothing newer on them.
+p14,holder,MR,https://en.wikipedia.org/w/index.php?title=La_G%C3%BCera&oldid=1390342908,there is a small Mauritanian military camp although Mauritania doesn’t officially claim it,
+p14,claimants,EH MA,https://fr.hespress.com/493567-lagouira-la-mauritanie-dement-toute-revendication-territoriale-officielle.html,Le gouvernement mauritanien affirme n’avoir formulé aucune revendication territoriale concernant ses frontières nord,"EH stands for the Sahrawi Republic, which has no code of its own. The quote shows why MR is not listed; the two claims are in the acts."
+p14,line,yes,https://en.wikipedia.org/w/index.php?title=La_G%C3%BCera&oldid=1390342908,which is split in two by the Mauritania–Western Sahara border,"Border down the peninsula and the coast; the northern end of ""the western side"" is not said."
+p14,owner,-,,,
+p14,zone,no,,,No source read mentions such an agreement.
+p14,act,MA 2026-11,https://fr.allafrica.com/stories/202611110403.html,"il est encore plus marocain après le 30 octobre, et il le restera jusqu'à la fin des temps","Speech in the UN General Assembly on Western Sahara, the wider land."
+p14,act,MA 2025-10-31,https://fr.hespress.com/447909-roi-mohammed-vi-nous-entamons-la-phase-dun-maroc-uni-de-tanger-a-lagouira.html,la phase d’un Maroc uni de Tanger à Lagouira,
+p14,act,EH 2025-04-09,https://gna.org.gh/2025/04/western-sahara-sahrawi-expresses-disappointment-over-us-morocco-sovereignty-recognition,"full sovereignty over their land, which no one else has the right to dispose of",Statement of the Sahrawi foreign ministry on Western Sahara as a whole.
+p14,act,EH 2026-04-23,https://www.aps.dz/en/world/africa/mobhcb06-oubi-buchraya-bachir-asserts-sahrawi-people-s-exclusive-sovereignty-over-territory-s-final-status,affirmed that the Sahrawi people alone possess exclusive sovereignty over determining the final status of the occupied territory,"An adviser of the president, not a ministry."
+p15,civilians,yes,https://en.wikipedia.org/w/index.php?title=Iturup&oldid=1391341421,"The 2021 Russian census recorded a population of 6,874 people.",
+p15,holder,RU,https://en.wikipedia.org/w/index.php?title=Kunashir_Island&oldid=1380520850,The island has been under Russian administration since the end of World War II,
+p15,claimants,JP RU,https://en.wikipedia.org/w/index.php?title=Kunashir_Island&oldid=1380520850,"It is claimed by Japan as part of its ""Northern Territories"".",
+p15,line,yes,https://en.wikipedia.org/w/index.php?title=Kunashir_Island&oldid=1380520850,the southernmost island of the Kuril Islands,Islands: the shore is the edge.
+p15,owner,-,,,
+p15,zone,no,,,No source read mentions such an agreement.
+p15,act,JP 2026-08-13,https://aljazeera.com/news/2026/8/13/japan-protests-as-russias-putin-visits-disputed-kuril-islands,are an inherent part of Japan’s territory both historically and under international law,
+p15,act,JP 2025-02-07,https://japan.kantei.go.jp/103/statement/202502/07message.html,2025 National Rally to Demand the Return of the Northern Territories,Prime Minister's message.
+p16,rule,visa,https://www.iraqtourism.org/kurdistan-visa/,a Kurdistan visa is only valid inside the Kurdistan Region,"Group: foreigners of the nationalities that get it on arrival at Erbil. The federal visa is valid there too, so nobody strictly needs a second one; read as a visa regime of its own."
+p16,in_force,yes,https://www.iraqtourism.org/kurdistan-visa/,"Yes, through its own portal, visit.gov.krd.","Page updated 23 November 2026. Losing source: rudaw.net of 1 October 2025, that the KRG will no longer issue visas independently."
+p16,since,2023,https://www.iraqtourism.org/iraq-visa/,"then ends its own visa-free entry on 1 March, introducing the 100,000 IQD visa","The visa in its present form. Own visas are older (""for years"" in kurdistan24.net of 20 March 2018), but no source names the first year. Either way more than a year old."
+p16,unit,top,https://en.wikipedia.org/w/index.php?title=Kurdistan_Region&oldid=1391461426,sub-national federal region in the Republic of Iraq,
+p17,civilians,unknown,,,No source read says whether anybody lives there.
+p17,holder,CN,https://en.wikipedia.org/w/index.php?title=Kula_Kangri&oldid=1362779658,"Lhozhag County, Tibet, China","Article gives the location as Lhozhag County, Tibet, China."
+p17,claimants,BT CN,https://foreignpolicy.com/2021/05/07/china-bhutan-border-villages-security-forces/,Thimphu quietly relinquished its claim to the 154-square-mile Kula Khari (sometimes written as Kulha Kangri) area,"""A claim ends only by a treaty, a law or a judgment"": none is known, so BT stays by the letter. By ""whose government says that the land is its own"" it would be CN alone. No act of Bhutan was found; no effect on the decision."
+p17,line,no,https://foreignpolicy.com/2021/05/07/china-bhutan-border-villages-security-forces/,154-square-mile Kula Khari,"Only a name and a size; other answer yes, if an old Bhutanese map with the line were found."
+p17,owner,-,,,
+p17,zone,no,,,No source read mentions such an agreement.
+p18,civilians,yes,https://en.wikipedia.org/w/index.php?title=Taiwan_Area&oldid=1385128959,"2018 census 23,681,968","Figure for the whole Taiwan Area, with Kinmen and Matsu."
+p18,holder,TW,https://en.wikipedia.org/w/index.php?title=Taiwan_Area&oldid=1385128959,the territories under the effective control of the Republic of China,
+p18,claimants,CN TW,https://en.wikipedia.org/w/index.php?title=Taiwan_Area&oldid=1385128959,the territories under the effective control of the Republic of China,China's claim: see the acts.
+p18,line,yes,https://en.wikipedia.org/w/index.php?title=Taiwan_Area&oldid=1385128959,"consists of the island groups of Taiwan, Penghu, Kinmen, Matsu and some minor islands",Islands: the shore is the edge.
+p18,owner,-,,,
+p18,zone,no,,,No source read mentions such an agreement.
+p18,act,CN 2026-08-05,https://www.mfa.gov.cn/eng/xw/fyrbt/202608/t20260805_11999024.html,Taiwan is an inalienable part of China’s territory,
+p18,act,CN 2025-11-25,https://www.mfa.gov.cn/eng/xw/fyrbt/202511/t20251125_11759947.html,Taiwan is an inalienable part of China’s territory,
+p19,civilians,no,https://evnreport.com/?p=29635,they have not been populated after their Azerbaijan residents fled,"DECISIVE. Article of January 2024, with a census count of 0 for Askipara; Wikipedia calls all three villages abandoned. Losing source: panarmenian.net/m/eng/news/327903 of 7 November 2025, newer, which calls Yukhari Askipara (Verin Voskepar) inhabited in passing. ""The one whose observation is later wins"" was read as asking for an observation, which that article does not have. If the newer page wins: yes, and then it is a territory."
+p19,holder,AM,https://en.wikipedia.org/w/index.php?title=Barxudarl%C4%B1&oldid=1384228889,under the de facto control of Armenia,
+p19,claimants,AZ,https://caliber.az/en/post/pashinyan-recognizes-three-enclaves-as-azerbaijani-territory,"Karki, Barkhudarli and Yukhari Askipara are Azerbaijani territory","Words of the Armenian prime minister, August 2026, so AM is not listed. A handover is announced for 2027 at the earliest."
+p19,line,yes,https://en.wikipedia.org/w/index.php?title=Barxudarl%C4%B1&oldid=1384228889,form a 22 square kilometres (8.5 sq mi) exclave of Azerbaijan,Soviet administrative borders.
+p19,owner,-,,,
+p19,zone,no,,,No source read mentions such an agreement.
+p19,act,AZ 2025-11-07,https://panarmenian.net/m/eng/news/327903,the issue of returning four enclaves to Azerbaijan remains a constant priority,
+p19,act,AZ 2024-03,https://jam-news.net/azerbaijan-demands-the-return-of-eight-villages/,"The issue of freeing the four Azerbaijani exclave villages of Yukhary Askipara, Sofulu, Barkhudarly, and Karki will be resolved as part of the delimitation process",
+p20,civilians,no,https://en.wikipedia.org/w/index.php?title=Imia&oldid=1391267770,is a pair of small uninhabited islets in the Aegean Sea,
+p20,holder,none,https://en.wikipedia.org/w/index.php?title=Imia&oldid=1391267770,Greek authorities said that a Turkish coast guard patrol vessel rammed a Greek coast guard boat near the islets,"Nobody on the islets; ships of both come to the same water. ""The one that last sent its ships"" gives no single answer."
+p20,claimants,GR TR,https://en.wikipedia.org/w/index.php?title=Imia&oldid=1391267770,subsequent dispute over sovereignty,
+p20,line,yes,https://en.wikipedia.org/w/index.php?title=Imia&oldid=1391267770,is a pair of small uninhabited islets in the Aegean Sea,Islets: the shore is the edge.
+p20,owner,-,,,
+p20,zone,no,,,No source read mentions such an agreement.
+p20,act,TR 2018-03-31,https://www.dunya.com/gundem/turkiyeden-yunanistana-kardak-tepkisi-haberi-409649,"Kardak kayalıklarının, Türkiye'nin egemenliği altında olduğuna dair herhangi bir şüphe bulunmadığını belirtti",
+p20,act,GR 2018-04-18,https://www.tovima.gr/2018/04/18/international/foreign-ministry-blasts-ankara-over-claim-to-imia-sovereignty-cites-three-treaties/,Greek sovereignty over Imia is clear and indisputable,No act of another year was found for either side; the ministry pages refuse programs.
+p21,rule,permit,https://mizoramtourism.com/about/4,Inner Line Permit is required for all Non-Mizo individuals and non-Government Officials to enter Mizoram.,Group: Indian citizens from other states.
+p21,in_force,yes,https://nenow.in/north-east-news/mizoram-tightens-ilp-regulations-cabinet-approves-fresh-2026-guidelines.html,requires non-tribal Indian nationals to get prior authorization before entering Mizoram,2026.
+p21,since,1873,https://mizoramtourism.com/about/4,"This requirement is enforced under the provisions of the Bengal East Frontier Regulation, 1873.",Year of the regulation; when it was applied to these hills is not said. Decades old either way.
+p21,unit,top,https://en.wikipedia.org/w/index.php?title=Mizoram&oldid=1389988084,is a state in northeastern India,
+p22,civilians,unknown,,,"DECISIVE. Sources name a pagoda and soldiers; the village of Kor Muoy was to be moved away (reports of 2008-2011), and nothing of the last ten years on residents in the 4.6 km2 was found in four searches (English, Thai). If yes: a territory, claimed by TH."
+p22,holder,split,https://www.nationthailand.com/news/asean/40074627,With Cambodian troops stationed about 500 metres from Thai lines,"Cambodian troops at the temple and on the promontory, Thai troops on the land around."
+p22,claimants,KH TH,https://www.unav.edu/web/global-affairs/why-the-preah-vihear-dispute-between-cambodia-and-thailand-persists-an-international-law-analysis,sovereignty over the surrounding area (about 4.6 km²) is still disputed,
+p22,line,yes,https://www.matichon.co.th/politics/news_5521407,เกิดพื้นที่ทับซ้อน 4.6 ตร.กม.,"The land between two maps: 1:200,000 used by Cambodia and 1:50,000 used by Thailand, both named in the article."
+p22,owner,-,,,
+p22,zone,no,,,No source read mentions such an agreement.
+p22,act,KH 2026-04,https://www.cambodianess.com/index.php/article/cambodia-decries-thai-military-activities-in-occupied-areas-of-preah-vihear-province,"near the Preah Vihear Temple area, north of Keo Sikha Kiri Svara Pagoda on Cambodian territory",No act of Cambodia of another year naming this land was found.
+p22,act,TH 2025-12-25,https://www.matichon.co.th/politics/news_5521407,อ้างสิทธิพื้นที่ไทย,Post of the Second Army Region; taken as a government agency speaking for it.
+p22,act,TH 2026-01-24,https://en.thairath.co.th/news/politic/2909871,the areas lie within Thai sovereignty jurisdiction,"Army spokesman, on Preah Vihear and two other places."
+p23,civilians,yes,https://en.wikipedia.org/w/index.php?title=Resettlement_of_%C3%8Ele_du_Coin&oldid=1384250384,As of September 2026 six Chagossians were living on the island.,"DECISIVE. They camp without permission and the court of appeal upheld the removal orders on 12 November 2026; no date for a removal is known. ""Has a home there"" was read as living there with the intention to stay. If a camp is no home, only soldiers and contractors remain: no, and then it is no territory."
+p23,holder,GB,https://newsmoris.com/court-of-appeal-upholds-removal-orders-against-4-chagossians-on-ile-du-coin/,it does not specify the arrangements or a date for their potential removal,The Commissioner of the British Indian Ocean Territory issues the removal orders.
+p23,claimants,GB MU,https://newsmoris.com/court-of-appeal-upholds-removal-orders-against-4-chagossians-on-ile-du-coin/,the UK legislation required to incorporate the agreement into domestic law has not yet received Royal Assent,"The treaty of 22 May 2025, which would end the British claim, is not in force."
+p23,line,yes,https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays,sovereignty over the Chagos archipelago,Islands: the shore is the edge.
+p23,owner,-,,,
+p23,zone,no,,,No source read mentions such an agreement.
+p23,act,MU 2026-12,https://cwibc.co.id/en/mauritius-chagos-sovereignty-talks,we are aiming for complete decolonisation and to regain our full sovereignty,The president of Mauritius.
+p23,act,MU 2025-05-22,https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays,"Signed on May 22, 2025, the treaty provides for Mauritius to exercise sovereignty over the Chagos archipelago",A signed treaty is not named in the list of acts; taken as a statement to another state.
+p24,civilians,unknown,,,Sources speak only of the castle; nothing on residents.
+p24,holder,HR,https://en.wikipedia.org/w/index.php?title=Bosnia_and_Herzegovina%E2%80%93Croatia_border&oldid=1390584824,"A river island between the two towns is under Croatian control, but is claimed by Bosnia and Herzegovina.",
+p24,claimants,BA HR,https://en.wikipedia.org/w/index.php?title=Bosnia_and_Herzegovina%E2%80%93Croatia_border&oldid=1390584824,"A river island between the two towns is under Croatian control, but is claimed by Bosnia and Herzegovina.",
+p24,line,yes,https://en.wikipedia.org/w/index.php?title=Bosnia_and_Herzegovina%E2%80%93Croatia_border&oldid=1390584824,"A river island between the two towns is under Croatian control, but is claimed by Bosnia and Herzegovina.",An island: the shore is the edge.
+p24,owner,-,,,
+p24,zone,no,,,No source read mentions such an agreement. No act of BA in 2017-2026 was found.
+p25,rule,permit,https://www.outlooktraveller.com/News/lakshadweep-eases-entry-permit-rules-for-tourists-what-travellers-need-to-know,"entry permits remain compulsory for all non-islanders visiting Lakshadweep, including Indian citizens",Group: Indian citizens from elsewhere in the country.
+p25,in_force,yes,https://www.outlooktraveller.com/News/lakshadweep-eases-entry-permit-rules-for-tourists-what-travellers-need-to-know,"entry permits remain compulsory for all non-islanders visiting Lakshadweep, including Indian citizens",2026.
+p25,since,1967,https://www.businesstoday.in/technology/news/story/planning-a-trip-to-lakshadweep-see-permit-rules-and-cost-for-indian-citizens-412429-2024-01-09,(Restriction on Entry and Residence) Rules of 1967,
+p25,unit,top,https://en.wikipedia.org/w/index.php?title=Lakshadweep&oldid=1388021175,is a union territory of India,
+p26,civilians,yes,https://en.wikipedia.org/w/index.php?title=Olivenza&oldid=1390540947,"Population (2024-01-01) • Total 11,742",Olivenza without Táliga.
+p26,holder,ES,https://en.wikipedia.org/w/index.php?title=Olivenza&oldid=1390540947,"Spain has since administered the territory (now split into two municipalities, Olivenza and Táliga)",
+p26,claimants,ES PT,https://en.wikipedia.org/w/index.php?title=Olivenza&oldid=1390540947,Portugal recognizes Spain's de facto administrative control over the area but maintains its de jure sovereign claim,That Spain calls the land its own is taken from its administration of the two municipalities.
+p26,line,yes,https://en.wikipedia.org/w/index.php?title=Olivenza&oldid=1390540947,"now split into two municipalities, Olivenza and Táliga",Two municipalities give the edge.
+p26,owner,-,,,
+p26,zone,no,,,No source read mentions such an agreement.
+p26,act,PT 2024-10-29,https://www.dn.pt/nuno-melo-diz-que-a-sua-posicao-sobre-olivenca-e-a-do-estado-e-de-varios-governos,a sua posição de que Olivença pertence a Portugal é a que é defendida pelo Estado,"DECISIVE: only one year found, two would make it a territory. Defence minister in a committee of parliament. His first words of 13 September 2024 are left out: the foreign minister called them exclusively personal (eldiario.es, 20 September 2024). The official map, which leaves this border undrawn (observador.pt, January 2022), was not counted: it does not say that the land is Portuguese. If it counts, there is a second year."

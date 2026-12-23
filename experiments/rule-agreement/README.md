@@ -120,8 +120,22 @@ Read by eye, about a third to a half of the first row's differences are the same
 
 **Found in our edition:** Zanzibar rests on its "own immigration checks on arrival from the mainland", which no source in the register supports. What is sourced is an insurance, and by R056 (5) payments do not separate. Looked for on 2026-12-23: Wikivoyage's page on Zanzibar says that a passport is needed "even if you come from mainland Tanzania"; the Immigration Act extends to both parts alike. Open until a better source is found.
 
+### The list of places, third version of the guide, 2026-12-23
+
+First of two agents (J), from an empty folder: 270 places, 8 lists with every row accounted for, 249 countries checked (`answers/places3_j_*`).
+
+81 of our 87 territories without an ISO entry are in it as places of their own (93%, after 86%), Zanzibar, Puntland, Chukotka, Macquarie Island and Ghajar among them. Matches by name were read by eye.
+
+- Missing: La Güera, Nakhchivan, Labuan.
+- Joined with a neighbour: Gilgit-Baltistan with Azad Kashmir, Penghu with Taiwan, Minicoy with Lakshadweep.
+- Not done as the page says: the search per country was made for about 25 countries only, because the search engine refused the program.
+
+**Found, and unknown to our census of entry rules:** the Kermadec Islands, the Prince Edward Islands, Iwo Jima, the Desertas Islands, the Tiwi Islands, Groote Eylandt, Oecusse, Isla Apipé, the outer atolls of the Marshall Islands. Our edition has Macquarie Island on the same kind of rule. Each has to be checked against R056 before the release: these are leads, not facts.
+
+**Found by a reader of step 3 (L):** Armenia's prime minister said in August 2026 that Karki, Barkhudarli and Yukhari Askipara are Azerbaijani and Artsvashen Armenian, by the principle both sides agreed on (caliber.az, 2026-08-20). Our edition gives Armenia's view of the first three as Armenia. The register rows `gazakh-exclaves`, `karki` and `artsvashen` have to be read again, and the rules lack a case: the holder itself says that the land is the other's, without a lease.
+
 ## Status
 
-Running since 2026-12-23: two agents do steps 1 and 2 on the changed pages, two others step 3 with 26 places not used before (`inputs/round3_*`). The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Running since 2026-12-23: a second agent does steps 1 and 2 on the changed pages; two others do step 3 with 26 places not used before, one of them is done (`inputs/round3_*`). The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.

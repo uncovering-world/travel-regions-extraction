@@ -1,0 +1,9 @@
+list,url,version,rows,why_chosen
+W-disputes,https://en.wikipedia.org/wiki/List_of_territorial_disputes,as served 2026-12-23,343,the widest world list; names a source for most rows; publisher Wikipedia. A note on the page warns of machine-written text
+NaturalEarth,https://github.com/nvkelso/natural-earth-vector,"ne_10m_admin_0_disputed_areas, 5.2.0-pre, file of 2022-06-02",99,"the dataset with map features; older than two years, so each row was checked for later changes"
+Factbook,https://github.com/factbook/factbook.json,"commit 0d4fa498, 2023-12-30",258,"third world list, CIA; the last copy that still has the field ""Disputes - international""; one row for each entry"
+Leases,https://en.wikipedia.org/wiki/Concessions_and_leases_in_international_relations,as served 2026-12-23,71,"for question 2; a row is a bullet, former leases included"
+Condominium,https://en.wikipedia.org/wiki/Condominium_(international_law),as served 2026-12-23,15,for question 3; table of current condominia
+DMZ,https://en.wikipedia.org/wiki/Demilitarized_zone,as served 2026-12-23,12,for question 3; bullets of current zones
+TerraNullius,https://en.wikipedia.org/wiki/Terra_nullius,as served 2026-12-23,3,for question 4; the three headings of current cases
+Occupations,https://en.wikipedia.org/wiki/List_of_military_occupations,as served 2026-12-23,18,for land held by force; rows of ongoing occupations
