@@ -22,6 +22,8 @@ non-commercial use, no redistribution).
 from __future__ import annotations
 
 import argparse
+import contextlib
+import fcntl
 import hashlib
 import json
 import os
@@ -135,6 +137,17 @@ def run(step: str, env: dict, workers: int) -> float:
     return time.time() - t0
 
 
+@contextlib.contextmanager
+def turn(lock: Path | None):
+    """Hold the lock file of a shared machine for one group of steps, so that others get their turn between groups."""
+    if lock is None:
+        yield
+        return
+    with lock.open("a") as handle:
+        fcntl.flock(handle, fcntl.LOCK_EX)
+        yield
+
+
 def compare() -> int:
     files = derived()
     differ = [f for f in files if not (REPO / f).exists()
@@ -158,6 +171,7 @@ def main() -> int:
     ap.add_argument("--clean", action="store_true", help="delete every derived file and cache first")
     ap.add_argument("--compare", action="store_true", help="build nothing, only compare")
     ap.add_argument("--workers", type=int, default=6, help="processes of the added-land step, about 1 GB of memory each")
+    ap.add_argument("--lock", type=Path, help="lock file (flock) to hold during each group of steps, on a shared machine")
     args = ap.parse_args()
     if args.compare:
         return compare()
@@ -166,7 +180,7 @@ def main() -> int:
     if args.clean:
         clean()
     for group in STEPS:
-        with ThreadPoolExecutor(len(group)) as pool:
+        with turn(args.lock), ThreadPoolExecutor(len(group)) as pool:
             list(pool.map(lambda s: run(s, env, args.workers), group))
     print(f"built in {(time.time() - t0) / 60:.0f} min")
     return compare()
