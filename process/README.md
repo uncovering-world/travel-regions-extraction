@@ -17,7 +17,7 @@ Do them in this order. Each step starts from the files of the steps before, ends
 | | Step | Who does it | Result | Page |
 |---|---|---|---|---|
 | 1 | Fix the day the set describes, and the list of countries | you | `edition.json`, `countries.csv` | [1-start.md](1-start.md) |
-| 2 | Find every place whose status is not ordinary | you | `places.csv`, `left_out.csv`, `lists.csv` | [2-places.md](2-places.md) |
+| 2 | Find every place whose status is not ordinary | you | `places.csv`, `left_out.csv`, `lists.csv`, `entry_checked.csv` | [2-places.md](2-places.md) |
 | 3 | Find the facts about each place | you | `facts.csv` | [3-facts.md](3-facts.md) |
 | 4 | Decide which places are territories | a script | `decided.csv` | `python3 process/4-decide.py facts.csv --day <the day> > decided.csv` |
 | 5 | Find the land of each territory | you, then a script | `land.csv`, outlines | not written yet |
