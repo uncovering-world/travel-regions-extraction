@@ -26,7 +26,7 @@ The current normative Stage 1 production profile is **`S1-core-v1`**, containing
 
 Two ways in, one text for people and agents:
 
-- **From nothing**, knowing nothing about the project: start at [process/README.md](process/README.md) (agents: skill `ctr-build`). Steps 5 to 8 are not written yet.
+- **From nothing**, knowing nothing about the project: start at [process/README.md](process/README.md) (agents: skill `ctr-build`). Steps 5 to 8 are written but not tested yet.
 - **From the tables that are here**, one command:
 
 ```bash

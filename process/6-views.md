@@ -1,0 +1,38 @@
+# Step 6: find what each state says about each disputed territory
+
+**Not tested yet.**
+
+A territory is disputed if `facts.csv` names a claimant other than its holder, and `decided.csv` calls it a territory. What the parties say is already in `facts.csv`: for each claimant the land is its own. This step is about all other states.
+
+What a state "really thinks" is not to be found out for every state and every place. Two kinds of lists answer for all states at once; use them completely, and nothing else. A single statement that you happen to meet does not go in: somebody else would meet another.
+
+## 1. Who recognises whom
+
+For every authority in `facts.csv` that calls itself a state, and for every state that some members of the United Nations do not recognise: find a list of all states and their answer. Prefer the authority's own list for "recognises" and compare it with an encyclopaedia's; where they differ, open the state's own statement.
+
+`recognition.csv`: `entity,state,answer,since,source_url,quote,doubt`, one row for each member of the United Nations and each entity. `answer`:
+
+- `recognises`: the latest word of the state is that the entity is a state;
+- `withdrew`: it recognised it and took that back;
+- `no`: a list that claims to be complete does not have it among those that recognise.
+
+## 2. How states voted
+
+For every disputed territory: find the latest resolution of the General Assembly of the United Nations that was put to a recorded vote and whose title names the territory together with the state it belongs to, or calls it that state's. Take the vote of every member from the record of the United Nations.
+
+`votes.csv`: `place,resolution,date,owner,state,vote,source_url`. `owner` is the state that the title names, as a code; `vote` is `yes`, `no`, `abstained` or `absent`. If there is no such resolution, no rows: write the place into `no_vote.csv` (`place,searched`).
+
+## What becomes of it
+
+The script of step 8 decides, the first that applies:
+
+1. a party: the land is its own;
+2. a state that recognises the entity which holds the territory: the entity's;
+3. a state that does not recognise that entity, if exactly one other state claims the territory: that state's;
+4. a state that voted yes: the owner that the title names;
+5. otherwise unknown. Unknown stays unknown: it does not mean the holder's.
+
+## Check
+
+- `recognition.csv` has the same number of rows for each entity, and no state twice.
+- For each vote, the numbers of yes, no and abstained are those that the United Nations gives.

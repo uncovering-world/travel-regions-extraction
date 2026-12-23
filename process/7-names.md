@@ -1,0 +1,23 @@
+# Step 7: names and countries
+
+**Not tested yet.**
+
+One row in `names.csv` for each entry of `countries.csv` and each place that `decided.csv` calls a territory: `territory,name,country,source_url,doubt`. `territory` is the code, or the place's name as in `places.csv`.
+
+**`name`**: what a reader calls the land.
+
+- An entry of `countries.csv`: the English name of the code in the Unicode Consortium's list of territory names (CLDR), latest release. If the list has a short form, the short form.
+- Any other territory: the title of the article about the land, not about the dispute, in the English encyclopaedia with the most articles. If there is no such article, the name in `places.csv`.
+- Two territories never have the same name: add in brackets what tells them apart, for instance who holds each.
+
+**`country`**: the code of the state that the land belongs to, if nobody disputes it.
+
+- An entry that is a state: its own code.
+- An entry that is a dependent or integral part of a state: that state's code; the standard's own page of the entry says it, else an encyclopaedia's list of dependent territories.
+- A territory with an entry rule of its own: its state's code.
+- Land leased or run by treaty: the owner's code.
+- Disputed, claimed by nobody, or a zone of its own: `none`. The names of holder and claimants say the rest.
+
+## Check
+
+- Every territory has its row; no name is there twice; every `country` is a code of `countries.csv` or `none`.

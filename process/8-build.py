@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""Steps 5 and 8: measure the outlines, build the set. Run it in the folder that holds the tables.
+
+    python3 process/8-build.py measure
+    python3 process/8-build.py build --day 2030-01-01
+
+The pages 5-land.md, 6-views.md, 7-names.md and 8-build.md say what the tables are. Needs shapely 2.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import importlib.util
+import json
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+from shapely import STRtree, area, make_valid, prepare, transform, unary_union
+from shapely.geometry import mapping, shape
+
+SLIVER_KM2 = 0.01         # two territories may share no more than this
+RADIUS_KM = 6371.0072     # of the sphere with the same surface as WGS 84
+
+
+def rows(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8", newline="") as handle:
+        return [{k: (v or "").strip() for k, v in r.items()} for r in csv.DictReader(handle)]
+
+
+def km2(geometry) -> float:
+    """Area on the sphere: the cylindrical equal-area projection keeps it."""
+    def flat(c):
+        import numpy as np
+        return np.column_stack([np.radians(c[:, 0]) * RADIUS_KM, np.sin(np.radians(c[:, 1])) * RADIUS_KM])
+    return float(area(transform(geometry, flat)))
+
+
+def singles(geometry) -> list:
+    """The polygons in it, without the points and lines that a cut can leave."""
+    parts = getattr(geometry, "geoms", [geometry])
+    flat = [q for p in parts for q in (p.geoms if hasattr(p, "geoms") else [p])]
+    return [p for p in flat if p.geom_type == "Polygon" and not p.is_empty]
+
+
+def polygons(geometry):
+    return unary_union(singles(geometry))
+
+
+def features(path: Path) -> list[tuple[dict, object]]:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    shapes = [shape(f["geometry"]) for f in data["features"]]
+    return [(f.get("properties") or {}, g if g.is_valid else polygons(make_valid(g))) for f, g in zip(data["features"], shapes)]
+
+
+def decider():
+    spec = importlib.util.spec_from_file_location("decide", Path(__file__).with_name("4-decide.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[dict], outlines: dict,
+             join: bool = True) -> tuple[dict, dict, list[str]]:
+    """(land of each territory, area of each outline as cut, errors).
+
+    The land is kept as single polygons, each with its owner now and the country it has on the base map, so that an
+    outline touches only the polygons near it. Without `join` the first result is empty: joining the land takes long.
+    """
+    errors, pieces = [], []                                   # a piece: (polygon, owner, country on the base map, bounds)
+    for p, g in base:
+        to = ties.get(str(p.get("feature", "")))
+        if to is None:
+            errors.append(f"base.csv has no row for feature {p.get('feature')!r}")
+        elif to not in countries:
+            errors.append(f"base.csv: {to!r} is not in countries.csv")
+        else:
+            pieces += [(q, to, to, q.bounds) for q in singles(g)]
+    have = {p[1] for p in pieces}
+    errors += [f"{c} has no land on the base map" for c in countries if c not in have]
+    drawn = [r for r in land if r["source"] != "entry"]
+    for r in drawn:
+        if r["file"] not in outlines:
+            errors.append(f"outlines/{r['file']}.geojson is missing")
+    for name in sorted(set(outlines) - {r["file"] for r in drawn}):
+        errors.append(f"land.csv has no row for outlines/{name}.geojson")
+    drawn = sorted((r for r in drawn if r["file"] in outlines), key=lambda r: (-km2(outlines[r["file"]]), r["file"]))
+    sizes = {}
+    for r in drawn:
+        outline, donors, taken = outlines[r["file"]], r["from"].split(), []
+        errors += [f"land.csv, {r['file']}: {d!r} in `from` is not in countries.csv" for d in donors if d not in countries]
+        prepare(outline)
+        x0, y0, x1, y1 = outline.bounds
+        near = [k for k, (q, _, _, b) in enumerate(pieces)
+                if b[0] <= x1 and b[2] >= x0 and b[1] <= y1 and b[3] >= y0 and outline.intersects(q)]
+        kept = []
+        for k in near:
+            q, owner, origin, _ = pieces[k]
+            if origin not in donors:
+                kept.append(pieces[k])
+                continue
+            taken += [(s, r["to"], origin, s.bounds) for s in singles(q.intersection(outline))]
+            kept += [(s, owner, origin, s.bounds) for s in singles(q.difference(outline))]
+        if r["adds"] == "yes":
+            missing = outline.difference(unary_union([pieces[k][0] for k in near])) if near else outline
+            taken += [(s, r["to"], r["to"] if r["to"] in countries else "", s.bounds) for s in singles(missing)]
+        if not taken:
+            errors.append(f"land.csv, {r['file']}: the outline has no land in {r['from'] or 'no country'}")
+            continue
+        sizes[r["file"]] = sum(km2(s) for s, *_ in taken)
+        gone = set(near)
+        pieces = [q for k, q in enumerate(pieces) if k not in gone] + kept + taken
+    owned = defaultdict(list)
+    for q, owner, *_ in pieces if join else []:
+        owned[owner].append(q)
+    return {owner: unary_union(g) for owner, g in owned.items()}, sizes, errors
+
+
+def overlaps(land: dict) -> list[str]:
+    names = sorted(land)
+    tree, out = STRtree([land[n] for n in names]), []
+    for i, n in enumerate(names):
+        for j in tree.query(land[n], predicate="intersects"):
+            if j > i:
+                shared = km2(polygons(land[n].intersection(land[names[j]])))
+                if shared > SLIVER_KM2:
+                    out.append(f"{n} and {names[j]} overlap: {shared:.2f} km²")
+    return out
+
+
+def view(state: str, holder: str, claimants: list[str], entry: str, recognition: dict, votes: dict) -> tuple[str, str]:
+    """(whose it is for this state, how that is known); ("", "") if unknown. The rules are in 6-views.md."""
+    if state in claimants:
+        return state, "party"
+    others = [c for c in claimants if c != holder]
+    for entity in dict.fromkeys(e for e in (entry, holder) if e):
+        if recognition.get((entity, state)) == "recognises":
+            return entity, "recognises"
+    if len(others) == 1:
+        if recognition.get((holder, state)) in ("no", "withdrew"):
+            return others[0], "not recognised"
+        if recognition.get((others[0], state)) in ("no", "withdrew"):
+            return holder, "not recognised"
+    if votes.get(state):
+        return votes[state], "vote"
+    return "", ""
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("command", choices=["measure", "build"])
+    ap.add_argument("--day", help="the day of the edition, YYYY-MM-DD")
+    ap.add_argument("--folder", default=".", type=Path)
+    args = ap.parse_args()
+    if args.command == "build" and not args.day:
+        ap.error("--day is needed")
+    here = args.folder
+    countries = [r["code"] for r in rows(here / "countries.csv")]
+    land = rows(here / "land.csv")
+    outlines = {p.stem: unary_union([g for _, g in features(p)]) for p in sorted((here / "outlines").glob("*.geojson"))}
+    result, sizes, errors = assemble(countries, features(here / "base.geojson"),
+                                     {r["feature"]: r["to"] for r in rows(here / "base.csv")}, land, outlines, args.command == "build")
+    if args.command == "measure":
+        with (here / "areas.csv").open("w", encoding="utf-8", newline="") as handle:
+            w = csv.writer(handle, lineterminator="\n")
+            w.writerow(["place", "file", "area_km2"])
+            w.writerows([r["place"], r["file"], f"{sizes[r['file']]:.2f}"] for r in land if r["file"] in sizes)
+    if args.command == "build":
+        step4 = decider()
+        facts, bad = step4.load(str(here / "facts.csv"))
+        errors += bad
+        year = int(args.day[:4])
+        decided = {p: step4.decide(f, year) for p, f in facts.items()}
+        entry = {r["place"]: r["to"] for r in land if r["source"] == "entry"}
+        wanted = {p for p, d in decided.items() if d[0] == "territory" and p not in entry}
+        errors += [f"{p} is a territory and has no land" for p in sorted(wanted - set(result))]
+        errors += [f"{p} has land but is not a territory" for p in sorted(set(result) - wanted - set(countries))]
+        errors += overlaps(result)
+        names = {r["territory"]: r for r in rows(here / "names.csv")}
+        errors += [f"names.csv has no row for {t}" for t in result if t not in names]
+        seen = defaultdict(list)
+        for t, r in names.items():
+            seen[r["name"]].append(t)
+            if r["country"] != "none" and r["country"] not in countries:
+                errors.append(f"names.csv, {t}: country {r['country']!r}")
+        errors += [f"the name {n!r} is there for {' and '.join(t)}" for n, t in seen.items() if len(t) > 1]
+        recognition = {(r["entity"], r["state"]): r["answer"] for r in rows(here / "recognition.csv")}
+        votes, latest = defaultdict(dict), {}
+        for r in rows(here / "votes.csv"):
+            latest[r["place"]] = max(latest.get(r["place"], ""), r["date"])
+        for r in rows(here / "votes.csv"):
+            if r["vote"] == "yes" and r["date"] == latest[r["place"]]:
+                votes[r["place"]][r["state"]] = r["owner"]
+        states = sorted(set(countries) | {s for _, s in recognition})
+        back = {c: p for p, c in entry.items()}
+        table, views = [], []
+        for t in sorted(result):
+            place = back.get(t, t)
+            f = facts.get(place, {})
+            holder = (f.get("holder") or [""])[0]
+            holder = "" if holder in ("none", "split", "unknown") else holder
+            claimants = [c for c in (f.get("claimants") or [""])[0].split() if c not in ("none", "unknown")]
+            disputed = bool(set(claimants) - {holder})
+            if disputed and names.get(t, {}).get("country", "none") != "none" and t not in countries:
+                errors.append(f"names.csv, {t}: it is disputed, so its country is none")
+            why = "an entry of ISO 3166-1" if t in countries else decided.get(t, ("", ""))[1]
+            table.append([t, names.get(t, {}).get("name", ""), "none" if disputed else names.get(t, {}).get("country", ""), holder,
+                          " ".join(claimants) if disputed else "", why, f"{km2(result[t]):.2f}"])
+            for s in states if disputed else []:
+                whose, how = view(s, holder, claimants, t if t in countries else "", recognition, votes[place])
+                if whose:
+                    views.append([t, s, whose, how])
+        if not errors:
+            out = here / "set"
+            out.mkdir(exist_ok=True)
+            for name, head, body in (("territories", ["territory", "name", "country", "holder", "claimants", "because", "area_km2"], table),
+                                     ("views", ["territory", "state", "belongs_to", "how"], views)):
+                with (out / f"{name}.csv").open("w", encoding="utf-8", newline="") as handle:
+                    w = csv.writer(handle, lineterminator="\n")
+                    w.writerow(head)
+                    w.writerows(body)
+            collection = {"type": "FeatureCollection", "features": [
+                {"type": "Feature", "properties": {"territory": t, "name": names[t]["name"]}, "geometry": mapping(result[t])}
+                for t in sorted(result)]}
+            (out / "territories.geojson").write_text(json.dumps(collection, ensure_ascii=False), encoding="utf-8")
+            print(f"{len(table)} territories, {sum(1 for r in table if r[4])} disputed, {len(views)} views")
+    for e in errors:
+        print(e, file=sys.stderr)
+    print(f"{len(errors)} errors", file=sys.stderr)
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

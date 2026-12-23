@@ -102,4 +102,6 @@ That last rule does not agree with our edition everywhere: Azad Kashmir and Gilg
 
 ## Status
 
-Next: two agents do steps 1 and 2 from an empty folder; then step 3 on the changed page, with other places.
+Running: two agents do steps 1 and 2 from an empty folder. Next: step 3 on the changed page, with other places. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+
+The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.

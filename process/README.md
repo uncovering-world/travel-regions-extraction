@@ -20,12 +20,12 @@ Do them in this order. Each step starts from the files of the steps before, ends
 | 2 | Find every place whose status is not ordinary | you | `places.csv`, `left_out.csv`, `lists.csv`, `entry_checked.csv` | [2-places.md](2-places.md) |
 | 3 | Find the facts about each place | you | `facts.csv` | [3-facts.md](3-facts.md) |
 | 4 | Decide which places are territories | a script | `decided.csv` | `python3 process/4-decide.py facts.csv --day <the day> > decided.csv` |
-| 5 | Find the land of each territory | you, then a script | `land.csv`, outlines | not written yet |
-| 6 | Find what each state says about each disputed territory | you | `views.csv` | not written yet |
-| 7 | Give each territory a readable name | you | `names.csv` | not written yet |
-| 8 | Build the set and check it | a script | the package | not written yet |
+| 5 | Find the land of each territory | you, then a script | `base.geojson`, `base.csv`, `land.csv`, `outlines/`, `areas.csv` | [5-land.md](5-land.md) |
+| 6 | Find what each state says about each disputed territory | you | `recognition.csv`, `votes.csv`, `no_vote.csv` | [6-views.md](6-views.md) |
+| 7 | Give each territory a readable name | you | `names.csv` | [7-names.md](7-names.md) |
+| 8 | Build the set and check it | a script | `set/`, `report.md` | [8-build.md](8-build.md) |
 
-Until all pages are written, the pages of steps 5 to 8 for a set that already exists are in the project's `docs/release-process.md`.
+The pages of steps 1 to 4 have been tried by people who knew nothing of the project; those of steps 5 to 8 have not. Installing a program library that a page names is part of the work.
 
 ## Rules for every step
 
