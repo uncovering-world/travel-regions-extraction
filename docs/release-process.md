@@ -81,7 +81,7 @@ For every area of kind `paper_claim` in the register: search the claimant's own 
 | `no_outline.csv` | the parties state no line, so there is nothing to draw (R047, R058) | the source named in `basis` |
 | `lease_holders.csv` | who runs a leased area | the register |
 | `large_uninhabited.csv` | an uninhabited disputed place of 2,500 km² or more with a known outline (R069) | its area, measured on the outline |
-| `holder_does_not_claim.csv` | a holder that says it does not claim the land it holds, and whose land the special place is drawn with (R070) | what the holder says, quoted; the claimants |
+| `holder_does_not_claim.csv` | a holder that says it does not claim the land it holds, and whose land a special place is then drawn with (R070). If the area is a territory, the statement goes into `data/state-positions/positions.csv` too: it is the holder's view | what the holder says, quoted; the claimants |
 | `not_a_witness.csv` | an entry rule that does not count | the rule named in `basis` |
 
 `experiments/expedition-regions/inputs/` holds the facts for the mark "expedition" (R060): residents, transport, permits, one source and quote each.

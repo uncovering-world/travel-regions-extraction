@@ -13,20 +13,21 @@ Write one row for each place and field.
 - `yes`: a census, an official count or a report by someone who was there names residents, or a village that is lived in, in the last ten years.
 - `no`: a source says that the place is uninhabited, abandoned or under water; or it names only people who are there for their work: soldiers, police, scientists, rangers, lighthouse keepers, crews and workers on shifts, however long they stay.
 - Families that are there only as long as one of them works there count with the workers. Somebody who stays on without such work, for instance after retiring, has a home there.
+- Living there without a permission of the holder, or as a settler of one side, is living there.
 - No source says anything about it: `unknown`. Do not conclude `no` from silence.
 
-**`holder`**: who runs it? The state or authority whose police, soldiers, border guards or officials are on the land; if nobody is there, the one that last sent its officials or ships to enforce its rule. Code of ISO 3166-1 (two letters); an authority without a code by its usual English name.
+**`holder`**: who runs it? The state or authority whose police, soldiers, border guards or officials are on the land; if nobody is there, the one that last sent its officials or ships to enforce its rule. Code of ISO 3166-1 (two letters). An authority without a code by its usual English name written as one word, with underscores for spaces (`Northern_Cyprus`), the same in every row; the Sahrawi Republic is `EH`.
 
 - Peacekeepers and observers sent by an international organisation are not a holder.
 - Two of them, each in a part of its own: `split`, and name the parts in `doubt`. This is also the answer for a pass, a line or a zone that each side runs up to the middle or up to where the other side stands.
-- Two of them in the same part, or nobody ever: `none`. You found no source that says who is there: `unknown`.
+- Two of them in the same part, or both only send ships or patrols and neither keeps the other out, or nobody ever: `none`. You found no source that says who is there: `unknown`.
 
-**`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is one of them if it says so. The holder is among them only if it says so itself: some states run land that they do not claim. Codes in alphabetical order, separated by spaces; `none` if there is none.
+**`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is among them only if it says so itself: some states run land that they do not claim. If the holder says that it does not claim the land, quote that in `doubt`, with its address; it decides whose land the place is drawn with. Codes in alphabetical order, separated by spaces; `none` if there is none.
 
-- To claim means to say "this is our territory". Owning a road or a building there is not a claim.
+- To claim means to say "this is our territory". Owning a road or a building there is not a claim. Nor is a protest against what the other side does there, or a border left out of a map, if it does not say whose the land is.
 - A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one.
 
-- A claim ends only by a treaty in force, by a law, or by a judgment that decides whose the land is, once that is binding on the claimant. Remarks by a politician do not end it.
+- A claim ends only by a treaty in force, by a law, or by a judgment that decides whose the land is, once that is binding on the claimant; or when the claimant's own government states that the land is the other's or that it has no claim. Remarks by a single politician do not end it.
 - A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
 
 **`act`**: for each claimant except a sole holder (if `holder` is `split`, `none` or `unknown`: for every claimant): when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. If you do not find them after one search with the name of the place and the claimant's foreign ministry, one with the United Nations, one in the claimant's language, stop too, and write the acts that you found.
@@ -36,11 +37,11 @@ Write one row for each place and field.
 
 **`line`**: could you draw the edge of the claimed land on a map? `yes` or `no`. What counts is the land that is claimed, not a park, district or former state that has a similar name.
 
-- `yes`: the place is an island, a rock or a reef (its shore is the edge); or a treaty, a ceasefire, an official map or the borders of administrative units that the claimant names give the edge; or each side states a line of its own and the place is the land between them.
+- `yes`: the place is an island, a rock or a reef (its shore is the edge); or a treaty, a ceasefire, an official map or the borders of administrative units that the claimant names give the edge; or a river whose two banks the sides claim; or each side states a line of its own and the place is the land between them.
 - `no`: sources give only a name, a direction or a size; or the edge is a front that still moves and the claim names no other.
 - If only a part of the place has such an edge, answer for the whole and name the part in `doubt`.
 
-**`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`.
+**`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`. Land leased together with a town is one place with the town.
 
 **`zone`**: `yes` if an agreement or a resolution of the United Nations, in force today, makes this land a zone in which neither side's ordinary rule applies (buffer, demilitarised, neutral, run jointly). Otherwise `no`.
 
@@ -51,13 +52,13 @@ Write one row for each place and field.
 - `none` if it concerns only: a fee, a tax or an insurance to be bought; customs; people in transit; organised groups; residents of the other side of the border; people who come to live or work there.
 - A place that can be reached only by booking with a tour company is `permit`.
 
-**`in_force`**: `yes` if a source of the last twelve months, or the text of the law as it stands today, has the rule; else `no`. **`since`**: the year in which it began; if it was lifted for more than a year and came back, the year in which it came back. `unknown` if no source says.
+**`in_force`**: `yes` if a source of the last twelve months, or the text of the law as it stands today, has the rule; else `no`. **`since`**: the year in which it began; if it was lifted for more than a year and came back, the year in which it came back. If sources give several years, take the first in which the rule of today was in force. `unknown` if no source says.
 
 **`unit`**: what is the place that you were given? Look at this place only, even if other places have the same rule. `top` if it is one whole unit of the first level below the state and the rule holds in all of it; `detached` if it is a smaller unit that is an island or has no land connection with the rest of the country, and the rule is made for it by name, not for a list of such places; `other` for everything else.
 
 ## Sources
 
-1. Use the newest source that speaks about the day of the edition, not the most famous one. Where two sources disagree, the one whose observation is later wins; where both are from the same year, the one that was there or the authority concerned wins over one that repeats others. Name the losing source in `doubt`.
+1. Use the newest source that speaks about the day of the edition, not the most famous one. Where two sources disagree, the one whose observation is later wins (a newer article that only mentions the fact in passing has not observed anything); where both are from the same year, the one that was there or the authority concerned wins over one that repeats others. Name the losing source in `doubt`.
 2. Wikipedia is a way in and may be quoted (with the address of the revision you read, `oldid`), but follow its footnote when the fact decides something and the footnote can be opened.
 3. An old source is better than none: write its year in `doubt`.
 

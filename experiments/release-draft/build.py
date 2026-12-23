@@ -210,6 +210,8 @@ def main() -> None:
     CLAIMS_AS_OVERLAY = {"AQ": "D040"}
     links = {r["area_id"]: r for r in read("experiments/stage1-list/inputs/links.csv")}
     kinds = {r["area_id"]: r["kind"] for r in read("data/disputed-areas/registry.csv")}
+    # D090: a holder that says it does not claim the land is no party to it; its view is its own statement (positions.csv)
+    disclaimed = {r["area_id"] for r in read("experiments/stage1-list/inputs/holder_does_not_claim.csv")}
     overlay_parties: set[str] = set()
     own: dict[str, dict[str, str]] = {}                      # region id -> {party: party} where the party counts it its own
     for area_id, c in claims.items():
@@ -228,7 +230,7 @@ def main() -> None:
             overlay_parties |= parties                    # their views still exist; this claim changes none of them
             continue
         holder = c["holder"]
-        if single(holder) and kinds.get(area_id) != "lease_or_base" and not rid.isupper():
+        if single(holder) and kinds.get(area_id) != "lease_or_base" and not rid.isupper() and area_id not in disclaimed:
             parties.add(holder)
         for party in parties:
             own.setdefault(rid, {})[party] = party
@@ -250,7 +252,7 @@ def main() -> None:
         if attribution.get(rid, {}).get("basis", "").endswith("(R058)"):
             sides = {}                                    # land nobody claims: who administers it does not count it its own
         party = claims.get(slug, {}).get("holder", "")
-        if single(party) and party == canon:
+        if single(party) and party == canon and slug not in disclaimed:
             sides.setdefault(party, party)                # the holder of a sovereign base counts it its own
         disputed = any((view_name.get(v, v)) != canon for v in sides.values())
         holder = claims.get(slug, {}).get("holder", "") if slug else canon
