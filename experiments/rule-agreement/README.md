@@ -57,7 +57,7 @@ Others that did not change the outcome this time: no rule for sources that contr
 
 **The kind is not needed.** The rules use ten kinds, whose definitions overlap ("choose by what a person standing there would meet"). [process/3-facts.md](../../process/3-facts.md) asks plain questions instead, and [process/4-decide.py](../../process/4-decide.py) decides from them. On the register's own facts it gave the list of that day for 190 of 194 areas, and gives the list since R070 for all 194 (`against_register.py`; claims other than paper claims taken as kept up, because their acts were not collected). The four others are places taken by force where no resident is known: Ankoko Island, the Gazakh exclaves, La Güera, the Shebaa Farms. Today they are territories, because the residents test is not applied to land taken by force. Whether it should be is the owner's decision.
 
-**What the readers found that the register lacks:** the International Court of Justice gave judgment on the Sapodilla Cayes on 2026-03-19; the register still calls the case pending. Tonga is the last to have enforced its rule on Minerva Reefs (2011), where the register knows no holder.
+**What the readers found that the register lacks:** nothing on the Sapodilla Cayes after all. The judgment of 2026-03-19 only lets Guatemala intervene; sovereignty is still before the International Court of Justice, as the register says (corrected on 2026-12-23). Tonga is the last to have enforced its rule on Minerva Reefs (2011), where the register knows no holder.
 
 ### The list of places, 2026-12-23, first version of the guide
 
@@ -139,9 +139,19 @@ Second agent (I), also from an empty folder: 344 places, 6 lists, 249 countries 
 
 *Whose land it is* has reached the goal. *Entry rules* have not, and the reason is one question the page does not answer: does an uninhabited island that is closed, or open by permit only, as a nature reserve count? I listed about 40 of them, J a handful. Our edition has three uninhabited places on entry rules alone: Macquarie Island, Clipperton Island and Jan Mayen. **Open, for the owner.** Smaller open points: rules for "everything but the capital", and one rule over many units.
 
-**Found, and unknown to our census of entry rules:** the Kermadec Islands, the Prince Edward Islands, Iwo Jima, the Desertas Islands, the Tiwi Islands, Groote Eylandt, Oecusse, Isla Apipé, the outer atolls of the Marshall Islands. Our edition has Macquarie Island on the same kind of rule. Each has to be checked against R056 before the release: these are leads, not facts.
+**Found, and unknown to our census of entry rules:** the Kermadec Islands, the Prince Edward Islands, Iwo Jima, the Desertas Islands, the Tiwi Islands, Groote Eylandt, Oecusse, Isla Apipé, the outer atolls of the Marshall Islands. Checked against R056 on 2026-12-23; none is a new territory:
 
-**Found by a reader of step 3 (L):** Armenia's prime minister said in August 2026 that Karki, Barkhudarli and Yukhari Askipara are Azerbaijani and Artsvashen Armenian, by the principle both sides agreed on (caliber.az, 2026-08-20). Our edition gives Armenia's view of the first three as Armenia. The register rows `gazakh-exclaves`, `karki` and `artsvashen` have to be read again, and the rules lack a case: the holder itself says that the land is the other's, without a lease.
+- *Oecusse*: British travel advice asks for a separate visa only when coming overland, at the Wini border checkpoint, that is after leaving the country through Indonesia. It names no rule for the ferry or the plane.
+- *Tiwi Islands*, *Groote Eylandt*: permits of the land councils for Aboriginal land. On Groote Eylandt three communities, public roads and the mining lease are free. The Tiwi permit is Australia's general system for such land, not a rule written for the islands (R056, item 6); this reading is ours.
+- *Isla Apipé*: one sentence in Wikipedia; the newspaper article it cites is gone and its title speaks of teachers. No other source found.
+- *Outer atolls of the Marshall Islands*, *outer islands of Tuvalu*, *the four states of Micronesia*: one rule over many units, known from guides for yachts or, for Micronesia, from British travel advice (immigration is cleared on domestic flights too). Q015 is open on such rules.
+- *Kermadec, Prince Edward and Desertas Islands, Iwo Jima*: nobody may land without a permit, and no ordinary residents are described. This is the open question about closed uninhabited islands, below.
+
+**Closed uninhabited islands.** Reader I listed 44 places that are closed or open by permit for everybody as a reserve or military land. Our edition has three such: Macquarie Island, Clipperton Island, Jan Mayen. The rule has to treat all alike. Within 40 km the catalogue of Track Your Regions has a place on six of the islands (Macquarie, Cocos Island, Auckland, Antipodes, Snares, Aldabra), and none at Jan Mayen, Clipperton, Kermadec or the Prince Edward Islands. **Open, for the owner.**
+
+**Zanzibar** stays, with weak evidence: several travel guides describe an immigration check on arrival from the mainland, others say that none is needed, and no official text was found. The insurance does not count (R056, item 5), and by British travel advice the mainland asks for one too.
+
+**Found by a reader of step 3 (L):** Armenia's prime minister said in August 2026 that Karki, Barkhudarli and Yukhari Askipara are Azerbaijani and Artsvashen Armenian, by the principle both sides agreed on (caliber.az, 2026-08-20). Done the same day: a holder that says it does not claim the land is no party to it (`inputs/holder_does_not_claim.csv`), and Armenia's view of Karki is Azerbaijan (`data/state-positions/positions.csv`). Artsvashen is unchanged: Armenia counts it as its own. An exchange was proposed in October 2026; no agreement was found.
 
 ### Round 3, 2026-12-23: the corrected page
 
