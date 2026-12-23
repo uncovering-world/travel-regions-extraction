@@ -20,7 +20,7 @@ No project was found that builds a world dataset from nothing with agents and ke
 ## What agents can and cannot repeat
 
 - Long complete lists are hard. In [WideSearch](https://arxiv.org/abs/2508.07999) (200 tasks of filling a table from the web) "most systems achieve overall success rates near 0%, with the best performer reaching just 5%"; a task counts only if the whole table is right. Several people who check each other come close to 100%.
-- Two runs do not agree row by row. In a [2026 screening study](https://arxiv.org/abs/2608.26885) the same model on the same 1,131 records decided 8.3% of them differently (figure from the search summary, not re-read in the text).
+- Two runs do not agree row by row. In a [2026 screening study](https://arxiv.org/abs/2608.26885) the same model on the same 1,131 records "agreed on 1,037 records (91.7%) and disagreed on 94 (8.3%)".
 - Agents code well what is put in front of them. In a [2026 study of political biographies](https://www.songpoyang.com/assets/pdfs/political_fact_extraction_20260305.pdf) they "match or exceed human experts when given curated inputs"; its authors separate collecting the evidence from coding it.
 
 So a run from nothing will not give the same table twice. Three different promises follow (inference):
