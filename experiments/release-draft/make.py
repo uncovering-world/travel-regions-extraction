@@ -3,6 +3,7 @@
 
     python experiments/release-draft/make.py --clean      # delete every derived file first, then build
     python experiments/release-draft/make.py              # build over what is there; the caches make it faster
+    python experiments/release-draft/make.py --from render_map.py   # go on after a stop: this step's group and the rest
     python experiments/release-draft/make.py --compare    # only compare what is on disk with the committed package
 
 What goes in: the committed tables (facts, judgements) and what the steps download and check by sha256: GADM 4.1, World
@@ -148,6 +149,14 @@ def turn(lock: Path | None):
         yield
 
 
+def groups_from(script: str) -> list[list[str]]:
+    """The groups of steps from the first one that runs this script."""
+    for i, group in enumerate(STEPS):
+        if any(Path(step.split()[0]).name == script for step in group):
+            return STEPS[i:]
+    raise SystemExit(f"no step runs {script}")
+
+
 def compare() -> int:
     files = derived()
     differ = [f for f in files if not (REPO / f).exists()
@@ -170,16 +179,21 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--clean", action="store_true", help="delete every derived file and cache first")
     ap.add_argument("--compare", action="store_true", help="build nothing, only compare")
+    ap.add_argument("--from", dest="start", metavar="SCRIPT", help="go on after a stop: begin with the first group of "
+                    "steps that runs this script; what the steps before it wrote is taken as it is")
     ap.add_argument("--workers", type=int, default=6, help="processes of the added-land step, about 1 GB of memory each")
     ap.add_argument("--lock", type=Path, help="lock file (flock) to hold during each group of steps, on a shared machine")
     args = ap.parse_args()
     if args.compare:
         return compare()
+    if args.start and args.clean:
+        ap.error("--from goes on with what is there, --clean deletes it")
+    steps = groups_from(args.start) if args.start else STEPS
     t0 = time.time()
     env = {**os.environ, "GADM_GPKG": str(gadm()), "PYTHONPATH": str(REPO / "src")}
     if args.clean:
         clean()
-    for group in STEPS:
+    for group in steps:
         with turn(args.lock), ThreadPoolExecutor(len(group)) as pool:
             list(pool.map(lambda s: run(s, env, args.workers), group))
     print(f"built in {(time.time() - t0) / 60:.0f} min")

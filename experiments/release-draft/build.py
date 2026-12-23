@@ -11,7 +11,7 @@ a custom geometry belongs to the region the geometry is assigned to, whatever GA
 
 Run from the repository root, usually by make.py, which runs every step of a release in order:
     python3 experiments/release-draft/build.py [--first-pass]
---first-pass writes regions.csv, membership.csv and geometry/ only: the added land, the map and the checks need them
+--first-pass writes the tables, geometry/ and a manifest with only the parties: the added land, the map and the checks need them
 before the package can be finished.
 """
 from __future__ import annotations
@@ -396,6 +396,9 @@ def main() -> None:
     write_csv(OUT / "membership.csv", membership, ["region_id", "source", "unit", "role", "precedence", "clip_to", "remnants_to"])
     write_csv(OUT / "gaps.csv", gaps, ["item", "missing"])
     if "--first-pass" in sys.argv[1:]:
+        # the map asks who the parties are; without this it would find no manifest, or the one of the package before
+        (OUT / "manifest.json").write_text(json.dumps({"status": "first pass", "parties": sorted(view_name.values())},
+                                                      indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"first pass: {len(table)} territories, {len(membership)} membership rows")
         return
     spec_version = re.search(r"^Version: (\S+)\.", (REPO / "docs" / "spec.md").read_text(), re.M).group(1)
