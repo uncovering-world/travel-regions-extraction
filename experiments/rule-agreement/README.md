@@ -100,6 +100,17 @@ That last rule does not agree with our edition everywhere: Azad Kashmir and Gilg
 - *Antarctica* and the overlapping claims there: the guide lacked a word on treaties that set claims aside; added.
 - *KaNgwane and Ingwavuma*: the readers took the border of the former homeland for the edge of the claim; the page now says that the claimed land counts.
 
+### The list of places, second version of the guide, 2026-12-23
+
+First of two agents (H), from an empty folder: 245 places, 7 lists with every row accounted for, 249 countries checked for entry rules (`answers/places2_h_*`). Of our 87 territories without an ISO entry it has about 75, as before, but other ones: Easter Island, Jeju and Lakshadweep are found now.
+
+- Missing: Ghajar, La Güera, Macquarie Island, Nakhchivan, Labuan, Chukotka, Zanzibar, Minicoy. Saint Helena is what remains of its entry.
+- Joined with a neighbour: Gilgit-Baltistan, Penghu, Kinmen and Matsu.
+
+Why the entry rules were missed: the guide asked for a rule for "a foreign visitor", while by R044 and R056 one nationality is enough, the state's own citizens included. Nakhchivan rests on a rule for Iranians, Minicoy for Maldivians, Penghu for citizens of China, Labuan for Malaysians. And the page about a whole country often does not name the part. Both pages of the process say so now, and the island and special units of each country are looked at one by one.
+
+**Found in our edition:** Zanzibar rests on its "own immigration checks on arrival from the mainland", which no source in the register supports. What is sourced is an insurance, and by R056 (5) payments do not separate. Looked for on 2026-12-23: Wikivoyage's page on Zanzibar says that a passport is needed "even if you come from mainland Tanzania"; the Immigration Act extends to both parts alike. Open until a better source is found.
+
 ## Status
 
 Running: two agents do steps 1 and 2 from an empty folder. Next: step 3 on the changed page, with other places. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.

@@ -47,7 +47,7 @@ def main() -> None:
             for p in places:
                 try:
                     at = (float(p["lat"]), float(p["lon"]))
-                except ValueError:
+                except (ValueError, KeyError):
                     continue
                 d = km(points[i], at) if i in points else 9999
                 w = words(p["name"]) & (words(r["name"]) | words(r["common_name"]))

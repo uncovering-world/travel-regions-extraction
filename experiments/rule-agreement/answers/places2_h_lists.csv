@@ -1,0 +1,8 @@
+list,url,version,rows,why_chosen
+disputes,https://en.wikipedia.org/w/index.php?title=List_of_territorial_disputes&oldid=1392874301,oldid 1392874301 of 2026-12-22,343,"covers the whole world, names its sources, changed 2026-12-22; rows are counted from 29 to 373 of the page as parsed, two paragraphs left out"
+worldbank_ndlsa,https://services.arcgis.com/iQ1dY19aHwbSDYIF/arcgis/rest/services/World_Bank_Global_Administrative_Divisions/FeatureServer/5,last data edit 2026-08 (1787923136932 ms),24,covers the whole world; a dataset with map features; other publisher (World Bank)
+occupations,https://en.wikipedia.org/w/index.php?title=List_of_military_occupations&oldid=1392405686,oldid 1392405686 of 2026-12-19,186,"covers the whole world, names its sources, changed 2026-12-19; one more look at question 1; ongoing and historical tables"
+leases,https://en.wikipedia.org/w/index.php?title=Concessions_and_leases_in_international_relations&oldid=1360903884,oldid 1360903884 of 2026-06-24,78,"for question 2; changed 2026-06-24; current and former, list items and paragraphs"
+condominium,https://en.wikipedia.org/w/index.php?title=Condominium_%28international_law%29&oldid=1389950825,oldid 1389950825 of 2026-12-06,61,"for question 3; changed 2026-12-06; current, former and proposed"
+dmz,https://en.wikipedia.org/w/index.php?title=Demilitarized_zone&oldid=1390824238,oldid 1390824238 of 2026-12-11,31,for question 3; changed 2026-12-11; current and former
+terra_nullius,https://en.wikipedia.org/w/index.php?title=Terra_nullius&oldid=1390696803,oldid 1390696803 of 2026-12-10,44,for question 4; changed 2026-12-10; the paragraphs under current and historical claims and Palestine

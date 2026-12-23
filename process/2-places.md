@@ -13,40 +13,47 @@ A piece of land counts if at least one of these is true:
 3. An agreement or a resolution of the United Nations makes it a zone where neither side's ordinary rule applies: a buffer zone, a neutral zone, land that two states run together. Land that one state runs as usual, but may not fortify, does not count.
 4. No state says that it is theirs.
 5. Two states meet there and have not agreed where the border runs on that stretch. The place is the land between their two lines.
-6. A foreign visitor travelling alone enters it under another rule than the rest of the country (its own visa, visa-free entry, permit, limit of stay, or no entry), and it is one of these: a whole unit of the first level below the state; an island or group of islands; a part with no land connection to the rest. Leave out towns, districts, border strips, nature reserves, military sites and single crossings, whatever their rules.
+6. For at least one group of travellers, who may enter it or for how long is ruled otherwise than for the rest of the country: a visa or permit of its own, entry without a visa, a limit of stay, no entry, or a passport check between it and the rest. A group is everybody of one or more nationalities; the state's own citizens from elsewhere in the country are one too. And it is one of these: a whole unit of the first level below the state; an island or group of islands; a part with no land connection to the rest. Leave out towns, districts, border strips, military sites and single crossings on the mainland, whatever their rules. A rule does not count if it is only about paying (a fee, a tax, an insurance), people in transit, organised groups, or residents of the other side of the border.
 
-Also list a place for which one of 1 to 5 was true and was settled within the last ten years by an agreement or judgment in force; its `status` is `settled`.
+Also list a place for which one of 1 to 5 was true and was settled within the last ten years by an agreement or judgment in force; its `status` is `settled`. If one side rejects the agreement or judgment, or the claim only fell silent, the status is `now`.
 
 Leave out:
 
 - an entry of `countries.csv` as a whole, unless 1 is true for all of its land; a member of the United Nations that only some states do not recognise is not such a case;
 - sea and seabed, and reefs that are never above water at high tide, unless a state has built on them;
 - a dispute inside one country between its own parts;
-- a claim that no government makes, only a party, a movement or a person;
+- a claim that no government makes, only a party, a movement or a person; land held by an armed movement that does not call itself a state;
 - single buildings, embassies and airports.
 
 Land for which a treaty in force sets all claims aside is one place, whatever the claims overlap.
 
-**One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. A part for which 6 is true is a place of its own, also inside another place.
+**One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. A part for which 6 is true is a place of its own, also inside another place. Of an entry of `countries.csv`, list the parts for which something above is true, not the rest that remains.
 
 ## How to search
 
 **For 1 to 5:**
 
-1. Find lists made by others: at least two that cover the whole world and come from different publishers, one of them a dataset with map features; and one more for each of 2, 3 and 4 alone. Take lists that name their sources and were changed within the last two years.
+1. Find lists made by others: at least two that cover the whole world and come from different publishers, one of them a dataset with map features; and one more for each of 2, 3 and 4 alone. Take lists that name their sources. Prefer one changed within the last two years; an older one may serve as the dataset, if you check each of its rows for what happened since.
 2. Go through every row of every list. Each row ends either in `places.csv` or in `left_out.csv` with the reason. Let a script count that no row is lost; judge the rows yourself.
 3. For every place that you now have, open one page about it and look whether parts of it have another holder or other claimants, and whether it names similar places nearby that you do not have.
 
-**For 6:** no list is complete, so go country by country. For every row of `countries.csv` open a page about who may enter that country and how (an encyclopaedia's page on its visa policy; if there is none, the page of its immigration authority), and read it for parts of the country with a rule of their own. Write one row for each country in `entry_checked.csv`, also when you find nothing. A script may fetch the pages and mark the names of the country's first-level units, its islands, and the words "except", "permit", "region", "island", "province", "zone"; read around every mark yourself.
+**For 6:** no list is complete, and pages about a whole country often say nothing about its parts. So go country by country, for every row of `countries.csv`:
+
+1. Open a page about who may enter that country and how (an encyclopaedia's page on its visa policy; if there is none, the page of its immigration authority), and read it for parts of the country with a rule of their own.
+2. Open the entry requirements in one government's travel advice for that country, and read them for the same.
+3. List the country's units of the first level (ISO 3166-2) that are islands or have no land connection with the rest, and those that the state calls autonomous, special or federal territory. Open the encyclopaedia's page of each, and look for "visa", "permit", "immigration", "passport", "entry", "restricted".
+4. Search once for `<country> region island special permit foreigners`, and open what names a part that you do not have.
+
+ Write one row for each country in `entry_checked.csv`, also when you find nothing. A script may fetch the pages and mark the names of the country's first-level units, its islands, and the words "except", "permit", "region", "island", "province", "zone"; read around every mark yourself.
 
 Stop when every row of every list and every country is accounted for.
 
 ## Result
 
-- `places.csv`: `name,lat,lon,questions,parties,status,found_in,source_url`. `name` is the usual English name; `lat`, `lon` a point inside, from a source; `questions` the numbers above that are true; `parties` the states or authorities concerned, ISO 3166-1 alpha-2 codes where they have one, the holder first; `status` is `now` or `settled`; `found_in` the lists that have it.
+- `places.csv`: `name,lat,lon,questions,parties,status,found_in,source_url,doubt`. `name` is the usual English name; `lat`, `lon` a point inside, from a source; if no source gives one, the nearest place that has one, and say so in `doubt`; never leave it empty; `questions` the numbers above that are true; `parties` the states or authorities concerned, ISO 3166-1 alpha-2 codes where they have one, the holder first; `status` is `now` or `settled`; `found_in` the lists that have it.
 - `left_out.csv`: `list,row,reason`.
 - `lists.csv`: `list,url,version,rows,why_chosen`.
-- `entry_checked.csv`: `country,page,parts`; `parts` is `none` or the names.
+- `entry_checked.csv`: `country,pages,parts`; `parts` is `none` or the names.
 
 ## Check
 

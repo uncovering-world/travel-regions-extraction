@@ -46,9 +46,9 @@ Write one row for each place and field.
 
 ## B. Who may enter
 
-**`rule`**: what does an ordinary foreign visitor, travelling alone, need for this part of the country that they do not need for the rest, or need not have although the rest asks for it? One of `closed`, `visa`, `permit`, `visa_free`, `stay_limit`, `none`; if several are true, the first of them in this order. With `none`, write `-` for the other three.
+**`rule`**: is there a group of travellers who, travelling alone, need something for this part of the country that they do not need for the rest, or need not have it although the rest asks for it? A group is everybody of one or more nationalities; the state's own citizens from elsewhere in the country are one too. One such group is enough; name it in `doubt`. One of `closed`, `visa`, `permit`, `visa_free`, `stay_limit`, `check` (everybody's passport or identity card is checked by immigration officers between this part and the rest), `none`; if several are true, the first of them in this order. With `none`, write `-` for the other three.
 
-- `none` if it concerns only: a fee; customs or tax; people in transit; organised groups; residents of the border area; residents or workers; one's own citizens.
+- `none` if it concerns only: a fee, a tax or an insurance to be bought; customs; people in transit; organised groups; residents of the other side of the border; people who come to live or work there.
 - A place that can be reached only by booking with a tour company is `permit`.
 
 **`in_force`**: `yes` if a source of the last twelve months, or the text of the law as it stands today, has the rule; else `no`. **`since`**: the year in which it began; if it was lifted for more than a year and came back, the year in which it came back. `unknown` if no source says.
