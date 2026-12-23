@@ -12,13 +12,13 @@ import hashlib
 import math
 import json
 import sys
-import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parents[1] / "data" / "names"))
 import lists  # noqa: E402
+from lists import download  # noqa: E402
 
 CACHE, INPUTS, OUTPUTS = ROOT / "cache", ROOT / "inputs", ROOT / "outputs"
 
@@ -48,8 +48,7 @@ def fetch(name: str, meta: dict) -> dict:
     path = CACHE / name
     if not path.exists():
         CACHE.mkdir(exist_ok=True)
-        with urllib.request.urlopen(meta["url"]) as response:
-            path.write_bytes(response.read())
+        path.write_bytes(download.get(meta["url"]))
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     if digest != meta["sha256"]:
         raise SystemExit(f"{name}: sha256 {digest}, pinned {meta['sha256']}")

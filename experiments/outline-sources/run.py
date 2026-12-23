@@ -28,6 +28,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
+sys.path.insert(0, str(REPO / "data"))
+import download  # noqa: E402
+
 DRAFT_CACHE = REPO / "experiments" / "stage1-world-draft" / "cache"
 NE_URL = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/"
 NE_SHA256 = {
@@ -67,8 +70,7 @@ def ne(name: str) -> list[dict]:
     path = DRAFT_CACHE / name if (DRAFT_CACHE / name).exists() else ROOT / "cache" / name
     if not path.exists():
         path.parent.mkdir(exist_ok=True)
-        with urllib.request.urlopen(urllib.request.Request(NE_URL + name, headers={"User-Agent": AGENT}), timeout=300) as r:
-            path.write_bytes(r.read())
+        path.write_bytes(download.get(NE_URL + name))
     data = path.read_bytes()
     if hashlib.sha256(data).hexdigest() != NE_SHA256[name]:
         raise SystemExit(f"{path}: not the pinned file of Natural Earth 5.1.2")

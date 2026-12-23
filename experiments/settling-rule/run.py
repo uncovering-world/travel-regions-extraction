@@ -18,13 +18,15 @@ import io
 import json
 import re
 import sys
-import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parents[1] / "data"))
+import download  # noqa: E402
+
 SOURCES = json.loads((ROOT / "inputs" / "sources.json").read_text(encoding="utf-8"))
 WAITS = (1, 2, 3, 5, 10)
 MC_FIRST, MC_LAST = 1946, 2024      # seizures considered; last year the conquest dataset covers
@@ -40,9 +42,7 @@ def fetch(key: str) -> bytes:
     path = ROOT / "cache" / source["url"].rsplit("/", 1)[1]
     if not path.exists():
         path.parent.mkdir(exist_ok=True)
-        request = urllib.request.Request(source["url"], headers={"User-Agent": "Mozilla/5.0 (research; ctr-settling-rule)"})
-        with urllib.request.urlopen(request) as response:
-            path.write_bytes(response.read())
+        path.write_bytes(download.get(source["url"], headers={"User-Agent": "Mozilla/5.0 (research; ctr-settling-rule)"}))
     data = path.read_bytes()
     digest = hashlib.sha256(data).hexdigest()
     if digest != source["sha256"]:

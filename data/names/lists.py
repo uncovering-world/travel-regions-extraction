@@ -8,8 +8,11 @@ from __future__ import annotations
 
 import hashlib
 import json
-import urllib.request
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import download  # noqa: E402
 
 CACHE = Path(__file__).resolve().parent / "cache"
 SOURCES = {
@@ -28,9 +31,7 @@ def load(name: str):
     path, source = CACHE / name, SOURCES[name]
     if not path.exists():
         CACHE.mkdir(exist_ok=True)
-        request = urllib.request.Request(source["url"], headers={"User-Agent": "travel-regions-extraction names"})
-        with urllib.request.urlopen(request, timeout=120) as answer:
-            path.write_bytes(answer.read())
+        path.write_bytes(download.get(source["url"]))
     data = path.read_bytes()
     if hashlib.sha256(data).hexdigest() != source["sha256"]:
         raise SystemExit(f"{path}: not the pinned file ({source['url']})")

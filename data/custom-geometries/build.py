@@ -42,6 +42,9 @@ import zipfile
 import zlib
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import download  # noqa: E402
+
 from shapely import make_valid, wkb
 from shapely import clip_by_rect
 from shapely.geometry import LineString, Point, Polygon, box as shapely_box, mapping, shape
@@ -65,10 +68,8 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def http(url: str, data: bytes | None = None, headers: dict | None = None, timeout: int = 600) -> bytes:
-    req = urllib.request.Request(url, data=data, headers={"User-Agent": USER_AGENT, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+def http(url: str, data: bytes | None = None, headers: dict | None = None, timeout: int = 600, tries: int = download.TRIES) -> bytes:
+    return download.get(url, data, {"User-Agent": USER_AGENT, **(headers or {})}, timeout, tries)
 
 
 def http_range(url: str, start: int, end: int) -> bytes:
@@ -116,8 +117,8 @@ def zip_data_start(url: str, base: int, lho: int) -> int:
 
 def fetch_nested_zip_member(url: str, members: list, dest: Path) -> None:
     """Extract members[-1] from a chain of zips nested in the remote file, by HTTP range requests only."""
-    size = int(urllib.request.urlopen(urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT}),
-                                      timeout=120).headers["Content-Length"])
+    head = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
+    size = int(download.patiently(url, lambda: urllib.request.urlopen(head, timeout=120)).headers["Content-Length"])
     base = 0
     for depth, name in enumerate(members):
         entry = zip_listing(url, base, size)[name]
@@ -128,14 +129,17 @@ def fetch_nested_zip_member(url: str, members: list, dest: Path) -> None:
             base, size = start, entry["csize"]
             continue
         tmp = dest.with_suffix(dest.suffix + ".part")
-        inflater = zlib.decompressobj(-15) if entry["method"] == 8 else None
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT,
                                                    "Range": f"bytes={start}-{start + entry['csize'] - 1}"})
-        with urllib.request.urlopen(req, timeout=600) as r, tmp.open("wb") as f:
-            for block in iter(lambda: r.read(1 << 22), b""):
-                f.write(inflater.decompress(block) if inflater else block)
-            if inflater:
-                f.write(inflater.flush())
+
+        def unpack() -> None:
+            inflater = zlib.decompressobj(-15) if entry["method"] == 8 else None
+            with urllib.request.urlopen(req, timeout=600) as r, tmp.open("wb") as f:
+                for block in iter(lambda: r.read(1 << 22), b""):
+                    f.write(inflater.decompress(block) if inflater else block)
+                if inflater:
+                    f.write(inflater.flush())
+        download.patiently(url, unpack)
         tmp.rename(dest)
 
 
@@ -144,7 +148,7 @@ def overpass(endpoints: list, query: str) -> dict:
     for attempt in range(8):
         for ep in endpoints:
             try:
-                body = http(ep, data=urllib.parse.urlencode({"data": query}).encode(), timeout=900)
+                body = http(ep, data=urllib.parse.urlencode({"data": query}).encode(), timeout=900, tries=1)
                 return json.loads(body)
             except Exception as e:  # busy servers answer 429/504 or an HTML error page
                 last = e

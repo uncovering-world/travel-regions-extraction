@@ -32,13 +32,15 @@ import shutil
 import subprocess
 import sys
 import time
-import urllib.request
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
+sys.path.insert(0, str(REPO / "data"))
+import download  # noqa: E402
+
 RELEASE = HERE / "release"
 GADM_URL = "https://geodata.ucdavis.edu/gadm/gadm4.1/gadm_410-gpkg.zip"
 GADM_SHA256 = "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2"
@@ -115,7 +117,7 @@ def gadm() -> Path:
         path.parent.mkdir(exist_ok=True)
         print(f"downloading GADM 4.1 (1.4 GB) from {GADM_URL}", flush=True)
         archive = path.with_suffix(".zip")
-        urllib.request.urlretrieve(GADM_URL, archive)
+        download.save(GADM_URL, archive)
         with zipfile.ZipFile(archive) as z:
             z.extract("gadm_410.gpkg", path.parent)
         archive.unlink()
