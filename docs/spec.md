@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.21-draft. Date: 2026-12-24. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.22-draft. Date: 2026-12-24. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -410,6 +410,8 @@ Amended by D073: where an own geometry cuts a piece of a donor off from the dono
 
 `holder(area, t)` is the party whose officers can in practice admit a civilian to the area, refuse one and remove one at t. Rules a party issues for an area but cannot enforce there do not count. Where parts of an area are held by different parties, each part has its own holder. Holding in fact is enough, for inhabited and uninhabited areas alike; there is no separate condition about civil administration. The holder and the date from which it has held the area without interruption are register facts with a source and a quoted passage; attribution is computed from them. Where this test cannot tell the parties apart, the holder is the party that provides civil administration to the residents; if there is none, the area has no holder (amended by D055).
 
+Note, 2026-12-24 (D092): that a part has its own holder does not by itself make a boundary; see R072 for land that its holders have agreed to treat as one unit.
+
 ### R049 — Unsettled areas and the settling time [accepted; D043, D053]
 
 **When it applies.** All three must hold; otherwise the project's attribution does not change.
@@ -438,6 +440,8 @@ There is no original or rightful holder: a party that retakes an area the projec
 **The status creates no political territories.** An unsettled area becomes a political territory of its own only through the registry (R045) or CR-W (R044, R056, including the witness for held areas), and at acceptance at the latest, because its attribution then differs from the rest of its former political territory; a strip between two neighbours then moves into the neighbour's political territory instead. Until then it stays inside the political territory of the party it is attributed to, marked.
 
 **First release.** The attribution of each contested area is found by applying this rule to its record: the holder whose control the other side last stopped contesting. Only the last settled holder is needed.
+
+Amended by D092: a part of a land that its holders have agreed to treat as one unit is not attributed to its holder while R072 (1) holds.
 
 Amended by D090: an area taken by force without known resident civilians and smaller than 2,500 km² falls under R070. The states and the clock above still apply to it as facts of the special place.
 
@@ -647,3 +651,14 @@ Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not c
    Its land is drawn with the territory of its country. The rule stays recorded as a marker (R046).
 2. *Nobody lives there* is a fact with a source and a quoted passage (`people` = `no` in [data/entry-rules/facts.csv](../data/entry-rules/facts.csv)): the source says that the place is uninhabited, or names only soldiers, scientists, rangers or crews who take turns. Where families live, even only as long as one of them works there, somebody lives. If no source says anything, the place counts as lived in.
 3. Such places are candidates for travel regions (Stage 2). This rule says nothing about whether they become one.
+
+### R072 — Land that its holders treat as one unit [accepted; D092]
+
+1. A line between the holders of parts of a land (R048) makes no boundary when both hold:
+   1. the holders have an agreement that says that the land is one territorial unit, or that dividing its administration does not divide it or change its status, and no party has ended it;
+   2. no holder has made its part its own: by a law or decree in force that makes it part of its state, or by running it as a state of its own.
+
+   The land then stays in one political territory with the country it is attributed to. The register says who holds which part.
+2. A resolution that binds nobody, a bill not yet adopted, a plan or a call to annex the land does not make it the holder's own. It is no claim (R045, R051) either: whoever calls for the land to be made its own says that it is not so yet.
+3. Both conditions are looked up again before every release. When one of them fails, the parts are judged by R045 and R049 like any held land.
+4. The rule does not stand in the way of a boundary with another ground: a view that differs between the parts (R045) or an entry rule (R056). Where a moving front cuts a detached unit that has its own entry rule, the unit is judged as a whole.

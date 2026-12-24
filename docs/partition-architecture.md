@@ -1,6 +1,6 @@
 # Partition architecture
 
-The normative requirements are in [spec.md](spec.md), especially R009, R039–R044 and R045–R071. This document is a short implementation-oriented map of those rules.
+The normative requirements are in [spec.md](spec.md), especially R009, R039–R044 and R045–R072. This document is a short implementation-oriented map of those rules.
 
 The project builds two partitions of the world, each exhaustive, mutually exclusive and single-level (names: R068). Stage 1 gives the **political territory set**, made of political territories: whose land it is, and where entry rules differ. Stage 2 divides them into the **travel canon**, made of travel regions: where people travel. Both are assembled from the **base substrate**. A separate political territory does not mean a separate country. Only the political territory set exists so far.
 
@@ -16,7 +16,7 @@ The positive compatibility outcome is `hard_compatible`. It means both units hav
 
 Absence of a CR-W certificate is not compatibility. Production completeness covers all accepted hard decision dimensions at the same versioned traveller scope and time, excluding CR-J/identity. Q001 is narrowed, not all Stage 1 semantics complete. See the [adoption record](../experiments/q001/stage1-core-adoption.md).
 
-### Stage 1 as decided on 2026-10-03 (D038–D091)
+### Stage 1 as decided on 2026-10-03 (D038–D092)
 
 Stage 1 boundaries come from three sources, and a release is built from them under the product profile `S1-product-v1` (R057):
 

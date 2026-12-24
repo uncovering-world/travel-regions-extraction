@@ -4,7 +4,7 @@ Updated: 2026-12-24.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D091 in [decisions.md](decisions.md), R045–R071 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D092 in [decisions.md](decisions.md), R045–R072 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
 
 ## State of the candidate
 
@@ -26,7 +26,6 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- The Palestinian territories: one territory as now, two (West Bank, Gaza) or four (Area C and the Israeli-held part of Gaza apart). Israel's holding of Area C since 1967 (R048, R049) speaks for a territory of its own; against it, no recorded view puts it in another country, and the Interim Agreement of 1995 calls the West Bank and the Gaza Strip "a single territorial unit". Gaza has an entry permit of its own (R056). Proposed: two.
 - Hatay: does a claim end when the claimant's new government draws the land on the other side of the border on its own maps (against the letter of D068)?
 - The word that the package is released: then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.

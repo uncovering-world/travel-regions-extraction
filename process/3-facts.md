@@ -20,6 +20,7 @@ Write one row for each place and field.
 
 - Peacekeepers and observers sent by an international organisation are not a holder.
 - Two of them, each in a part of its own: if you can say where the one part ends and the other begins (a line of control, a river, a treaty line, islands named one by one), these are two places. Give each its own row in `places.csv`, with the holder in brackets behind the name, and answer for each. If you cannot, write `split` and name the parts in `doubt`. `split` is also the answer for a pass, a line or a zone that each side runs up to the middle or up to where the other side stands.
+- But the land stays one place if its holders have an agreement, which none of them has ended, that it is one territorial unit or that sharing its administration does not divide it, and none of them has made its part its own: by a law or decree in force, or by running it as a state of its own. Then `holder` is the party whose country the rest of the land belongs to; quote the agreement, and name the other holders in `doubt`. Look for a newer law or an end of the agreement before you use this.
 - An armed group that fights the government of its own state and does not call itself a state is not an authority: its land is held by the state. Name the group in `doubt`.
 - Two of them in the same part, or both only send ships or patrols and neither keeps the other out, or nobody ever: `none`. You found no source that says who is there: `unknown`.
 
@@ -27,6 +28,7 @@ Write one row for each place and field.
 
 - To claim means to say "this is our territory". Owning a road or a building there is not a claim. Nor is a protest against what the other side does there, or a border left out of a map, if it does not say whose the land is.
 - A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one, as long as it runs some land; a government in exile that runs none is not.
+- A resolution that binds nobody, a bill not yet adopted, or a plan or call to annex the land is no claim: it says that the land is not yet its own.
 - If a treaty in force has divided the place, each side is a claimant of its own part only.
 - A claim ends only by a treaty in force, by a law, or by a judgment that decides whose the land is, once that is binding on the claimant; or when the claimant's own government states that the land is the other's or that it has no claim. Remarks by a single politician do not end it.
 - A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
