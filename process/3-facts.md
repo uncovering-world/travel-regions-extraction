@@ -56,6 +56,12 @@ Write one row for each place and field.
 
 **`unit`**: what is the place that you were given? Look at this place only, even if other places have the same rule. `top` if it is one whole unit of the first level below the state and the rule holds in all of it; `detached` if it is a smaller unit that is an island or has no land connection with the rest of the country, and the rule is made for it by name, not for a list of such places; `other` for everything else.
 
+**`people`**: does anybody live there? `yes` or `no`.
+
+- `yes`: somebody has a home there (`civilians` in part A), or families live there, even if only as long as one of them works there. A school is enough.
+- `no`: a source says that the place is uninhabited, or it names only soldiers, scientists, rangers or crews who take turns.
+- No source says anything about it: `unknown`.
+
 ## Sources
 
 1. Use the newest source that speaks about the day of the edition, not the most famous one. Where two sources disagree, the one whose observation is later wins (a newer article that only mentions the fact in passing has not observed anything); where both are from the same year, the one that was there or the authority concerned wins over one that repeats others. Name the losing source in `doubt`.
@@ -68,6 +74,6 @@ Write one row for each place and field.
 
 ## Check
 
-- Every place has exactly one row for `civilians`, `holder`, `claimants`, `line`, `owner`, `zone`, and/or for `rule`, `in_force`, `since`, `unit`. `act` may have none or several.
+- Every place has exactly one row for `civilians`, `holder`, `claimants`, `line`, `owner`, `zone`, and/or for `rule`, `in_force`, `since`, `unit`, `people`. `act` may have none or several.
 - Every quote is on the page that its row names: open each page again with a script and look for the passage.
 - `python3 process/4-decide.py --check facts.csv` finds no unknown value.

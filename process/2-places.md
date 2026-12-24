@@ -15,6 +15,8 @@ A piece of land counts if at least one of these is true:
 5. Two states meet there and have not agreed where the border runs on that stretch. The place is the land between their two lines.
 6. For at least one group of travellers, who may enter it or for how long is ruled otherwise than for the rest of the country: a visa or permit of its own, entry without a visa, a limit of stay, no entry, or a passport check between it and the rest. A group is everybody of one or more nationalities; the state's own citizens from elsewhere in the country are one too. And it is one of these: a whole unit of the first level below the state; an island or group of islands; a part with no land connection to the rest. Leave out towns, districts, border strips, military sites and single crossings on the mainland, whatever their rules. A rule does not count if it is only about paying (a fee, a tax, an insurance), people in transit, organised groups, or residents of the other side of the border.
 
+   An island or other land where nobody lives does not count for 6, however strictly it is closed: name it in `entry_checked.csv` with "(nobody lives there)" behind it, and do not list it unless one of 1 to 5 is true. Crews who take turns at a station, a reserve or a base do not live there; families do.
+
 Also list a place for which one of 1 to 5 was true and was settled within the last ten years by an agreement or judgment in force; its `status` is `settled`. If one side rejects the agreement or judgment, or the claim only fell silent, the status is `now`.
 
 Leave out:

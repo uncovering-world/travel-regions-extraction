@@ -1,8 +1,8 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.18-draft. Date: 2026-12-23. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.19-draft. Date: 2026-12-24. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
-The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D089: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
+The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
 ## How to read the log
 
@@ -851,3 +851,13 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: a point of view no longer recolours these places; Lebanon's shows the Shebaa Farms as part of the Golan Heights, which Lebanon does not claim. The special place says so instead. One news page of November 2025 calls one of the three Gazakh villages inhabited, against several that call it abandoned.
 - Status: accepted.
 - Basis: owner decision, 2026-12-23: special places must stay visible as curiosities and "надо чтобы было чёткое правило, которому будет следовать следующий составитель"; after the rule and its four results were laid out: "ну давай попробуем с этим правилом ок". Worked cases: [rule agreement](../experiments/rule-agreement/README.md), round 3.
+
+### D091 — Land where nobody lives does not become a political territory by its entry rule
+
+- Decision: land that no party disputes, that has no ISO 3166-1 entry of its own and where nobody lives is not a political territory only because it has an entry rule of its own, provided that the base substrate lets it be cut out later without a new outline. It is drawn with its country, keeps its note with the rule, and can become a travel region.
+- Rationale: three such islands were territories (Macquarie, Clipperton, Jan Mayen), while a reader who followed the process from nothing found about 40 more that were not. The political territory set answers whose land it is, and here nobody disagrees, so no point of view changes. Whether such a place is worth a tick of its own is a question about travel: some see an expedition ship now and then, others, like the Cíes Islands and the Similan Islands, are day trips with a daily quota. The set only has to keep the later division possible, and it does: Macquarie Island is GADM's unit AUS.9.22_1, Clipperton XCL, Jan Mayen SJM.1_1.
+- Rules: R071; R056 amended.
+- Result: Macquarie Island is drawn with Australia, Clipperton with France, Jan Mayen with Svalbard and Jan Mayen. Entries of ISO 3166-1 where nobody lives (Bouvet Island, Heard Island and McDonald Islands) stay. Ascension stays: families live there and it has a school.
+- Counterarguments: until the travel canon exists, a traveller cannot tick these three as places of their own. Jan Mayen differs from the other two: Norwegians may come freely, foreigners need a permission, which is a real difference between visitors.
+- Status: accepted.
+- Basis: owner decision, 2026-12-24, after the costs of both ways were laid out and Track Your Regions' session had been asked: "не разбивать это, если у нас есть в нашей основной подложке, которая не политическая, … там территория легко делится". Worked cases: [rule agreement](../experiments/rule-agreement/README.md), closed uninhabited islands. Not from the owner: what counts as "nobody lives there" (R071, item 2).

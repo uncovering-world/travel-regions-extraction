@@ -21,7 +21,7 @@ YEARS, ACTS = 10, 2       # a claim counts if its claimant acted in this many di
 A = {"civilians": {"yes", "no", "unknown"}, "line": {"yes", "no", "unknown"}, "zone": {"yes", "no", "unknown"},
      "holder": None, "claimants": None, "owner": None}
 B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "check", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown", "-"},
-     "since": None, "unit": {"top", "detached", "other", "unknown", "-"}}
+     "since": None, "unit": {"top", "detached", "other", "unknown", "-"}, "people": {"yes", "no", "unknown"}}
 
 
 def load(path: str) -> tuple[dict, list[str]]:
@@ -100,6 +100,8 @@ def decide(f: dict, year: int) -> tuple[str, str]:
         return "no", "the entry rule is younger than a year or its beginning is unknown"
     if one("unit") not in ("top", "detached"):
         return "no", "the entry rule does not cover a whole unit"
+    if one("people") == "no":
+        return "no", "it has an entry rule of its own, but nobody lives there"
     return "territory", "entry rule of its own"
 
 

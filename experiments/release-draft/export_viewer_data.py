@@ -105,7 +105,9 @@ def note(text: str) -> str:
     if not m:
         return text
     regime, unit = m.groups()
-    if regime in ("customs_or_tax_only", "transit_only"):
+    if text.endswith("(R071)"):
+        why = "nobody lives there; it may become a travel region later (R071)"
+    elif regime in ("customs_or_tax_only", "transit_only"):
         why = "it does not change who may enter or stay (R056)"
     elif unit in ("zone_or_band", "site_list", "class_of_parcels"):
         why = "it covers a zone, a list of places or a class of land, not a whole unit (R056, item 6)"

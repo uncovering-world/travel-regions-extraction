@@ -6,7 +6,6 @@ area/crimea,UKR.4_1 UKR.20_1,GID_1,GADM's units Crimea and Sevastopol' (attribut
 area/golan-heights,ISR.1_1,GID_1,GADM's unit Golan is attributed to Israel; Syria's Quneitra (SYR.12_1) is a separate unit
 area/olivenza,ESP.11.1.8.4_1 ESP.11.1.8.5_1,GID_4,GADM's municipalities Olivenza and Táliga
 area/kuril-islands,,,"GADM has only Kuril'skiy rayon (RUS.61.9_1); the other southern islands are not a named unit: custom geometry"
-rule/au-macquarie-island,AUS.9.22_1,GID_2,GADM's unit Macquarie Island (Tasmania)
 rule/cl-rapa-nui,CHL.16.1_1,GID_2,GADM's unit Isla de Pascua
 rule/gr-mount-athos,GRC.2_1,GID_1,GADM's unit Athos
 rule/in-minicoy-maldivians,IND.18.1.4_1,GID_3,GADM's unit Minicoy Island

@@ -1,15 +1,15 @@
 {
-  "regions": 331,
+  "regions": 328,
   "regions_by_basis": {
     "ISO 3166-1 entry": 249,
-    "entry rule": 31,
     "residents": 30,
+    "entry rule": 28,
     "registry": 16,
     "leased area held by the lessee": 2,
     "unclaimed land": 2,
     "large uninhabited claim": 1
   },
-  "regions_with_nothing_open": 330,
+  "regions_with_nothing_open": 327,
   "regions_with_an_open_point": 1,
   "special_places": 116,
   "special_places_by_kind": {
@@ -21,7 +21,7 @@
     "own_regime": 8,
     "occupied_or_annexed": 5
   },
-  "markers": 116,
+  "markers": 119,
   "gaps": 11,
   "gaps_by_missing_fact": {
     "who holds the area": 6,

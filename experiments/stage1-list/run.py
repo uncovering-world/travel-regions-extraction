@@ -302,13 +302,15 @@ def main() -> None:
         if rid in used_census:
             continue
         ok, missing = entry_rule(row)
-        if ok:
+        empty = rule_facts.get(rid, {}).get("people") == "no"  # D091: nobody lives there, so its rule makes no territory
+        if ok and not empty:
             regions.append({"id": "rule/" + rid, "name": row["name"], "basis": "entry rule: " + row["regime_kind"], "country": row["iso_code"],
                             "evidence": row["evidence"], "open": "; ".join(missing)})
             for m in missing:
                 gaps.append({"area_id": "", "name": row["name"], "kind": "entry_rule", "missing": m, "undecided": "region or object inside its region"})
         elif row["regime_kind"] not in ("none",):
-            markers.append({"area_id": rid, "name": row["name"], "marker": "entry rule that does not make a region: " + row["regime_kind"] + ", " + row["unit_kind"]})
+            markers.append({"area_id": rid, "name": row["name"], "marker": "entry rule that does not make a region: " + row["regime_kind"] + ", " + row["unit_kind"]
+                            + ("; nobody lives there (R071)" if ok else "")})
 
     out = ROOT / "outputs"
     out.mkdir(exist_ok=True)

@@ -9,7 +9,7 @@ step = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(step)
 CLAIMED = {"civilians": "yes", "holder": "XA", "claimants": "XA XB", "line": "yes", "zone": "no", "owner": "-",
            "act": ["XB 2029-03-01", "XB 2024"]}
-RULE = {"rule": "permit", "in_force": "yes", "since": "2010", "unit": "top"}
+RULE = {"rule": "permit", "in_force": "yes", "since": "2010", "unit": "top", "people": "yes"}
 
 
 def answer(base, **change):
@@ -40,7 +40,8 @@ def test_whose(change, expected):
 
 @pytest.mark.parametrize("change, expected", [
     ({}, "territory"), ({"unit": "detached"}, "territory"), ({"unit": "other"}, "no"),
-    ({"in_force": "no"}, "no"), ({"since": "2030"}, "no"), ({"since": "unknown"}, "no"), ({"rule": "none"}, "no")])
+    ({"in_force": "no"}, "no"), ({"since": "2030"}, "no"), ({"since": "unknown"}, "no"), ({"rule": "none"}, "no"),
+    ({"people": "no"}, "no"), ({"people": "unknown"}, "territory")])
 def test_entry(change, expected):
     assert answer(RULE, **change) == expected
 
