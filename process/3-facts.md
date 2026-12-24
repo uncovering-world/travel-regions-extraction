@@ -32,6 +32,8 @@ Write one row for each place and field.
 
 **`act`**: for each claimant except a sole holder (if `holder` is `split`, `none` or `unknown`: for every claimant): when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. If you do not find them after one search with the name of the place and the claimant's foreign ministry, one with the United Nations, one in the claimant's language, stop too, and write the acts that you found.
 
+  Write each of these searches into `searches.csv` when you make it: `place,who,query,made`; `who` is the claimant, `made` is `yes`, or `no` if the search engine refused or you left it out. Without all three, "no act found" is not an answer: the claim would look given up although nobody looked. Rows with `no` are made up before step 4.
+
 - An act is: a law, decree or official map issued in that year; an application, written pleading or hearing before an international court, each in its year; a letter, note or speech to another state or an international organisation; a statement or press release of the head of state, the government, any ministry or government agency speaking for it, or a resolution of parliament. A draft that was not adopted is none, nor is a word of somebody not yet in office.
 - It names the place, or a wider piece of land that the place is part of and that it claims. Talks "about the border" that do not name the place are none. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
 
@@ -70,10 +72,10 @@ Write one row for each place and field.
 
 ## Result
 
-`facts.csv`: `place,field,value,source_url,quote,doubt`. `place` is the name in `places.csv`, or its number if it has one.
+`facts.csv`: `place,field,value,source_url,quote,doubt`. `place` is the name in `places.csv`, or its number if it has one. And `searches.csv`, see `act`.
 
 ## Check
 
 - Every place has exactly one row for `civilians`, `holder`, `claimants`, `line`, `owner`, `zone`, and/or for `rule`, `in_force`, `since`, `unit`, `people`. `act` may have none or several.
 - Every quote is on the page that its row names: open each page again with a script and look for the passage.
-- `python3 process/4-decide.py --check facts.csv` finds no unknown value.
+- `python3 process/4-decide.py --check facts.csv --searches searches.csv` finds no unknown value and no claimant without acts for whom a search is missing.

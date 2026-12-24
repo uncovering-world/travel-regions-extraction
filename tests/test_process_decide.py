@@ -60,3 +60,14 @@ def test_a_place_with_both_may_become_a_territory_by_its_entry_rule():
 ])
 def test_whose_land_a_special_place_is_drawn_with(holder, claimants, owner, expected):
     assert step.drawn_with({"holder": [holder], "claimants": [claimants], "owner": [owner]}) == expected
+
+
+@pytest.mark.parametrize("acts, made, missing", [
+    (["XB 2029", "XB 2024"], 0, 0),       # two years found: no search is missing
+    (["XB 2029"], 3, 0),                  # looked everywhere
+    (["XB 2029"], 2, 1), ([], 0, 1)])
+def test_a_claim_without_acts_needs_all_its_searches(tmp_path, acts, made, missing):
+    table = tmp_path / "searches.csv"
+    table.write_text("place,who,query,made\n" + "".join(f"P,XB,query {i},yes\n" for i in range(made)) + "P,XB,refused,no\n")
+    facts = {"P": {"holder": ["XA"], "claimants": ["XA XB"], "act": acts}}
+    assert len(step.unsearched(facts, str(table))) == missing

@@ -18,7 +18,7 @@ Do them in this order. Each step starts from the files of the steps before, ends
 |---|---|---|---|---|
 | 1 | Fix the day the set describes, and the list of countries | you | `edition.json`, `countries.csv` | [1-start.md](1-start.md) |
 | 2 | Find every place whose status is not ordinary | you | `places.csv`, `left_out.csv`, `lists.csv`, `entry_checked.csv` | [2-places.md](2-places.md) |
-| 3 | Find the facts about each place | you | `facts.csv` | [3-facts.md](3-facts.md) |
+| 3 | Find the facts about each place | you | `facts.csv`, `searches.csv` | [3-facts.md](3-facts.md) |
 | 4 | Decide which places are territories | a script | `decided.csv` | `python3 process/4-decide.py facts.csv --day <the day> > decided.csv` |
 | 5 | Find the land of each territory | you, then a script | `base.geojson`, `base.csv`, `land.csv`, `outlines/`, `areas.csv` | [5-land.md](5-land.md) |
 | 6 | Find what each state says about each disputed territory | you | `recognition.csv`, `votes.csv`, `no_vote.csv` | [6-views.md](6-views.md) |
@@ -26,6 +26,18 @@ Do them in this order. Each step starts from the files of the steps before, ends
 | 8 | Build the set and check it | a script | `set/`, `report.md` | [8-build.md](8-build.md) |
 
 The pages of steps 1 to 4 have been tried by people who knew nothing of the project; those of steps 5 to 8 have not. Installing a program library that a page names is part of the work.
+
+## Before you begin
+
+The work needs about 2500 web searches, most of them in step 3, and several times as many pages opened. A person needs days for that; an agent runs into the limit of its program, and a search that was refused looks afterwards like a fact that does not exist. So look first:
+
+1. **How many searches do you have?** In Claude Code the limit is for the whole session, all helpers together: the variable `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION`; look with `printenv CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION`. For another program read its documentation.
+2. **If the variable is missing or below 4000,** and a person can answer you, say so once, before step 1, and advise them to leave the program and start it again with `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION=4000 claude`. Do not change their settings yourself.
+3. **If nobody answers or they do not want to,** begin all the same, with two helpers at a time from step 3 on: the limit fills up again by about 100 searches an hour.
+
+When a search is refused, do not go round the limit: no search engine opened by a script or a browser, no copies of result pages. Write the search down as not made (`searches.csv` in step 3), go on with what needs no search, and make it up later. To save searches, open a page whose address you know or can find through a page that you have (an encyclopaedia's article and its footnotes, a ministry's own list of statements) before you search for it; opening pages is not limited.
+
+**Stopping and going on.** Keep `log.md`: one line when a step or a helper begins or ends, with the time. If the folder already has tables when you come to it, somebody was here before you: read `log.md`, run the check of the last step that it calls ended, and go on after it. Do not begin again, and do not take a table for finished because it is there. Whatever kept you from following a page goes into `defects.md`: which words, what happened, what you did instead.
 
 ## Sharing the work
 

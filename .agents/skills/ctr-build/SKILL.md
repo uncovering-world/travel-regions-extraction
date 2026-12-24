@@ -16,4 +16,6 @@ The process is written once, for people and agents alike. This skill only says w
 
 From nothing means: copy `process/` into a new empty folder outside the repository and work there, without opening the repository's `data/`, `experiments/` or `docs/`, so that nothing of the earlier result leaks into the new one.
 
+Before a step with web searches (steps 2, 3 and 6, a new edition, a source that is gone), run `printenv CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION`. Missing or below 4000: advise the person, once and before starting, to restart with `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION=4000 claude --resume`, and say why: all agents of a session share one limit, and refused searches make claims look given up. "Before you begin" in `process/README.md` says what to do if they do not.
+
 If you hand a step to another agent, give it the folder and the number of the step, nothing else. An explanation it needs and does not find on the page is a defect of the page: write it into the page.

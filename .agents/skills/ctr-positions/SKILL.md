@@ -60,6 +60,8 @@ A page that refuses automated reading is left alone: no browser disguise, no way
 
 For the yearly release run `check.py --verify`, then repeat step 2 for rows whose `read_on` is older than a year.
 
+A web search that the program refuses because the session's limit is used up is not a search made: the row is not `not_found`. Leave the state out, name it in the report, and make it up later. For more than about 100 states in one session, see "Before you begin" in `process/README.md` first.
+
 ## Report
 
 Say how many states have a statement, how many are `not_found`, which rows conflict, which pages refused, and which rows rest on `reported` or `relayed` only. The rows are facts; what a view shows for `recognises`, `rejects`, a vote or a conflict is the owner's rule (`ctr-decide`).
