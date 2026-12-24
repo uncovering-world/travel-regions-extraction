@@ -4,7 +4,7 @@ Updated: 2026-12-24.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D094 in [decisions.md](decisions.md), R045–R072 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D096 in [decisions.md](decisions.md), R045–R072 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
 
 ## State of the candidate
 
@@ -24,8 +24,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- **Must every claim be kept up (official acts in two of the last ten years), or only "paper claims" as now?** Recommended: every claim. 21 of the 24 territories never asked pass by the acts of the run from nothing. Three stand on the edge, one year being sure: Migingo (Kenya 2025), Rincón de Artigas (Uruguay 2025; the ministry's yearly report published in 2026 repeats the position, reported by Diario Uno), the Lawa headwaters (Suriname, [government page of 17 September 2021](https://gov.sr/gezamenlijke-aanpak-bij-grens-kwestie-suriname-en-frans-guyana/)). Each needs a full search.
-- After it, one at a time, from the audit: one entry rule over many units (4), what "the rest of the country" means (5), whether a government's statement ends a claim (9a), the size rule (10), the settling time (13), unclaimed land (15).
+- One at a time, from the audit: one entry rule over many units (4), what "the rest of the country" means (5), whether a government's statement ends a claim (9a), the size rule (10), the settling time (13), unclaimed land (15).
 - After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
@@ -34,7 +33,8 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).** Today's rules applied to the facts of the first run give 78 of our 89 territories without an ISO entry (88%); ten of the 89 were entered because that run had found them, so the figure flatters.
 
-1. The rules and the code were audited ([report](reviews/2026-12-24-rules-audit.md), input, not adopted). Its main finding stands up: our edition (`run.py` with its hand tables and ten "kinds") and `process/` with `4-decide.py` are two different sets of rules, and the check that they agree filled in missing answers itself. To do: write the register as a `facts.csv` in the format of step 3 and let `4-decide.py` alone decide; no `kind`, no `links.csv` in the decision.
+1. One register of rules (D096), after the [audit](reviews/2026-12-24-rules-audit.md) (input, not adopted). `experiments/stage1-list/to_facts.py` writes our tables in the format of step 3, fills in nothing, and lets `process/4-decide.py` decide: 310 of 321 places come out as in the edition. Of the other 11, seven lack a second year of acts in our tables (Abkhazia, South Ossetia, Crimea, the Golan Heights, the Lawa headwaters, Migingo, Rincón de Artigas; being collected), Demchok and the Spratly Islands are held in parts, Baikonur and Kinmen are territories already, filed as disputed places. The figure is not final: the edge (`line`) counts as known where the edition has drawn the place, and is unknown for 110 places that it has not.
+   Then: `4-decide.py` decides the edition and `run.py` loses its decisions; the rules of spec.md that `process/` lacks go into the register; spec.md points to it.
 2. Mend what it finds; what is a choice goes to the owner.
 3. Two new independent runs from nothing, compared with each other and with the edition. Repeat 2 and 3 until they agree.
 4. The owner reviews the rules; release.

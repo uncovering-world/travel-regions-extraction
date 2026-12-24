@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.19-draft. Date: 2026-12-24. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.20-draft. Date: 2026-12-24. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -892,3 +892,20 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Not from the owner, a proposal: how "the same set" is measured. As in [from-nothing](../experiments/from-nothing/README.md), at least 95% of the territories without an ISO entry in common, in both directions, and a named cause for every difference; measured between two new independent runs, and between each of them and the edition.
 - Status: accepted (the condition); the measure is proposed.
 - Basis: owner, 2026-12-24: "я хочу, чтобы критерием выпуска … было то, что она воспроизводима. … только потом, если мы будем знать, что подложка реально воспроизводима, то тогда ее надо выпускать".
+
+### D095 — Every claim must be kept up, not only a "paper claim"
+
+- Decision: the test of D071 (official steps of the claimant in at least two distinct calendar years of the last ten) is asked of every claim to land that somebody else holds, whatever kind of dispute it is.
+- Rationale: rules have no exceptions. The edition asked only disputes of the kind `paper_claim`, and that kind is somebody's judgement; the pages in `process/` asked everybody already.
+- Rules: R051 amended.
+- Consequence: 24 territories of the edition had never been asked. Those for which the steps are not found by the searches of step 3 become special places.
+- Status: accepted.
+- Basis: owner, 2026-12-24: "мы не думаем никакими исключениями, мы думаем правилами. … Да, конечно, применять".
+
+### D096 — One register of rules; the agents' skill and the people's instruction both refer to it
+
+- Decision: the rules are written once, in one register. The skill for agents and the instruction for people use that register and hold no rules of their own; the edition itself is made by the same rules.
+- Rationale: there were two sets. The edition is decided by `experiments/stage1-list/run.py` after [spec.md](spec.md), written in October 2026; the pages and the script in `process/`, which the skill `ctr-build` and people follow, were written on 2026-12-23 and 24 and said some things differently ([audit](reviews/2026-12-24-rules-audit.md)).
+- How it is done (not from the owner): the register belongs into `process/`, because whoever starts from nothing gets only that folder; `process/4-decide.py` alone decides, also for the edition; `run.py` loses its decisions; spec.md keeps the reasons and the history and points to the register.
+- Status: accepted.
+- Basis: owner, 2026-12-24: "мы составляем единый реестр этих правил, а дальше пишем один скилл для выполнения агентами, и этот скилл использует этот набор правил. И второй мы делаем инструкцию для человека, который тоже ссылается на эти правила".
