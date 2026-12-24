@@ -1,5 +1,6 @@
 """The package of the political territory set fits its schema, and the checker sees what a renamed or broken file does."""
 import csv
+import hashlib
 import json
 import shutil
 import sys
@@ -29,6 +30,14 @@ def test_the_sample_is_cut_from_the_release():
         rows = [{tuple(r.items()) for r in csv.DictReader((folder / name).open(encoding="utf-8", newline=""))}
                 for folder in (SAMPLE, REPO / "experiments" / "release-draft" / "release")]
         assert rows[0] and rows[0] <= rows[1], name
+
+
+def test_the_manifest_names_the_inputs_as_they_are():
+    """An input changed after the build leaves a package that a build from a clean clone does not reproduce."""
+    manifest = json.loads((REPO / "experiments/release-draft/release/manifest.json").read_text(encoding="utf-8"))
+    assert manifest["inputs"]
+    changed = [name for name, sha in manifest["inputs"].items() if hashlib.sha256((REPO / name).read_bytes()).hexdigest() != sha]
+    assert changed == [], "build the package again: experiments/release-draft/make.py"
 
 
 def replace(path, old, new):
