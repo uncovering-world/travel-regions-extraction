@@ -36,7 +36,25 @@ Limits: the agents run in a session that shows them the name of the project and 
 
 ## Result
 
-Not yet.
+### After step 4: the list, 2026-12-24 (preliminary, before the areas are measured)
+
+373 places found, 135 of them territories. Matched by hand (`inputs/matches.csv`, with the cause of each extra); `outputs/list_differences.csv`.
+
+- **Of our 79 territories without an ISO entry, 67 are in the new list (85%).** Two more, Aksai Chin and Shaksgam, are found and only wait for their area. All but two of the 79 were found as places: Nakhchivan was not, Minicoy is inside Lakshadweep. Saint Helena is what remains of its entry.
+- **Of its 135, only 88 are in ours or are the land of an ISO entry (65%).** The goal was 95% both ways. This fails, and most of the 47 extras fall into groups with one cause each:
+
+| Extras | Cause | Whose fault |
+|---|---|---|
+| 14 | two states disagree about a stretch of border and each holds its part (Doklam, the Sudan–South Sudan strips). Our rules leave such land with its holders; the pages do not say so | the pages |
+| 9 | the war in Ukraine: we mark land behind a moving front and draw nothing; the page lets the borders of the claimed provinces count as an edge | the pages |
+| 7 | one entry rule over many units (the four states of Micronesia, Papua) | an open question of ours (Q015) |
+| 6 | the dispute is settled (Hatay, Nagorno-Karabakh, the Saudi–Kuwaiti zone); step 2 records it, the script of step 4 never reads it | the script |
+| 9 | an entry rule we do not know or read otherwise | to be checked one by one |
+| 2 | Sool with its neighbours, Pechory: an outline or an act read otherwise | to be checked |
+
+Ours that it does not have: Ilemi, Migingo, Rincón de Artigas and the Lawa headwaters (it found acts of fewer than two years, we have two), Artsvashen (inhabited or not), Labuan, Gorno-Badakhshan and Zanzibar (no proof that the rule is in force, or since when), Nakhchivan (not found).
+
+The run goes on with this list, because steps 5 to 8 need their first trial anyway.
 
 ## Status
 

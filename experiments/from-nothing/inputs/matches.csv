@@ -1,0 +1,153 @@
+ours,theirs,read,our_name,note
+area/abkhazia,Abkhazia,yes,Abkhazia,
+area/abu-musa,Abu Musa,yes,Abu Musa,
+area/abyei,Abyei Area,yes,Abyei,
+area/akrotiri-dhekelia,Akrotiri,yes,Akrotiri and Dhekelia,
+area/akrotiri-dhekelia,Dhekelia,yes,Akrotiri and Dhekelia,
+area/aksai-chin,Aksai Chin,yes,Aksai Chin,
+area/armistice-no-mans-lands,Mount Scopus,yes,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",
+area/armistice-no-mans-lands,Latrun no man's land,yes,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",
+area/armistice-no-mans-lands,Jerusalem no man's land (City Line),yes,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",
+area/artsvashen,Artsvashen,yes,Artsvashen,
+area/arunachal-pradesh,Arunachal Pradesh,yes,Arunachal Pradesh,
+area/azad-kashmir,Azad Kashmir,yes,Azad Kashmir,
+area/baikonur,Baikonur,yes,Baikonur,
+area/belize-guatemala-claim,Belize south of the Sibun River,yes,Belize south of the Sibun River,
+area/bir-tawil,Bir Tawil,yes,Bir Tawil,
+area/ceuta,Ceuta,yes,Ceuta,
+area/crimea,Crimea,yes,Crimea,
+area/cyprus-buffer-zone,United Nations Buffer Zone in Cyprus,yes,UN Buffer Zone in Cyprus,
+area/demchok,Demchok sector,yes,Demchok,
+area/east-jerusalem,East Jerusalem,yes,East Jerusalem,
+area/essequibo,Guayana Esequiba,yes,Guayana Esequiba,
+area/ghajar,Northern Ghajar,yes,Ghajar,
+area/gilgit-baltistan,Gilgit-Baltistan,yes,Gilgit-Baltistan,
+area/golan-heights,Golan Heights,yes,Golan Heights,
+area/gornja-siga,Gornja Siga,yes,Gornja Siga,
+area/guantanamo-bay,Guantanamo Bay Naval Base,yes,Guantanamo Bay Naval Base,
+area/halaib-triangle,Hala'ib Triangle,yes,Halaib Triangle,
+area/ilemi-triangle,Ilemi Triangle,yes,Ilemi Triangle,
+area/indian-jammu-kashmir-ladakh,Jammu and Kashmir,yes,Jammu and Kashmir and Ladakh (Indian-administered),
+area/indian-jammu-kashmir-ladakh,Ladakh,yes,Jammu and Kashmir and Ladakh (Indian-administered),
+area/junagadh,Junagadh and Manavadar,yes,Junagadh and Manavadar,
+area/kafia-kingi,Kafia Kingi,yes,Kafia Kingi,
+area/kalapani,"Kalapani, Limpiyadhura and Lipulekh",yes,Kalapani territory,
+area/karki,Karki (Tigranashen),yes,Karki,
+area/kinmen-matsu,Kinmen,yes,"Kinmen, Matsu and Wuqiu",
+area/kinmen-matsu,Matsu Islands,yes,"Kinmen, Matsu and Wuqiu",
+area/koalou,Koalou (Kourou),yes,Koalou,
+area/korean-dmz,"Korean Demilitarized Zone, southern half",yes,Korean Demilitarized Zone,
+area/korean-dmz,"Korean Demilitarized Zone, northern half",yes,Korean Demilitarized Zone,
+area/kosovo,Kosovo,yes,Kosovo,
+area/kuril-islands,Southern Kuril Islands,yes,South Kuril Islands,
+area/lawa-headwaters,Land between the Litani and the Marouini,yes,Marouini-Litani area (Lawa headwaters),
+area/melilla,Melilla,yes,Melilla,
+area/migingo,Migingo Island,yes,Migingo Island,
+area/moldovan-held-left-bank,Moldovan-held villages of Dubăsari district,yes,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",
+area/moldovan-held-left-bank,Varnița,yes,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",
+area/moldovan-held-left-bank,Copanca,yes,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",
+area/northern-cyprus,Northern Cyprus,yes,Northern Cyprus,
+area/northern-cyprus,Strovilia,yes,Northern Cyprus,
+area/paracel-islands,Paracel Islands,yes,Paracel Islands,
+area/rincon-de-artigas,Rincón de Artigas,yes,Rincón de Artigas,
+area/shaksgam,Trans-Karakoram Tract (Shaksgam),yes,Trans-Karakoram Tract,
+area/somaliland,Somaliland,yes,Somaliland,
+area/south-ossetia,South Ossetia,yes,South Ossetia,
+area/spratly-islands,Spratly Islands held by the Philippines,yes,Spratly Islands,
+area/spratly-islands,Spratly Islands held by Vietnam,yes,Spratly Islands,
+area/spratly-islands,Spratly Islands held by China,yes,Spratly Islands,
+area/spratly-islands,Spratly Islands held by Malaysia,yes,Spratly Islands,
+area/tigri,New River Triangle (Tigri Area),yes,Tigri Area,
+area/transnistria,Transnistria,yes,Transnistria,
+area/tunbs,Greater Tunb,yes,Greater and Lesser Tunbs,
+area/tunbs,Lesser Tunb,yes,Greater and Lesser Tunbs,
+area/undof-zone,UNDOF zone,yes,UNDOF Zone,
+area/western-sahara-moroccan-controlled,Western Sahara west of the berm,yes,Western Sahara west of the berm,
+rule/az-nakhchivan,,yes,Nakhchivan,
+rule/cl-rapa-nui,Easter Island (Rapa Nui),yes,Easter Island,
+rule/cn-hainan,Hainan,yes,Hainan,
+rule/cn-tibet,Tibet Autonomous Region,yes,Tibet Autonomous Region,
+rule/co-san-andres,"San Andrés, Providencia and Santa Catalina",yes,San Andrés and Providencia,
+rule/ec-galapagos,Galápagos Islands,yes,Galápagos Islands,
+rule/gr-mount-athos,Mount Athos,yes,Mount Athos,
+rule/in-lakshadweep,Lakshadweep,yes,Lakshadweep,
+rule/in-manipur,Manipur,yes,Manipur,
+rule/in-minicoy-maldivians,Lakshadweep,yes,Minicoy (Lakshadweep),
+rule/in-mizoram,Mizoram,yes,Mizoram,
+rule/in-nagaland,Nagaland,yes,Nagaland,
+rule/in-sikkim,Sikkim,yes,Sikkim,
+rule/iq-kurdistan,Kurdistan Region,yes,Kurdistan Region,
+rule/kr-jeju,Jeju,yes,Jeju Island,
+rule/my-labuan,Labuan,yes,Labuan,
+rule/my-sabah,Sabah,yes,Sabah,
+rule/my-sabah,Eastern Sabah,yes,Sabah,
+rule/my-sarawak,Sarawak,yes,Sarawak,
+rule/ru-chukotka,Chukotka Autonomous Okrug,yes,Chukotka,
+rule/sh-ascension,Ascension Island,yes,Ascension Island,
+rule/sh-saint-helena,,yes,Saint Helena,
+rule/sh-tristan-da-cunha,Tristan da Cunha,yes,Tristan da Cunha,
+rule/so-puntland,Puntland,yes,Puntland,
+rule/tj-gbao,Gorno-Badakhshan Autonomous Region,yes,Gorno-Badakhshan,
+rule/tw-penghu,Penghu,yes,Penghu,
+rule/tz-zanzibar,Zanzibar,yes,Zanzibar,
+rule/vn-phu-quoc,Phú Quốc,yes,Phú Quốc,
+rule/ye-socotra,Socotra,yes,Socotra Archipelago,
+YT,Mayotte,yes,,land of an ISO entry
+IO,Chagos Archipelago,yes,,land of an ISO entry
+FK,Falkland Islands,yes,,land of an ISO entry
+KP,North Korea,yes,,land of an ISO entry
+TW,Taiwan and Penghu,yes,,land of an ISO entry
+GI,Gibraltar,yes,,land of an ISO entry
+SJ,Svalbard,yes,,land of an ISO entry
+EH,Western Sahara east of the berm (Free Zone),yes,,land of an ISO entry
+PS,"West Bank, Area C",yes,,land of an ISO entry
+PS,"West Bank, Areas A and B",yes,,land of an ISO entry
+PS,Gaza Strip east of the Yellow Line,yes,,land of an ISO entry
+PS,Gaza Strip west of the Yellow Line,yes,,land of an ISO entry
+,14-Mile Area (Kiir / Bahr al-Arab),yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Joda (Joudat al-Fakhar),yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Jebel Megeinis,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Kaka town area,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Renk county border strip,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Sudan-South Sudan Safe Demilitarized Border Zone,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Rukwanzi Island,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Kuthi valley,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Doklam,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Western Haa and the Chumbi salient,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,"Beyul Khenpajong, Menchuma and Chagdzom",yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Islands in the Yalu and Tumen,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Al-Fashaga,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Other west-bank pockets of the Danube,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Nagorno-Karabakh and the districts around it,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,Hatay,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,Saudi-Kuwaiti Partitioned Zone,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,Kyrgyz-Tajik border areas of the Fergana Valley,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,Gabon-Equatorial Guinea land border at Ebebiyín and Médouneu,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,Oyster Pond,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,"Donetsk Oblast, Russian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,"Donetsk Oblast, Ukrainian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,Luhansk Oblast,yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,"Kherson Oblast, Russian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,"Kherson Oblast, Ukrainian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,"Zaporizhzhia Oblast, Russian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,"Zaporizhzhia Oblast, Ukrainian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,Kinburn Peninsula,yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,Snihurivka area,yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
+,Yap State,yes,,one rule over many units (Q015)
+,Chuuk State,yes,,one rule over many units (Q015)
+,Pohnpei State,yes,,one rule over many units (Q015)
+,Kosrae,yes,,one rule over many units (Q015)
+,Central Papua,yes,,one rule over many units (Q015)
+,Highland Papua,yes,,one rule over many units (Q015)
+,South Papua,yes,,one rule over many units (Q015)
+,St. Martin's Island,yes,,entry rule read otherwise or unknown to us: to be checked
+,Torres Strait Island Region,yes,,entry rule read otherwise or unknown to us: to be checked
+,Maekel Region (Asmara),yes,,entry rule read otherwise or unknown to us: to be checked
+,Riau Islands,yes,,entry rule read otherwise or unknown to us: to be checked
+,Andaman and Nicobar Islands,yes,,entry rule read otherwise or unknown to us: to be checked
+,Nicobar Islands,yes,,entry rule read otherwise or unknown to us: to be checked
+,North Sentinel Island,yes,,entry rule read otherwise or unknown to us: to be checked
+,Guadalupe Island (Mexico),yes,,entry rule read otherwise or unknown to us: to be checked
+,Savanes Region,yes,,entry rule read otherwise or unknown to us: to be checked
+,"Sool, Sanaag and Cayn (North Eastern State)",yes,,claim or outline read otherwise: to be checked
+,Pechory district (Petserimaa),yes,,claim or outline read otherwise: to be checked
