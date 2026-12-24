@@ -1,0 +1,58 @@
+area_id,edge
+abkhazia,GADM GEO.1_1
+abu-musa,GADM IRN.11.1_1
+abyei,GADM SDN.17.1_1; data/custom-geometries: abyei
+akrotiri-dhekelia,GADM XAD
+aksai-chin,GADM Z03
+armistice-no-mans-lands,"data/custom-geometries: armistice-no-mans-lands, mount-scopus-enclave"
+artsvashen,data/custom-geometries: artsvashen
+arunachal-pradesh,GADM Z07
+azad-kashmir,GADM Z06.1_1
+baikonur,data/custom-geometries: baikonur
+belize-guatemala-claim,data/custom-geometries: belize-south-of-sibun
+bir-tawil,data/custom-geometries: bir-tawil
+ceuta,GADM ESP.7.1_1
+crimea,GADM UKR.4_1 UKR.20_1
+cyprus-buffer-zone,data/custom-geometries: cyprus-buffer-zone
+demchok,data/custom-geometries: demchok
+east-jerusalem,data/custom-geometries: east-jerusalem
+essequibo,data/custom-geometries: essequibo
+ghajar,data/custom-geometries: ghajar
+gilgit-baltistan,GADM Z06.6_1
+golan-heights,"GADM ISR.1_1; data/custom-geometries: shebaa-farms, golan-heights-north"
+gornja-siga,data/custom-geometries: gornja-siga
+guantanamo-bay,data/custom-geometries: guantanamo-bay
+halaib-triangle,data/custom-geometries: halaib-triangle
+hatay,GADM TUR.37_1
+ilemi-triangle,data/custom-geometries: ilemi-triangle
+indian-jammu-kashmir-ladakh,GADM Z01; data/custom-geometries: siachen
+junagadh,data/custom-geometries: junagadh
+kafia-kingi,data/custom-geometries: kafia-kingi
+kalapani,data/custom-geometries: kalapani
+karki,data/custom-geometries: karki
+kinmen-matsu,GADM TWN.1_1; data/custom-geometries: kinmen-matsu-islets
+koalou,data/custom-geometries: koalou
+korean-dmz,data/custom-geometries: korean-dmz
+kosovo,GADM XKO
+kuril-islands,"data/custom-geometries: kuril-islands, kuril-islets"
+lawa-headwaters,data/custom-geometries: lawa-headwaters
+melilla,GADM ESP.7.2_1
+migingo,data/custom-geometries: migingo
+moldovan-held-left-bank,data/custom-geometries: moldovan-held-left-bank
+northern-cyprus,data/custom-geometries: northern-cyprus
+paracel-islands,GADM XPI
+rincon-de-artigas,data/custom-geometries: rincon-de-artigas
+shaksgam,outline in GADM 4.1 unit Z02 (inputs/large_uninhabited.csv)
+somaliland,data/custom-geometries: somaliland
+south-ossetia,data/custom-geometries: south-ossetia
+tigri,data/custom-geometries: tigri
+transnistria,GADM MDA.36_1 MDA.4_1
+tunbs,GADM IRN.11.7_1 IRN.11.12_1
+undof-zone,data/custom-geometries: undof-zone
+western-sahara-moroccan-controlled,data/custom-geometries: western-sahara-moroccan-controlled
+demchok-china,"the Line of Actual Control and the claim line of India; not drawn yet"
+spratly-vietnam,shores of the features it holds; GADM XSP has the group undivided
+spratly-philippines,shores of the features it holds; GADM XSP has the group undivided
+spratly-china,shores of the features it holds; GADM XSP has the group undivided
+spratly-malaysia,shores of the features it holds; GADM XSP has the group undivided
+spratly-taiwan,shores of the features it holds; GADM XSP has the group undivided

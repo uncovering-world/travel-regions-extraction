@@ -5,7 +5,16 @@ area/abkhazia,claimants,GE
 area/abkhazia,line,yes
 area/abkhazia,zone,no
 area/abkhazia,owner,-
+area/abkhazia,act,GE 2026-09-18
+area/abkhazia,act,GE 2025-02-15
+area/abkhazia,act,GE 2022-03-15
+area/abkhazia,act,GE 2021-01-26
 area/abkhazia,area_km2,0
+area/abkhazia,rule,permit
+area/abkhazia,in_force,unknown
+area/abkhazia,since,1993
+area/abkhazia,unit,unknown
+area/abkhazia,people,unknown
 area/abu-musa,civilians,yes
 area/abu-musa,holder,IR
 area/abu-musa,claimants,AE
@@ -212,6 +221,11 @@ area/arunachal-pradesh,act,CN 2025-11-25
 area/arunachal-pradesh,act,CN 2026-04-10
 area/arunachal-pradesh,act,CN 2026-08-10
 area/arunachal-pradesh,area_km2,0
+area/arunachal-pradesh,rule,permit
+area/arunachal-pradesh,in_force,unknown
+area/arunachal-pradesh,since,1958
+area/arunachal-pradesh,unit,unknown
+area/arunachal-pradesh,people,unknown
 area/aves-island,civilians,no
 area/aves-island,holder,VE
 area/aves-island,claimants,unknown
@@ -288,6 +302,11 @@ area/baikonur,zone,no
 area/baikonur,owner,another_state
 area/baikonur,act,KZ 2021-06-10
 area/baikonur,area_km2,0
+area/baikonur,rule,permit
+area/baikonur,in_force,yes
+area/baikonur,since,1995
+area/baikonur,unit,top
+area/baikonur,people,unknown
 area/baikonur-dalny-water-intake,civilians,unknown
 area/baikonur-dalny-water-intake,holder,unknown
 area/baikonur-dalny-water-intake,claimants,unknown
@@ -515,7 +534,15 @@ area/crimea,line,yes
 area/crimea,zone,no
 area/crimea,owner,-
 area/crimea,act,UA 2026-03-16
+area/crimea,act,UA 2025-03-26
+area/crimea,act,UA 2024-06-26
+area/crimea,act,UA 2021-08-25
 area/crimea,area_km2,0
+area/crimea,rule,permit
+area/crimea,in_force,unknown
+area/crimea,since,2014
+area/crimea,unit,unknown
+area/crimea,people,unknown
 area/croatia-serbia-danube-pockets,civilians,unknown
 area/croatia-serbia-danube-pockets,holder,RS
 area/croatia-serbia-danube-pockets,claimants,HR
@@ -542,7 +569,7 @@ area/david-gareja,zone,no
 area/david-gareja,owner,-
 area/david-gareja,area_km2,0
 area/demchok,civilians,yes
-area/demchok,holder,split
+area/demchok,holder,IN
 area/demchok,claimants,CN IN
 area/demchok,line,yes
 area/demchok,zone,no
@@ -552,6 +579,17 @@ area/demchok,act,CN 2026-10-13
 area/demchok,act,IN 2025-01-03
 area/demchok,act,IN 2026-10-13
 area/demchok,area_km2,0
+area/demchok-china,civilians,yes
+area/demchok-china,holder,CN
+area/demchok-china,claimants,CN IN
+area/demchok-china,line,yes
+area/demchok-china,zone,no
+area/demchok-china,owner,-
+area/demchok-china,act,CN 2023-12-13
+area/demchok-china,act,CN 2026-10-13
+area/demchok-china,act,IN 2025-01-03
+area/demchok-china,act,IN 2026-10-13
+area/demchok-china,area_km2,0
 area/diego-garcia,civilians,no
 area/diego-garcia,holder,GB
 area/diego-garcia,claimants,MU
@@ -888,6 +926,10 @@ area/golan-heights,line,yes
 area/golan-heights,zone,no
 area/golan-heights,owner,-
 area/golan-heights,act,SY 2026-08-11
+area/golan-heights,act,SY 2026-08-11
+area/golan-heights,act,SY 2025-05-26
+area/golan-heights,act,SY 2020
+area/golan-heights,act,SY 2019-03-22
 area/golan-heights,area_km2,0
 area/gornja-siga,civilians,no
 area/gornja-siga,holder,HR
@@ -1170,6 +1212,11 @@ area/kinmen-matsu,owner,-
 area/kinmen-matsu,act,CN 2025-09-24
 area/kinmen-matsu,act,CN 2026-08-05
 area/kinmen-matsu,area_km2,0
+area/kinmen-matsu,rule,permit
+area/kinmen-matsu,in_force,yes
+area/kinmen-matsu,since,2015
+area/kinmen-matsu,unit,top
+area/kinmen-matsu,people,unknown
 area/klek-skolj,civilians,no
 area/klek-skolj,holder,HR
 area/klek-skolj,claimants,BA
@@ -1209,6 +1256,11 @@ area/kosovo,owner,-
 area/kosovo,act,RS 2024-06-28
 area/kosovo,act,RS 2026-10-21
 area/kosovo,area_km2,0
+area/kosovo,rule,permit
+area/kosovo,in_force,unknown
+area/kosovo,since,2008
+area/kosovo,unit,unknown
+area/kosovo,people,unknown
 area/kosovo-montenegro-border,civilians,unknown
 area/kosovo-montenegro-border,holder,unknown
 area/kosovo-montenegro-border,claimants,unknown
@@ -1475,6 +1527,8 @@ area/migingo,line,yes
 area/migingo,zone,no
 area/migingo,owner,-
 area/migingo,act,KE 2025-12-17
+area/migingo,act,KE 2025-12
+area/migingo,act,KE 2017-07-12
 area/migingo,area_km2,0
 area/minerva-reefs,civilians,no
 area/minerva-reefs,holder,unknown
@@ -1583,6 +1637,11 @@ area/northern-cyprus,act,CY 2025-07-22
 area/northern-cyprus,act,CY 2026-07-15
 area/northern-cyprus,act,CY 2026-09-29
 area/northern-cyprus,area_km2,0
+area/northern-cyprus,rule,permit
+area/northern-cyprus,in_force,unknown
+area/northern-cyprus,since,1983
+area/northern-cyprus,unit,unknown
+area/northern-cyprus,people,unknown
 area/ntem-island,civilians,unknown
 area/ntem-island,holder,unknown
 area/ntem-island,claimants,CM GQ
@@ -1719,6 +1778,7 @@ area/rincon-de-artigas,line,yes
 area/rincon-de-artigas,zone,no
 area/rincon-de-artigas,owner,-
 area/rincon-de-artigas,act,UY 2025-06
+area/rincon-de-artigas,act,UY 2025-06-11
 area/rincon-de-artigas,area_km2,0
 area/roc-legacy-claims,civilians,unknown
 area/roc-legacy-claims,holder,unknown
@@ -1937,6 +1997,11 @@ area/somaliland,owner,-
 area/somaliland,act,SO 2025-12-26
 area/somaliland,act,SO 2026-04-16
 area/somaliland,area_km2,0
+area/somaliland,rule,permit
+area/somaliland,in_force,unknown
+area/somaliland,since,1991
+area/somaliland,unit,unknown
+area/somaliland,people,unknown
 area/sool-sanaag-cayn,civilians,yes
 area/sool-sanaag-cayn,holder,SO
 area/sool-sanaag-cayn,claimants,somaliland
@@ -1978,7 +2043,16 @@ area/south-ossetia,claimants,GE
 area/south-ossetia,line,yes
 area/south-ossetia,zone,no
 area/south-ossetia,owner,-
+area/south-ossetia,act,GE 2026-09-18
+area/south-ossetia,act,GE 2022-04-11
+area/south-ossetia,act,GE 2021-01-26
+area/south-ossetia,act,GE 2018-09-08
 area/south-ossetia,area_km2,0
+area/south-ossetia,rule,permit
+area/south-ossetia,in_force,unknown
+area/south-ossetia,since,2008
+area/south-ossetia,unit,unknown
+area/south-ossetia,people,unknown
 area/southern-patagonian-ice-field,civilians,unknown
 area/southern-patagonian-ice-field,holder,unknown
 area/southern-patagonian-ice-field,claimants,AR CL
@@ -1986,27 +2060,111 @@ area/southern-patagonian-ice-field,line,no
 area/southern-patagonian-ice-field,zone,no
 area/southern-patagonian-ice-field,owner,-
 area/southern-patagonian-ice-field,area_km2,0
-area/spratly-islands,civilians,yes
-area/spratly-islands,holder,split
-area/spratly-islands,claimants,CN TW VN
-area/spratly-islands,line,yes
-area/spratly-islands,zone,no
-area/spratly-islands,owner,-
-area/spratly-islands,act,CN 2022-04-27
-area/spratly-islands,act,CN 2025-07-11
-area/spratly-islands,act,CN 2026-07-12
-area/spratly-islands,act,CN 2026-07-12
-area/spratly-islands,act,MY 2024-10
-area/spratly-islands,act,PH 2020-03-06
-area/spratly-islands,act,PH 2025-06-27
-area/spratly-islands,act,PH 2026-03-26
-area/spratly-islands,act,TW 2022-04-28
-area/spratly-islands,act,TW 2026-07-21
-area/spratly-islands,act,VN 2020-03-30
-area/spratly-islands,act,VN 2023-06
-area/spratly-islands,act,VN 2023-08-31
-area/spratly-islands,act,VN 2026-05-14
-area/spratly-islands,area_km2,0
+area/spratly-vietnam,civilians,yes
+area/spratly-vietnam,holder,VN
+area/spratly-vietnam,claimants,CN MY PH TW VN
+area/spratly-vietnam,line,yes
+area/spratly-vietnam,zone,no
+area/spratly-vietnam,owner,-
+area/spratly-vietnam,act,CN 2022-04-27
+area/spratly-vietnam,act,CN 2025-07-11
+area/spratly-vietnam,act,CN 2026-07-12
+area/spratly-vietnam,act,CN 2026-07-12
+area/spratly-vietnam,act,MY 2024-10
+area/spratly-vietnam,act,PH 2020-03-06
+area/spratly-vietnam,act,PH 2025-06-27
+area/spratly-vietnam,act,PH 2026-03-26
+area/spratly-vietnam,act,TW 2022-04-28
+area/spratly-vietnam,act,TW 2026-07-21
+area/spratly-vietnam,act,VN 2020-03-30
+area/spratly-vietnam,act,VN 2023-06
+area/spratly-vietnam,act,VN 2023-08-31
+area/spratly-vietnam,act,VN 2026-05-14
+area/spratly-vietnam,area_km2,0
+area/spratly-philippines,civilians,yes
+area/spratly-philippines,holder,PH
+area/spratly-philippines,claimants,CN MY PH TW VN
+area/spratly-philippines,line,yes
+area/spratly-philippines,zone,no
+area/spratly-philippines,owner,-
+area/spratly-philippines,act,CN 2022-04-27
+area/spratly-philippines,act,CN 2025-07-11
+area/spratly-philippines,act,CN 2026-07-12
+area/spratly-philippines,act,CN 2026-07-12
+area/spratly-philippines,act,MY 2024-10
+area/spratly-philippines,act,PH 2020-03-06
+area/spratly-philippines,act,PH 2025-06-27
+area/spratly-philippines,act,PH 2026-03-26
+area/spratly-philippines,act,TW 2022-04-28
+area/spratly-philippines,act,TW 2026-07-21
+area/spratly-philippines,act,VN 2020-03-30
+area/spratly-philippines,act,VN 2023-06
+area/spratly-philippines,act,VN 2023-08-31
+area/spratly-philippines,act,VN 2026-05-14
+area/spratly-philippines,area_km2,0
+area/spratly-china,civilians,unknown
+area/spratly-china,holder,CN
+area/spratly-china,claimants,CN PH TW VN
+area/spratly-china,line,yes
+area/spratly-china,zone,no
+area/spratly-china,owner,-
+area/spratly-china,act,CN 2022-04-27
+area/spratly-china,act,CN 2025-07-11
+area/spratly-china,act,CN 2026-07-12
+area/spratly-china,act,CN 2026-07-12
+area/spratly-china,act,MY 2024-10
+area/spratly-china,act,PH 2020-03-06
+area/spratly-china,act,PH 2025-06-27
+area/spratly-china,act,PH 2026-03-26
+area/spratly-china,act,TW 2022-04-28
+area/spratly-china,act,TW 2026-07-21
+area/spratly-china,act,VN 2020-03-30
+area/spratly-china,act,VN 2023-06
+area/spratly-china,act,VN 2023-08-31
+area/spratly-china,act,VN 2026-05-14
+area/spratly-china,area_km2,0
+area/spratly-malaysia,civilians,unknown
+area/spratly-malaysia,holder,MY
+area/spratly-malaysia,claimants,CN MY PH TW VN
+area/spratly-malaysia,line,yes
+area/spratly-malaysia,zone,no
+area/spratly-malaysia,owner,-
+area/spratly-malaysia,act,CN 2022-04-27
+area/spratly-malaysia,act,CN 2025-07-11
+area/spratly-malaysia,act,CN 2026-07-12
+area/spratly-malaysia,act,CN 2026-07-12
+area/spratly-malaysia,act,MY 2024-10
+area/spratly-malaysia,act,PH 2020-03-06
+area/spratly-malaysia,act,PH 2025-06-27
+area/spratly-malaysia,act,PH 2026-03-26
+area/spratly-malaysia,act,TW 2022-04-28
+area/spratly-malaysia,act,TW 2026-07-21
+area/spratly-malaysia,act,VN 2020-03-30
+area/spratly-malaysia,act,VN 2023-06
+area/spratly-malaysia,act,VN 2023-08-31
+area/spratly-malaysia,act,VN 2026-05-14
+area/spratly-malaysia,area_km2,0
+area/spratly-taiwan,civilians,unknown
+area/spratly-taiwan,holder,TW
+area/spratly-taiwan,claimants,CN PH TW VN
+area/spratly-taiwan,line,yes
+area/spratly-taiwan,zone,no
+area/spratly-taiwan,owner,-
+area/spratly-taiwan,act,CN 2022-04-27
+area/spratly-taiwan,act,CN 2025-07-11
+area/spratly-taiwan,act,CN 2026-07-12
+area/spratly-taiwan,act,CN 2026-07-12
+area/spratly-taiwan,act,MY 2024-10
+area/spratly-taiwan,act,PH 2020-03-06
+area/spratly-taiwan,act,PH 2025-06-27
+area/spratly-taiwan,act,PH 2026-03-26
+area/spratly-taiwan,act,TW 2022-04-28
+area/spratly-taiwan,act,TW 2026-07-21
+area/spratly-taiwan,act,VN 2020-03-30
+area/spratly-taiwan,act,VN 2023-06
+area/spratly-taiwan,act,VN 2023-08-31
+area/spratly-taiwan,act,VN 2026-05-14
+area/spratly-taiwan,area_km2,0
 area/strovilia,civilians,yes
 area/strovilia,holder,northern-cyprus
 area/strovilia,claimants,CY
@@ -2137,6 +2295,11 @@ area/transnistria,owner,-
 area/transnistria,act,MD 2018-06-22
 area/transnistria,act,MD 2026-04-16
 area/transnistria,area_km2,0
+area/transnistria,rule,permit
+area/transnistria,in_force,yes
+area/transnistria,since,1992
+area/transnistria,unit,other
+area/transnistria,people,unknown
 area/transnistria-security-zone,civilians,yes
 area/transnistria-security-zone,holder,unknown
 area/transnistria-security-zone,claimants,unknown
@@ -2384,11 +2547,6 @@ rule/co-san-andres,in_force,yes
 rule/co-san-andres,since,1991
 rule/co-san-andres,unit,top
 rule/co-san-andres,people,unknown
-rule/cy-northern-cyprus,rule,permit
-rule/cy-northern-cyprus,in_force,unknown
-rule/cy-northern-cyprus,since,1983
-rule/cy-northern-cyprus,unit,unknown
-rule/cy-northern-cyprus,people,unknown
 rule/de-busingen,rule,none
 rule/de-busingen,in_force,unknown
 rule/de-busingen,since,1967
@@ -2474,16 +2632,6 @@ rule/fr-clipperton,in_force,yes
 rule/fr-clipperton,since,2023
 rule/fr-clipperton,unit,detached
 rule/fr-clipperton,people,no
-rule/ge-abkhazia,rule,permit
-rule/ge-abkhazia,in_force,unknown
-rule/ge-abkhazia,since,1993
-rule/ge-abkhazia,unit,unknown
-rule/ge-abkhazia,people,unknown
-rule/ge-south-ossetia,rule,permit
-rule/ge-south-ossetia,in_force,unknown
-rule/ge-south-ossetia,since,2008
-rule/ge-south-ossetia,unit,unknown
-rule/ge-south-ossetia,people,unknown
 rule/gr-aegean-express-visa-islands,rule,permit
 rule/gr-aegean-express-visa-islands,in_force,unknown
 rule/gr-aegean-express-visa-islands,since,2024
@@ -2509,11 +2657,6 @@ rule/in-andaman-nicobar,in_force,yes
 rule/in-andaman-nicobar,since,1963
 rule/in-andaman-nicobar,unit,top
 rule/in-andaman-nicobar,people,unknown
-rule/in-arunachal-pradesh,rule,permit
-rule/in-arunachal-pradesh,in_force,unknown
-rule/in-arunachal-pradesh,since,1958
-rule/in-arunachal-pradesh,unit,unknown
-rule/in-arunachal-pradesh,people,unknown
 rule/in-ladakh-pap-areas,rule,permit
 rule/in-ladakh-pap-areas,in_force,unknown
 rule/in-ladakh-pap-areas,since,1958
@@ -2619,11 +2762,6 @@ rule/kr-yangyang-groups,in_force,unknown
 rule/kr-yangyang-groups,since,unknown
 rule/kr-yangyang-groups,unit,unknown
 rule/kr-yangyang-groups,people,unknown
-rule/kz-baikonur,rule,permit
-rule/kz-baikonur,in_force,yes
-rule/kz-baikonur,since,1995
-rule/kz-baikonur,unit,top
-rule/kz-baikonur,people,unknown
 rule/la-golden-triangle-sez,rule,permit
 rule/la-golden-triangle-sez,in_force,unknown
 rule/la-golden-triangle-sez,since,2010
@@ -2639,11 +2777,6 @@ rule/ly-eastern-libya,in_force,unknown
 rule/ly-eastern-libya,since,2014
 rule/ly-eastern-libya,unit,other
 rule/ly-eastern-libya,people,unknown
-rule/md-transnistria,rule,permit
-rule/md-transnistria,in_force,yes
-rule/md-transnistria,since,1992
-rule/md-transnistria,unit,other
-rule/md-transnistria,people,unknown
 rule/mh-kwajalein,rule,permit
 rule/mh-kwajalein,in_force,yes
 rule/mh-kwajalein,since,1964
@@ -2714,11 +2847,6 @@ rule/pt-madeira,in_force,unknown
 rule/pt-madeira,since,unknown
 rule/pt-madeira,unit,unknown
 rule/pt-madeira,people,unknown
-rule/rs-kosovo,rule,permit
-rule/rs-kosovo,in_force,unknown
-rule/rs-kosovo,since,2008
-rule/rs-kosovo,unit,unknown
-rule/rs-kosovo,people,unknown
 rule/ru-72h-ferry-cruise,rule,permit
 rule/ru-72h-ferry-cruise,in_force,unknown
 rule/ru-72h-ferry-cruise,since,2009
@@ -2794,21 +2922,11 @@ rule/sj-jan-mayen,in_force,yes
 rule/sj-jan-mayen,since,1962
 rule/sj-jan-mayen,unit,detached
 rule/sj-jan-mayen,people,no
-rule/sj-svalbard,rule,permit
-rule/sj-svalbard,in_force,unknown
-rule/sj-svalbard,since,1925
-rule/sj-svalbard,unit,unknown
-rule/sj-svalbard,people,unknown
 rule/so-puntland,rule,permit
 rule/so-puntland,in_force,yes
 rule/so-puntland,since,2025
 rule/so-puntland,unit,top
 rule/so-puntland,people,unknown
-rule/so-somaliland,rule,permit
-rule/so-somaliland,in_force,unknown
-rule/so-somaliland,since,1991
-rule/so-somaliland,unit,unknown
-rule/so-somaliland,people,unknown
 rule/sy-aanes,rule,permit
 rule/sy-aanes,in_force,no
 rule/sy-aanes,since,2013
@@ -2829,11 +2947,6 @@ rule/tm-restricted-zones,in_force,unknown
 rule/tm-restricted-zones,since,unknown
 rule/tm-restricted-zones,unit,other
 rule/tm-restricted-zones,people,unknown
-rule/tw-kinmen,rule,permit
-rule/tw-kinmen,in_force,yes
-rule/tw-kinmen,since,2015
-rule/tw-kinmen,unit,top
-rule/tw-kinmen,people,unknown
 rule/tw-matsu,rule,permit
 rule/tw-matsu,in_force,yes
 rule/tw-matsu,since,2015
@@ -2849,11 +2962,6 @@ rule/tz-zanzibar,in_force,yes
 rule/tz-zanzibar,since,1972
 rule/tz-zanzibar,unit,top
 rule/tz-zanzibar,people,unknown
-rule/ua-crimea,rule,permit
-rule/ua-crimea,in_force,unknown
-rule/ua-crimea,since,2014
-rule/ua-crimea,unit,unknown
-rule/ua-crimea,people,unknown
 rule/um-minor-outlying-islands,rule,permit
 rule/um-minor-outlying-islands,in_force,unknown
 rule/um-minor-outlying-islands,since,unknown

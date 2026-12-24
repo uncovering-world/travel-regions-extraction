@@ -2,34 +2,31 @@
   "regions": 338,
   "regions_by_basis": {
     "ISO 3166-1 entry": 249,
+    "residents": 47,
     "entry rule": 37,
-    "residents": 31,
-    "registry": 16,
     "leased area held by the lessee": 2,
     "unclaimed land": 2,
     "large uninhabited claim": 1
   },
-  "regions_with_nothing_open": 337,
-  "regions_with_an_open_point": 1,
-  "special_places": 116,
+  "regions_with_nothing_open": 338,
+  "regions_with_an_open_point": 0,
+  "special_places": 121,
   "special_places_by_kind": {
-    "line_position": 40,
+    "line_position": 42,
     "paper_claim": 24,
-    "islets_for_maritime_zone": 16,
+    "islets_for_maritime_zone": 19,
     "lease_or_base": 12,
     "no_agreed_boundary": 11,
     "own_regime": 8,
     "occupied_or_annexed": 5
   },
   "markers": 117,
-  "gaps": 11,
+  "gaps": 66,
   "gaps_by_missing_fact": {
-    "who holds the area": 6,
-    "whether civilians live there": 4,
-    "since when it is held": 1
+    "whether civilians live there": 66
   },
-  "register_areas": 216,
-  "register_areas_linked": 72,
+  "register_areas": 221,
+  "register_areas_linked": 78,
   "registry_cells": 29,
   "registry_cells_not_tied_to_an_area": 0
 }

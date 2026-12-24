@@ -33,8 +33,11 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).** Today's rules applied to the facts of the first run give 78 of our 89 territories without an ISO entry (88%); ten of the 89 were entered because that run had found them, so the figure flatters.
 
-1. One register of rules (D096), after the [audit](reviews/2026-12-24-rules-audit.md) (input, not adopted). `experiments/stage1-list/to_facts.py` writes our tables in the format of step 3, fills in nothing, and lets `process/4-decide.py` decide: 310 of 321 places come out as in the edition. Of the other 11, seven lack a second year of acts in our tables (Abkhazia, South Ossetia, Crimea, the Golan Heights, the Lawa headwaters, Migingo, Rincón de Artigas; being collected), Demchok and the Spratly Islands are held in parts, Baikonur and Kinmen are territories already, filed as disputed places. The figure is not final: the edge (`line`) counts as known where the edition has drawn the place, and is unknown for 110 places that it has not.
-   Then: `4-decide.py` decides the edition and `run.py` loses its decisions; the rules of spec.md that `process/` lacks go into the register; spec.md points to it.
+1. One register of rules (D096), after the [audit](reviews/2026-12-24-rules-audit.md) (input, not adopted).
+   - Done, on the branch `one-rule-set`: `process/4-decide.py` alone decides the edition; `experiments/stage1-list/to_facts.py` gives it our tables, `run.py` only writes the answers down. Of 336 territories 333 stay. The Lawa headwaters and Rincón de Artigas become special places (D095: one year of acts and none found otherwise). Land held in parts is cut into the part of each holder (R048, `inputs/parts.csv`): Demchok gets a second territory, held by China; the Spratly Islands become two, held by Vietnam and by the Philippines, and three special places. That makes 338.
+   - To do before the branch goes to `main`: outlines of the new parts, the statements on the Spratly Islands filed under the parts (`data/state-positions/positions.csv`), a full build. Until then two tests fail on the branch, because the package is older than the list.
+   - To do: the rules of spec.md that `process/` lacks go into one page of rules there; spec.md and the pages point to it.
+   - Hand tables that still hold a judgement: `links.csv` (what lies inside what), `no_outline.csv`, `whole_named_unit` in the census.
 2. Mend what it finds; what is a choice goes to the owner.
 3. Two new independent runs from nothing, compared with each other and with the edition. Repeat 2 and 3 until they agree.
 4. The owner reviews the rules; release.
