@@ -31,6 +31,16 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Next step
 
+**Paused on 2026-12-24 until 2026-12-26, 16:00 Berlin (the account's weekly limit).** Everything is committed on the branch `one-rule-set`; `main` still has the consistent package of 336 territories. No helper or build is running. Go on here, in this order:
+
+1. Bring `process/` in line with decisions already made. First: a claim ends only by an explicit act in force (D068); `process/3-facts.md`, `claimants`, also accepts a government's statement (audit, finding 9a).
+2. One page of rules in `process/`; the pages, the skill `ctr-build` and spec.md point to it (D096).
+3. Replace the hand tables that still hold a judgement: `links.csv`, `no_outline.csv`, `whole_named_unit`.
+4. Outlines for `demchok-china`, `spratly-vietnam`, `spratly-philippines`; file the three statements on the Spratly Islands in `data/state-positions/positions.csv` under the parts; full build; numbers in the release page; then merge into `main`. Until then `test_package` and `test_state_positions` fail on the branch.
+5. Two independent runs from nothing, compared with each other and with the edition.
+
+The reasons and details:
+
 **Reproducibility comes first (D094).** Today's rules applied to the facts of the first run give 78 of our 89 territories without an ISO entry (88%); ten of the 89 were entered because that run had found them, so the figure flatters.
 
 1. One register of rules (D096), after the [audit](reviews/2026-12-24-rules-audit.md) (input, not adopted).
