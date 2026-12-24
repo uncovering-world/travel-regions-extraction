@@ -18,13 +18,14 @@ from collections import defaultdict
 
 LARGE_KM2 = 2500          # an uninhabited piece of claimed land becomes a territory from this size
 YEARS, ACTS = 10, 2       # a claim counts if its claimant acted in this many different years of the last ten
+STATES = 20               # an entry rule for citizens of listed states counts from this many states
 SILENT = "the claim is not kept up"                       # 8-build.py asks for these two
 EMPTY_ZONE = "a zone where nobody is known to live"
 SEARCHES = 3              # for the acts of a claimant, before "not found" is an answer
 A = {"civilians": {"yes", "no", "unknown"}, "line": {"yes", "no", "unknown"}, "zone": {"yes", "no", "unknown"},
      "holder": None, "claimants": None, "owner": None}
 B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "check", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown", "-"},
-     "since": None, "unit": {"top", "detached", "other", "unknown", "-"}, "people": {"yes", "no", "unknown", "-"}}
+     "since": None, "who": None, "unit": {"top", "detached", "other", "unknown", "-"}, "people": {"yes", "no", "unknown", "-"}}
 
 
 def load(path: str) -> tuple[dict, list[str]]:
@@ -36,6 +37,8 @@ def load(path: str) -> tuple[dict, list[str]]:
             allowed = {**A, **B}.get(field, set() if field not in ("act", "area_km2") else None)
             if allowed is not None and value not in allowed:
                 errors.append(f"{r['place']}: {field} = {value!r}")
+            if field == "who" and not re.fullmatch(r"all|own|\d+|unknown|-", value):
+                errors.append(f"{r['place']}: who = {value!r}")
             if field == "act" and not re.fullmatch(r"\S.* \d{4}(-\d\d){0,2}", value):
                 errors.append(f"{r['place']}: act = {value!r}")
     for place, f in facts.items():
@@ -117,6 +120,9 @@ def decide(f: dict, year: int) -> tuple[str, str]:
             return place
     if one("rule") in ("", "none", "unknown") or one("in_force") != "yes":
         return "no", "no entry rule of its own in force"
+    who = one("who")
+    if who not in ("all", "own") and not (who.isdigit() and int(who) >= STATES):
+        return "no", "the entry rule concerns the citizens of a few states only, or whom it concerns is unknown"
     began = re.search(r"\d{4}", one("since"))
     if not began or int(began.group()) >= year:
         return "no", "the entry rule is younger than a year or its beginning is unknown"

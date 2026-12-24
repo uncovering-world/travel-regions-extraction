@@ -37,7 +37,7 @@ def world(d: Path):
     table(d / "facts.csv", "place,field,value,source_url,quote,doubt",
           *fact("Strip", civilians="yes", holder="AA", claimants="AA BB", line="yes", owner="-", zone="no"),
           ["Strip", "act", "BB 2028", "", "", ""], ["Strip", "act", "BB 2029", "", "", ""],
-          *fact("Town", rule="permit", in_force="yes", since="2001", unit="detached", people="yes"))
+          *fact("Town", rule="permit", who="all", in_force="yes", since="2001", unit="detached", people="yes"))
     table(d / "names.csv", "territory,name,country,source_url,doubt", ["AA", "A", "AA", "", ""], ["BB", "B", "BB", "", ""],
           ["Strip", "Strip", "none", "", ""], ["Town", "Town", "AA", "", ""])
     table(d / "votes.csv", "place,resolution,date,owner,state,vote,source_url", ["Strip", "1", "2020-01-01", "BB", "CC", "yes", ""],

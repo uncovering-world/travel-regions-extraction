@@ -14,7 +14,7 @@ REPO = HERE.parents[1]
 spec = importlib.util.spec_from_file_location("decide", REPO / "process" / "4-decide.py")
 step = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(step)
-FIELDS = ["civilians", "holder", "claimants", "line", "owner", "zone", "rule", "in_force", "since", "unit"]
+FIELDS = ["civilians", "holder", "claimants", "line", "owner", "zone", "rule", "who", "in_force", "since", "unit"]
 
 
 def main() -> None:

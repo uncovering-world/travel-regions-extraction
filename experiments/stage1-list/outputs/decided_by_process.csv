@@ -93,7 +93,7 @@ area/kalapani,territory,"claimed by NP, and people live there",True
 area/kangwane-ingwavuma,no,nobody can draw its edge; the land stays with its holder,False
 area/karki,territory,"claimed by AZ, and people live there",True
 area/kherson-occupied,no,nobody can draw its edge; the land stays with its holder,False
-area/kinmen-matsu,territory,"claimed by CN, and people live there",True
+area/kinmen-matsu,inside,land of TW,True
 area/klek-skolj,no,nobody can draw its edge; the land stays with its holder,False
 area/koalou,territory,"a zone of its own, and people live there",True
 area/kokkina,inside,land of northern-cyprus,False
@@ -221,13 +221,13 @@ area/yalu-tumen-islands,no,nobody can draw its edge; the land stays with its hol
 area/yenga,no,nobody can draw its edge; the land stays with its holder,False
 area/zaporizhzhia-occupied,no,nobody can draw its edge; the land stays with its holder,False
 rule/au-aboriginal-land-permits,no,no entry rule of its own in force,False
-rule/au-ashmore-cartier,no,the entry rule is younger than a year or its beginning is unknown,False
+rule/au-ashmore-cartier,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/au-lord-howe-island,no,no entry rule of its own in force,False
-rule/au-macquarie-island,no,"it has an entry rule of its own, but nobody lives there",False
+rule/au-macquarie-island,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/au-torres-strait-protected-zone,no,no entry rule of its own in force,False
 rule/az-karabakh-east-zangezur,no,no entry rule of its own in force,False
-rule/az-nakhchivan,territory,entry rule of its own,True
-rule/bd-chittagong-hill-tracts,no,the entry rule is younger than a year or its beginning is unknown,False
+rule/az-nakhchivan,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",True
+rule/bd-chittagong-hill-tracts,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/bd-saint-martins-island,territory,entry rule of its own,True
 rule/bq-bonaire-saba-sint-eustatius,no,no entry rule of its own in force,False
 rule/br-fernando-de-noronha,no,no entry rule of its own in force,False
@@ -262,16 +262,16 @@ rule/fm-chuuk,territory,entry rule of its own,True
 rule/fm-kosrae,territory,entry rule of its own,True
 rule/fm-pohnpei,territory,entry rule of its own,True
 rule/fm-yap,territory,entry rule of its own,True
-rule/fr-clipperton,no,"it has an entry rule of its own, but nobody lives there",False
+rule/fr-clipperton,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/gr-aegean-express-visa-islands,no,no entry rule of its own in force,False
 rule/gr-mount-athos,territory,entry rule of its own,True
 rule/id-batam-bintan-karimun,no,no entry rule of its own in force,False
 rule/id-papua-surat-jalan,no,no entry rule of its own in force,False
-rule/in-andaman-nicobar,territory,entry rule of its own,True
+rule/in-andaman-nicobar,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",True
 rule/in-ladakh-pap-areas,no,no entry rule of its own in force,False
 rule/in-lakshadweep,territory,entry rule of its own,True
 rule/in-manipur,territory,entry rule of its own,True
-rule/in-minicoy-maldivians,territory,entry rule of its own,True
+rule/in-minicoy-maldivians,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",True
 rule/in-mizoram,territory,entry rule of its own,True
 rule/in-nagaland,territory,entry rule of its own,True
 rule/in-pap-partial-states,no,no entry rule of its own in force,False
@@ -292,10 +292,10 @@ rule/kr-yangyang-groups,no,no entry rule of its own in force,False
 rule/la-golden-triangle-sez,no,no entry rule of its own in force,False
 rule/lb-south-of-litani,no,no entry rule of its own in force,False
 rule/ly-eastern-libya,no,no entry rule of its own in force,False
-rule/mh-kwajalein,no,the entry rule does not cover a whole unit,False
+rule/mh-kwajalein,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/mm-wa-state,no,no entry rule of its own in force,False
 rule/mx-northern-border-zone,no,no entry rule of its own in force,False
-rule/mx-southern-border-tvr,no,the entry rule does not cover a whole unit,False
+rule/mx-southern-border-tvr,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/my-labuan,territory,entry rule of its own,True
 rule/my-sabah,territory,entry rule of its own,True
 rule/my-sarawak,territory,entry rule of its own,True
@@ -320,14 +320,14 @@ rule/sa-mecca,no,no entry rule of its own in force,False
 rule/sh-ascension,territory,entry rule of its own,True
 rule/sh-saint-helena,territory,entry rule of its own,True
 rule/sh-tristan-da-cunha,territory,entry rule of its own,True
-rule/sj-jan-mayen,no,"it has an entry rule of its own, but nobody lives there",False
+rule/sj-jan-mayen,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/so-puntland,territory,entry rule of its own,True
 rule/sy-aanes,no,no entry rule of its own in force,False
 rule/tg-savanes,territory,entry rule of its own,True
 rule/tj-gbao,territory,entry rule of its own,True
 rule/tm-restricted-zones,no,no entry rule of its own in force,False
-rule/tw-matsu,no,the entry rule does not cover a whole unit,False
-rule/tw-penghu,territory,entry rule of its own,True
+rule/tw-matsu,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
+rule/tw-penghu,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",True
 rule/tz-zanzibar,territory,entry rule of its own,True
 rule/um-minor-outlying-islands,no,no entry rule of its own in force,False
 rule/us-bcc-border-zone,no,no entry rule of its own in force,False

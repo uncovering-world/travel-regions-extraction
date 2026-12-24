@@ -93,7 +93,7 @@ def entry_rules() -> dict:
         unit = "other" if r["whole_named_unit"] == "no" else "top" if f.get("unit_level") == "top_level" \
             else "detached" if f.get("detached") in ("island", "exclave") and f.get("own_rule") == "own" \
             else "other" if f.get("unit_level") else "unknown"
-        out[r["id"]] = {"rule": ["none" if none else "permit"], "in_force": [(re.match(r"yes|no", f.get("in_force", "")) or ["unknown"])[0]],
+        out[r["id"]] = {"rule": ["none" if none else "permit"], "who": [f.get("who", "unknown")], "in_force": [(re.match(r"yes|no", f.get("in_force", "")) or ["unknown"])[0]],
                         "since": [str(min(years)) if years else "unknown"], "unit": [unit], "people": [f.get("people", "unknown")]}
     return out
 

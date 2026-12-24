@@ -29,7 +29,13 @@ Leave out:
 
 Land for which a treaty in force sets all claims aside is one place, whatever the claims overlap.
 
-**One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. (One exception, for land that its holders have agreed to treat as one unit: see `holder` in step 3.) If there is an edition before this one, keep its division: do not join or split its territories unless a fact about them has changed. Without one, a different division of land with the same holder and the same claimants is no error, because every point of view shows both the same. No two places overlap: if you know lists that cut the same land differently, take one cut and name the other in `doubt`. A part for which 6 is true is a place of its own, also inside another place, and the larger place is then the rest without it. Of an entry of `countries.csv`, list the parts for which something above is true, not the rest that remains. If the places together take in all land of an entry, the entry itself has no territory left; that is no error.
+**One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. (One exception, for land that its holders have agreed to treat as one unit: see `holder` in step 3.) If there is an edition before this one, keep its division: do not join or split its territories unless a fact about them has changed. Without one, a different division of land with the same holder and the same claimants is no error, because every point of view shows both the same. No two places overlap: if you know lists that cut the same land differently, take one cut and name the other in `doubt`. A part for which 6 is true is a place of its own, also inside another place, and the larger place is then the rest without it.
+
+Several units with a rule for 6 are one place if one and the same permission is valid in all of them, or if a source says that whoever was let into one may go on to the others without a new permission or check. Otherwise, also if no source says anything about it, each unit is a place of its own.
+
+A part of an entry of `countries.csv` with the same holder and the same claimants as the entry itself is no place of its own for 1 to 5, wherever it lies: whoever's side one takes, it goes with the entry.
+
+Of an entry of `countries.csv`, list the parts for which something above is true, not the rest that remains. If the places together take in all land of an entry, the entry itself has no territory left; that is no error.
 
 ## How to search
 

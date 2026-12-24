@@ -20,6 +20,7 @@ isla-portillos,Isla Portillos / Isla Calero northern tip,dispute resolved; outco
 israeli-held-southern-syria,Israeli-held positions in southern Syria beyond the 1974 zone (incl. Mount Hermon summit),the line is moving: a flag on the regions it touches; unsettled: held by Israel since 2024; active conflict
 israeli-posts-south-lebanon,Israeli-held points in south Lebanon,the line is moving: a flag on the regions it touches; unsettled: held by Israel (its forces prohibit expelled Lebanese civilians from returning) since 2025; active conflict
 kherson-occupied,Russian-occupied Kherson Oblast (left bank) and Kinburn Spit,the line is moving: a flag on the regions it touches; unsettled: held by Russia (the areas of Kherson region under Russian control) since 2022; active conflict
+kinmen-matsu,"Kinmen, Matsu and Wuqiu",covered by the ISO entry TW; de_facto_state
 kokkina,Kokkina (Erenköy) exclave,"part of the area northern-cyprus, with the same holder and claims; it goes with that area's region"
 kosovo-montenegro-border,"Kosovo-Montenegro border (Čakor, Kula)",dispute resolved; outcome taken over
 kyrgyz-tajik-border,Kyrgyzstan-Tajikistan border (Batken-Isfara sectors),dispute resolved; outcome taken over
@@ -50,9 +51,10 @@ western-sahara-moroccan-controlled,Western Sahara west of the berm,covered by th
 zaporizhzhia-occupied,Russian-occupied Zaporizhzhia Oblast,"the line is moving: a flag on the regions it touches; unsettled: held by Russia in the occupied part (Melitopol, Berdiansk, Enerhodar); Ukraine holds the city of Zaporizhzhia since 2022; active conflict"
 au-aboriginal-land-permits,"Australia Aboriginal land permits (NT land trusts, APY Lands SA, WA reserves) (class)","entry rule that does not make a region: permit_whole_territory, class_of_parcels"
 au-ashmore-cartier,Ashmore and Cartier Islands (Ashmore Reef Marine Park Sanctuary Zone; Cartier Island),"entry rule that does not make a region: permit_whole_territory, zone_or_band"
-au-macquarie-island,Macquarie Island (Macquarie Island Nature Reserve),"entry rule that does not make a region: permit_whole_territory, island; nobody lives there (R071)"
+au-macquarie-island,Macquarie Island (Macquarie Island Nature Reserve),"entry rule that does not make a region: permit_whole_territory, island"
 au-torres-strait-protected-zone,Torres Strait Protected Zone,"entry rule that does not make a region: visa_exemption, zone_or_band"
 az-karabakh-east-zangezur,"Azerbaijan 'liberated territories' (Shusha, Lachin, Aghdam, Fuzuli, Khojaly, Khankendi)","entry rule that does not make a region: permit_whole_territory, site_list"
+az-nakhchivan,Nakhchivan Autonomous Republic,"entry rule that does not make a region: visa_exemption, admin_unit"
 bd-chittagong-hill-tracts,"Chittagong Hill Tracts (Rangamati, Khagrachhari, Bandarban districts)","entry rule that does not make a region: permit_whole_territory, admin_unit"
 br-fernando-de-noronha,Fernando de Noronha,"entry rule that does not make a region: customs_or_tax_only, island"
 br-indigenous-lands,Brazil indigenous lands (class),"entry rule that does not make a region: permit_whole_territory, class_of_parcels"
@@ -75,11 +77,13 @@ es-canary-islands,Canary Islands,"entry rule that does not make a region: custom
 es-ceuta,Ceuta,"entry rule that does not make a region: visa_exemption, admin_unit"
 es-melilla,Melilla,"entry rule that does not make a region: visa_exemption, admin_unit"
 fi-aland,Åland,"entry rule that does not make a region: customs_or_tax_only, admin_unit"
-fr-clipperton,Clipperton Island,"entry rule that does not make a region: permit_whole_territory, island; nobody lives there (R071)"
+fr-clipperton,Clipperton Island,"entry rule that does not make a region: permit_whole_territory, island"
 gr-aegean-express-visa-islands,Greek Aegean islands 'express visa' for Turkish citizens,"entry rule that does not make a region: visa_requirement, site_list"
 id-batam-bintan-karimun,"Batam, Bintan and Karimun","entry rule that does not make a region: visa_exemption, site_list"
 id-papua-surat-jalan,Indonesian Papua interior (Surat Keterangan Jalan),"entry rule that does not make a region: permit_whole_territory, zone_or_band"
+in-andaman-nicobar,Andaman and Nicobar Islands,"entry rule that does not make a region: permit_whole_territory, admin_unit"
 in-ladakh-pap-areas,"Ladakh protected areas (Nubra, Pangong, Tso Moriri, Dah-Hanu etc.)","entry rule that does not make a region: permit_whole_territory, zone_or_band"
+in-minicoy-maldivians,Minicoy (Lakshadweep),"entry rule that does not make a region: visa_exemption, island"
 in-pap-partial-states,"India: protected areas in parts of Himachal Pradesh, Uttarakhand, Rajasthan, Jammu and Kashmir","entry rule that does not make a region: permit_whole_territory, zone_or_band"
 in-punjab-kerala-scheme-exclusion,Punjab and Kerala (excluded from India's Visa-on-Arrival for Pakistani seniors),"entry rule that does not make a region: visa_exemption, admin_unit"
 ir-kish,Kish Island Free Zone,"entry rule that does not make a region: visa_exemption, island"
@@ -109,10 +113,11 @@ ru-saatse-boot,Saatse Boot road (Värska-Ulitina),"entry rule that does not make
 ru-saimaa-canal,Saimaa Canal (Russian section),"entry rule that does not make a region: transit_only, zone_or_band"
 ru-zato-closed-cities,Russia closed cities (ZATO),"entry rule that does not make a region: permit_whole_territory, site_list"
 sa-mecca,Mecca (haram boundary),"entry rule that does not make a region: permit_whole_territory, site_list"
-sj-jan-mayen,Jan Mayen,"entry rule that does not make a region: permit_whole_territory, island; nobody lives there (R071)"
+sj-jan-mayen,Jan Mayen,"entry rule that does not make a region: permit_whole_territory, island"
 sy-aanes,North and East Syria (AANES/Rojava),"entry rule that does not make a region: own_visa_system, de_facto_territory"
 tm-restricted-zones,"Turkmenistan restricted border zones (Dashoguz, Kerki, Hazar, Serakhs, Serhetabat etc.)","entry rule that does not make a region: permit_whole_territory, zone_or_band"
 tw-matsu,Lienchiang County (Matsu),"entry rule that does not make a region: visa_exemption, admin_unit"
+tw-penghu,Penghu County,"entry rule that does not make a region: visa_exemption, admin_unit"
 um-minor-outlying-islands,"US Minor Outlying Islands (Midway, Wake, Johnston, Palmyra etc.)","entry rule that does not make a region: permit_whole_territory, class_of_parcels"
 us-bcc-border-zone,US Border Crossing Card zone,"entry rule that does not make a region: stay_limit, zone_or_band"
 vn-coastal-economic-zones,Vietnam coastal economic zones (legal class behind Phu Quoc),"entry rule that does not make a region: visa_exemption, class_of_parcels"
