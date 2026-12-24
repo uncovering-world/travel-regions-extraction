@@ -24,6 +24,8 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
+- **Must every claim be kept up (official acts in two of the last ten years), or only "paper claims" as now?** Recommended: every claim. 21 of the 24 territories never asked pass by the acts of the run from nothing. Three stand on the edge, one year being sure: Migingo (Kenya 2025), Rincón de Artigas (Uruguay 2025; the ministry's yearly report published in 2026 repeats the position, reported by Diario Uno), the Lawa headwaters (Suriname, [government page of 17 September 2021](https://gov.sr/gezamenlijke-aanpak-bij-grens-kwestie-suriname-en-frans-guyana/)). Each needs a full search.
+- After it, one at a time, from the audit: one entry rule over many units (4), what "the rest of the country" means (5), whether a government's statement ends a claim (9a), the size rule (10), the settling time (13), unclaimed land (15).
 - After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
@@ -32,7 +34,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).** Today's rules applied to the facts of the first run give 78 of our 89 territories without an ISO entry (88%); ten of the 89 were entered because that run had found them, so the figure flatters.
 
-1. Independent audit of the rules and the code: hardcoded cases, fitting, differences between `docs/spec.md` with `experiments/stage1-list/run.py` and the pages in `process/` with `4-decide.py`. Our edition and a run from nothing go through different code; one set of rules must make both.
+1. The rules and the code were audited ([report](reviews/2026-12-24-rules-audit.md), input, not adopted). Its main finding stands up: our edition (`run.py` with its hand tables and ten "kinds") and `process/` with `4-decide.py` are two different sets of rules, and the check that they agree filled in missing answers itself. To do: write the register as a `facts.csv` in the format of step 3 and let `4-decide.py` alone decide; no `kind`, no `links.csv` in the decision.
 2. Mend what it finds; what is a choice goes to the owner.
 3. Two new independent runs from nothing, compared with each other and with the edition. Repeat 2 and 3 until they agree.
 4. The owner reviews the rules; release.
