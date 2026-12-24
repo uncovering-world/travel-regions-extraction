@@ -9,7 +9,9 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 ## State of the candidate
 
 - The list is the 2026 edition's. New territories: Shaksgam (D089), southern Belize, the Tunbs and Ilemi (claims pressed, people live there), Puntland (its own entry rule, in force at the end of 2025 and still described so on 3 October 2026).
-- The package was built from the sources on 2026-12-24: **327 territories**. Macquarie Island, Clipperton Island and Jan Mayen went back to their countries (D091). It takes in the five areas that became special places on 2026-12-23: Ankoko Island, the Shebaa Farms, the Gazakh exclaves and La Güera (D090), and Sakteng (D071). The list has one entry more: Saint Helena's, which has no land of its own. The changed places were looked at on the map, and no territory has an unexplained fragment.
+- The package was built from the sources on 2026-12-24: **336 territories**. New since the morning: Gaza (D092), Hatay (D093), Savanes, the four states of Micronesia, the Andaman and Nicobar Islands, St. Martin's Island and Maekel (entry rules, R056). Zanzibar's ground is now the passport check. Two entries of ISO have no land of their own: Saint Helena's and Micronesia's. The changed places were looked at on the map; no territory has an unexplained fragment.
+- An islet that borders nothing now goes to the nearest territory of its country (reading of R064); before, 510 of them stood with the mainland's entry and 113 of Micronesia with nobody.
+- The release page with pictures: [docs/releases/2026.md](releases/2026.md).
 - Worked out and left without a territory, with the reason in the package's README: Ivangorod with Pechory, the north of the Bhutan–China border, al-Fashaga, the Durand Line, the Saudi–Emirati border.
 - The format is described in [schemas/political-territory-set](../schemas/political-territory-set/README.md), the build checks itself against it, and a small sample package stands beside it ([#46](https://github.com/uncovering-world/travel-regions-extraction/issues/46)). `view_XX` columns are gone, `views.csv` holds every view; `control.csv` says which areas taken by force are unsettled (R049); `areas.csv` gives areas.
 - News of October to December 2026, read on 2026-12-22 and 23: nothing changes the list. The UK–EU agreement on Gibraltar has applied provisionally since 15 July 2026 and does not make it part of Schengen; Gibraltar has an ISO entry anyway. South Sudan rejected recognising Somaliland (December 2025, repeated in January 2026). As far as a web search on 2026-12-22 showed, the UK–Mauritius treaty on Chagos and the French–Dutch border treaty on Saint Martin are not in force.
@@ -18,11 +20,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 ## Experiment at work
 
 - [from-nothing](../experiments/from-nothing/README.md): the run has ended (2026-12-24). All eight steps can be done, but the result is not ours: 87% of our special territories found, 69% of its own are in ours. The causes are named, scripts and pages are mended. Four new readers tried the new words of step 3 on 38 hard places: the same outcome for 36 (95%), [round 4](../experiments/rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing).
-- **Candidates for our own list that came out of it,** to be checked before the release:
-  - Supported by official pages opened on 2026-12-24 (St. Martin's Island: by a newspaper on the ministry's directive), to be entered: Savanes (Togo), the four states of Micronesia, the Andaman and Nicobar Islands, St. Martin's Island (Bangladesh), Maekel with Asmara (British advice: the province; Canadian: 25 km).
-  - Weak, left out unless a better source is found: Rodrigues, Torres Strait Island Region, Central, Highland and South Papua.
-  - No change: 14-Mile Area and Rukwanzi (fewer than two acts in ten years), Pechory (Estonia has said that it makes no claim); both readers agree.
-  - To correct: the ground for Zanzibar (a check of foreigners' passports, not insurance, R056), Grenada and Suriname in the recognition of Kosovo. To look at: the pockets beside Gornja Siga.
+- Its candidates for our own list are dealt with: entered as above; Rodrigues, Torres Strait and three Papuan provinces left out for want of a good source; Grenada and Suriname count as having withdrawn their recognition of Kosovo.
 
 ## Waiting for the owner
 
@@ -32,7 +30,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Next step
 
-1. Look once more at the news on 31 December: Puntland's entry rule, Kafia Kingi, the ceasefire talks in Ukraine.
+1. Look once more at the news on 31 December: Puntland's entry rule, Kafia Kingi, the ceasefire talks in Ukraine, and the bills in the Knesset on annexation and on the Oslo agreements (R072).
 2. After the release, additions that break no loader: special places with their shapes and holders, markers, Olivenza's outline (first), the table from the previous release ([#48](https://github.com/uncovering-world/travel-regions-extraction/issues/48)).
 
 ## Good to know

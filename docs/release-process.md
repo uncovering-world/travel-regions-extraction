@@ -129,7 +129,7 @@ Then look at every territory that is new or changed, whatever the checks say. Ne
 
 ### 13. Release
 
-When the checks pass, `make from-scratch` on a clean clone gives the committed package, and the owner has said to release: set `status` to `release` in `experiments/release-draft/build.py`, rebuild, commit, tag, and write the release notes from the "Known gaps" of the [package's README](../experiments/release-draft/README.md).
+When the checks pass, `make from-scratch` on a clean clone gives the committed package, and the owner has said to release: set `status` to `release` in `experiments/release-draft/build.py`, rebuild, draw the pictures (`python experiments/release-draft/pictures.py docs/releases/<year>`), commit, tag, and write the page `docs/releases/<year>.md` after the one of [2026](releases/2026.md), with the "Known gaps" of the [package's README](../experiments/release-draft/README.md).
 
 ## When a source has changed or gone
 

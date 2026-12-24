@@ -6,6 +6,12 @@ The partition is constructed in two stages from a **base substrate** (today GADM
 
 The current normative Stage 1 production profile is **`S1-core-v1`**, containing only **CR-W: proven hard territorial TravelDecision discontinuity**, subject to all five proof gates in spec R044. CR-J remains a well-defined normative candidate, not adopted. Undefined territorial/legal identity is excluded; P1/P2/P3 remain historical non-production experiment profiles. No final world partition is produced.
 
+## The 2026 edition
+
+![World map of the 89 political territories that have no ISO 3166-1 entry of their own](docs/releases/2026/map.png)
+
+336 political territories, a release candidate: [what is in it, why, and how sure it is](docs/releases/2026.md).
+
 ## Repository contents
 
 - `AGENTS.md` — invariants, skills and validation for coding agents;
@@ -26,7 +32,7 @@ The current normative Stage 1 production profile is **`S1-core-v1`**, containing
 
 Two ways in, one text for people and agents:
 
-- **From nothing**, knowing nothing about the project: start at [process/README.md](process/README.md) (agents: skill `ctr-build`). Steps 5 to 8 are written but not tested yet.
+- **From nothing**, knowing nothing about the project: start at [process/README.md](process/README.md) (agents: skill `ctr-build`). All eight steps were done once from the pages alone ([what came out](experiments/from-nothing/README.md)).
 - **From the tables that are here**, one command:
 
 ```bash
