@@ -83,8 +83,8 @@ The agent came to the end of all eight steps in five and a half hours (08:37 to 
 - **The Palestinian territories** are one territory in ours, although Israel holds Area C and part of the Gaza Strip, and R048 gives every part its own holder. The run has four territories there. `lists` counts them as "land of an ISO entry", so the 69% is too kind by these four.
 - 14-Mile Area, Rukwanzi, Pechory, the pockets beside Gornja Siga.
 
-**What was mended** (commit after this run): `4-decide.py` (land held in parts), `8-build.py` (recognition, leased land, claims that are not kept up), and the pages 2, 3, 5, 6, 7, 8 and the README, by the 43 points of the lead's `defects.md` and those of the helpers. The new words of step 3 are now tried by four new readers, two for each of 20 disputed places and 18 entry rules.
+**What was mended** (commit after this run): `4-decide.py` (land held in parts), `8-build.py` (recognition, leased land, claims that are not kept up), and the pages 2, 3, 5, 6, 7, 8 and the README, by the 43 points of the lead's `defects.md` and those of the helpers. The new words of step 3 were then tried by four new readers, see Status.
 
 ## Status
 
-The run has ended; the mended step 3 is under test since 2026-12-24.
+The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages have not been tried again.

@@ -17,11 +17,17 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Experiment at work
 
-- [from-nothing](../experiments/from-nothing/README.md): the run has ended (2026-12-24). All eight steps can be done, but the result is not ours: 87% of our special territories found, 69% of its own are in ours. The causes are named, scripts and pages are mended. Four new readers now try the new words of step 3 (`~/.cache/ctr-from-nothing/round4`, folders A1, A2, B1, B2; compare with `experiments/rule-agreement/compare_facts.py`).
-- **Candidates for our own list that came out of it,** to be checked before the release: Savanes (Togo), St. Martin's Island (Bangladesh), the states of Micronesia, the ground for Zanzibar (insurance separates nothing, R056), Area C and Gaza inside the Palestinian territories (R048), 14-Mile Area, Rukwanzi, Pechory, the pockets beside Gornja Siga; Grenada and Suriname in the recognition of Kosovo.
+- [from-nothing](../experiments/from-nothing/README.md): the run has ended (2026-12-24). All eight steps can be done, but the result is not ours: 87% of our special territories found, 69% of its own are in ours. The causes are named, scripts and pages are mended. Four new readers tried the new words of step 3 on 38 hard places: the same outcome for 36 (95%), [round 4](../experiments/rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing).
+- **Candidates for our own list that came out of it,** to be checked before the release:
+  - Supported by official pages opened on 2026-12-24 (St. Martin's Island: by a newspaper on the ministry's directive), to be entered: Savanes (Togo), the four states of Micronesia, the Andaman and Nicobar Islands, St. Martin's Island (Bangladesh), Maekel with Asmara (British advice: the province; Canadian: 25 km).
+  - Weak, left out unless a better source is found: Rodrigues, Torres Strait Island Region, Central, Highland and South Papua.
+  - No change: 14-Mile Area and Rukwanzi (fewer than two acts in ten years), Pechory (Estonia has said that it makes no claim); both readers agree.
+  - To correct: the ground for Zanzibar (a check of foreigners' passports, not insurance, R056), Grenada and Suriname in the recognition of Kosovo. To look at: the pockets beside Gornja Siga.
 
 ## Waiting for the owner
 
+- The Palestinian territories: one territory as now, two (West Bank, Gaza) or four (Area C and the Israeli-held part of Gaza apart). Israel's holding of Area C since 1967 (R048, R049) speaks for a territory of its own; against it, no recorded view puts it in another country, and the Interim Agreement of 1995 calls the West Bank and the Gaza Strip "a single territorial unit". Gaza has an entry permit of its own (R056). Proposed: two.
+- Hatay: does a claim end when the claimant's new government draws the land on the other side of the border on its own maps (against the letter of D068)?
 - The word that the package is released: then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).

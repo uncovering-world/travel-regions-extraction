@@ -163,8 +163,29 @@ Against our edition both readers differ on La Güera and the Gazakh exclaves (un
 
 **Whose land a special place is drawn with.** "With its holder" (R051) fails where the holder does not claim the land itself: Mauritania holds La Güera and says it has no claim to it, Armenia holds the Gazakh exclaves and its prime minister calls them Azerbaijani. The script now says (`drawn_with`): the holder, if it says that the land is its own; else the only claimant; else the neighbouring territory that the same states claim. Adopted the same day as R070 (D090), together with the answer to the open question: uninhabited land taken by force is a special place like any other. On the 24 disputed places of rounds 2 and 3 that are no territories it gives the same answer for both readers wherever both name one holder.
 
+### Round 4, 2026-12-24: the page after the run from nothing
+
+38 places chosen because the run from nothing had read them differently from our edition, or because they are hard; two readers for the 20 about whose land it is, two others for the 18 about entry rules.
+
+| | Same outcome |
+|---|---|
+| Whose land it is | 19 of 20 |
+| Entry rules | 17 of 18 |
+| **Together** | **36 of 38 (95%)** |
+
+Where one reader divided a place between its holders and the other did not (Beyul, Sool), the outcome was the same, and it is counted once. In the entry rules all values of `rule`, `in_force` and `unit` agree; only `since` differs.
+
+The two differences and what was done:
+
+- *Gaza Strip east of the Yellow Line*: is a part of a detached strip, cut by a moving front, a "detached" unit? The rule on entry is made for the whole strip. The page now asks for the rule of the whole piece, in a row of its own.
+- *Savanes (Togo)*: one reader found no page older than a year with the permit, the other found the case of an aid worker of August 2023. The page now asks for two searches, one in the language of the country, and has them logged.
+
+Two more words were made plain although the readers agreed: a check at the border between all parts of a country counts, and a model law that many councils apply is a rule for a kind of place. By the second the Torres Strait Island Region would be no territory, against both readers here. No reader has tried these words.
+
+**Still open: when does a claim end?** Both readers keep Syria's claim to Hatay (acts of 2018 and 2021), although all acts are of the government that fell in December 2024 and the school books of the new one show the province in Turkey (Türkiye Today, 26 October 2026, on a report by IMPACT-se). By D068 only an explicit act in force ends a claim. Our register calls the dispute resolved, which D068 does not support. For the owner to decide.
+
 ## Status
 
-No reader is at work now. Steps 1 to 3 have been through three rounds; facts, and the places about whose land it is, have reached 95%, entry rules have not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+No reader is at work now. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.
