@@ -2452,7 +2452,7 @@
   {
    "place": "coco-islands",
    "region": "MM",
-   "donors": "IN",
+   "donors": "rule/in-andaman-nicobar",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -2524,7 +2524,7 @@
    },
    "file": "coco-islands.geojson",
    "notes": "The Coco Islands and Preparis, Myanmar. GADM 4.1 files the land under IN; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
-   "remnants_to": "IN>MM"
+   "remnants_to": "rule/in-andaman-nicobar>MM"
   },
   {
    "place": "golan-heights-north",
@@ -2896,7 +2896,7 @@
   },
   {
    "place": "saint-martins-island",
-   "region": "BD",
+   "region": "rule/bd-saint-martins-island",
    "donors": "MM",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
@@ -2932,8 +2932,8 @@
     ]
    },
    "file": "saint-martins-island.geojson",
-   "notes": "St. Martin's Island, Bangladesh. GADM 4.1 files the land under MM; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
-   "remnants_to": "MM>BD"
+   "notes": "St. Martin's Island, Bangladesh. GADM 4.1 files the land under MM; the State Department's polygon of the country and Natural Earth's nearest land put it with Bangladesh. A territory of its own by its entry rule since 2026-12-24. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "MM>rule/bd-saint-martins-island"
   },
   {
    "place": "surin-islands",

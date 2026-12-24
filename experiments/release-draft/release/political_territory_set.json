@@ -97,7 +97,16 @@
   },
   {
    "name": "Bangladesh",
-   "wikidataId": "Q902"
+   "children": [
+    {
+     "name": "Bangladesh",
+     "wikidataId": "Q902"
+    },
+    {
+     "name": "St. Martin's Island",
+     "wikidataId": "Q254495"
+    }
+   ]
   },
   {
    "name": "Barbados",
@@ -384,7 +393,16 @@
   },
   {
    "name": "Eritrea",
-   "wikidataId": "Q986"
+   "children": [
+    {
+     "name": "Eritrea",
+     "wikidataId": "Q986"
+    },
+    {
+     "name": "Maekel (Central Region, with Asmara)",
+     "wikidataId": "Q27710"
+    }
+   ]
   },
   {
    "name": "Estonia",
@@ -558,6 +576,10 @@
     {
      "name": "India",
      "wikidataId": "Q668"
+    },
+    {
+     "name": "Andaman and Nicobar Islands",
+     "wikidataId": "Q40888"
     },
     {
      "name": "Arunachal Pradesh",
@@ -839,7 +861,24 @@
   },
   {
    "name": "Micronesia, Federated States of",
-   "wikidataId": "Q702"
+   "children": [
+    {
+     "name": "Chuuk",
+     "wikidataId": "Q221684"
+    },
+    {
+     "name": "Kosrae",
+     "wikidataId": "Q459848"
+    },
+    {
+     "name": "Pohnpei",
+     "wikidataId": "Q7771127"
+    },
+    {
+     "name": "Yap",
+     "wikidataId": "Q11342951"
+    }
+   ]
   },
   {
    "name": "Moldova",
@@ -980,7 +1019,16 @@
   },
   {
    "name": "Palestine, State of",
-   "wikidataId": "Q219060"
+   "children": [
+    {
+     "name": "Palestine, State of",
+     "wikidataId": "Q219060"
+    },
+    {
+     "name": "Gaza Strip",
+     "wikidataId": "Q39760"
+    }
+   ]
   },
   {
    "name": "Panama",
@@ -1301,7 +1349,16 @@
   },
   {
    "name": "Togo",
-   "wikidataId": "Q945"
+   "children": [
+    {
+     "name": "Togo",
+     "wikidataId": "Q945"
+    },
+    {
+     "name": "Savanes Region",
+     "wikidataId": "Q279945"
+    }
+   ]
   },
   {
    "name": "Tokelau",
@@ -1337,7 +1394,16 @@
   },
   {
    "name": "Türkiye",
-   "wikidataId": "Q43"
+   "children": [
+    {
+     "name": "Türkiye",
+     "wikidataId": "Q43"
+    },
+    {
+     "name": "Hatay Province",
+     "wikidataId": "Q83274"
+    }
+   ]
   },
   {
    "name": "Uganda",

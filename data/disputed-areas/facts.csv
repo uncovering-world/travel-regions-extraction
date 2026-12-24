@@ -467,9 +467,9 @@ hans-island,ne_type,Disputed,NE,,2026-10-03,machine,machine
 hans-island,ne_note,Admin. by Denmark; Claimed by Canada,NE,,2026-10-03,machine,machine
 hans-island,ne_area_km2,5,NE,,2026-10-03,machine,machine
 hans-island,ne_attribution,B21:16 DEN:15,NE,,2026-10-03,machine,machine
-hatay,parties,Turkey (annexed 1939); Syria (claimed until 2024),S0142,"Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service .",2026-10-03,secondary,manual
-hatay,kind,resolved_recently,S0142,"Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service .",2026-10-03,secondary,manual
-hatay,origin,"Annexed by Turkey in 1939; the Syrian claim is listed as ended with the fall of the Ba'athist government in 2024, as implied by new Syrian official logos.",S0142,"Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service .",2026-10-03,secondary,manual
+hatay,parties,Turkey (annexed 1939); Syria (claims it; official statements of 2018 and 2021),S0393,Iskenderun province is Syrian territory and will return to us,2026-12-24,secondary,manual
+hatay,kind,paper_claim,S0393,Iskenderun province is Syrian territory and will return to us,2026-12-24,secondary,manual
+hatay,origin,Annexed by Turkey in 1939. The government in office in Syria since December 2024 leaves the province out of its maps and logos; no act by which Syria gives up the claim was found.,S0142,"Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service .",2026-12-24,secondary,manual
 hatay,on_the_ground,A province and metropolitan municipality of Turkey.,S0095,is the southernmost province and metropolitan municipality of Turkey .,2026-10-03,secondary,manual
 hatay,inhabited,yes,S0095,"Its area is 5,524 km 2 (2,133 sq mi), and its population is 1,686,043 (2022).",2026-10-03,secondary,manual
 hatay,area_km2,5524,S0095,"Its area is 5,524 km 2 (2,133 sq mi), and its population is 1,686,043 (2022).",2026-10-03,secondary,manual

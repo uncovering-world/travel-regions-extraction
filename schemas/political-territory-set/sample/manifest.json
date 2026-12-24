@@ -3,7 +3,7 @@
   "release": "sample",
   "status": "draft",
   "cutoff": "2026-12-31",
-  "rules": "docs/spec.md 0.4.21-draft (D038-D091)",
+  "rules": "docs/spec.md 0.4.23-draft (D038-D093)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"
@@ -33,10 +33,10 @@
   "added_land": {
     "file": "added_land_D081.geojson",
     "table": "added_land_D081.csv",
-    "bytes": 315464,
-    "sha256": "15d77ef4ced6f9739f11c670b142dea18ca6fb2dec401ed78e678ae94d907dd8",
-    "table_sha256": "06c931cdf52b99605231354e6c0a5146cb3b83803616b2a395d0f9d8be0ad825",
-    "pieces": 37,
+    "bytes": 271829,
+    "sha256": "8fe1435aef0052cea9f46be33c189b525f5439ad2f7c213d16d4909b905e5272",
+    "table_sha256": "82fdf162b5c81a593f3587fe99b0549176492845243d51b4f2a732f67dd87a28",
+    "pieces": 35,
     "undecided_pieces": 0
   },
   "views": "views.csv: whose a disputed region (one with claimants in regions.csv) is under each state's view, with its basis; a pair not listed is unknown for a disputed region, never the controller, and the region's own country (or none, if unclaimed) for every other region",
@@ -88,6 +88,7 @@
     "SR",
     "SS",
     "SY",
+    "TR",
     "TW",
     "UA",
     "UG",
@@ -103,9 +104,9 @@
   ],
   "left_out": [],
   "counts": {
-    "regions": 22,
-    "countries_in_tree": 17,
-    "membership_rows": 59,
+    "regions": 20,
+    "countries_in_tree": 15,
+    "membership_rows": 45,
     "gaps": 0
   },
   "inputs": {},

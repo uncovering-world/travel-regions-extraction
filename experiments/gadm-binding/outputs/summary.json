@@ -5,11 +5,11 @@
     "sha256": "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2",
     "countries": 263
   },
-  "regions": 328,
+  "regions": 338,
   "matched_by": {
     "ISO alpha-3": 246,
+    "reviewed": 35,
     "unbound": 26,
-    "reviewed": 25,
     "exact name": 24,
     "GADM pseudo-country": 7
   },
@@ -20,7 +20,7 @@
     },
     "entry rule": {
       "exact name": 20,
-      "reviewed": 7,
+      "reviewed": 16,
       "unbound": 1
     },
     "large uninhabited claim": {
@@ -37,7 +37,7 @@
     },
     "residents": {
       "unbound": 17,
-      "reviewed": 5,
+      "reviewed": 6,
       "GADM pseudo-country": 5,
       "exact name": 3
     },
@@ -78,6 +78,7 @@
     "area/tigri: no GADM unit named ['new river triangle']",
     "area/undof-zone: no GADM unit named ['undof area separation']",
     "area/western-sahara-moroccan-controlled: GADM's units of Western Sahara are not cut at the berm: custom geometry",
+    "rule/bd-saint-martins-island: GADM files the island under Myanmar: custom geometry",
     "rule/so-puntland: no GADM unit named ['puntland']",
     "rule/ye-socotra: GADM has no unit named for Socotra: custom geometry"
   ],

@@ -1,4 +1,5 @@
 region_id,common_name,source_url,read
+PS,West Bank,https://en.wikipedia.org/wiki/West_Bank,2026-12-24
 area/abyei,Abyei,https://en.wikipedia.org/wiki/Abyei,2026-11-21
 area/akrotiri-dhekelia,Akrotiri and Dhekelia,https://en.wikipedia.org/wiki/Akrotiri_and_Dhekelia,2026-11-21
 area/artsvashen,Artsvashen,https://en.wikipedia.org/wiki/Artsvashen,2026-11-21
@@ -31,6 +32,7 @@ rule/cn-hainan,Hainan,https://en.wikipedia.org/wiki/Hainan,2026-11-21
 rule/cn-tibet,Tibet Autonomous Region,https://en.wikipedia.org/wiki/Tibet_Autonomous_Region,2026-11-21
 rule/co-san-andres,San Andrés and Providencia,https://en.wikipedia.org/wiki/San_Andrés_and_Providencia,2026-11-21
 rule/ec-galapagos,Galápagos Islands,https://en.wikipedia.org/wiki/Galápagos_Islands,2026-11-21
+rule/er-maekel,Central Region (Eritrea),https://en.wikipedia.org/wiki/Central_region_(Eritrea),2026-12-24
 rule/iq-kurdistan,Kurdistan Region,https://en.wikipedia.org/wiki/Kurdistan_Region,2026-11-21
 rule/kr-jeju,Jeju Island,https://en.wikipedia.org/wiki/Jeju_Island,2026-11-21
 rule/ru-chukotka,Chukotka,https://en.wikipedia.org/wiki/Chukotka,2026-11-21

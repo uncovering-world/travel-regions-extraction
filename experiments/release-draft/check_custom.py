@@ -163,6 +163,12 @@ def main():
         print(r)
     print("overlaps:", overlaps)
     print("leftover copies (D072):", remnant_checks)
+    # an outline may stop taking land when a new territory takes over its donor's unit: name the new one as the donor
+    idle = [f"{r['unit']} ({r['region']}): donors {r['donors']}, land under it {r['taken_from']}" for r in report
+            if r["donors"] and any(k.startswith("clipped away") and v > 1 for k, v in r["taken_from"].items())
+            and not any(k in r["donors"] or k == "already its own" for k in r["taken_from"])]
+    if idle:
+        raise SystemExit("outlines that take no land from any of their donors:\n" + "\n".join(idle))
 
 
 if __name__ == "__main__":

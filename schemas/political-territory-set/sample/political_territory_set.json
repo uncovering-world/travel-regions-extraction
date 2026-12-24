@@ -3,7 +3,12 @@
  "children": [
   {
    "name": "Bangladesh",
-   "wikidataId": "Q902"
+   "children": [
+    {
+     "name": "Bangladesh",
+     "wikidataId": "Q902"
+    }
+   ]
   },
   {
    "name": "Belgium",
@@ -60,19 +65,6 @@
      "wikidataId": "Q79"
     }
    ]
-  },
-  {
-   "name": "India",
-   "children": [
-    {
-     "name": "India",
-     "wikidataId": "Q668"
-    }
-   ]
-  },
-  {
-   "name": "Myanmar",
-   "wikidataId": "Q836"
   },
   {
    "name": "Netherlands",

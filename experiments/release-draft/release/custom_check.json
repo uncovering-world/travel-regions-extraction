@@ -16,19 +16,6 @@
    }
   },
   {
-   "region": "BD",
-   "source": "custom geometry",
-   "unit": "saint-martins-island.geojson",
-   "polygon_km2": 3.68,
-   "on_gadm_land_km2": 3.38,
-   "donors": [
-    "MM"
-   ],
-   "taken_from": {
-    "MM": 3.38
-   }
-  },
-  {
    "region": "BE",
    "source": "custom geometry",
    "unit": "baarle-belgian-parcels.geojson",
@@ -298,10 +285,10 @@
    "polygon_km2": 31.16,
    "on_gadm_land_km2": 28.4,
    "donors": [
-    "IN"
+    "rule/in-andaman-nicobar"
    ],
    "taken_from": {
-    "IN": 28.4
+    "rule/in-andaman-nicobar": 28.4
    }
   },
   {
@@ -985,7 +972,7 @@
    ],
    "taken_from": {
     "BJ": 64.11,
-    "clipped away: TG": 0.12
+    "clipped away: rule/tg-savanes": 0.12
    }
   },
   {
@@ -1178,6 +1165,19 @@
    }
   },
   {
+   "region": "rule/bd-saint-martins-island",
+   "source": "custom geometry",
+   "unit": "saint-martins-island.geojson",
+   "polygon_km2": 3.68,
+   "on_gadm_land_km2": 3.38,
+   "donors": [
+    "MM"
+   ],
+   "taken_from": {
+    "MM": 3.38
+   }
+  },
+  {
    "region": "rule/so-puntland",
    "source": "custom geometry",
    "unit": "puntland.geojson",
@@ -1245,13 +1245,8 @@
    "share_in_receiver_per_source": 0.977
   },
   {
-   "unit": "saint-martins-island.geojson",
-   "pair": "MM>BD",
-   "result": "no leftover found or no receiver polygon"
-  },
-  {
    "unit": "coco-islands.geojson",
-   "pair": "IN>MM",
+   "pair": "rule/in-andaman-nicobar>MM",
    "result": "no leftover found or no receiver polygon"
   },
   {
@@ -1318,6 +1313,11 @@
   {
    "unit": "kuril-islets.geojson",
    "pair": "RU>area/kuril-islands",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "saint-martins-island.geojson",
+   "pair": "MM>rule/bd-saint-martins-island",
    "result": "no leftover found or no receiver polygon"
   }
  ]

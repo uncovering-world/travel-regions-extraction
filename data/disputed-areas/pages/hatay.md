@@ -4,9 +4,9 @@
 
 | Field | Value | Evidence | Read | Sources | Passage |
 |---|---|---|---|---|---|
-| parties | Turkey (annexed 1939); Syria (claimed until 2024) | secondary | 2026-10-03 | S0142 | Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service . |
-| kind | resolved_recently | secondary | 2026-10-03 | S0142 | Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service . |
-| origin | Annexed by Turkey in 1939; the Syrian claim is listed as ended with the fall of the Ba'athist government in 2024, as implied by new Syrian official logos. | secondary | 2026-10-03 | S0142 | Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service . |
+| parties | Turkey (annexed 1939); Syria (claims it; official statements of 2018 and 2021) | secondary | 2026-12-24 | S0393 | Iskenderun province is Syrian territory and will return to us |
+| kind | paper_claim | secondary | 2026-12-24 | S0393 | Iskenderun province is Syrian territory and will return to us |
+| origin | Annexed by Turkey in 1939. The government in office in Syria since December 2024 leaves the province out of its maps and logos; no act by which Syria gives up the claim was found. | secondary | 2026-12-24 | S0142 | Annexed by Turkey in 1939, claimed by Syria until the fall of the Ba'athist regime in 2024, as implied by the current logos of the Syrian Ministry of Information and the General Security Service . |
 | on_the_ground | A province and metropolitan municipality of Turkey. | secondary | 2026-10-03 | S0095 | is the southernmost province and metropolitan municipality of Turkey . |
 | inhabited | yes | secondary | 2026-10-03 | S0095 | Its area is 5,524 km 2 (2,133 sq mi), and its population is 1,686,043 (2022). |
 | area_km2 | 5524 | secondary | 2026-10-03 | S0095 | Its area is 5,524 km 2 (2,133 sq mi), and its population is 1,686,043 (2022). |
@@ -15,3 +15,4 @@ Sources:
 
 - S0095: https://en.wikipedia.org/w/index.php?title=Hatay_Province&oldid=1377904979
 - S0142: https://en.wikipedia.org/w/index.php?title=List_of_territorial_disputes&oldid=1377757742
+- S0393: https://turkishminute.com/2018/08/29/syrian-fm-vows-to-liberate-iskenderun-from-turkey/

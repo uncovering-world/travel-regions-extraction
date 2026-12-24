@@ -6,7 +6,8 @@ GADM 4.1. Every World Polygons part (a large part cut into 1-degree tiles) minus
 that meet it leaves pieces of land no unit draws. A piece narrower than D079's snapping distance is the same line
 drawn twice and is dropped; a piece smaller than FLOOR_KM2 is not added (D083) and is counted in the summary. Pieces cut by a tile edge are joined again. Each piece goes to the region with which it
 shares the longest border; a piece that borders no region takes the region its World Polygons country code (GENC_3,
-which is GADM's GID_0 for the same country) maps to in membership.csv; the rest are listed for a decision by hand.
+which is GADM's GID_0 for the same country) maps to in membership.csv: where several regions hold units of that
+country, the one with the nearest unit; the rest are listed for a decision by hand.
 
 Writes release/added_land_D081.geojson (one feature per piece: piece_id, region_id, basis (longest_border,
 country_code, hand (decided in inputs/added_land_hand.csv) or undecided (no region yet: a reported gap)), decided_by (the border length or the
@@ -112,7 +113,7 @@ def regions_of_rows(db):
     for r in csv.DictReader((ROOT / "release" / "membership.csv").open()):
         if r["source"] == "GADM 4.1":
             (inc if r["role"] == "include" else exc).setdefault(r["unit"], set()).add(r["region_id"])
-    region = {}
+    region, code = {}, {}
     for fid, *gids in db.execute("select fid, GID_0, GID_1, GID_2, GID_3, GID_4, GID_5 from gadm_410"):
         chain = [g for g in gids if g]
         owners = set()
@@ -122,8 +123,9 @@ def regions_of_rows(db):
             owners -= exc.get(g, set())
         if len(owners) == 1:
             region[fid] = owners.pop()
+            code[fid] = gids[0]
     country = {u: next(iter(rs)) for u, rs in inc.items() if len(u) == 3 and len(rs) == 1}
-    return region, country
+    return region, country, code
 
 
 def own_geometries(db, region_of):
@@ -228,9 +230,9 @@ def write_summary(args, rows, pieces, how, parts_seen, below_n, below_km2, t0) -
 class Land:
     """GADM, World Polygons and the own outlines, opened once in every process."""
 
-    def __init__(self, region_of, region_of_country, outlines, own_land):
+    def __init__(self, region_of, region_of_country, code_of, outlines, own_land):
         self.gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
-        self.region_of, self.region_of_country = region_of, region_of_country
+        self.region_of, self.region_of_country, self.code_of = region_of, region_of_country, code_of
         self.outlines, self.own_land = outlines, own_land
         self.outline_tree = shapely.STRtree([g for g, _ in outlines])
         self.land_tree = shapely.STRtree(own_land)
@@ -268,15 +270,20 @@ class Land:
         return next(g for g in reversed(self.gadm.execute(
             "select GID_0, GID_1, GID_2, GID_3, GID_4, GID_5 from gadm_410 where fid = ?", (fid,)).fetchone()) if g)
 
-    def nearest_unit(self, p, reg):
+    def nearest_unit(self, p, reg=None, code=None):
+        """The nearest GADM unit of a region, or of a country by its GID_0. A unit counts only if it is nearer than
+        the edge of the box searched, for a nearer one could lie outside."""
         for pad in (0.05, 0.5, 2.0, 8.0):
-            near = [(shapely.distance(p, u), ufid) for ufid, u in self.units_meeting(p.buffer(pad))
-                    if self.region_of.get(ufid) == reg]
+            near = [(d, ufid) for ufid, u in self.units_meeting(p.buffer(pad))
+                    if (self.region_of.get(ufid) == reg if reg else self.code_of.get(ufid) == code)
+                    and (d := shapely.distance(p, u)) <= pad]
             if near:
                 return min(near)[1]
         return None
 
     def code_region(self, c, p):
+        if c and (unit := self.nearest_unit(p, code=c)):
+            return self.region_of[unit], "country_code", c
         if c in self.region_of_country:
             return self.region_of_country[c], "country_code", c
         if c in self.wp_codes and self.wp_codes[c][1].intersects(p.representative_point()):
@@ -340,8 +347,8 @@ def assign(piece) -> dict:
         holder, basis, decided_by = best[0][0], "longest_border", f"{best[0][1]:.1f} m"
         mine = sorted(((m, f) for f, m in unit_border.items() if LAND.region_of[f] == holder), reverse=True)
         ufid = mine[0][1] if mine else None
-    elif not best and LAND.code_region(c, p):
-        holder, basis, decided_by = LAND.code_region(c, p)
+    elif not best and (by_code := LAND.code_region(c, p)):
+        holder, basis, decided_by = by_code
         ufid = LAND.nearest_unit(p, holder)
     else:
         holder, basis = "", "undecided"
@@ -369,7 +376,7 @@ def main() -> None:
 
     gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
     wp = sqlite3.connect(f"file:{WP}?mode=ro", uri=True)
-    region_of, region_of_country = regions_of_rows(gadm)
+    region_of, region_of_country, code_of = regions_of_rows(gadm)
     outlines, own_land = own_geometries(gadm, region_of)
     # World Polygons codes that are not GADM GID_0 codes, mapped by hand with evidence (inputs/added_land_codes.csv);
     # keyed by code, and the piece must lie in that World Polygons feature (two features have no code: Spain and the
@@ -382,8 +389,8 @@ def main() -> None:
     # the workers cut and assign piece by piece; their answers come back in the order of the questions, so the result
     # does not depend on their number
     pool = ProcessPoolExecutor(args.workers, mp_context=get_context("fork"), initializer=start,
-                               initargs=(region_of, region_of_country, outlines, own_land))
-    start(region_of, region_of_country, outlines, own_land)
+                               initargs=(region_of, region_of_country, code_of, outlines, own_land))
+    start(region_of, region_of_country, code_of, outlines, own_land)
     unit, uncovered = LAND.unit, LAND.uncovered
 
     # the cut; pieces are kept as WKB to save memory, and saved so a failed assignment does not redo the cut

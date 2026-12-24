@@ -47,20 +47,20 @@ An earlier run on Natural Earth's polygons alone had shown how far they were off
 
 ## Sizes
 
-From `areas.json`, the build of 2026-12-24; the file holds the current figures. The median political territory has 26,107 km².
+From `areas.json`, the build of 2026-12-24; the file holds the current figures. The median political territory has 22,359 km².
 
 | Area, km² | Political territories |
 |---|---|
 | under 1 | 3 |
-| 1 to 10 | 7 |
-| 10 to 100 | 30 |
-| 100 to 1,000 | 56 |
-| 1,000 to 10,000 | 39 |
+| 1 to 10 | 8 |
+| 10 to 100 | 29 |
+| 100 to 1,000 | 58 |
+| 1,000 to 10,000 | 43 |
 | 10,000 to 100,000 | 83 |
 | 100,000 to 1,000,000 | 81 |
 | 1,000,000 and more | 31 |
 
-The smallest are Migingo (0.01 km²), Ghajar (0.2) and Vatican City (0.5); the largest are Russia, Antarctica and Canada. How many territories one country or authority holds, disputed ones counted with whoever controls them: IN 12, CN 6, IL 5, MY 4, RU 4, AZ 3, ES 3, FR 3, GY 3, IR 3, PK 3, TW 3, SH 3; 9 have no holder or several; 24 hold two, and every other one a single territory. The areas include the water that GADM draws as units (494,713 km² in all, most of it the Great Lakes, Lake Victoria and Baikal; `gadm_water_km2` in `areas.csv`), so they are not the official land areas.
+The smallest are Migingo (0.01 km²), Ghajar (0.2) and Vatican City (0.5); the largest are Russia, Antarctica and Canada. How many territories one country or authority holds, disputed ones counted with whoever controls them: IN 13, CN 6, IL 5, FM 4, MY 4, RU 4, AZ 3, ES 3, GY 3, IR 3, PK 3, SH 3, TW 3; 9 have no holder or several; 28 hold two, and every other one a single territory. The areas include the water that GADM draws as units (494,713 km² in all, most of it the Great Lakes, Lake Victoria and Baikal; `gadm_water_km2` in `areas.csv`), so they are not the official land areas.
 
 ## Known gaps of the 2026 edition
 
@@ -68,6 +68,10 @@ For the release notes. Nothing here stops a consumer from loading the package.
 
 - **No holder known:** Minerva Reefs and Imia/Kardak, four pieces of added land, 48 km² in all (`gaps.csv`).
 - **Only partly outlined:** of the Baikonur lease only Plot No. 1; of Puntland Bari and Nugaal, without the north of Mudug; of Guatemala's claim the mainland, without the islands, which stay Belize's.
+- **Entry rules known only from secondary sources:** for St. Martin's Island newspapers on the ministry's directive; for Gaza a legal aid group and British travel advice; for Zanzibar a newspaper and a guide, which differ on how strict the check is. The limit around Asmara is the province in British advice and 25 km in Canadian; the province is drawn.
+- **Looked at and left out for want of a good source:** Rodrigues, the Torres Strait Island Region and the provinces of Central, Highland and South Papua.
+- **Withdrawn recognitions of Kosovo** follow Wikipedia's list, which counts withdrawals that Serbia reported and Kosovo disputes (Grenada and Suriname among them).
+- **Hatay** is in the set because Syria claimed it officially in 2018 and 2021 (D093); the present government leaves it out of its maps.
 - **Kept whole:** Hans Island stands with Greenland until the entry into force of the 2022 agreement is confirmed.
 - **Claims that get no territory of their own,** each with its reason in the [Stage 1 list](../stage1-list/outputs/special_places.csv): the north of the Bhutan–China border (no agreed line, R058, although people live there); al-Fashaga, the land beyond the Durand Line and the Saudi–Emirati border (no stated outline, R047); Ivangorod with Pechory (Estonia's government said in 2020 that it makes no claim, so the claim is not pressed, D071).
 - **Who holds it since when** is not known for Kafia Kingi (`control.csv`).

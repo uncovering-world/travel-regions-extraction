@@ -1,20 +1,20 @@
 region,gadm_units,level,note
 HK,CHN.HKG,GID_1,GADM keeps Hong Kong as a first-level unit of China
 MO,CHN.MAC,GID_1,GADM keeps Macau as a first-level unit of China
-area/abyei,SDN.17.1_1,GID_2,"GADM's unit named Abyei (in West Kurdufan); outline not compared with the Abyei Area"
+area/abyei,SDN.17.1_1,GID_2,GADM's unit named Abyei (in West Kurdufan); outline not compared with the Abyei Area
 area/crimea,UKR.4_1 UKR.20_1,GID_1,GADM's units Crimea and Sevastopol' (attributed to Ukraine)
 area/golan-heights,ISR.1_1,GID_1,GADM's unit Golan is attributed to Israel; Syria's Quneitra (SYR.12_1) is a separate unit
 area/olivenza,ESP.11.1.8.4_1 ESP.11.1.8.5_1,GID_4,GADM's municipalities Olivenza and Táliga
-area/kuril-islands,,,"GADM has only Kuril'skiy rayon (RUS.61.9_1); the other southern islands are not a named unit: custom geometry"
+area/kuril-islands,,,GADM has only Kuril'skiy rayon (RUS.61.9_1); the other southern islands are not a named unit: custom geometry
 rule/cl-rapa-nui,CHL.16.1_1,GID_2,GADM's unit Isla de Pascua
 rule/gr-mount-athos,GRC.2_1,GID_1,GADM's unit Athos
 rule/in-minicoy-maldivians,IND.18.1.4_1,GID_3,GADM's unit Minicoy Island
 rule/iq-kurdistan,IRQ.6_1 IRQ.7_1 IRQ.12_1,GID_1,"GADM's governorates Arbil, As-Sulaymaniyah, Dihok; the region's extent is not checked against them"
-rule/tz-zanzibar,TZA.18_1 TZA.19_1 TZA.28_1 TZA.29_1 TZA.30_1,GID_1,"GADM's five regions of Unguja and Pemba"
+rule/tz-zanzibar,TZA.18_1 TZA.19_1 TZA.28_1 TZA.29_1 TZA.30_1,GID_1,GADM's five regions of Unguja and Pemba
 rule/ye-socotra,,,GADM has no unit named for Socotra: custom geometry
 area/somaliland,,,"no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions"
 area/south-ossetia,,,no GADM unit: custom geometry
-area/western-sahara-moroccan-controlled,,,"GADM's units of Western Sahara are not cut at the berm: custom geometry"
+area/western-sahara-moroccan-controlled,,,GADM's units of Western Sahara are not cut at the berm: custom geometry
 area/east-jerusalem,,,"GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry"
 area/baikonur,,,no GADM unit named for Baikonur: custom geometry
 area/guantanamo-bay,,,the base is not a GADM unit (it lies in Guantánamo province): custom geometry
@@ -25,3 +25,13 @@ area/transnistria,MDA.36_1 MDA.4_1,GID_1,"GADM's Transnistria plus Bender (MDA.4
 area/abu-musa,IRN.11.1_1,GID_2,"GADM keeps the island of Abu Musa as its own unit of Hormozgan (14.0 km², outline search of 2026-10-04)"
 CY,CYP ZNC,GID_0,"Cyprus with GADM's pseudo-country Northern Cyprus (ZNC): GADM draws ZNC south of the Green Line, in Nicosia too, so area/northern-cyprus is OSM's outline as an own geometry (D074, 2026-11-19) and takes its land from Cyprus"
 area/tunbs,IRN.11.7_1 IRN.11.12_1,GID_2,GADM keeps the islands Greater Tonb and Lesser Tonb as units of Hormozgan; both contain the islands' points of World Polygons 11.4 feature 1
+rule/tg-savanes,TGO.5_1,GID_1,GADM's unit Savanes
+rule/fm-chuuk,FSM.1_1,GID_1,GADM's unit Chuuk
+rule/fm-kosrae,FSM.2_1,GID_1,GADM's unit Kosrae
+rule/fm-pohnpei,FSM.3_1,GID_1,GADM's unit Pohnpei
+rule/fm-yap,FSM.4_1,GID_1,GADM's unit Yap
+rule/er-maekel,ERI.1_1,GID_1,GADM's unit Maekel
+rule/in-andaman-nicobar,IND.1_1,GID_1,GADM's unit Andaman and Nicobar
+rule/ps-gaza,PSE.1_1,GID_1,GADM's unit Gaza
+rule/bd-saint-martins-island,,,GADM files the island under Myanmar: custom geometry
+area/hatay,TUR.37_1,GID_1,"GADM's province Hatay; the claim names the former Sanjak of Alexandretta, whose edge differs a little"

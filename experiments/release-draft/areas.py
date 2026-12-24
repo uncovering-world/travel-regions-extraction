@@ -57,7 +57,7 @@ def water_rows(db) -> set[int]:
 def main() -> None:
     regions = {r["region_id"]: r for r in csv.DictReader((RELEASE / "regions.csv").open(encoding="utf-8"))}
     db = sqlite3.connect(f"file:{added.GADM}?mode=ro", uri=True)
-    region_of, _ = added.regions_of_rows(db)
+    region_of, *_ = added.regions_of_rows(db)
     gadm, new, water = defaultdict(float), defaultdict(float), defaultdict(float)
     wet = water_rows(db)
     for fid, a in row_areas(db).items():

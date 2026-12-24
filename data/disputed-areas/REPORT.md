@@ -10,12 +10,12 @@ Areas: 216. Facts: 1358 (1222 manual, 136 machine).
 - lease_or_base: 16
 - de_facto_state: 12
 - occupied_or_annexed: 24
-- paper_claim: 48
+- paper_claim: 49
 - islets_for_maritime_zone: 18
 - line_position: 47
 - no_agreed_boundary: 11
 - unclaimed: 3
-- resolved_recently: 21
+- resolved_recently: 20
 
 ## Manual facts by evidence
 

@@ -80,7 +80,7 @@ The agent came to the end of all eight steps in five and a half hours (08:37 to 
 
 - Savanes (Togo), St. Martin's Island (Bangladesh), the four states of Micronesia: entry rules that our census lacks.
 - **Zanzibar** stands in our list on a duty to buy insurance, which by R056 (5) separates nothing. A check of foreigners' passports on arrival from the mainland may be a ground; it needs its own source.
-- **The Palestinian territories** are one territory in ours, although Israel holds Area C and part of the Gaza Strip, and R048 gives every part its own holder. The run has four territories there. `lists` counts them as "land of an ISO entry", so the 69% is too kind by these four.
+- **The Palestinian territories** (decided later that day: two, the West Bank and Gaza, D092) were one territory in ours, although Israel holds Area C and part of the Gaza Strip, and R048 gives every part its own holder. The run has four territories there. `lists` counts them as "land of an ISO entry", so the 69% is too kind by these four.
 - 14-Mile Area, Rukwanzi, Pechory, the pockets beside Gornja Siga.
 
 **What was mended** (commit after this run): `4-decide.py` (land held in parts), `8-build.py` (recognition, leased land, claims that are not kept up), and the pages 2, 3, 5, 6, 7, 8 and the README, by the 43 points of the lead's `defects.md` and those of the helpers. The new words of step 3 were then tried by four new readers, see Status.

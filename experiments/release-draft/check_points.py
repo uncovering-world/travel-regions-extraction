@@ -48,7 +48,7 @@ def main() -> int:
     points = shapely.points([[float(r[2]), float(r[3])] for r in rows])
     TREE = shapely.STRtree(points)
     gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
-    region_of, _ = regions_of_rows(gadm)
+    region_of, *_ = regions_of_rows(gadm)
     top = gadm.execute("select max(fid) from gadm_410").fetchone()[0]
     step = top // 24 + 1
     with ProcessPoolExecutor(3, mp_context=get_context("fork")) as pool:

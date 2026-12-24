@@ -128,7 +128,7 @@ def main() -> int:
         parts = [p for chunk in pool.map(inner_points, [(i, i + step) for i in range(0, top, step)]) for p in chunk]
     points = shapely.points([p[5] for p in parts], [p[6] for p in parts])
     tree = shapely.STRtree(points)
-    region_of, _ = regions_of_rows(gadm)
+    region_of, *_ = regions_of_rows(gadm)
     own = {}
     for outline, region in own_geometries(gadm, region_of)[0]:
         for i in tree.query(outline, predicate="contains"):

@@ -272,6 +272,7 @@ area/golan-heights,Golan Heights,registry,ISR.1_1,GID_1,reviewed,GADM's unit Gol
 area/gornja-siga,Gornja Siga and other west-bank pockets,unclaimed land,,,,no GADM unit named ['gornja siga and other west bank pockets']
 area/guantanamo-bay,Guantanamo Bay Naval Base,leased area held by the lessee,,,reviewed,the base is not a GADM unit (it lies in Guantánamo province): custom geometry
 area/halaib-triangle,Hala'ib Triangle,residents,,,,no GADM unit named ['hala ib triangle']
+area/hatay,Hatay Province,residents,TUR.37_1,GID_1,reviewed,"GADM's province Hatay; the claim names the former Sanjak of Alexandretta, whose edge differs a little"
 area/ilemi-triangle,Ilemi Triangle,residents,,,,no GADM unit named ['ilemi triangle']
 area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),residents,Z01,GID_0,GADM pseudo-country,GADM NAME_0 Jammu and Kashmir
 area/junagadh,Junagadh and Manavadar,residents,,,,no GADM unit named ['junagadh and manavadar']
@@ -300,12 +301,19 @@ area/tunbs,Greater and Lesser Tunb,residents,IRN.11.7_1 IRN.11.12_1,GID_2,review
 area/undof-zone,UNDOF area of separation,residents,,,,no GADM unit named ['undof area separation']
 area/western-sahara-moroccan-controlled,Western Sahara west of the berm,registry,,,reviewed,GADM's units of Western Sahara are not cut at the berm: custom geometry
 rule/az-nakhchivan,Nakhchivan Autonomous Republic,entry rule,AZE.7_1,GID_1,exact name,searched ['nakhchivan']
+rule/bd-saint-martins-island,St. Martin's Island,entry rule,,,reviewed,GADM files the island under Myanmar: custom geometry
 rule/cl-rapa-nui,Rapa Nui (Easter Island),entry rule,CHL.16.1_1,GID_2,reviewed,GADM's unit Isla de Pascua
 rule/cn-hainan,Hainan Province,entry rule,CHN.9_1,GID_1,exact name,searched ['hainan']
 rule/cn-tibet,Tibet Autonomous Region,entry rule,CHN.29_1,GID_1,exact name,searched ['tibet']
 rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",entry rule,COL.27_1,GID_1,reviewed,GADM's department San Andrés y Providencia (an exact-name match had picked three municipalities named San Andrés elsewhere)
 rule/ec-galapagos,Galápagos Province,entry rule,ECU.9_1,GID_1,exact name,searched ['galapagos']
+rule/er-maekel,"Maekel (Central Region, with Asmara)",entry rule,ERI.1_1,GID_1,reviewed,GADM's unit Maekel
+rule/fm-chuuk,Chuuk,entry rule,FSM.1_1,GID_1,reviewed,GADM's unit Chuuk
+rule/fm-kosrae,Kosrae,entry rule,FSM.2_1,GID_1,reviewed,GADM's unit Kosrae
+rule/fm-pohnpei,Pohnpei,entry rule,FSM.3_1,GID_1,reviewed,GADM's unit Pohnpei
+rule/fm-yap,Yap,entry rule,FSM.4_1,GID_1,reviewed,GADM's unit Yap
 rule/gr-mount-athos,Mount Athos,entry rule,GRC.2_1,GID_1,reviewed,GADM's unit Athos
+rule/in-andaman-nicobar,Andaman and Nicobar Islands,entry rule,IND.1_1,GID_1,reviewed,GADM's unit Andaman and Nicobar
 rule/in-lakshadweep,Lakshadweep,entry rule,IND.18_1,GID_1,exact name,searched ['lakshadweep']
 rule/in-manipur,Manipur,entry rule,IND.21_1,GID_1,exact name,searched ['manipur']
 rule/in-minicoy-maldivians,Minicoy (Lakshadweep),entry rule,IND.18.1.4_1,GID_3,reviewed,GADM's unit Minicoy Island
@@ -317,11 +325,13 @@ rule/kr-jeju,Jeju Province,entry rule,KOR.12_1,GID_1,exact name,searched ['jeju'
 rule/my-labuan,Labuan,entry rule,MYS.5_1,GID_1,exact name,searched ['labuan']
 rule/my-sabah,Sabah,entry rule,MYS.13_1,GID_1,exact name,searched ['sabah']
 rule/my-sarawak,Sarawak,entry rule,MYS.14_1,GID_1,exact name,searched ['sarawak']
+rule/ps-gaza,Gaza Strip,entry rule,PSE.1_1,GID_1,reviewed,GADM's unit Gaza
 rule/ru-chukotka,Chukotka Autonomous Okrug,entry rule,RUS.12_1,GID_1,exact name,searched ['chukotka']
 rule/sh-ascension,Ascension Island,entry rule,SHN.1_1,GID_1,exact name,searched ['ascension']
 rule/sh-saint-helena,Saint Helena,entry rule,SHN.2_1,GID_1,exact name,searched ['saint helena']
 rule/sh-tristan-da-cunha,Tristan da Cunha,entry rule,SHN.3_1,GID_1,exact name,searched ['tristan da cunha']
 rule/so-puntland,Puntland,entry rule,,,,no GADM unit named ['puntland']
+rule/tg-savanes,Savanes Region,entry rule,TGO.5_1,GID_1,reviewed,GADM's unit Savanes
 rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),entry rule,TJK.2_1,GID_1,exact name,searched ['gorno badakhshan']
 rule/tw-penghu,Penghu County,entry rule,TWN.7.10_1,GID_2,exact name,searched ['penghu']
 rule/tz-zanzibar,Zanzibar,entry rule,TZA.18_1 TZA.19_1 TZA.28_1 TZA.29_1 TZA.30_1,GID_1,reviewed,GADM's five regions of Unguja and Pemba
