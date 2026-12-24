@@ -3,7 +3,7 @@
   "release": "draft-2026-12-22",
   "status": "draft",
   "cutoff": "2026-12-31",
-  "rules": "docs/spec.md 0.4.23-draft (D038-D093)",
+  "rules": "docs/spec.md 0.4.24-draft (D038-D096)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"
@@ -136,7 +136,7 @@
     "experiments/expedition-regions/outputs/summary.json": "f7450dac76833cece8353d21dbd3e2a4c962e704f338f74265972b41cd2d40ac",
     "data/names/common_names.csv": "6212738e69d8a36c1202556157257364629a9b4efd6e9959a6639fb5455ff417",
     "data/names/lists.py": "1e3e8c852c2d3743fa05fba3c562575180e80158a5b94713886bdcc407c0f890",
-    "docs/spec.md": "81aff0fdea7a20b2b46650de8b8f46d2a1ae4f932bd4043f0aef3a5e085b76b1"
+    "docs/spec.md": "0c89dc1343b541e0c826d9ebaac33d343034455ed6b81efcb395dd9af4b9d05f"
   },
   "correspondence": "none: first draft"
 }
