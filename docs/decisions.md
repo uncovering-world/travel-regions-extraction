@@ -884,3 +884,11 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: for two editions the set shows a dispute that the present Syrian government, to judge by its maps and [school books](https://www.turkpress.co/node/112962), no longer pursues. Both steps were taken by the government that fell in December 2024.
 - Status: rejected (the addition).
 - Basis: owner, 2026-12-24: "эти периоды остужения были сделаны, чтобы не допускать мигания. Возможно, нужно оставить, пока она сама из окна не выйдет". The owner put it as a leaning; since it keeps the rules in force, nothing new is adopted.
+
+### D094 — No release before the set is shown to be reproducible and its rules are reviewed
+
+- Decision: an edition of the political territory set is released only when (1) somebody who knows nothing about it, following the written rules from nothing, gets the same set, and (2) the owner has then reviewed the rules for nonsense, for fitting to a wanted result and for hardcoded cases. This comes before the wish to have the 2026 edition by the end of the year.
+- Rationale: the run from nothing of 2026-12-24 did not give our set: it had 87% of our territories without an ISO 3166-1 entry, and 69% of its own were in ours. The rules were mended after it, but nobody has shown since that they now lead to one result. A set that only its makers can make is an opinion, not a method.
+- Not from the owner, a proposal: how "the same set" is measured. As in [from-nothing](../experiments/from-nothing/README.md), at least 95% of the territories without an ISO entry in common, in both directions, and a named cause for every difference; measured between two new independent runs, and between each of them and the edition.
+- Status: accepted (the condition); the measure is proposed.
+- Basis: owner, 2026-12-24: "я хочу, чтобы критерием выпуска … было то, что она воспроизводима. … только потом, если мы будем знать, что подложка реально воспроизводима, то тогда ее надо выпускать".

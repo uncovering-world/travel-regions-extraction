@@ -4,7 +4,7 @@ Updated: 2026-12-24.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D093 in [decisions.md](decisions.md), R045–R072 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D094 in [decisions.md](decisions.md), R045–R072 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
 
 ## State of the candidate
 
@@ -24,11 +24,20 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- The word that the package is released: then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
+- After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
 ## Next step
+
+**Reproducibility comes first (D094).** Today's rules applied to the facts of the first run give 78 of our 89 territories without an ISO entry (88%); ten of the 89 were entered because that run had found them, so the figure flatters.
+
+1. Independent audit of the rules and the code: hardcoded cases, fitting, differences between `docs/spec.md` with `experiments/stage1-list/run.py` and the pages in `process/` with `4-decide.py`. Our edition and a run from nothing go through different code; one set of rules must make both.
+2. Mend what it finds; what is a choice goes to the owner.
+3. Two new independent runs from nothing, compared with each other and with the edition. Repeat 2 and 3 until they agree.
+4. The owner reviews the rules; release.
+
+Also:
 
 1. Look once more at the news on 31 December: Puntland's entry rule, Kafia Kingi, the ceasefire talks in Ukraine, and the bills in the Knesset on annexation and on the Oslo agreements (R072).
 2. After the release, additions that break no loader: special places with their shapes and holders, markers, Olivenza's outline (first), the table from the previous release ([#48](https://github.com/uncovering-world/travel-regions-extraction/issues/48)).
