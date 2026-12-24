@@ -64,16 +64,7 @@
   },
   {
    "name": "Australia",
-   "children": [
-    {
-     "name": "Australia",
-     "wikidataId": "Q408"
-    },
-    {
-     "name": "Macquarie Island (Macquarie Island Nature Reserve)",
-     "wikidataId": "Q46650"
-    }
-   ]
+   "wikidataId": "Q408"
   },
   {
    "name": "Austria",
@@ -429,10 +420,6 @@
     {
      "name": "France",
      "wikidataId": "Q142"
-    },
-    {
-     "name": "Clipperton Island",
-     "wikidataId": "Q161258"
     },
     {
      "name": "Marouini-Litani area (Lawa headwaters)"
@@ -1247,16 +1234,7 @@
   },
   {
    "name": "Svalbard and Jan Mayen",
-   "children": [
-    {
-     "name": "Svalbard and Jan Mayen",
-     "wikidataId": "Q25231"
-    },
-    {
-     "name": "Jan Mayen",
-     "wikidataId": "Q14056"
-    }
-   ]
+   "wikidataId": "Q25231"
   },
   {
    "name": "Sweden",

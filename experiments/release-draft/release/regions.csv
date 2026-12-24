@@ -298,14 +298,12 @@ area/transnistria,Transnistria (including Bender),Transnistria,Q907112,registry,
 area/tunbs,Greater and Lesser Tunb,Greater and Lesser Tunbs,Q1475754,residents,R051,none,,disputed,IR,AE,,,secondary,,ordinary,unverified
 area/undof-zone,UNDOF area of separation,UNDOF Zone,,residents,R052,none,,own_regime,,IL SY,,,secondary,,ordinary,unverified
 area/western-sahara-moroccan-controlled,Western Sahara west of the berm,Western Sahara west of the berm,,registry,R045,none,,disputed,MA,EH,,,secondary,,ordinary,unverified
-rule/au-macquarie-island,Macquarie Island (Macquarie Island Nature Reserve),Macquarie Island,Q46650,entry rule,R056,Australia,AU,,,,,,confirmed_primary,,expedition,expedition (sold expedition landings); experiments/expedition-regions
 rule/az-nakhchivan,Nakhchivan Autonomous Republic,Nakhchivan,Q131083,entry rule,R056,Azerbaijan,AZ,,,,,,cited_secondary,,ordinary,unverified
 rule/cl-rapa-nui,Rapa Nui (Easter Island),Easter Island,Q115116609,entry rule,R056,Chile,CL,,,,,,cited_secondary,,ordinary,unverified
 rule/cn-hainan,Hainan Province,Hainan,Q42200,entry rule,R056,China,CN,,,,,,cited_secondary,,ordinary,unverified
 rule/cn-tibet,Tibet Autonomous Region,Tibet Autonomous Region,Q17269,entry rule,R056,China,CN,,,,,,cited_secondary,,ordinary,unverified
 rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",San Andrés and Providencia,Q26855,entry rule,R056,Colombia,CO,,,,,,cited_secondary,,ordinary,unverified
 rule/ec-galapagos,Galápagos Province,Galápagos Islands,Q475038,entry rule,R056,Ecuador,EC,,,,,,cited_secondary,,ordinary,unverified
-rule/fr-clipperton,Clipperton Island,Clipperton Island,Q161258,entry rule,R056,France,FR,,,,,,cited_secondary,,expedition,expedition; experiments/expedition-regions
 rule/gr-mount-athos,Mount Athos,Mount Athos,Q780149,entry rule,R056,Greece,GR,,,,,,cited_secondary,,ordinary,unverified
 rule/in-lakshadweep,Lakshadweep,Lakshadweep,Q26927,entry rule,R056,India,IN,,,,,,conflicted,,ordinary,unverified
 rule/in-manipur,Manipur,Manipur,Q1193,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
@@ -322,7 +320,6 @@ rule/ru-chukotka,Chukotka Autonomous Okrug,Chukotka,Q7984,entry rule,R056,Russia
 rule/sh-ascension,Ascension Island,Ascension Island,Q46197,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,confirmed_primary,,ordinary,ordinary: scheduled transport; experiments/expedition-regions
 rule/sh-saint-helena,Saint Helena,Saint Helena,Q34497,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,unverified
 rule/sh-tristan-da-cunha,Tristan da Cunha,Tristan da Cunha,Q220982,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,confirmed_primary,,ordinary,ordinary: residents; experiments/expedition-regions
-rule/sj-jan-mayen,Jan Mayen,Jan Mayen,Q14056,entry rule,R056,Svalbard and Jan Mayen,SJ,,,,,,unconfirmed,,expedition,expedition (sold expedition landings); experiments/expedition-regions
 rule/so-puntland,Puntland,Puntland,Q485112,entry rule,R056,Somalia,SO,,,,,,cited_secondary,,ordinary,unverified
 rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),Gorno-Badakhshan,Q207319,entry rule,R056,Tajikistan,TJ,,,,,,cited_secondary,,ordinary,unverified
 rule/tw-penghu,Penghu County,Penghu,Q198525,entry rule,R056,Taiwan,TW,,,,,,cited_secondary,,ordinary,unverified

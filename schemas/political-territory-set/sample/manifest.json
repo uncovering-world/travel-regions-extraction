@@ -3,7 +3,7 @@
   "release": "sample",
   "status": "draft",
   "cutoff": "2026-12-31",
-  "rules": "docs/spec.md 0.4.20-draft (D038-D090)",
+  "rules": "docs/spec.md 0.4.21-draft (D038-D091)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"

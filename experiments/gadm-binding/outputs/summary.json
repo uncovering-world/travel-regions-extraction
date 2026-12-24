@@ -5,13 +5,13 @@
     "sha256": "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2",
     "countries": 263
   },
-  "regions": 331,
+  "regions": 328,
   "matched_by": {
     "ISO alpha-3": 246,
-    "reviewed": 26,
     "unbound": 26,
-    "exact name": 25,
-    "GADM pseudo-country": 8
+    "reviewed": 25,
+    "exact name": 24,
+    "GADM pseudo-country": 7
   },
   "by_basis": {
     "ISO 3166-1 entry": {
@@ -19,9 +19,8 @@
       "reviewed": 3
     },
     "entry rule": {
-      "exact name": 21,
-      "reviewed": 8,
-      "GADM pseudo-country": 1,
+      "exact name": 20,
+      "reviewed": 7,
       "unbound": 1
     },
     "large uninhabited claim": {
@@ -85,6 +84,7 @@
   "several_units": [],
   "gadm_countries_not_used": [
     "XCA Caspian Sea",
+    "XCL Clipperton Island",
     "Z02 Shaksgam Valley",
     "Z04 Kaurik",
     "Z05 Lapthal",
