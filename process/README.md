@@ -27,6 +27,17 @@ Do them in this order. Each step starts from the files of the steps before, ends
 
 The pages of steps 1 to 4 have been tried by people who knew nothing of the project; those of steps 5 to 8 have not. Installing a program library that a page names is part of the work.
 
+## Sharing the work
+
+Steps 2 and 3 are too long for one sitting. Whoever leads may share them with helpers, people or agents:
+
+- step 2: one takes the questions 1 to 5, the others take question 6, each for a run of rows of `countries.csv`;
+- step 3: each takes a run of about 25 rows of `places.csv`.
+
+A helper gets this folder, the number of the step and its rows, and nothing else: no explanation, no example, no expected answer. It writes files named after its rows (`facts_001-025.csv`) and nothing into the files of others. No more than four work at the same time, so that rule 6 holds for all together. Whoever leads joins the files, checks that an authority without a code has the same name everywhere and that no place is there twice, runs the check of the step, and decides nothing that a helper has decided already: what is missing or fails the check goes back to a helper.
+
+The other steps are done by the one who leads.
+
 ## Rules for every step
 
 1. **Nothing from memory.** What you know tells you where to look. What you write down comes from a page or file that you opened for this purpose. Each fact has its address and a passage copied word for word from the text of that page, in its own language.
