@@ -17,7 +17,8 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Experiment at work
 
-- [from-nothing](../experiments/from-nothing/README.md): since 2026-12-24 an agent who knows nothing of the project makes the whole set from `process/` alone (asked for by the owner, in full). Its folder is `~/.cache/ctr-from-nothing/run1` (`log.md`, `defects.md`). Do not answer its questions about the subject and do not mend `process/` in its folder. When it is done: `experiments/from-nothing/compare.py`. The presentation of the release waits for it, because it may change the list.
+- [from-nothing](../experiments/from-nothing/README.md): the run has ended (2026-12-24). All eight steps can be done, but the result is not ours: 87% of our special territories found, 69% of its own are in ours. The causes are named, scripts and pages are mended. Four new readers now try the new words of step 3 (`~/.cache/ctr-from-nothing/round4`, folders A1, A2, B1, B2; compare with `experiments/rule-agreement/compare_facts.py`).
+- **Candidates for our own list that came out of it,** to be checked before the release: Savanes (Togo), St. Martin's Island (Bangladesh), the states of Micronesia, the ground for Zanzibar (insurance separates nothing, R056), Area C and Gaza inside the Palestinian territories (R048), 14-Mile Area, Rukwanzi, Pechory, the pockets beside Gornja Siga; Grenada and Suriname in the recognition of Kosovo.
 
 ## Waiting for the owner
 

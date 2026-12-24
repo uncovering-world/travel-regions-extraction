@@ -104,26 +104,26 @@ PS,"West Bank, Area C",yes,,land of an ISO entry
 PS,"West Bank, Areas A and B",yes,,land of an ISO entry
 PS,Gaza Strip east of the Yellow Line,yes,,land of an ISO entry
 PS,Gaza Strip west of the Yellow Line,yes,,land of an ISO entry
-,14-Mile Area (Kiir / Bahr al-Arab),yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,14-Mile Area (Kiir / Bahr al-Arab),yes,,we count it as a stretch of border without residents known to us; the run found residents and a stated line: to be checked in our edition
 ,Joda (Joudat al-Fakhar),yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
 ,Jebel Megeinis,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
 ,Kaka town area,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
 ,Renk county border strip,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,Sudan-South Sudan Safe Demilitarized Border Zone,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,Rukwanzi Island,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
+,Sudan-South Sudan Safe Demilitarized Border Zone,yes,,"only soldiers are kept out: no zone of its own, the page was not clear"
+,Rukwanzi Island,yes,,"we found no stated outline, but an island's shore is one; the only sources on residents and the joint administration are of 2007: to be checked"
 area/kalapani,Kuthi valley,yes,,a different division of the same land: part of what we call Kalapani
-,Doklam,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,Western Haa and the Chumbi salient,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,"Beyul Khenpajong, Menchuma and Chagdzom",yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,Islands in the Yalu and Tumen,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,Al-Fashaga,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,Other west-bank pockets of the Danube,yes,,"border line in dispute, each side holds its part: we leave it with the holders, the pages do not say so"
-,Nagorno-Karabakh and the districts around it,yes,,"dispute settled: we take the outcome over, the script does not read the status"
-,Hatay,yes,,"dispute settled: we take the outcome over, the script does not read the status"
-,Saudi-Kuwaiti Partitioned Zone,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,Doklam,yes,,"held in parts by two sides with no known line between the parts: we leave it with the holders, the script made it a territory"
+,Western Haa and the Chumbi salient,yes,,"held in parts by two sides with no known line between the parts: we leave it with the holders, the script made it a territory"
+,"Beyul Khenpajong, Menchuma and Chagdzom",yes,,"held in parts by two sides with no known line between the parts: we leave it with the holders, the script made it a territory"
+,Islands in the Yalu and Tumen,yes,,"held in parts by two sides with no known line between the parts: we leave it with the holders, the script made it a territory"
+,Al-Fashaga,yes,,Ethiopia states no line of its own; the run took the district's border: the page was not clear
+,Other west-bank pockets of the Danube,yes,,"unclaimed land beside Gornja Siga, which our outline leaves out: a small gap of ours"
+,Nagorno-Karabakh and the districts around it,yes,,the claimant is an authority in exile that runs no land: the page did not say that it does not count
+,Hatay,yes,,we count the claim as ended with the government that made it (2024); the run found no act that ends it
+,Saudi-Kuwaiti Partitioned Zone,yes,,"held in parts by two sides with no known line between the parts: we leave it with the holders, the script made it a territory; settled besides"
 ,Kyrgyz-Tajik border areas of the Fergana Valley,yes,,"dispute settled: we take the outcome over, the script does not read the status"
-,Gabon-Equatorial Guinea land border at Ebebiyín and Médouneu,yes,,"dispute settled: we take the outcome over, the script does not read the status"
-,Oyster Pond,yes,,"dispute settled: we take the outcome over, the script does not read the status"
+,Gabon-Equatorial Guinea land border at Ebebiyín and Médouneu,yes,,"held in parts by two sides with no known line between the parts: we leave it with the holders, the script made it a territory"
+,Oyster Pond,yes,,"held in parts by two sides with no known line between the parts: we leave it with the holders, the script made it a territory"
 ,"Donetsk Oblast, Russian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
 ,"Donetsk Oblast, Ukrainian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
 ,Luhansk Oblast,yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
@@ -133,14 +133,14 @@ area/kalapani,Kuthi valley,yes,,a different division of the same land: part of w
 ,"Zaporizhzhia Oblast, Ukrainian-held",yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
 ,Kinburn Peninsula,yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
 ,Snihurivka area,yes,,"war with a moving front: we mark it and draw no line, the page lets the borders of the provinces count"
-,Yap State,yes,,one rule over many units (Q015)
-,Chuuk State,yes,,one rule over many units (Q015)
-,Pohnpei State,yes,,one rule over many units (Q015)
-,Kosrae,yes,,one rule over many units (Q015)
+,Yap State,yes,,passport check of foreigners between the states of Micronesia: a likely gap of ours (Q015)
+,Chuuk State,yes,,passport check of foreigners between the states of Micronesia: a likely gap of ours (Q015)
+,Pohnpei State,yes,,passport check of foreigners between the states of Micronesia: a likely gap of ours (Q015)
+,Kosrae,yes,,passport check of foreigners between the states of Micronesia: a likely gap of ours (Q015)
 ,Central Papua,yes,,one rule over many units (Q015)
 ,Highland Papua,yes,,one rule over many units (Q015)
 ,South Papua,yes,,one rule over many units (Q015)
-,St. Martin's Island,yes,,entry rule read otherwise or unknown to us: to be checked
+,St. Martin's Island,yes,,a rule we did not know: a likely gap of ours
 ,Torres Strait Island Region,yes,,entry rule read otherwise or unknown to us: to be checked
 ,Maekel Region (Asmara),yes,,entry rule read otherwise or unknown to us: to be checked
 ,Riau Islands,yes,,entry rule read otherwise or unknown to us: to be checked
@@ -148,9 +148,9 @@ area/kalapani,Kuthi valley,yes,,a different division of the same land: part of w
 ,Nicobar Islands,yes,,entry rule read otherwise or unknown to us: to be checked
 ,North Sentinel Island,yes,,entry rule read otherwise or unknown to us: to be checked
 ,Guadalupe Island (Mexico),yes,,entry rule read otherwise or unknown to us: to be checked
-,Savanes Region,yes,,entry rule read otherwise or unknown to us: to be checked
-,"Sool, Sanaag and Cayn (North Eastern State)",yes,,claim or outline read otherwise: to be checked
-,Pechory district (Petserimaa),yes,,claim or outline read otherwise: to be checked
+,Savanes Region,yes,,"a rule we did not know, confirmed by two foreign ministries: a likely gap of ours"
+,"Sool, Sanaag and Cayn (North Eastern State)",yes,,its western edge is a front that nobody states: the page was not clear
+,Pechory district (Petserimaa),yes,,"Estonian acts of 2019 and 2025, both weak: to be checked"
 EH,Buffer strip and Guerguerat,yes,,a different division: a strip of the land that we count to Western Sahara outside the berm
 GS,South Georgia and the South Sandwich Islands,yes,,
 ,Southern Patagonian Ice Field,yes,,"both states agree that the border here is still to be drawn: we leave such land with its holders, the page did not say so"

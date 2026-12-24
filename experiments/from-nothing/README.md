@@ -56,6 +56,35 @@ Ours that it does not have: Ilemi, Migingo, Rincón de Artigas and the Lawa head
 
 The run goes on with this list, because steps 5 to 8 need their first trial anyway.
 
+### After step 8: the whole set, 2026-12-24
+
+The agent came to the end of all eight steps in five and a half hours (08:37 to 14:03), with 25 helpers in all: 375 territories, no error in the build. Steps 5 to 8, never tried before, can be done from the pages.
+
+| Criterion, written before the run | Asked for | Result |
+|---|---|---|
+| Ours without an ISO entry that it has | 95% | 69 of 79, 87% |
+| Its territories that we have | 95% | 93 of 135, 69% |
+| Equal answers to "whose is it for this state", where both have one | 95% | 1342 of 1606, 84% |
+| Areas that differ by less than 5% | 95% | 219 of 302, 73% |
+| Every difference has a named cause | yes | yes (`inputs/matches.csv`, and below) |
+
+**So the process was not good enough: whoever followed it got another set.** The facts were mostly the same; the pages and the scripts lacked rules that our edition follows.
+
+**A correction to the table above.** It blames six extras on the script not reading that a dispute is settled. The facts show another cause: only one of them (the Saudi–Kuwaiti zone) is marked as settled. Seven extras, the zone among them, are land that two sides hold in parts with no known line between them. One (Nagorno-Karabakh) is claimed by an authority that runs no land. One (Hatay) is a claim whose government fell. The notes in `inputs/matches.csv` are mended.
+
+**Points of view.** Nearly all of the 264 different answers have one cause, on the Golan Heights and East Jerusalem: by the words of step 6, a state that recognises Israel counted all land that Israel holds as Israel's, although 134 states voted otherwise. The lead agent saw this and warned of it. With the mended script the run's own tables give 1403 equal answers of 1410 (99.5%). Of the seven others, five write the same party in two ways (Gibraltar as `GI` or `GB`), and two are Grenada and Suriname, whose recognition of Kosovo is suspended or withdrawn according to the notes of the source; our table counts them as recognising: to be checked in ours.
+
+**Areas.** All 83 are explained. 66 are territories below 5000 km², mostly islands and enclaves: the run took Natural Earth, which is far coarser than our base. The 17 larger ones are land that one of the two sets divides further (Svalbard, Gorno-Badakhshan, Sool, Savanes, the Papuan provinces, the Ukrainian oblasts), the same coarse coast, or another line of the same claim (Arunachal Pradesh as the Indian state or as far as China claims it, southern Belize).
+
+**What the run found wrong in our edition** (candidates; each is checked by our rules before the list changes):
+
+- Savanes (Togo), St. Martin's Island (Bangladesh), the four states of Micronesia: entry rules that our census lacks.
+- **Zanzibar** stands in our list on a duty to buy insurance, which by R056 (5) separates nothing. A check of foreigners' passports on arrival from the mainland may be a ground; it needs its own source.
+- **The Palestinian territories** are one territory in ours, although Israel holds Area C and part of the Gaza Strip, and R048 gives every part its own holder. The run has four territories there. `lists` counts them as "land of an ISO entry", so the 69% is too kind by these four.
+- 14-Mile Area, Rukwanzi, Pechory, the pockets beside Gornja Siga.
+
+**What was mended** (commit after this run): `4-decide.py` (land held in parts), `8-build.py` (recognition, leased land, claims that are not kept up), and the pages 2, 3, 5, 6, 7, 8 and the README, by the 43 points of the lead's `defects.md` and those of the helpers. The new words of step 3 are now tried by four new readers, two for each of 20 disputed places and 18 entry rules.
+
 ## Status
 
-Running since 2026-12-24.
+The run has ended; the mended step 3 is under test since 2026-12-24.
