@@ -9,7 +9,7 @@ description: Collects and re-checks, with a source and a quoted passage for ever
 
 ## What the script already knows
 
-`python3 data/state-positions/collect.py --latest --date <today>` reads who recognises whom (Kosovo, Palestine, the Sahrawi republic, Abkhazia, South Ossetia, Northern Cyprus, Somaliland, Transnistria, Taiwan, North Korea) and the UN roll calls on Crimea, the Golan, East Jerusalem and Georgia into `recognition.csv` and `votes.csv`. Do not collect these by hand; a missing list or resolution is added to `lists.json`. `positions.csv` is for what only reading can give: statements about whose a region is, and statements that contradict or explain a list.
+`python3 data/state-positions/collect.py --latest --date <today>` reads who recognises whom (Kosovo, Palestine, the Sahrawi republic, Abkhazia, South Ossetia, Northern Cyprus, Somaliland, Transnistria, Taiwan, North Korea) and the UN roll calls on Crimea, the Golan, East Jerusalem and Georgia into `recognition.csv` and `votes.csv`. Do not collect these by hand; a missing list or resolution is added to `lists.json`. After `--latest`, compare `recognition.csv` with the version before it (`git diff`) and open the history of the article for every state whose `status` changed. If an edit took a state out or moved it without a source newer than the one it replaced, put the last revision before that edit into `pins.json` and run `collect.py` without `--latest`. `positions.csv` is for what only reading can give: statements about whose a region is, and statements that contradict or explain a list.
 
 ## One row
 

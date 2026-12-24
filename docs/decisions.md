@@ -873,3 +873,14 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the rule has one case today. Israeli rule in Area C differs from that in Areas A and B, which a traveller notices at checkpoints. If Israel annexes a part by law, or the agreement is ended, the part becomes a territory at the next release.
 - Status: accepted.
 - Basis: owner decision, 2026-12-24: asked whether to divide Palestine into two territories, the West Bank and Gaza, "Да. Но надо чтобы опять же было правило". Not from the owner: the wording of the rule, and which facts show that a part was made one's own (R072, item 2).
+
+### D093 — A claimant's new maps do not cut the ten years short; Hatay is a political territory while its claim is pressed
+
+- Decision: rejected is an addition to D071 by which official steps would stop counting once the claimant itself draws the land as another country's on its official maps. A claim that is no longer raised leaves by the count of D071 alone, when its steps are out of the ten years. Hatay follows the rules in force: Syria took official steps in 2018 and 2021, two distinct years of 2017–2026, so the province is a political territory of the 2026 edition.
+- Rationale: the ten years are there so that a territory does not come and go with every statement. The map that the Syrian foreign ministry published in December 2025 leaves out Hatay and the Golan Heights alike ([Al-Nahar, Egypt](https://www.alnaharegypt.com/1157242), 22 December 2025, read 2026-12-24), although Syria went on demanding the Golan Heights in 2026 ([Middle East Monitor](https://www.middleeastmonitor.com/20261119-syria-welcomes-un-committees-adoption-of-resolutions-on-occupied-golan-human-rights/)). A rule that reads such a map as the end of a claim would set that count back too.
+- Rules: notes on R051 and in the process, step 3; D068 and D071 stand unchanged.
+- Consequence: without a new step the count for Hatay is two years in the 2026 and 2027 editions and one in the 2028 edition (2019–2028), where the province becomes a special place. An explicit renunciation (D068) would end it at once.
+- Correction: the register had called this dispute resolved since 2024, on the ground of logos. D068 asks for an explicit act, and none was found.
+- Counterarguments: for two editions the set shows a dispute that the present Syrian government, to judge by its maps and [school books](https://www.turkpress.co/node/112962), no longer pursues. Both steps were taken by the government that fell in December 2024.
+- Status: rejected (the addition).
+- Basis: owner, 2026-12-24: "эти периоды остужения были сделаны, чтобы не допускать мигания. Возможно, нужно оставить, пока она сама из окна не выйдет". The owner put it as a leaning; since it keeps the rules in force, nothing new is adopted.

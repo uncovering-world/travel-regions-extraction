@@ -182,7 +182,7 @@ The two differences and what was done:
 
 Two more words were made plain although the readers agreed: a check at the border between all parts of a country counts, and a model law that many councils apply is a rule for a kind of place. By the second the Torres Strait Island Region would be no territory, against both readers here. No reader has tried these words.
 
-**Still open: when does a claim end?** Both readers keep Syria's claim to Hatay (acts of 2018 and 2021), although all acts are of the government that fell in December 2024 and the school books of the new one show the province in Turkey (Türkiye Today, 26 October 2026, on a report by IMPACT-se). By D068 only an explicit act in force ends a claim. Our register calls the dispute resolved, which D068 does not support. For the owner to decide.
+**When does a claim end?** (Decided on 2026-12-24, D093: by an explicit act, or when its steps are out of the ten years; so both readers were right, and Hatay is in the list.) Both readers keep Syria's claim to Hatay (acts of 2018 and 2021), although all acts are of the government that fell in December 2024 and the school books of the new one show the province in Turkey (Türkiye Today, 26 October 2026, on a report by IMPACT-se). By D068 only an explicit act in force ends a claim. Our register called the dispute resolved, which D068 did not support; it is corrected.
 
 ## Status
 
