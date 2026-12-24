@@ -15,6 +15,10 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 - News of October to December 2026, read on 2026-12-22 and 23: nothing changes the list. The UK–EU agreement on Gibraltar has applied provisionally since 15 July 2026 and does not make it part of Schengen; Gibraltar has an ISO entry anyway. South Sudan rejected recognising Somaliland (December 2025, repeated in January 2026). As far as a web search on 2026-12-22 showed, the UK–Mauritius treaty on Chagos and the French–Dutch border treaty on Saint Martin are not in force.
 - Known gaps for the release notes: in the [package's README](../experiments/release-draft/README.md#known-gaps-of-the-2026-edition).
 
+## Experiment at work
+
+- [from-nothing](../experiments/from-nothing/README.md): since 2026-12-24 an agent who knows nothing of the project makes the whole set from `process/` alone (asked for by the owner, in full). Its folder is `~/.cache/ctr-from-nothing/run1` (`log.md`, `defects.md`). Do not answer its questions about the subject and do not mend `process/` in its folder. When it is done: `experiments/from-nothing/compare.py`. The presentation of the release waits for it, because it may change the list.
+
 ## Waiting for the owner
 
 - The word that the package is released: then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
