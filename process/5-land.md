@@ -6,14 +6,15 @@ You start from `countries.csv`, `places.csv`, `facts.csv` and `decided.csv`. The
 
 ## 1. The base map
 
-Take one published dataset that draws the land of the whole world as polygons, one or more for each country. Among those you find, take the first that has all of this; if several have, the one with the most vertices that your computer can handle:
+Take one published dataset that draws the land of the whole world as polygons, one or more for each country. Among those you find, take the one with the most vertices that has all of this and that your computer can handle:
 
 1. it covers all land, Antarctica too, and ends at the coast, not at sea borders;
 2. its terms allow you to publish what you make from it;
 3. its publisher names its version and says how its borders were made;
-4. it draws disputed land as polygons of its own instead of giving it silently to one side.
+4. it draws disputed land as polygons of its own instead of giving it silently to one side;
+5. it has land for every entry of `countries.csv`; up to five missing ones may come from another dataset with outlines, see 2.
 
-Write `base.geojson` (longitude and latitude, WGS 84), each feature with a property `feature` that is unique, and `base.csv`: `feature,name,to,why`, one row for each feature. `to` is a code of `countries.csv`. For a feature that is not simply a country's land, `to` is the code of its holder by `facts.csv`, and `why` says how you know; if nobody holds it, any neighbour that claims it, and it needs an outline below.
+Write `base.geojson` (longitude and latitude, WGS 84), each feature with a property `feature` that is unique, and `base.csv`: `feature,name,to,why`, one row for each feature. `to` is a code of `countries.csv`. For a feature that is not simply a country's land, `to` is the code of its holder by `facts.csv`, and `why` says how you know; if the holder has no code, the state from which the land broke away; if nobody holds it, a neighbour. In these two cases it needs an outline below.
 
 ## 2. The outlines
 
@@ -27,6 +28,10 @@ Go through every row of `places.csv`:
 | is not, for another reason, and the base map gives its land to somebody else than `drawn_with` in `decided.csv` says | an outline; `to` = that code |
 | any other | nothing |
 
+Whose land is a place that is no territory? `drawn_with` names a holder or claimant. If that party has a territory of its own beside the place (Ladakh beside Siachen), the land goes to that territory and not to the entry: `to` is the name of the territory of that party with the longest common border. The same holds for land of a dependency that has an entry of its own. If `drawn_with` is empty, the land stays as the base map has it.
+
+If no source has a polygon of a place that step 4 calls a territory, change its `line` in `facts.csv` to `no`, write "no outline found" and where you looked in `doubt`, and run step 4 again. List these places in the report: they are missing for want of a map, not by a rule.
+
 Take the outline from the first of these that has a polygon of the place:
 
 1. a line that one of the parties published: an official dataset of boundaries, or a list of points in a treaty or law;
@@ -38,7 +43,9 @@ If the parties state two lines, the place is the land between them. If the holde
 
 Before you take an outline, compare it with a source on the place: its area, and two or three towns, hills or islets that must be inside or outside. If the area differs by more than a tenth, find out why, or take the next source.
 
-Save each as `outlines/<file>.geojson`, one feature, unchanged except that parts of one place are joined.
+Save each as `outlines/<file>.geojson`, one feature, unchanged except that parts of one place are joined, and that a piece of the base map thinner than the difference between the two maps, which the outline leaves over along its own edge, is joined to it (say so in `doubt`). If an agreement gives the edge as a width along a line, reckon it from that line.
+
+If the parties agree that only a part of an area named in a treaty is open, the place is that part, not the whole area.
 
 `land.csv`: `file,place,to,from,adds,source,url,version,whose_line,doubt`
 
@@ -53,4 +60,5 @@ Save each as `outlines/<file>.geojson`, one feature, unchanged except that parts
 ## Check
 
 - `python3 process/8-build.py measure` ends without an error: every feature of the base map has its row, every territory its land, every file its row.
+- The area of every entry of `countries.csv` on the base map is within a tenth of a published one. Where it is not, find out why; if the base map is too coarse there, an outline of its coast from a finer dataset replaces it.
 - Look at each outline drawn over the base map, one picture each. It must lie where the place is, and must not leave thin strips along its edges.

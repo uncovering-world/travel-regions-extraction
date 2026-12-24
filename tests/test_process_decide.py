@@ -31,6 +31,8 @@ def answer(base, **change):
     ({"claimants": "none", "holder": "none", "civilians": "no", "act": []}, "territory"),
     ({"zone": "yes", "holder": "none", "act": []}, "territory"),
     ({"zone": "yes", "holder": "none", "civilians": "no"}, "no"),
+    ({"holder": "split", "act": ["XA 2028", "XA 2029", "XB 2028", "XB 2029"]}, "no"),    # no line between the parts is known
+    ({"holder": "split", "zone": "yes", "act": []}, "territory"),
     ({"owner": "XC", "claimants": "XC", "act": []}, "territory"),
     ({"owner": "XC", "claimants": "XC", "act": [], "civilians": "no"}, "no"),
 ])

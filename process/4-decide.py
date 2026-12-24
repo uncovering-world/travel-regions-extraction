@@ -18,11 +18,13 @@ from collections import defaultdict
 
 LARGE_KM2 = 2500          # an uninhabited piece of claimed land becomes a territory from this size
 YEARS, ACTS = 10, 2       # a claim counts if its claimant acted in this many different years of the last ten
+SILENT = "the claim is not kept up"                       # 8-build.py asks for these two
+EMPTY_ZONE = "a zone where nobody is known to live"
 SEARCHES = 3              # for the acts of a claimant, before "not found" is an answer
 A = {"civilians": {"yes", "no", "unknown"}, "line": {"yes", "no", "unknown"}, "zone": {"yes", "no", "unknown"},
      "holder": None, "claimants": None, "owner": None}
 B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "check", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown", "-"},
-     "since": None, "unit": {"top", "detached", "other", "unknown", "-"}, "people": {"yes", "no", "unknown"}}
+     "since": None, "unit": {"top", "detached", "other", "unknown", "-"}, "people": {"yes", "no", "unknown", "-"}}
 
 
 def load(path: str) -> tuple[dict, list[str]]:
@@ -94,11 +96,13 @@ def decide(f: dict, year: int) -> tuple[str, str]:
         if one("line") != "yes":
             place = ("no", "nobody can draw its edge; the land stays with its holder")
         elif one("zone") == "yes":
-            place = ("territory", "a zone of its own, and people live there") if lives else ("no", "a zone where nobody is known to live")
+            place = ("territory", "a zone of its own, and people live there") if lives else ("no", EMPTY_ZONE)
         elif one("claimants") == "none":
             place = ("territory", "no state claims it")
         elif one("owner") not in ("", "-", "unknown", one("holder")):
             place = ("territory", "run by another state than its owner, and people live there") if lives else ("no", "leased, and nobody is known to live there")
+        elif one("holder") == "split":
+            place = ("no", "each side holds a part, and no line between the parts is known")
         elif pressed and lives:
             place = ("territory", "claimed by " + " ".join(pressed) + ", and people live there")
         elif pressed and float(one("area_km2") or 0) >= LARGE_KM2:
@@ -106,7 +110,7 @@ def decide(f: dict, year: int) -> tuple[str, str]:
         elif pressed:
             place = ("no", "claimed, but nobody is known to live there and it is small")
         elif others:
-            place = ("no", "the claim is not kept up")
+            place = ("no", SILENT)
         else:
             place = ("no", "nobody but the holder claims it")
         if place[0] == "territory" or "rule" not in f:

@@ -1,0 +1,84 @@
+ours,theirs,our_km2,their_km2,percent
+AI,AI,82.86,87.70,5.8
+AS,AS,210.68,179.09,-15.0
+AW,AW,183.19,170.42,-7.0
+AX,AX,1679.57,936.78,-44.2
+AZ,AZ,80835.39,74684.55,-7.6
+BH,BH,798.37,689.43,-13.6
+BL,BL,21.02,24.50,16.6
+BM,BM,68.28,62.34,-8.7
+BQ,BQ,324.08,296.36,-8.6
+BS,BS,13433.57,12631.89,-6.0
+BV,BV,77.73,54.97,-29.3
+BZ,BZ,11501.31,14406.58,25.3
+CC,CC,16.72,13.26,-20.7
+CK,CK,287.48,191.69,-33.3
+CW,CW,439.52,465.04,5.8
+CX,CX,141.32,99.12,-29.9
+FK,FK,12435.65,11553.35,-7.1
+FM,FM,826.02,61.43,-92.6
+FO,FO,1507.52,1320.59,-12.4
+GG,GG,89.74,73.74,-17.8
+GI,GI,7.42,3.69,-50.2
+GS,GS,4279.50,3904.10,-8.8
+HK,HK,1148.35,1038.84,-9.5
+HM,HM,369.33,393.22,6.5
+ID,ID,1896052.18,1650576.17,-12.9
+IO,IO,66.44,49.27,-25.8
+JE,JE,126.63,118.67,-6.3
+KI,KI,1045.15,954.09,-8.7
+KW,KW,17482.50,15076.40,-13.8
+KY,KY,282.26,310.13,9.9
+LI,LI,159.48,136.88,-14.2
+MC,MC,2.44,18.80,669.5
+MF,MF,56.33,68.30,21.3
+MH,MH,316.94,165.52,-47.8
+MO,MO,34.88,30.15,-13.6
+MP,MP,505.73,581.29,14.9
+MV,MV,318.74,109.22,-65.7
+NR,NR,24.33,28.90,18.8
+NU,NU,266.94,221.25,-17.1
+PF,PF,4471.09,3348.22,-25.1
+PM,PM,229.93,242.11,5.3
+PN,PN,56.31,42.66,-24.2
+SC,SC,598.51,437.53,-26.9
+SG,SG,738.84,512.79,-30.6
+SJ,SJ,62103.19,455.24,-99.3
+SO,SO,367687.73,334780.87,-8.9
+SX,SX,38.05,23.43,-38.4
+TC,TC,994.23,446.39,-55.1
+TF,TF,7897.54,7231.91,-8.4
+TG,TG,56905.72,48413.18,-14.9
+TJ,TJ,78786.66,142136.30,80.4
+TK,TK,113.86,4.25,-96.3
+TO,TO,781.70,624.50,-20.1
+TV,TV,41.94,23.12,-44.9
+UA,UA,574301.83,462321.06,-19.5
+UM,UM,50.31,19.33,-61.6
+VA,VA,0.53,0.01,-98.1
+VC,VC,399.83,369.12,-7.7
+VG,VG,170.19,145.39,-14.6
+WF,WF,157.53,139.85,-11.2
+area/abu-musa,Abu Musa,14.17,11.75,-17.1
+area/arunachal-pradesh,Arunachal Pradesh,67128.31,80714.65,20.2
+area/azad-kashmir,Azad Kashmir,13897.56,11966.52,-13.9
+area/belize-guatemala-claim,Belize south of the Sibun River,10563.28,7966.82,-24.6
+area/ceuta,Ceuta,20.93,42.72,104.2
+area/cyprus-buffer-zone,United Nations Buffer Zone in Cyprus,244.05,341.02,39.7
+area/demchok,Demchok sector,540.49,1489.20,175.5
+area/ghajar,Northern Ghajar,0.21,0.57,170.1
+area/gornja-siga,Gornja Siga,5.96,7.08,18.8
+area/guantanamo-bay,Guantanamo Bay Naval Base,85.82,65.54,-23.6
+area/koalou,Koalou (Kourou),64.13,7.90,-87.7
+area/melilla,Melilla,7.59,18.10,138.6
+area/paracel-islands,Paracel Islands,24.85,17.69,-28.8
+area/shaksgam,Trans-Karakoram Tract (Shaksgam),4576.95,5315.57,16.1
+area/somaliland,Somaliland,171102.24,134092.20,-21.6
+area/transnistria,Transnistria,3423.93,3601.65,5.2
+area/undof-zone,UNDOF zone,241.12,265.10,9.9
+rule/cl-rapa-nui,Easter Island (Rapa Nui),165.41,175.57,6.1
+rule/co-san-andres,"San Andrés, Providencia and Santa Catalina",53.38,38.15,-28.5
+rule/sh-ascension,Ascension Island,99.76,89.29,-10.5
+rule/sh-tristan-da-cunha,Tristan da Cunha,189.30,152.71,-19.3
+rule/so-puntland,Puntland,94946.17,135545.39,42.8
+rule/tw-penghu,Penghu,155.96,102.88,-34.0

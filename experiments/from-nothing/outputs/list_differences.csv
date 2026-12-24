@@ -1,11 +1,9 @@
 only_in,territory,name,counterpart,reason_in_the_run
-ours,area/aksai-chin,Aksai Chin,Aksai Chin,"claimed, but nobody is known to live there and it is small"
 ours,area/artsvashen,Artsvashen,Artsvashen,"claimed, but nobody is known to live there and it is small"
 ours,area/ilemi-triangle,Ilemi Triangle,Ilemi Triangle,the claim is not kept up
 ours,area/lawa-headwaters,Marouini-Litani area (Lawa headwaters),Land between the Litani and the Marouini,the claim is not kept up
 ours,area/migingo,Migingo Island,Migingo Island,the claim is not kept up
 ours,area/rincon-de-artigas,Rincón de Artigas,Rincón de Artigas,the claim is not kept up
-ours,area/shaksgam,Trans-Karakoram Tract,Trans-Karakoram Tract (Shaksgam),"claimed, but nobody is known to live there and it is small"
 ours,rule/az-nakhchivan,Nakhchivan,,not found
 ours,rule/my-labuan,Labuan,Labuan,no entry rule of its own in force
 ours,rule/sh-saint-helena,Saint Helena,,not found
@@ -25,15 +23,10 @@ theirs,Guadalupe Island (Mexico),,,entry rule of its own
 theirs,Hatay,,,"claimed by SY, and people live there"
 theirs,Highland Papua,,,entry rule of its own
 theirs,Islands in the Yalu and Tumen,,,"claimed by KR, and people live there"
-theirs,Jebel Megeinis,,,"claimed by SS, and people live there"
-theirs,Joda (Joudat al-Fakhar),,,"claimed by SD SS, and people live there"
-theirs,Kaka town area,,,"claimed by SD, and people live there"
 theirs,"Kherson Oblast, Russian-held",,,"claimed by UA, and people live there"
 theirs,"Kherson Oblast, Ukrainian-held",,,"claimed by RU, and people live there"
 theirs,Kinburn Peninsula,,,"claimed by UA, and people live there"
 theirs,Kosrae,,,entry rule of its own
-theirs,Kuthi valley,,,"claimed by NP, and people live there"
-theirs,Kyrgyz-Tajik border areas of the Fergana Valley,,,"claimed by KG TJ, and people live there"
 theirs,Luhansk Oblast,,,"claimed by RU UA, and people live there"
 theirs,Maekel Region (Asmara),,,entry rule of its own
 theirs,Nagorno-Karabakh and the districts around it,,,"claimed by Artsakh, and people live there"
@@ -43,7 +36,6 @@ theirs,Other west-bank pockets of the Danube,,,no state claims it
 theirs,Oyster Pond,,,"claimed by FR NL, and people live there"
 theirs,Pechory district (Petserimaa),,,"claimed by EE, and people live there"
 theirs,Pohnpei State,,,entry rule of its own
-theirs,Renk county border strip,,,"claimed by SD, and people live there"
 theirs,Riau Islands,,,entry rule of its own
 theirs,Rukwanzi Island,,,"a zone of its own, and people live there"
 theirs,Saudi-Kuwaiti Partitioned Zone,,,"claimed by KW SA, and people live there"
@@ -51,6 +43,7 @@ theirs,Savanes Region,,,entry rule of its own
 theirs,Snihurivka area,,,"claimed by RU, and people live there"
 theirs,"Sool, Sanaag and Cayn (North Eastern State)",,,"claimed by Somaliland, and people live there"
 theirs,South Papua,,,entry rule of its own
+theirs,Southern Patagonian Ice Field,,,"claimed by CL, uninhabited but large"
 theirs,St. Martin's Island,,,entry rule of its own
 theirs,Sudan-South Sudan Safe Demilitarized Border Zone,,,"a zone of its own, and people live there"
 theirs,Torres Strait Island Region,,,entry rule of its own

@@ -19,14 +19,15 @@ Write one row for each place and field.
 **`holder`**: who runs it? The state or authority whose police, soldiers, border guards or officials are on the land; if nobody is there, the one that last sent its officials or ships to enforce its rule. Code of ISO 3166-1 (two letters). An authority without a code by its usual English name written as one word, with underscores for spaces (`Northern_Cyprus`), the same in every row; the Sahrawi Republic is `EH`.
 
 - Peacekeepers and observers sent by an international organisation are not a holder.
-- Two of them, each in a part of its own: `split`, and name the parts in `doubt`. This is also the answer for a pass, a line or a zone that each side runs up to the middle or up to where the other side stands.
+- Two of them, each in a part of its own: if you can say where the one part ends and the other begins (a line of control, a river, a treaty line, islands named one by one), these are two places. Give each its own row in `places.csv`, with the holder in brackets behind the name, and answer for each. If you cannot, write `split` and name the parts in `doubt`. `split` is also the answer for a pass, a line or a zone that each side runs up to the middle or up to where the other side stands.
+- An armed group that fights the government of its own state and does not call itself a state is not an authority: its land is held by the state. Name the group in `doubt`.
 - Two of them in the same part, or both only send ships or patrols and neither keeps the other out, or nobody ever: `none`. You found no source that says who is there: `unknown`.
 
 **`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is among them only if it says so itself: some states run land that they do not claim. If the holder says that it does not claim the land, quote that in `doubt`, with its address; it decides whose land the place is drawn with. Codes in alphabetical order, separated by spaces; `none` if there is none.
 
 - To claim means to say "this is our territory". Owning a road or a building there is not a claim. Nor is a protest against what the other side does there, or a border left out of a map, if it does not say whose the land is.
-- A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one.
-
+- A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one, as long as it runs some land; a government in exile that runs none is not.
+- If a treaty in force has divided the place, each side is a claimant of its own part only.
 - A claim ends only by a treaty in force, by a law, or by a judgment that decides whose the land is, once that is binding on the claimant; or when the claimant's own government states that the land is the other's or that it has no claim. Remarks by a single politician do not end it.
 - A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
 
@@ -37,26 +38,42 @@ Write one row for each place and field.
 - An act is: a law, decree or official map issued in that year; an application, written pleading or hearing before an international court, each in its year; a letter, note or speech to another state or an international organisation; a statement or press release of the head of state, the government, any ministry or government agency speaking for it, or a resolution of parliament. A draft that was not adopted is none, nor is a word of somebody not yet in office.
 - It names the place, or a wider piece of land that the place is part of and that it claims. Talks "about the border" that do not name the place are none. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
 
-**`line`**: could you draw the edge of the claimed land on a map? `yes` or `no`. What counts is the land that is claimed, not a park, district or former state that has a similar name.
+**`line`**: do you know the whole edge of the place, all the way round? `yes` or `no`. Ask these questions in this order; the first that is true gives the answer:
 
-- `yes`: the place is an island, a rock or a reef (its shore is the edge); or a treaty, a ceasefire, an official map or the borders of administrative units that the claimant names give the edge; or a river whose two banks the sides claim; or each side states a line of its own and the place is the land between them.
-- `no`: sources give only a name, a direction or a size; or the edge is a front that still moves and the claim names no other.
-- If only a part of the place has such an edge, answer for the whole and name the part in `doubt`.
+1. `no`: a front in a war that still goes on is part of the edge, or runs through the land that one side claims there as one piece. Then it is `no` for that whole piece and for every part of it, on both sides of the front, even if some of its borders are well known. (A line that has not moved since a ceasefire is no such front.)
+2. `no`: both governments say themselves that no border has been agreed on this stretch and that they still have to settle where it runs. It is not enough that they negotiate: if one of them says that the border is fixed already, by a treaty, by custom or by an old line, go on.
+3. `no`: the land that the holder really runs ends somewhere inside the place, and nobody states where.
+4. `yes`: the place is an island, a rock or a reef: its shore is the edge.
+5. `yes`: the claimant itself says how far its claim goes: in a treaty that it invokes, on its official map, by the borders of administrative units that it names, by a river; or each side states a line of its own and the place is the land between them. Quote where the claimant says so. A district, a park or a former state that happens to have the name of the place does not tell how far the claim goes.
+6. `no`: everything else, for instance if sources give only a name, a direction or a size.
+
+If the holder does not claim the land, or nobody does, 5 asks the same of whoever states the edge.
 
 **`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`. Land leased together with a town is one place with the town.
 
-**`zone`**: `yes` if an agreement or a resolution of the United Nations, in force today, makes this land a zone in which neither side's ordinary rule applies (buffer, demilitarised, neutral, run jointly). Otherwise `no`.
+**`zone`**: `yes` if an agreement or a resolution of the United Nations, in force today, makes this land a zone in which neither side's ordinary rule applies: it has an administration of its own or of both together, or peacekeepers or an agreement decide who may enter. Otherwise `no`. Land from which only soldiers or arms are kept out, while one state's officials, police and laws stay, is `no`, also if it is called demilitarised or a buffer zone.
+
+`owner` and `zone` with the answer that there is nothing (`-`, `no`) need no quote: write in `doubt` where you looked.
 
 ## B. Who may enter
 
-**`rule`**: is there a group of travellers who, travelling alone, need something for this part of the country that they do not need for the rest, or need not have it although the rest asks for it? A group is everybody of one or more nationalities; the state's own citizens from elsewhere in the country are one too. One such group is enough; name it in `doubt`. One of `closed`, `visa`, `permit`, `visa_free`, `stay_limit`, `check` (everybody's passport or identity card is checked by immigration officers between this part and the rest), `none`; if several are true, the first of them in this order. With `none`, write `-` for the other three.
+**`rule`**: is there a group of travellers who, travelling alone, need something for this part of the country that they do not need for the rest, or need not have it although the rest asks for it? A group is everybody of one or more nationalities; the state's own citizens from elsewhere in the country are one too. One such group is enough; name it in `doubt`. One of `closed`, `visa`, `permit`, `visa_free`, `stay_limit`, `check` (officers of immigration look at the passports of foreigners who arrive from the rest of the country, for instance on a domestic flight or ferry; whether they also look at citizens' papers makes no difference), `none`; if several are true, the first of them in this order. With `none`, write `-` for `in_force`, `since` and `unit`.
 
 - `none` if it concerns only: a fee, a tax or an insurance to be bought; customs; people in transit; organised groups; residents of the other side of the border; people who come to live or work there.
-- A place that can be reached only by booking with a tour company is `permit`.
+- `none` if the permission is that of a landowner, a community or a nature reserve for its own land. What counts is a rule that the state, or the government of this part of it, makes about who may be in the place as a whole.
+- `closed` means that no traveller gets in, with or without a permission. If a permission exists, it is `permit`, however hard it is to get. A place open for part of the year with a pass is `permit`.
+- `permit` also for a card or a registration without which nobody may board or enter; if all that is asked for is money, it is `none`. A place that can be reached only by booking with a tour company is `permit`.
+- `visa` also if the visa for this part is one that the rest of the country does not have. An offer that a traveller may choose beside the ordinary visa, which is valid here too, is `none`.
+- If the rest of the country asks for a permit and this part does not, it is `permit` too, with a word in `doubt`.
+- The rule is that of whoever holds the place.
 
-**`in_force`**: `yes` if a source of the last twelve months, or the text of the law as it stands today, has the rule; else `no`. **`since`**: the year in which it began; if it was lifted for more than a year and came back, the year in which it came back. If sources give several years, take the first in which the rule of today was in force. `unknown` if no source says.
+**`in_force`**: `yes` if a source of the last twelve months, the text of the law as it stands today, or the page of the authority as you read it today has the rule. `no` if a source says that it was lifted or has run out. If the newest source is older and nobody says that the rule was lifted: `yes`, with the year of the source in `doubt`. **`since`**: the year in which it began; if it was lifted for more than a year and came back, the year in which it came back. If sources give several years, take the first in which a rule with the same value of `rule` was in force. If no source says when it began, take the year of the oldest source that shows it in force, write "or earlier" in `doubt`, and make one search for older ones; `unknown` only if nothing older than a year shows it.
 
-**`unit`**: what is the place that you were given? Look at this place only, even if other places have the same rule. `top` if it is one whole unit of the first level below the state and the rule holds in all of it; `detached` if it is a smaller unit that is an island or has no land connection with the rest of the country, and the rule is made for it by name, not for a list of such places; `other` for everything else.
+**`unit`**: what is the place that you were given? Look at this place only, even if other places have the same rule. The first that is true:
+
+- `top`: one whole unit of the first level below the state (as ISO 3166-2 lists them), and the rule holds in all of it for at least one group. It does not matter whether other units have the same rule. If sources disagree about how far the rule reaches, the text of the rule or the authority that applies it wins over travel advice, and travel advice that names exceptions wins over one that names none.
+- `detached`: an island, a group of islands or a part without a land connection to the rest of the country, and the rule was made for this place alone. A rule made for a kind of place (all reserves, all border zones, a list of islands) is not, even if the list names it.
+- `other`: everything else.
 
 **`people`**: does anybody live there? `yes` or `no`.
 

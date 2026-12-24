@@ -130,18 +130,19 @@ def overlaps(land: dict) -> list[str]:
     return out
 
 
-def view(state: str, holder: str, claimants: list[str], entry: str, recognition: dict, votes: dict) -> tuple[str, str]:
+def view(state: str, holder: str, claimants: list[str], entry: str, recognition: dict, votes: dict, countries: list[str],
+         members: set[str] = frozenset()) -> tuple[str, str]:
     """(whose it is for this state, how that is known); ("", "") if unknown. The rules are in 6-views.md."""
     if state in claimants:
         return state, "party"
     others = [c for c in claimants if c != holder]
-    for entity in dict.fromkeys(e for e in (entry, holder) if e):
+    for entity in dict.fromkeys(e for e in (entry, "" if holder in members else holder) if e):
         if recognition.get((entity, state)) == "recognises":
             return entity, "recognises"
     if len(others) == 1:
-        if recognition.get((holder, state)) in ("no", "withdrew"):
+        if holder not in countries and recognition.get((holder, state)) in ("no", "withdrew"):
             return others[0], "not recognised"
-        if recognition.get((others[0], state)) in ("no", "withdrew"):
+        if others[0] not in countries and recognition.get((others[0], state)) in ("no", "withdrew"):
             return holder, "not recognised"
     if votes.get(state):
         return votes[state], "vote"
@@ -187,6 +188,7 @@ def main() -> int:
                 errors.append(f"names.csv, {t}: country {r['country']!r}")
         errors += [f"the name {n!r} is there for {' and '.join(t)}" for n, t in seen.items() if len(t) > 1]
         recognition = {(r["entity"], r["state"]): r["answer"] for r in rows(here / "recognition.csv")}
+        members = {s for _, s in recognition}                  # one row for each member of the United Nations
         votes, latest = defaultdict(dict), {}
         for r in rows(here / "votes.csv"):
             latest[r["place"]] = max(latest.get(r["place"], ""), r["date"])
@@ -202,14 +204,19 @@ def main() -> int:
             holder = (f.get("holder") or [""])[0]
             holder = "" if holder in ("none", "split", "unknown") else holder
             claimants = [c for c in (f.get("claimants") or [""])[0].split() if c not in ("none", "unknown")]
-            disputed = bool(set(claimants) - {holder})
+            owner = (f.get("owner") or [""])[0]
+            leased = owner in countries and owner != holder
+            silent = t in countries and decided.get(place, ("", ""))[1] in (step4.SILENT, step4.EMPTY_ZONE)
+            disputed = bool(set(claimants) - {holder}) and not leased and not silent
             if disputed and names.get(t, {}).get("country", "none") != "none" and t not in countries:
                 errors.append(f"names.csv, {t}: it is disputed, so its country is none")
+            if leased and names.get(t, {}).get("country") != owner:
+                errors.append(f"names.csv, {t}: it is leased land of {owner}, so that is its country")
             why = "an entry of ISO 3166-1" if t in countries else decided.get(t, ("", ""))[1]
             table.append([t, names.get(t, {}).get("name", ""), "none" if disputed else names.get(t, {}).get("country", ""), holder,
                           " ".join(claimants) if disputed else "", why, f"{km2(result[t]):.2f}"])
             for s in states if disputed else []:
-                whose, how = view(s, holder, claimants, t if t in countries else "", recognition, votes[place])
+                whose, how = view(s, holder, claimants, t if t in countries else "", recognition, votes[place], countries, members)
                 if whose:
                     views.append([t, s, whose, how])
         if not errors:

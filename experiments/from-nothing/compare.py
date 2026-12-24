@@ -108,6 +108,12 @@ def compare_set(run: Path) -> None:
     back, same, differ = {t: o for o, t in single.items()}, 0, []
     only = [0, 0]
     b = {(back[t], s): w for (t, s), w in b.items() if t in back}
+    # An authority without an ISO code has a name of its own in each set; it is the holder of the same land.
+    holder = {r["region_id"]: r["controller"] for r in ours().values()}
+    same_party = {new[t]["holder"]: holder[o] for o, t in single.items()
+                  if holder[o] and new[t]["holder"] and not (len(new[t]["holder"]) == 2 and new[t]["holder"].isupper())}
+    b = {k: same_party.get(w, w) for k, w in b.items()}
+    print("the same party under two names:", *(f"{x} = {y}" for x, y in sorted(same_party.items())))
     for key in sorted(set(a) | set(b)):
         if key[0] not in single:
             continue

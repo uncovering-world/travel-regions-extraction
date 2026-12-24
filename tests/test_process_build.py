@@ -86,3 +86,55 @@ def test_errors_are_named(tmp_path, file, old, new, message):
     r = run(tmp_path, "build", "--day", "2030-01-01")
     assert r.returncode == 1 and message in r.stderr, r.stderr
     assert not (tmp_path / "set").exists()
+
+
+def build_module():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("build", SCRIPT)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.mark.parametrize("holder,claimants,recognition,votes,expected", [
+    ("Breakaway", ["AA", "Breakaway"], {("Breakaway", "CC"): "recognises"}, {}, ("Breakaway", "recognises")),
+    ("Breakaway", ["AA", "Breakaway"], {("Breakaway", "CC"): "withdrew"}, {}, ("AA", "not recognised")),
+    ("Breakaway", ["AA", "BB", "Breakaway"], {("Breakaway", "CC"): "no"}, {}, ("", "")),          # two others claim it
+    ("AA", ["AA", "Breakaway"], {("Breakaway", "CC"): "no"}, {}, ("AA", "not recognised")),
+    ("DD", ["AA", "DD"], {("DD", "CC"): "no"}, {}, ("", "")),                                    # DD has an entry of its own
+    ("AA", ["AA", "DD"], {("DD", "CC"): "no"}, {}, ("", "")),
+    ("AA", ["AA", "BB"], {}, {"CC": "BB"}, ("BB", "vote")),
+])
+def test_views(holder, claimants, recognition, votes, expected):
+    assert build_module().view("CC", holder, claimants, "", recognition, votes, ["AA", "BB", "CC", "DD"]) == expected
+
+
+def test_recognising_a_member_of_the_united_nations_says_nothing_about_its_borders():
+    view, recognition = build_module().view, {("DD", "CC"): "recognises"}
+    args = ["AA", "DD"], recognition, {"CC": "AA"}, ["AA", "CC", "DD"], {"AA", "CC", "DD"}
+    assert view("CC", "DD", args[0], "", *args[1:]) == ("AA", "vote")
+    assert view("CC", "DD", args[0], "DD", *args[1:]) == ("DD", "recognises")          # the whole entry is claimed
+
+
+def test_leased_land_has_its_owner_s_country(tmp_path):
+    world(tmp_path)
+    edit = lambda file, *pairs: [(tmp_path / file).write_text((tmp_path / file).read_text().replace(a, b)) for a, b in pairs]
+    edit("facts.csv", ("Strip,owner,-", "Strip,owner,BB"), ("Strip,claimants,AA BB", "Strip,claimants,BB"))
+    edit("names.csv", ("Strip,Strip,none", "Strip,Strip,BB"))
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 0, r.stderr
+    rows = {x["territory"]: x for x in csv.DictReader((tmp_path / "set" / "territories.csv").open())}
+    assert rows["Strip"]["country"] == "BB" and rows["Strip"]["holder"] == "AA" and rows["Strip"]["claimants"] == ""
+
+
+def test_an_entry_whose_claim_is_not_kept_up_is_not_disputed(tmp_path):
+    world(tmp_path)
+    with (tmp_path / "land.csv").open("a", newline="") as f:
+        csv.writer(f).writerow(["", "All of B", "BB", "", "", "entry", "", "", "", ""])
+    with (tmp_path / "facts.csv").open("a", newline="") as f:
+        csv.writer(f).writerows([["All of B", k, v, "", "", ""] for k, v in
+                                 dict(civilians="yes", holder="BB", claimants="AA BB", line="yes", owner="-", zone="no").items()])
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 0, r.stderr
+    rows = {x["territory"]: x for x in csv.DictReader((tmp_path / "set" / "territories.csv").open())}
+    assert rows["BB"]["country"] == "BB" and rows["BB"]["claimants"] == ""

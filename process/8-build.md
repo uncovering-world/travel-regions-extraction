@@ -14,5 +14,5 @@ It cuts the outlines out of the base map, the largest first, so that a small pla
 
 1. The script ends without an error.
 2. Look at the map of the world, and at each territory that is not an entry of `countries.csv`, one picture each.
-3. For ten towns, islands and border crossings that you choose at random from an open list of places, look up whose the land is, and compare.
-4. Read every `doubt` once more. Write `report.md`: the day, the sources with their versions, the number of territories of each kind, what stayed unknown, and which words of these pages left you undecided.
+3. For ten towns, islands and border crossings within 20 km of a territory that is not an entry, chosen at random from an open list of places, look up whose the land is, and compare.
+4. Read once more every `doubt` that names another answer, for the places where that answer would change `decided.csv`. Write `report.md`: the day, the sources with their versions, the number of territories of each kind, what stayed unknown, and which words of these pages left you undecided.
