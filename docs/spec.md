@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.24-draft. Date: 2026-12-24. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.25-draft. Date: 2026-12-24. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.25-draft: R044, R056 amended (D097, D098). Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -513,6 +513,10 @@ These amend how R044's gates are read. One valid class suffices regardless of fr
 8. **Held areas** (G-SCOPE). For an area held (R048) by a party other than the one that claims it as its ordinary territory, the holder's own entry rule for the area, with an outline the parties state (R047), is the witness; item 6 is not applied.
 
 Amended by D091: an entry rule of undisputed land where nobody lives makes no political territory (R071).
+
+Amended by D097: units under one and the same entry rule are one political territory; each stands alone only if a new permission or check is needed between them, or if no source says that it is not.
+
+Amended by D098: a rule separates only if it concerns foreigners at large (all, or all but listed ones), the citizens of at least twenty listed states, or the state's own citizens from elsewhere in the country. "One valid class suffices" (D032) no longer holds for a smaller group; R044 is to be read with this.
 
 ### R057 — Product profile `S1-product-v1` and evidence levels [accepted; D051]
 

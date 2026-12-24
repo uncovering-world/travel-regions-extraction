@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.20-draft. Date: 2026-12-24. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.21-draft. Date: 2026-12-24. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -909,3 +909,24 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - How it is done (not from the owner): the register belongs into `process/`, because whoever starts from nothing gets only that folder; `process/4-decide.py` alone decides, also for the edition; `run.py` loses its decisions; spec.md keeps the reasons and the history and points to the register.
 - Status: accepted.
 - Basis: owner, 2026-12-24: "мы составляем единый реестр этих правил, а дальше пишем один скилл для выполнения агентами, и этот скилл использует этот набор правил. И второй мы делаем инструкцию для человека, который тоже ссылается на эти правила".
+
+### D097 — One entry rule over several units makes one political territory, not one for each unit
+
+- Decision: units under one and the same entry rule are not divided from each other. The test of D050 stands: only whole first-level units, or an island or exclave with a rule written for it, count at all; border zones, districts, closed towns and lists of places stay markers.
+- How it is read (not from the owner): "one and the same" means that one permission is valid in all the units, or that a source says one may go on from one to the other without a new permission or check. If no source says so, each unit stands alone.
+- Rationale: nothing differs for a traveller across such a border; without a witness there is no boundary (R057).
+- Rules: R056 amended; Q015 narrowed.
+- Consequence: none in the edition by itself. In Micronesia foreigners are checked on arrival in each state, so the four stay four. For Manipur, Mizoram, Nagaland and Sikkim no source was found that one permit covers several of them (searched on 2026-12-24). Mexico's five southern states would be one territory, but fall under D098.
+- Status: accepted.
+- Basis: owner, 2026-12-24: "если действительно правило действует одно, то, наверное, я бы здесь не делил, если это какая-то неестественная граница".
+
+### D098 — An entry rule for the citizens of a few states makes no political territory
+
+- Decision: an entry rule separates land only if it concerns foreigners at large (all, or all but listed ones), the citizens of at least twenty listed states, or the state's own citizens from elsewhere in the country. This amends D032, by which one class of travellers was enough however small.
+- Rationale: for nearly every traveller nothing differs in such a place. Where a place is worth its own region for travellers, the travel canon can cut it by what travellers value.
+- The number: of the rules in our data the narrow lists have one to four states and the next one 61 (Hainan), so every number from 5 to 61 gives the same result today.
+- Rules: R044, R056 amended.
+- Consequence: Nakhchivan (Iranians), the Andaman and Nicobar Islands (citizens of Afghanistan, China and Pakistan) and Penghu (people of mainland China) go back to their countries, Minicoy (Maldivians) to Lakshadweep. Kinmen and Matsu lose their entry rule for the same reason; the dispute about them has the same holder and the same claimant as the entry for Taiwan, so no point of view tells them apart (R045), and they go with it, as Pratas did already.
+- Counterarguments: a citizen of one of these few states does meet another rule there. The Andaman and Nicobar Islands were entered on the same day and leave again.
+- Status: accepted.
+- Basis: owner, 2026-12-24: "Давай", to the proposal with these numbers and the four places.

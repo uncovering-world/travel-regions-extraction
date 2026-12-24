@@ -1,6 +1,6 @@
 # Canonical Travel Regions — open questions of the model
 
-Version: 0.4.7-draft. Date: 2026-12-23. Changes in 0.4.7-draft: Q024 item 7 narrowed by D089. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
+Version: 0.4.8-draft. Date: 2026-12-24. Changes in 0.4.8-draft: Q015 narrowed by D097. Changes in 0.4.7-draft: Q024 item 7 narrowed by D089. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
 
 The order reflects the potential scale of change to the world map: from a change in the definition of almost all regions to changes in individual classes and in history. These are model questions. "Which document is required now?" and "Where does the line run on date t?" are data tasks, not separate items of this list.
 
@@ -173,6 +173,8 @@ Narrowed on 2026-10-04 by D065: Natural Earth's attributions are a lead, not a p
 **Impact: which entry rules make political territories.** R014, R056; D050.
 
 The scope test of R056 needs: a source for a country's top-level units that is not tied to one substrate; what counts as detached (an island, an exclave) and as "a rule written for it, not a line in a list"; and what a unit "with exceptions" is. One rule over several top-level units satisfies the test for each of them (the owner's known rough case: five Mexican states under one card); whether that gives one political territory per unit or one political territory for their union is not decided — CR-W gives no witness between them.
+
+Narrowed, 2026-12-24 (D097): one rule over several units gives one political territory, not one for each. The definitions of top-level and detached units stay open; `process/3-facts.md` uses ISO 3166-2 for the first.
 
 **Closure criterion:** generic definitions with counterexamples, and a decision on rules over several units.
 

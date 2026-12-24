@@ -4,7 +4,7 @@ Updated: 2026-12-24.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D096 in [decisions.md](decisions.md), R045–R072 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D098 in [decisions.md](decisions.md), R045–R072 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
 
 ## State of the candidate
 
@@ -24,8 +24,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- **One entry rule over several whole units (Q015; audit, finding 4): one territory for each unit, or one for all land under the same permission?** Our tables do both: Micronesia's four states are four rows, Mexico's five southern states one row without a territory. Recommended: one for the land under one permission, separate only where a new permission or check is needed between the units, because without a witness there is no boundary (R057) and `process/README.md` calls a territory the largest piece with one answer. Expected: Mexico's five states become one territory (one card, valid in all five); Micronesia stays four (clearance on arrival in each state); Sabah and Sarawak, and Sikkim, Manipur, Mizoram and Nagaland need a check whether one permission covers several of them; Penghu may join Kinmen and Matsu (one permit for the three).
-- Then, one at a time, from the audit: what "the rest of the country" means (5), whether a government's statement ends a claim (9a), the size rule (10), the settling time (13), unclaimed land (15).
+- One at a time, from the audit: what "the rest of the country" means (5), whether a government's statement ends a claim (9a), the size rule (10), the settling time (13), unclaimed land (15).
 - After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
@@ -35,7 +34,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 **Reproducibility comes first (D094).** Today's rules applied to the facts of the first run give 78 of our 89 territories without an ISO entry (88%); ten of the 89 were entered because that run had found them, so the figure flatters.
 
 1. One register of rules (D096), after the [audit](reviews/2026-12-24-rules-audit.md) (input, not adopted).
-   - Done, on the branch `one-rule-set`: `process/4-decide.py` alone decides the edition; `experiments/stage1-list/to_facts.py` gives it our tables, `run.py` only writes the answers down. Of 336 territories 333 stay. The Lawa headwaters and Rincón de Artigas become special places (D095: one year of acts and none found otherwise). Land held in parts is cut into the part of each holder (R048, `inputs/parts.csv`): Demchok gets a second territory, held by China; the Spratly Islands become two, held by Vietnam and by the Philippines, and three special places. That makes 338.
+   - Done, on the branch `one-rule-set`: `process/4-decide.py` alone decides the edition; `experiments/stage1-list/to_facts.py` gives it our tables, `run.py` only writes the answers down. Of 336 territories 333 stay. The Lawa headwaters and Rincón de Artigas become special places (D095: one year of acts and none found otherwise). Land held in parts is cut into the part of each holder (R048, `inputs/parts.csv`): Demchok gets a second territory, held by China; the Spratly Islands become two, held by Vietnam and by the Philippines, and three special places. By D098 Nakhchivan, the Andaman and Nicobar Islands, Penghu, Minicoy, and Kinmen with Matsu are no territories any more. That makes 333. The release page and the package still show 336.
    - To do before the branch goes to `main`: outlines of the new parts, the statements on the Spratly Islands filed under the parts (`data/state-positions/positions.csv`), a full build. Until then two tests fail on the branch, because the package is older than the list.
    - To do: the rules of spec.md that `process/` lacks go into one page of rules there; spec.md and the pages point to it.
    - Hand tables that still hold a judgement: `links.csv` (what lies inside what), `no_outline.csv`, `whole_named_unit` in the census.
