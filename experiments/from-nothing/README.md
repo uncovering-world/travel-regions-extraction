@@ -32,6 +32,7 @@ Limits: the agents run in a session that shows them the name of the project and 
 ## Said to the agent during the run
 
 - 2026-12-24, about 11:05, near row 200 of 373 of step 3: the shared limit of web searches (1000 in this session, about 100 more each hour) was used up. The agent was told to list refused searches, to run two helpers at a time, and to make the searches up before step 4 as far as the limit allows. The pages said nothing about it; they do now ([note](../../docs/research/2026-12-24-long-agent-runs.md)), but this run works with the older ones. So a claim that this run calls "not kept up" counts as a difference of the rules only if its searches were made.
+- The same day, 12:00, when all shares of step 3 were in: the owner raised the limit to 4000. The agent was told to make up all missing searches, also those left out without a word, before step 4.
 
 ## Result
 
