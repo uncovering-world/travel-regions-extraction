@@ -1,6 +1,6 @@
 # Status
 
-Updated: 2026-12-26.
+Updated: 2026-12-27.
 
 ## Focus
 
@@ -19,7 +19,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Experiment at work
 
-- [from-nothing](../experiments/from-nothing/README.md): **run 2 of the second trial ended on 2026-12-26.** It has 74 of our 85 special territories (87%), we have 86 of its 108 (80%; run 1: 69%); points of view agree to 99.6%. Not reproducible yet (95% asked). About half of the 33 differences are holes on our side: our census of entry rules lacks places, and 205 of the 230 places that we leave out have a fact nobody looked up. The pages are mended; two new readers try them on 35 places ([round 5](../experiments/rule-agreement/README.md)).
+- [from-nothing](../experiments/from-nothing/README.md): **run 2 of the second trial ended on 2026-12-26.** It has 74 of our 85 special territories (87%), we have 86 of its 108 (80%; run 1: 69%); points of view agree to 99.6%. Not reproducible yet (95% asked). About half of the 33 differences are holes on our side: our census of entry rules lacks places, and 205 of the 230 places that we leave out have a fact nobody looked up. The pages are mended and tried by pairs of new readers on the most doubtful places ([rule-agreement](../experiments/rule-agreement/README.md)): round 5 gave the same outcome for 26 of 35, round 6 for 20 of 25, neither good enough; round 7 (20 places) is under way.
 - Its candidates for our own list are dealt with: entered as above; Rodrigues, Torres Strait and three Papuan provinces left out for want of a good source; Grenada and Suriname count as having withdrawn their recognition of Kosovo.
 
 ## Waiting for the owner
@@ -33,8 +33,8 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).**
 
-1. Round 5: do the new words give one answer? Then fill our register and census with the facts on which both readers agree, and with those of run 2 for the places that we leave out; build the list again.
-2. Run 3 on the mended pages, compared with run 2 and with the edition. Repeat 1 and 2 until they agree.
+1. Round 7: do the new words give one answer? Then fill our register and census with the facts on which both readers agree, and with those of run 2 for the places that we leave out; build the list again.
+2. Run 3 on the mended pages (it takes about 4 to 5% of the account's weekly limit, so the owner is asked first), compared with run 2 and with the edition. Repeat 1 and 2 until they agree.
 3. The owner reviews the rules ([process/rules.md](../process/rules.md)); release.
 
 Also:

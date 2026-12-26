@@ -84,6 +84,13 @@ def test_a_claim_without_acts_needs_all_its_searches(tmp_path, acts, made, missi
     assert len(check.unsearched(facts, str(table))) == missing
 
 
+@pytest.mark.parametrize("answer, made, missing", [("unknown", 1, 1), ("unknown", 2, 0), ("no", 0, 0)])
+def test_unknown_residents_need_two_searches(tmp_path, answer, made, missing):
+    table = tmp_path / "searches.csv"
+    table.write_text("place,who,query,made\n" + "".join(f"P,civilians,query {i},yes\n" for i in range(made)))
+    assert len(check.unsearched({"P": {"holder": ["XA"], "claimants": ["XA"], "civilians": [answer]}}, str(table))) == missing
+
+
 def test_the_check_names_rows_of_one_holder_with_different_answers():
     valley = {"holder": ["XA"], "claimants": ["XA XB"], "civilians": ["yes"], "line": ["yes"]}
     glacier = {**valley, "civilians": ["no"]}

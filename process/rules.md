@@ -12,7 +12,7 @@ The rules have no exceptions. No rule names a place, and none may be left aside 
 
 ## Whose land: rules for a place of the questions 1 to 5
 
-The first that applies decides. Somebody lives there (`civilians` = `yes`) if anybody has a home there; the families of people who work there count, people who are there alone for their work do not. The same holds for rule 17. `unknown` counts as nobody.
+The first that applies decides. Somebody lives there (`civilians` = `yes`) if anybody has a home there and is not kept away from it; the families of people who work there count, people who are there alone for their work do not. The same holds for rule 17. `unknown` counts as nobody.
 
 4. **No edge, no territory.** A place whose `line` is not `yes` is no territory. The project draws no line of its own. (R047, R049, R058)
 5. **Zones.** A `zone` is a territory if somebody lives there; otherwise not. (R052)

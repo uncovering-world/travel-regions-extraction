@@ -13,6 +13,7 @@ from collections import defaultdict
 
 ACTS = 2                  # acts of a claimant in this many different years: no more searches are needed
 SEARCHES = 5              # for the acts of a claimant, before "not found" is an answer
+RESIDENTS = 2             # for people who live there, before `civilians` = `unknown` is an answer
 A = {"civilians": {"yes", "no", "unknown"}, "line": {"yes", "no", "unknown"}, "zone": {"yes", "no", "unknown"},
      "holder": None, "claimants": None, "owner": None}
 B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "check", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown", "-"},
@@ -42,7 +43,7 @@ def load(path: str) -> tuple[dict, list[str]]:
 
 
 def unsearched(facts: dict, path: str) -> list[str]:
-    """Claimants who lack acts and for whom not all searches of 3-facts.md were made: "not found" is no answer yet."""
+    """Answers "not found" (acts of a claimant, residents) for which not all searches of 3-facts.md were made: no answers yet."""
     made = defaultdict(set)
     with open(path, encoding="utf-8", newline="") as handle:
         for r in csv.DictReader(handle):
@@ -50,6 +51,8 @@ def unsearched(facts: dict, path: str) -> list[str]:
                 made[r["place"], r["who"].strip()].add(r["query"].strip())
     out = []
     for place, f in facts.items():
+        if f.get("civilians") == ["unknown"] and len(made[place, "civilians"]) < RESIDENTS:
+            out.append(f"{place}: `civilians` is unknown and {len(made[place, 'civilians'])} of {RESIDENTS} searches made")
         holder = (f.get("holder") or [""])[0]
         for who in (f.get("claimants") or [""])[0].split():
             years = {a.rsplit(" ", 1)[1][:4] for a in f.get("act", []) if a.rsplit(" ", 1)[0] == who}

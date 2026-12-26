@@ -214,8 +214,29 @@ Written before the readers start. 25 places: the nine above; 13 drawn at random 
 - **Good enough:** the same outcome for at least 23 of 25, and no field with more than one difference that comes from its words. Then run 3 starts on these pages.
 - **Not good enough** otherwise: the word is mended again.
 
+**Result: not good enough.** The same outcome for 20 of 25 (`answers/round6_a.csv`, `round6_b.csv`). Of the nine places that differed in round 5, seven now have the same outcome; Nagorno-Karabakh has it for two different reasons (one reader found acts of Armenia in one year, the other in two). Of the 13 drawn at random, ten; of the three held by Israel, all.
+
+| Place | Difference | Cause |
+|---|---|---|
+| Siachen | is the claim kept up | words of `act`: does "forcibly occupied by India" say whose the land is; and acts were looked for the glacier alone, not for the piece |
+| Jebel Megeinis | `line` | words: one reader took the two national outlines for the edge without having seen them at this place. Joda and Debba el-Fukhar differ in the same way, without a different outcome |
+| Orange River | does anybody live there | one reader found a report of a family there; the other concluded "no" from the course of the river |
+| Kurdistan Region | `rule` | one reader answered for foreigners only, the other found the rule for Iraqis from elsewhere |
+| Thmor Da | does anybody live there | words: people who were driven out in the last year |
+
+Mended: an act for one part of a piece counts for all of it, and "occupied" counts where the claimant's own law or map has the land; an outline is an edge only if it was seen at the place; people who cannot go back do not live there; `no` for residents needs a source that says it, and `unknown` needs two searches, which `3-check.py` asks for; `rule` is asked twice, for foreigners and for the state's own citizens.
+
+### Round 7, 2026-12-27: once more, 20 places
+
+Written before the readers start. The five places above with Joda, and 14 drawn at random (seed 20261227) from the 23 that are left of the 36. Two new readers, one after the other; everything else as before.
+
+- **Good enough:** the same outcome for at least 18 of 20, and no field with more than one difference that comes from its words.
+- **Not good enough** otherwise.
+
+These places are the doubtful ones of run 2, so the share says how the words work and not how well two whole runs would agree.
+
 ## Status
 
-No reader is at work now. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Round 7 is under way. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.
