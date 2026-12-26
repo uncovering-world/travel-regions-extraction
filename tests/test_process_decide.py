@@ -82,3 +82,12 @@ def test_a_claim_without_acts_needs_all_its_searches(tmp_path, acts, made, missi
     table.write_text("place,who,query,made\n" + "".join(f"P,XB,query {i},yes\n" for i in range(made)) + "P,XB,refused,no\n")
     facts = {"P": {"holder": ["XA"], "claimants": ["XA XB"], "act": acts}}
     assert len(check.unsearched(facts, str(table))) == missing
+
+
+def test_the_check_names_rows_of_one_holder_with_different_answers():
+    valley = {"holder": ["XA"], "claimants": ["XA XB"], "civilians": ["yes"], "line": ["yes"]}
+    glacier = {**valley, "civilians": ["no"]}
+    other = {**glacier, "claimants": ["XA XC"]}
+    assert check.one_piece({"Valley": valley, "Glacier": glacier, "Other": other}) == [
+        "held by XA, claimed by XA XB, `civilians` differs. no: Glacier; yes: Valley"]
+    assert check.one_piece({"Valley": valley, "Other": other}) == []

@@ -58,6 +58,24 @@ def unsearched(facts: dict, path: str) -> list[str]:
     return out
 
 
+def one_piece(facts: dict) -> list[str]:
+    """Rows with the same holder, claimants, zone and owner but other answers: if their land hangs together, one of them is wrong."""
+    groups, out = defaultdict(list), []
+    for place, f in facts.items():
+        holder, claimants = (f.get("holder") or [""])[0], (f.get("claimants") or [""])[0]
+        if holder not in ("", "none", "split", "unknown") and set(claimants.split()) - {holder, "none", "unknown"}:
+            groups[holder, claimants, *((f.get(k) or [""])[0] for k in ("zone", "owner"))].append(place)
+    for (holder, claimants, *_), places in groups.items():
+        for field in ("civilians", "line"):
+            answers = defaultdict(list)
+            for p in places:
+                answers[(facts[p].get(field) or [""])[0]].append(p)
+            if len(answers) > 1:
+                told = "; ".join(f"{v}: {', '.join(ps)}" for v, ps in sorted(answers.items()))
+                out.append(f"held by {holder}, claimed by {claimants}, `{field}` differs. {told}")
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("facts")
@@ -68,6 +86,8 @@ def main() -> int:
         errors += unsearched(facts, args.searches)
     for e in errors:
         print(e, file=sys.stderr)
+    for note in one_piece(facts):
+        print(f"look: does land of these hang together? {note}", file=sys.stderr)
     print(f"{len(facts)} places, {len(errors)} errors", file=sys.stderr)
     return 1 if errors else 0
 

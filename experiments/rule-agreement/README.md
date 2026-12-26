@@ -194,6 +194,26 @@ Written before the readers start. 35 places: those where run 2 and our edition d
 - **Not good enough** if one field has three or more differences that come from its words.
 - Facts on which both agree, and whose quotes are found on their pages, go into our register, whatever they do to the list.
 
+**Result: not good enough.** The same outcome for 26 of 35 (`answers/round5_a.csv`, `round5_b.csv`). `line`, the word that had caused most differences in run 2, has the same answer for all 22 places.
+
+| Place | Difference | Cause |
+|---|---|---|
+| Kafia Kingi, Dubăsari villages | statements of the claimant found or not | words of `act`: when does a statement about a wider land count? |
+| Siachen | does anybody live there | the page asks for the whole piece; one reader answered for the glacier alone |
+| Nagorno-Karabakh, Mergui | `unit` | the rule reaches into parts of units, or leaves whole islands free: the page did not say what then |
+| Socotra | `rule` | the visa of the island is an offer beside the ordinary one; the page says `none`, one reader passed over it |
+| Artsvashen, Orange River | does anybody live there | one reader found a newer or a better source |
+| Dahlak | `since` | one reader found an older source |
+
+Six come from words, three from what was found. Mended the same evening: the paragraph on one piece says when to look at the neighbouring rows, and `3-check.py` lists rows that may belong together and differ; `act` says when a wider land counts; `unit` says what is left out; `rule` begins with the question that decides Socotra; possessions are compared with their own state.
+
+### Round 6, 2026-12-26: the mended words once more
+
+Written before the readers start. 25 places: the nine above; 13 drawn at random (seed 20261226) from the 36 places outside round 5 for which run 2 noted another possible answer in one of the fields `civilians`, `act`, `claimants`, `zone`, `rule`, `unit`, `people`; and three pieces of land held by Israel beside zones and lines, because the paragraph on one piece is new. Two new readers, everything else as in round 5.
+
+- **Good enough:** the same outcome for at least 23 of 25, and no field with more than one difference that comes from its words. Then run 3 starts on these pages.
+- **Not good enough** otherwise: the word is mended again.
+
 ## Status
 
 No reader is at work now. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
