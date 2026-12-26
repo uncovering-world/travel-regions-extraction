@@ -148,3 +148,38 @@ def test_pieces_are_measured_one_by_one(tmp_path):
     assert run(tmp_path, "measure").returncode == 0
     areas = {r["place"]: float(r["area_km2"]) for r in csv.DictReader((tmp_path / "areas.csv").open())}
     assert areas["Islet"] == pytest.approx(12364, rel=0.002)
+
+
+def test_an_entry_of_which_only_slivers_are_left_is_no_territory(tmp_path):
+    world(tmp_path)
+    (tmp_path / "outlines" / "strip.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": [
+        {"type": "Feature", "properties": {}, "geometry": box(0.00000001, 0, 12, 10)}]}))
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 0, r.stderr
+    rows = {x["territory"] for x in csv.DictReader((tmp_path / "set" / "territories.csv").open())}
+    assert rows == {"BB", "Strip", "Town"}
+    assert {f["properties"]["territory"] for f in json.loads((tmp_path / "set" / "territories.geojson").read_text())["features"]} == rows
+
+
+def test_measure_finds_overlaps_of_the_base_map(tmp_path):
+    world(tmp_path)
+    text = (tmp_path / "base.geojson").read_text()
+    (tmp_path / "base.geojson").write_text(text.replace("[10, 0], [20, 0], [20, 10], [10, 10], [10, 0]", "[9, 0], [20, 0], [20, 10], [9, 10], [9, 0]"))
+    r = run(tmp_path, "measure")
+    assert r.returncode == 1 and "base map: AA and BB overlap" in r.stderr, r.stderr
+
+
+def test_measure_lists_towns_and_islands_without_land(tmp_path):
+    world(tmp_path)
+    table(tmp_path / "points.csv", "name,lat,lon", ["Inland", "5", "5"], ["At the shore", "5", "-0.01"], ["Islet", "0.5", "30.5"], ["Lost island", "50", "50"])
+    r = run(tmp_path, "measure")
+    assert r.returncode == 0 and "1 of 4 points" in r.stdout, r.stdout + r.stderr
+    assert [x["name"] for x in csv.DictReader((tmp_path / "no_land.csv").open())] == ["Lost island"]
+
+
+@pytest.mark.parametrize("text", [
+    '{"type": "FeatureCollection", "name": "x", "features": [\n%s ,\n%s\n]}', '{"features":[%s,%s],"type":"FeatureCollection"}'])
+def test_features_are_read_one_by_one(tmp_path, text):
+    one = [json.dumps({"type": "Feature", "properties": {"feature": n, "note": '"features": ['}, "geometry": box(0, 0, 1, 1)}) for n in "ab"]
+    (tmp_path / "x.geojson").write_text(text % tuple(one))
+    assert [p["feature"] for p, _ in build_module().features(tmp_path / "x.geojson")] == ["a", "b"]

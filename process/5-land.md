@@ -6,7 +6,7 @@ You start from `countries.csv`, `places.csv`, `facts.csv` and `decided.csv`. The
 
 ## 1. The base map
 
-Take one published dataset that draws the land of the whole world as polygons, one or more for each country. Among those you find, take the one with the most vertices that has all of this and that your computer can handle:
+Take one published dataset that draws the land of the whole world as polygons, one or more for each country. Among those you find, take the one with the most vertices that has all of this (the script needs about eight times the size of the GeoJSON file in memory; if your computer has less, say so in the report, with the map that you left out):
 
 1. it covers all land, Antarctica too, and ends at the coast, not at sea borders;
 2. its terms allow you to publish what you make from it;
@@ -28,7 +28,7 @@ Go through every row of `places.csv`:
 | is not, for another reason, and the base map gives its land to somebody else than `drawn_with` in `decided.csv` says | an outline; `to` = that code |
 | any other | nothing |
 
-Whose land is a place that is no territory? `drawn_with` names a holder or claimant. If that party has a territory of its own beside the place (Ladakh beside Siachen), the land goes to that territory and not to the entry: `to` is the name of the territory of that party with the longest common border. The same holds for land of a dependency that has an entry of its own. If `drawn_with` is empty, the land stays as the base map has it.
+Whose land is a place that is no territory? `drawn_with` names a holder or claimant. If that party has a territory of its own beside the place (Ladakh beside Siachen), the land goes to that territory and not to the entry: `to` is the name of the territory of that party with the longest common border. The same holds for land of a dependency that has an entry of its own. If `drawn_with` is empty, or if no source has a line around the place, the land stays as the base map has it; a place that is only to be measured then gets no row. Name these places in the report.
 
 If no source has a polygon of a place that step 4 calls a territory, change its `line` in `facts.csv` to `no`, write "no outline found" and where you looked in `doubt`, and run step 4 again. List these places in the report: they are missing for want of a map, not by a rule.
 
@@ -60,5 +60,7 @@ If the parties agree that only a part of an area named in a treaty is open, the 
 ## Check
 
 - `python3 process/8-build.py measure` ends without an error: every feature of the base map has its row, every territory its land, every file its row.
-- The area of every entry of `countries.csv` on the base map is within a tenth of a published one. Where it is not, find out why; if the base map is too coarse there, an outline of its coast from a finer dataset replaces it.
+- The area of every entry of `countries.csv` on the base map is within a tenth of a published one. Where it is not, find out why; if the base map is too coarse there, an outline of its coast from a finer dataset replaces it. An outline cannot take away land that the base map has in excess, such as an inland sea: cut that out of `base.geojson` and say so in the report.
+- The same command names features of two countries that lie on each other on the base map. Find out which one is right before you cut: behind an overlap there may be a missing island.
+- No published area shows that a small island is missing. Take an open list of the world's towns and islands with their coordinates, write it as `points.csv` (`name,lat,lon`, more columns are allowed), and run the command again: `no_land.csv` then has the points that are away from all land. Every inhabited place and every island of 1 km² or more in it needs land: a row in `land.csv` with its coast from a finer dataset, `adds` = `yes`, `to` = whose it is. For the others say in `doubt` of the report why they have none (a wrong point, a station on ice, a reef).
 - Look at each outline drawn over the base map, one picture each. It must lie where the place is, and must not leave thin strips along its edges.

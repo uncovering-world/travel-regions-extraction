@@ -12,14 +12,17 @@ import argparse
 import csv
 import importlib.util
 import json
+import os
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
 
-from shapely import STRtree, area, make_valid, prepare, transform, unary_union
+from shapely import STRtree, area, make_valid, points, prepare, transform, unary_union
 from shapely.geometry import mapping, shape
 
-SLIVER_KM2 = 0.01         # two territories may share no more than this
+SLIVER_KM2 = 0.01         # two territories may share no more than this, and an entry of which no more is left has no land
+NEAR_DEGREES = 0.03       # a town or an island further than this from all land is missing on the base map
 RADIUS_KM = 6371.0072     # of the sphere with the same surface as WGS 84
 
 
@@ -49,10 +52,44 @@ def polygons(geometry):
     return unary_union(singles(geometry))
 
 
+def read_features(path: Path):
+    """The features one by one: the parsed text of a whole world map needs many times the size of its file."""
+    text = path.read_text(encoding="utf-8")
+    start = re.search(r'"features"\s*:\s*\[', text)
+    if not start:
+        return
+    decoder, skip, at = json.JSONDecoder(), re.compile(r"[\s,]*"), start.end()
+    while True:
+        at = skip.match(text, at).end()
+        if text[at] == "]":
+            return
+        feature, at = decoder.raw_decode(text, at)
+        yield feature
+
+
 def features(path: Path) -> list[tuple[dict, object]]:
-    data = json.loads(path.read_text(encoding="utf-8"))
-    shapes = [shape(f["geometry"]) for f in data["features"]]
-    return [(f.get("properties") or {}, g if g.is_valid else polygons(make_valid(g))) for f, g in zip(data["features"], shapes)]
+    out = []
+    for f in read_features(path):
+        g = shape(f["geometry"])
+        out.append((f.get("properties") or {}, g if g.is_valid else polygons(make_valid(g))))
+    return out
+
+
+def write_map(path: Path, land: dict, names: dict) -> None:
+    """One feature after another, and the file gets its name only when it is whole."""
+    part = path.with_suffix(".part")
+    with part.open("w", encoding="utf-8") as handle:
+        handle.write('{"type": "FeatureCollection", "features": [')
+        for k, t in enumerate(sorted(land)):
+            head = json.dumps({"territory": t, "name": names[t]["name"]}, ensure_ascii=False)
+            handle.write(("," if k else "") + '\n{"type": "Feature", "properties": ' + head + ', "geometry": ')
+            pieces = singles(land[t])
+            handle.write('{"type": "MultiPolygon", "coordinates": [')
+            for j, q in enumerate(pieces):
+                handle.write((", " if j else "") + json.dumps(mapping(q)["coordinates"]))
+            handle.write("]}}")
+        handle.write("\n]}\n")
+    os.replace(part, path)
 
 
 def decider():
@@ -63,8 +100,8 @@ def decider():
 
 
 def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[dict], outlines: dict,
-             join: bool = True) -> tuple[dict, dict, list[str]]:
-    """(land of each territory, area of the largest unbroken piece of each outline as cut, errors).
+             join: bool = True) -> tuple[dict, dict, list[str], list]:
+    """(land of each territory, area of the largest unbroken piece of each outline as cut, errors, single polygons).
 
     The land is kept as single polygons, each with its owner now and the country it has on the base map, so that an
     outline touches only the polygons near it. Without `join` the first result is empty: joining the land takes long.
@@ -115,7 +152,9 @@ def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[
     owned = defaultdict(list)
     for q, owner, *_ in pieces if join else []:
         owned[owner].append(q)
-    return {owner: unary_union(g) for owner, g in owned.items()}, sizes, errors
+    whole = {owner: unary_union(g) for owner, g in owned.items()}
+    whole = {owner: g for owner, g in whole.items() if owner not in countries or km2(g) > SLIVER_KM2}
+    return whole, sizes, errors, pieces
 
 
 def overlaps(land: dict) -> list[str]:
@@ -128,6 +167,35 @@ def overlaps(land: dict) -> list[str]:
                 if shared > SLIVER_KM2:
                     out.append(f"{n} and {names[j]} overlap: {shared:.2f} km²")
     return out
+
+
+def base_overlaps(base: list, ties: dict[str, str]) -> list[str]:
+    """The same for the base map, where two features of one country may lie on each other."""
+    parts = [(ties.get(str(p.get("feature", "")), ""), q) for p, g in base for q in singles(g)]
+    tree, shared = STRtree([q for _, q in parts]), defaultdict(float)
+    for i, (a, q) in enumerate(parts):
+        prepare(q)
+        for j in tree.query(q, predicate="intersects"):
+            b, other = parts[j]
+            if j > i and a != b and not q.touches(other):
+                shared[tuple(sorted((a, b)))] += km2(polygons(q.intersection(other)))
+    return [f"base map: {a} and {b} overlap: {size:.2f} km²" for (a, b), size in sorted(shared.items()) if size > SLIVER_KM2]
+
+
+def without_land(here: Path, pieces: list) -> str:
+    """Writes no_land.csv: the rows of points.csv (name, lat, lon) that lie away from all land."""
+    given = rows(here / "points.csv")
+    if not given:
+        return "no points.csv: nobody has looked for land that the base map lacks"
+    tree = STRtree([q for q, *_ in pieces])
+    where = points([(float(r["lon"]), float(r["lat"])) for r in given])
+    found = {int(k) for k in tree.query(where, predicate="dwithin", distance=NEAR_DEGREES)[0]}
+    lost = [r for k, r in enumerate(given) if k not in found]
+    with (here / "no_land.csv").open("w", encoding="utf-8", newline="") as handle:
+        w = csv.DictWriter(handle, list(given[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(lost)
+    return f"{len(lost)} of {len(given)} points of points.csv are away from all land: no_land.csv"
 
 
 def view(state: str, holder: str, claimants: list[str], entry: str, recognition: dict, votes: dict, countries: list[str],
@@ -161,14 +229,19 @@ def main() -> int:
     countries = [r["code"] for r in rows(here / "countries.csv")]
     land = rows(here / "land.csv")
     outlines = {p.stem: unary_union([g for _, g in features(p)]) for p in sorted((here / "outlines").glob("*.geojson"))}
-    result, sizes, errors = assemble(countries, features(here / "base.geojson"),
-                                     {r["feature"]: r["to"] for r in rows(here / "base.csv")}, land, outlines, args.command == "build")
+    base, ties = features(here / "base.geojson"), {r["feature"]: r["to"] for r in rows(here / "base.csv")}
+    twice = base_overlaps(base, ties) if args.command == "measure" else []
+    result, sizes, errors, pieces = assemble(countries, base, ties, land, outlines, args.command == "build")
+    del base
+    errors += twice
     if args.command == "measure":
+        print(without_land(here, pieces))
         with (here / "areas.csv").open("w", encoding="utf-8", newline="") as handle:
             w = csv.writer(handle, lineterminator="\n")
             w.writerow(["place", "file", "area_km2"])
             w.writerows([r["place"], r["file"], f"{sizes[r['file']]:.2f}"] for r in land if r["file"] in sizes)
     if args.command == "build":
+        del pieces, outlines
         step4 = decider()
         facts, bad = step4.load(str(here / "facts.csv"))
         errors += bad
@@ -222,16 +295,13 @@ def main() -> int:
         if not errors:
             out = here / "set"
             out.mkdir(exist_ok=True)
+            write_map(out / "territories.geojson", result, names)
             for name, head, body in (("territories", ["territory", "name", "country", "holder", "claimants", "because", "area_km2"], table),
                                      ("views", ["territory", "state", "belongs_to", "how"], views)):
                 with (out / f"{name}.csv").open("w", encoding="utf-8", newline="") as handle:
                     w = csv.writer(handle, lineterminator="\n")
                     w.writerow(head)
                     w.writerows(body)
-            collection = {"type": "FeatureCollection", "features": [
-                {"type": "Feature", "properties": {"territory": t, "name": names[t]["name"]}, "geometry": mapping(result[t])}
-                for t in sorted(result)]}
-            (out / "territories.geojson").write_text(json.dumps(collection, ensure_ascii=False), encoding="utf-8")
             print(f"{len(table)} territories, {sum(1 for r in table if r[4])} disputed, {len(views)} views")
     for e in errors:
         print(e, file=sys.stderr)
