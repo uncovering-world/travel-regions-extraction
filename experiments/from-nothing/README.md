@@ -102,6 +102,10 @@ Written on 2026-12-26, before they start. The owner releases the edition only wh
 
 **What the first run used:** 27 helpers, 312.7 million tokens read again from the cache, 20.5 million written into it, 2.2 million of output, five and a half hours, and until the evening for the searches that were made up.
 
+**Said to run 2 from outside.**
+
+- 2026-12-26, a quarter of an hour after its start (18:10): jobs of more than 2 GB hold a lock file of the shared computer; scripts ask one service for many items at once instead of many times. Nothing about the subject.
+
 ## Status
 
 The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages have not been tried again.
