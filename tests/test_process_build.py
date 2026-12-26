@@ -183,3 +183,14 @@ def test_features_are_read_one_by_one(tmp_path, text):
     one = [json.dumps({"type": "Feature", "properties": {"feature": n, "note": '"features": ['}, "geometry": box(0, 0, 1, 1)}) for n in "ab"]
     (tmp_path / "x.geojson").write_text(text % tuple(one))
     assert [p["feature"] for p, _ in build_module().features(tmp_path / "x.geojson")] == ["a", "b"]
+
+
+def test_an_island_that_the_outlines_leave_is_named_with_its_place(tmp_path):
+    world(tmp_path)
+    (tmp_path / "outlines" / "strip.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": [
+        {"type": "Feature", "properties": {}, "geometry": box(1, 0, 12, 10)}]}))
+    names = (tmp_path / "names.csv").read_text().splitlines()
+    (tmp_path / "names.csv").write_text("\n".join(n for n in names if not n.startswith("AA,")) + "\n")
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 1 and "names.csv has no row for AA, of which the outlines leave" in r.stderr
+    assert ", 0.5000: name the entry" in r.stderr and "1 errors" in r.stderr

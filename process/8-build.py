@@ -18,7 +18,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-from shapely import STRtree, area, make_valid, points, prepare, transform, unary_union
+from shapely import STRtree, area, destroy_prepared, make_valid, points, prepare, transform, unary_union
 from shapely.geometry import mapping, shape
 
 SLIVER_KM2 = 0.01         # two territories may share no more than this, and an entry of which no more is left has no land
@@ -147,6 +147,7 @@ def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[
             errors.append(f"land.csv, {r['file']}: the outline has no land in {r['from'] or 'no country'}")
             continue
         sizes[r["file"]] = max(km2(s) for s in singles(unary_union([q for q, *_ in taken])))    # rule 9: one unbroken piece
+        destroy_prepared(outline)
         gone = set(near)
         pieces = [q for k, q in enumerate(pieces) if k not in gone] + kept + taken
     owned = defaultdict(list)
@@ -155,6 +156,15 @@ def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[
     whole = {owner: unary_union(g) for owner, g in owned.items()}
     whole = {owner: g for owner, g in whole.items() if owner not in countries or km2(g) > SLIVER_KM2}
     return whole, sizes, errors, pieces
+
+
+def no_name(t: str, land, countries: list[str]) -> str:
+    """Often a wholly divided entry of which an island is left, because the outlines are older than the island."""
+    if t not in countries:
+        return f"names.csv has no row for {t}"
+    x, y = max(singles(land), key=km2).representative_point().coords[0]
+    return (f"names.csv has no row for {t}, of which the outlines leave {km2(land):.2f} km², the largest piece at "
+            f"{y:.4f}, {x:.4f}: name the entry, or add the piece to the outline that it belongs to")
 
 
 def overlaps(land: dict) -> list[str]:
@@ -174,11 +184,15 @@ def base_overlaps(base: list, ties: dict[str, str]) -> list[str]:
     parts = [(ties.get(str(p.get("feature", "")), ""), q) for p, g in base for q in singles(g)]
     tree, shared = STRtree([q for _, q in parts]), defaultdict(float)
     for i, (a, q) in enumerate(parts):
+        near = [j for j in tree.query(q) if j > i and parts[j][0] != a]        # by their boxes
+        if not near:
+            continue
         prepare(q)
-        for j in tree.query(q, predicate="intersects"):
+        for j in near:
             b, other = parts[j]
-            if j > i and a != b and not q.touches(other):
+            if q.intersects(other) and not q.touches(other):
                 shared[tuple(sorted((a, b)))] += km2(polygons(q.intersection(other)))
+        destroy_prepared(q)                                                        # or the whole world stays in memory twice
     return [f"base map: {a} and {b} overlap: {size:.2f} km²" for (a, b), size in sorted(shared.items()) if size > SLIVER_KM2]
 
 
@@ -253,7 +267,7 @@ def main() -> int:
         errors += [f"{p} has land but is not a territory" for p in sorted(set(result) - wanted - set(countries))]
         errors += overlaps(result)
         names = {r["territory"]: r for r in rows(here / "names.csv")}
-        errors += [f"names.csv has no row for {t}" for t in result if t not in names]
+        errors += [no_name(t, result[t], countries) for t in result if t not in names]
         seen = defaultdict(list)
         for t, r in names.items():
             seen[r["name"]].append(t)
