@@ -400,7 +400,7 @@ def main() -> None:
     clipped_path = ROOT / "cache" / "map" / "own_pieces.json"
     clipped = json.loads(clipped_path.read_text(encoding="utf-8")) if clipped_path.exists() else {}
     own = []
-    for s in read(REPO / "data" / "custom-geometries" / "sources.csv"):
+    for s in read(ROOT / "release" / "geometry" / "sources.csv"):
         data = json.loads((REPO / "data" / "custom-geometries" / s["file"]).read_text(encoding="utf-8"))
         shapes = [clipped[s["file"]]] if s["file"] in clipped else [f["geometry"] for f in data["features"]]
         for g in shapes:

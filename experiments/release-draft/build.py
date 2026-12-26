@@ -71,6 +71,7 @@ INPUTS = [
 sys.path[:0] = [str(ROOT), str(REPO / "data" / "names")]
 import check_package  # noqa: E402
 import lists  # noqa: E402
+import own_outlines  # noqa: E402
 import positions  # noqa: E402
 
 FORMAT = "1.0.0"
@@ -309,7 +310,9 @@ def main() -> None:
                                "precedence": 2})
     # the canon's own geometries (D059, D062): files in data/custom-geometries, clipped by the consumer to the
     # substrate units of their donor regions
-    for r in read("data/custom-geometries/sources.csv"):
+    published = read("data/custom-geometries/sources.csv")
+    outlines = own_outlines.resolve(published, ids, attribution, census)
+    for r in outlines:
         membership.append({"region_id": r["region"], "source": CUSTOM, "unit": r["file"], "role": "include",
                            "precedence": 1, "clip_to": r["donors"].replace(";", " "), "remnants_to": r.get("remnants_to", "")})
     # land World Polygons 11.4 draws and no GADM unit or own land file covers (D081, R064, D083), built by
@@ -361,12 +364,21 @@ def main() -> None:
         shutil.rmtree(OUT / "geometry")
     (OUT / "geometry").mkdir()
     # who drew each file and on whose behalf (publisher, whose_line, region, donors, licence): the per-place table
-    (OUT / "geometry" / "sources.csv").write_bytes((REPO / "data" / "custom-geometries" / "sources.csv").read_bytes())
-    for f in sorted((REPO / "data" / "custom-geometries").glob("*.geojson")):
-        (OUT / "geometry" / f.name).write_bytes(f.read_bytes())
+    # with a place that is no territory replaced by the country it lies in (own_outlines.py)
+    write_csv(OUT / "geometry" / "sources.csv", outlines, list(published[0]))
+    before = {r["file"]: r for r in published}
+    for r in outlines:
+        content = (REPO / "data" / "custom-geometries" / r["file"]).read_bytes()
+        if r is not before[r["file"]]:
+            doc = json.loads(content)
+            doc["features"][0]["properties"].update(region=r["region"], donors=r["donors"])
+            content = (json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
+        (OUT / "geometry" / r["file"]).write_bytes(content)
     # each outline's land (D074 (4)): the only part a consumer adds where no GADM unit lies
     (OUT / "geometry" / "land").mkdir(exist_ok=True)
     for f in sorted((REPO / "data" / "custom-geometries" / "land").glob("*.geojson")):
+        if f.name not in {r["file"] for r in outlines}:
+            continue
         (OUT / "geometry" / "land" / f.name).write_bytes(f.read_bytes())
     (OUT / "political_territory_set.json").write_text(json.dumps(tree, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     # the common name of every region (R062, D076): CLDR for coded regions, else a listed Wikipedia title, else the

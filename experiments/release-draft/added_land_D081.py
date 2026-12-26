@@ -129,11 +129,11 @@ def regions_of_rows(db):
 
 
 def own_geometries(db, region_of):
-    """Own outlines with their region (sources.csv), and own land files (land GADM lacks that they already add). A
+    """Own outlines with their region (the package's geometry/), and own land files (land GADM lacks that they already add). A
     dividing line (D066) stands for the side of its donors' GADM land that holds its point."""
-    rows = {r["file"]: r for r in csv.DictReader((REPO / "data" / "custom-geometries" / "sources.csv").open())}
+    rows = {r["file"]: r for r in csv.DictReader((ROOT / "release" / "geometry" / "sources.csv").open())}
     outlines, own_land = [], []
-    for p in sorted((REPO / "data" / "custom-geometries").glob("*.geojson")):
+    for p in sorted((ROOT / "release" / "geometry").glob("*.geojson")):
         g = shapely.make_valid(shapely.union_all([shape(f["geometry"]) for f in json.loads(p.read_text())["features"]]))
         if g.geom_type == "LineString":
             donors = set(rows[p.name]["donors"].replace(";", " ").split())
@@ -146,7 +146,7 @@ def own_geometries(db, region_of):
                 raise SystemExit(f"{p.name}: {len(side)} parts of the donors hold the point")
             g = side[0]
         outlines.append((g, rows[p.name]["region"]))
-    for p in sorted((REPO / "data" / "custom-geometries" / "land").glob("*.geojson")):
+    for p in sorted((ROOT / "release" / "geometry" / "land").glob("*.geojson")):
         own_land += [shapely.make_valid(shape(f["geometry"])) for f in json.loads(p.read_text())["features"]]
     return outlines, own_land
 
