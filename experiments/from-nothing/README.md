@@ -85,6 +85,27 @@ The agent came to the end of all eight steps in five and a half hours (08:37 to 
 
 **What was mended** (commit after this run): `4-decide.py` (land held in parts), `8-build.py` (recognition, leased land, claims that are not kept up), and the pages 2, 3, 5, 6, 7, 8 and the README, by the 43 points of the lead's `defects.md` and those of the helpers. The new words of step 3 were then tried by four new readers, see Status.
 
+## The second trial: two new runs
+
+Written on 2026-12-26, before they start. The owner releases the edition only when it can be reproduced (D094).
+
+**Question.** The pages, the scripts and our own edition were mended after the first run and now use one register of rules, [process/rules.md](../../process/rules.md) (D096). Do two leads who know nothing of each other, of us or of the first run end with the same list of territories, and is it ours?
+
+**Method.** As in the first run, with these differences: each run has its own empty folder and its own lead; both use the same commit of `process/`; the limit of web searches is 4000 for the session. Steps 1 to 4 decide which territories there are, so both runs do them in full. Steps 5 to 8 are done by one run only, unless it shows a defect in them. Nobody tells a run anything about the subject. Whatever has to be said is written down here.
+
+**What would change our mind.** Matching is by place, not by name; another cut of land with the same holder and the same claimants is no difference.
+
+- **Reproducible:** each run has at least 95% of the other's territories without an ISO entry, each has at least 95% of ours, and we have at least 95% of each.
+- **Every difference is looked at**, also above 95%, and gets one cause: words with two readings, a source that one side did not find, a wrong fact, a wrong decision of ours. Words are mended and tried on new readers; facts of ours are mended if the source stands up.
+- **Not reproducible** if the same page causes three or more differences. Then it is rewritten, and its step is done again by two new readers before anything is released.
+- We do not mend a page so that one named place comes out as we have it. A change must be put as a rule and tried over all places of both runs.
+
+**What the first run used:** 27 helpers, 312.7 million tokens read again from the cache, 20.5 million written into it, 2.2 million of output, five and a half hours, and until the evening for the searches that were made up.
+
+**Said to run 2 from outside.**
+
+- 2026-12-26, about 18:05, a few minutes after its start: jobs of more than 2 GB hold a lock file of the shared computer; scripts ask one service for many items at once instead of many times. Nothing about the subject.
+
 ## Status
 
 The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages have not been tried again.
