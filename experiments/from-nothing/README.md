@@ -108,18 +108,18 @@ Written on 2026-12-26, before they start. The owner releases the edition only wh
 
 - 2026-12-26, 22:00, during the last build: the computer was short of memory, so no other job over 1 GB before 23:30. Nothing about the subject.
 
-### Run 2 against our edition, 2026-12-26 (preliminary: the lead's own report is still to come)
+### Run 2 against our edition, 2026-12-26
 
-All eight steps were done between 18:03 and 22:03: 330 places, 108 territories by the rules 4 to 20, 350 territories in the whole set. The tables are matched by hand in `inputs/run2/matches.csv`; the note of a row is the cause of the difference as it looks before both sources are opened again.
+All eight steps were done between 18:03 and 22:15: 330 places, 108 territories by the rules 4 to 20, 346 territories in the whole set. The lead shared the work with 17 helpers; 209 million tokens were read again from the cache, 14.6 million written into it, 1.7 million were output (run 1: 313, 20.5 and 2.2). After the last build the lead added missing islands to the land by a script of its own, and no build has run on those tables; the list and the views do not depend on it. The tables are matched by hand in `inputs/run2/matches.csv`; the note of a row is the cause of the difference as it looks before both sources are opened again.
 
 | Criterion | Asked for | Run 1 | Run 2 |
 |---|---|---|---|
 | Ours without an ISO entry that it has | 95% | 69 of 79, 87% | 74 of 85, 87% |
 | Its territories that we have | 95% | 93 of 135, 69% | 86 of 108, 80% |
 | Equal answers to "whose is it for this state" | 95% | 84% | 1644 of 1650, 99.6% |
-| Areas that differ by less than 5% | 95% | 73% | 258 of 316, 82% |
+| Areas that differ by less than 5% | 95% | 73% | 260 of 316, 82% |
 
-**Not reproducible yet**: two of the criteria for the list fail, and step 3 causes far more than three differences. The points of view are reproducible. The areas are not explained one by one yet.
+**Not reproducible yet**: two of the criteria for the list fail, and step 3 causes far more than three differences. The points of view are reproducible. The areas: of the 56 that differ by more, 46 are islands and small pieces below 5,000 km², where the base map of the run is coarser; six are countries of which one side cuts off more (Indonesia, Sudan, Somalia, Turkmenistan, Azerbaijan, Belize); southern Belize, the Netherlands, Crimea and Azad Kashmir are drawn differently by the sources, which is not looked into further.
 
 The 33 differences of the list (11 only ours, 22 only its):
 
@@ -137,6 +137,17 @@ The 33 differences of the list (11 only ours, 22 only its):
 
 **What it says about the rules.** Rule 10 depends on how many statements a search happens to find: four territories fall out only because the second one was not found, and the run did make all the searches that the page asks for. A longer search makes this rarer, but no search proves silence.
 
+**What was mended the same evening**, by the 29 points of the lead's `defects.md` and the causes above; each change is put as a rule for all places:
+
+- *Edges* (step 3, `line`): land under one holder with the same claimants is judged as one piece, whatever the cut (this alone answers Kinburn, Snihurivka and Siachen); an island has a shore, asked before "not agreed"; a zone made by agreement is not "a border not agreed"; the overlap of both official outlines (D061) and the drawn line of control after the fighting (D066) count, which the page had left out.
+- *Claims*: a demand that the holder leave is no claim if it does not say whose the land is; official talks about a named place are an act of both sides.
+- *Search for acts*: five places to look instead of three, first the footnotes of the encyclopaedia's articles.
+- *Entry rules*: also for a detached part the rule must hold in all of it; islands known as closed or restricted are looked at one by one.
+- *Scripts*: the check of step 3 no longer sits beside the decision rules; the reasons of a place with two parts are both given; the build reads and writes one feature at a time, drops slivers, and step 5 finds overlaps of the base map and towns and islands without land.
+- *Smaller words* of the steps 1, 6 and 7.
+
+The new words are tried by two new readers on 35 places: [round 5](../rule-agreement/README.md#round-5-2026-12-26-the-page-after-run-2-from-nothing).
+
 ## Status
 
-The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial, whose list is compared above; the causes are being checked.
+The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial. It has ended too; run 3 waits for round 5 and for the holes of our own register to be filled.

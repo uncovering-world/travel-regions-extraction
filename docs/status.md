@@ -19,7 +19,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Experiment at work
 
-- [from-nothing](../experiments/from-nothing/README.md): **the second trial, run 2 started on 2026-12-26 at 18:03** in `~/.cache/ctr-from-nothing/run2`, on the pages of commit 5f8da2f. Question and criteria were written before (95% both ways, every difference with a cause). Run 3 follows when the pages are mended by what run 2 shows. The first run (2026-12-24) found 87% of our special territories, and 69% of its own were in ours.
+- [from-nothing](../experiments/from-nothing/README.md): **run 2 of the second trial ended on 2026-12-26.** It has 74 of our 85 special territories (87%), we have 86 of its 108 (80%; run 1: 69%); points of view agree to 99.6%. Not reproducible yet (95% asked). About half of the 33 differences are holes on our side: our census of entry rules lacks places, and 205 of the 230 places that we leave out have a fact nobody looked up. The pages are mended; two new readers try them on 35 places ([round 5](../experiments/rule-agreement/README.md)).
 - Its candidates for our own list are dealt with: entered as above; Rodrigues, Torres Strait and three Papuan provinces left out for want of a good source; Grenada and Suriname count as having withdrawn their recognition of Kosovo.
 
 ## Waiting for the owner
@@ -33,7 +33,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).**
 
-1. When run 2 ends: compare its list with the edition, name the cause of every difference, mend the rules or our facts.
+1. Round 5: do the new words give one answer? Then fill our register and census with the facts on which both readers agree, and with those of run 2 for the places that we leave out; build the list again.
 2. Run 3 on the mended pages, compared with run 2 and with the edition. Repeat 1 and 2 until they agree.
 3. The owner reviews the rules ([process/rules.md](../process/rules.md)); release.
 
