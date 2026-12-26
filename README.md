@@ -10,7 +10,7 @@ The current normative Stage 1 production profile is **`S1-core-v1`**, containing
 
 ![World map of the 89 political territories that have no ISO 3166-1 entry of their own](docs/releases/2026/map.png)
 
-336 political territories, a release candidate: [what is in it, why, and how sure it is](docs/releases/2026.md).
+332 political territories, a release candidate: [what is in it, why, and how sure it is](docs/releases/2026.md).
 
 ## Repository contents
 

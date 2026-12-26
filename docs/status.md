@@ -1,6 +1,6 @@
 # Status
 
-Updated: 2026-12-24.
+Updated: 2026-12-26.
 
 ## Focus
 
@@ -9,7 +9,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 ## State of the candidate
 
 - The list is the 2026 edition's. New territories: Shaksgam (D089), southern Belize, the Tunbs and Ilemi (claims pressed, people live there), Puntland (its own entry rule, in force at the end of 2025 and still described so on 3 October 2026).
-- The package was built from the sources on 2026-12-24: **336 territories**. New since the morning: Gaza (D092), Hatay (D093), Savanes, the four states of Micronesia, the Andaman and Nicobar Islands, St. Martin's Island and Maekel (entry rules, R056). Zanzibar's ground is now the passport check. Two entries of ISO have no land of their own: Saint Helena's and Micronesia's. The changed places were looked at on the map; no territory has an unexplained fragment.
+- The package was built from the sources on 2026-12-26: **332 territories**, decided by `process/4-decide.py` alone from one page of rules, [process/rules.md](../process/rules.md) (D096). Against the 336 of 24 December: new are the Chinese-held part of Demchok, the Spratly Islands held by Vietnam and by the Philippines (one territory before), and the islands of Kwajalein Atoll leased to the United States; gone are Nakhchivan, the Andaman and Nicobar Islands, Penghu, Minicoy, Kinmen with Matsu (D098), the Lawa headwaters and Rincón de Artigas (D095). Two entries of ISO have no land of their own: Saint Helena's and Micronesia's. The changed places were looked at on the map.
 - An islet that borders nothing now goes to the nearest territory of its country (reading of R064); before, 510 of them stood with the mainland's entry and 113 of Micronesia with nobody.
 - The release page with pictures: [docs/releases/2026.md](releases/2026.md).
 - Worked out and left without a territory, with the reason in the package's README: Ivangorod with Pechory, the north of the Bhutan–China border, al-Fashaga, the Durand Line, the Saudi–Emirati border.
@@ -19,7 +19,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Experiment at work
 
-- [from-nothing](../experiments/from-nothing/README.md): the run has ended (2026-12-24). All eight steps can be done, but the result is not ours: 87% of our special territories found, 69% of its own are in ours. The causes are named, scripts and pages are mended. Four new readers tried the new words of step 3 on 38 hard places: the same outcome for 36 (95%), [round 4](../experiments/rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing).
+- [from-nothing](../experiments/from-nothing/README.md): **the second trial, run 2 started on 2026-12-26 at 18:03** in `~/.cache/ctr-from-nothing/run2`, on the pages of commit 5f8da2f. Question and criteria were written before (95% both ways, every difference with a cause). Run 3 follows when the pages are mended by what run 2 shows. The first run (2026-12-24) found 87% of our special territories, and 69% of its own were in ours.
 - Its candidates for our own list are dealt with: entered as above; Rodrigues, Torres Strait and three Papuan provinces left out for want of a good source; Grenada and Suriname count as having withdrawn their recognition of Kosovo.
 
 ## Waiting for the owner
@@ -31,22 +31,11 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Next step
 
-**On the branch `one-rule-set`** (resumed 2026-12-26); `main` still has the consistent package of 336 territories. Done: `process/` agrees with D068; one page of rules, [process/rules.md](../process/rules.md); what lies inside what is decided by comparing holder and claimants, and the flag `whole_named_unit` no longer decides. Go on here, in this order:
+**Reproducibility comes first (D094).**
 
-1. Outlines for `demchok-china`, `spratly-vietnam`, `spratly-philippines`; file the three statements on the Spratly Islands in `data/state-positions/positions.csv` under the parts; full build; numbers in the release page; then merge into `main`. Until then `test_package` and `test_state_positions` fail on the branch.
-2. Two independent runs from nothing, compared with each other and with the edition.
-
-The reasons and details:
-
-**Reproducibility comes first (D094).** Today's rules applied to the facts of the first run give 78 of our 89 territories without an ISO entry (88%); ten of the 89 were entered because that run had found them, so the figure flatters.
-
-1. One register of rules (D096), after the [audit](reviews/2026-12-24-rules-audit.md) (input, not adopted).
-   - Done, on the branch `one-rule-set`: `process/4-decide.py` alone decides the edition; `experiments/stage1-list/to_facts.py` gives it our tables, `run.py` only writes the answers down. Of 336 territories 333 stay. The Lawa headwaters and Rincón de Artigas become special places (D095: one year of acts and none found otherwise). Land held in parts is cut into the part of each holder (R048, `inputs/parts.csv`): Demchok gets a second territory, held by China; the Spratly Islands become two, held by Vietnam and by the Philippines, and three special places. By D098 Nakhchivan, the Andaman and Nicobar Islands, Penghu, Minicoy, and Kinmen with Matsu are no territories any more. That makes 333. The release page and the package still show 336.
-   - To do before the branch goes to `main`: outlines of the new parts, the statements on the Spratly Islands filed under the parts (`data/state-positions/positions.csv`), a full build. Until then two tests fail on the branch, because the package is older than the list.
-   - To do: the rules of spec.md that `process/` lacks go into one page of rules there; spec.md and the pages point to it.
-2. Mend what it finds; what is a choice goes to the owner.
-3. Two new independent runs from nothing, compared with each other and with the edition. Repeat 2 and 3 until they agree.
-4. The owner reviews the rules; release.
+1. When run 2 ends: compare its list with the edition, name the cause of every difference, mend the rules or our facts.
+2. Run 3 on the mended pages, compared with run 2 and with the edition. Repeat 1 and 2 until they agree.
+3. The owner reviews the rules ([process/rules.md](../process/rules.md)); release.
 
 Also:
 
