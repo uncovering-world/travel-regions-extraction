@@ -186,6 +186,14 @@ Two more words were made plain although the readers agreed: a check at the borde
 
 **When does a claim end?** (Decided on 2026-12-24, D093: by an explicit act, or when its steps are out of the ten years; so both readers were right, and Hatay is in the list.) Both readers keep Syria's claim to Hatay (acts of 2018 and 2021), although all acts are of the government that fell in December 2024 and the school books of the new one show the province in Turkey (Türkiye Today, 26 October 2026, on a report by IMPACT-se). By D068 only an explicit act in force ends a claim. Our register called the dispute resolved, which D068 did not support; it is corrected.
 
+### Round 5, 2026-12-26: the page after run 2 from nothing
+
+Written before the readers start. 35 places: those where run 2 and our edition differ, and three neighbours of theirs (Sool, Ivangorod, and Akrotiri and Dhekelia as two rows). Two readers who know nothing of each other, of us or of run 2 do step 3 for all 35 on the pages as of today; both have the whole `places.csv` of run 2 with the column `doubt` emptied, a row for Labuan added, and question 6 added to Akrotiri and Dhekelia. The choice is hard on purpose, so the share of agreement says nothing about the whole set.
+
+- **The words are good enough** if both come to the same outcome for at least 33 of the 35, and `line` has the same answer everywhere except where the two found different sources.
+- **Not good enough** if one field has three or more differences that come from its words.
+- Facts on which both agree, and whose quotes are found on their pages, go into our register, whatever they do to the list.
+
 ## Status
 
 No reader is at work now. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
