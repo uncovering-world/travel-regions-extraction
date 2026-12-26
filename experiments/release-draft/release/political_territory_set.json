@@ -80,10 +80,6 @@
     {
      "name": "Artsvashen (Bashkend)",
      "wikidataId": "Q514729"
-    },
-    {
-     "name": "Nakhchivan Autonomous Republic",
-     "wikidataId": "Q131083"
     }
    ]
   },
@@ -166,16 +162,7 @@
   },
   {
    "name": "Brazil",
-   "children": [
-    {
-     "name": "Brazil",
-     "wikidataId": "Q155"
-    },
-    {
-     "name": "Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz",
-     "wikidataId": "Q11703222"
-    }
-   ]
+   "wikidataId": "Q155"
   },
   {
    "name": "British Indian Ocean Territory",
@@ -248,6 +235,10 @@
     {
      "name": "Aksai Chin",
      "wikidataId": "Q230830"
+    },
+    {
+     "name": "Demchok (held by China)",
+     "wikidataId": "Q1270766"
     },
     {
      "name": "Hainan Province",
@@ -434,15 +425,7 @@
   },
   {
    "name": "France",
-   "children": [
-    {
-     "name": "France",
-     "wikidataId": "Q142"
-    },
-    {
-     "name": "Marouini-Litani area (Lawa headwaters)"
-    }
-   ]
+   "wikidataId": "Q142"
   },
   {
    "name": "French Guiana",
@@ -578,15 +561,11 @@
      "wikidataId": "Q668"
     },
     {
-     "name": "Andaman and Nicobar Islands",
-     "wikidataId": "Q40888"
-    },
-    {
      "name": "Arunachal Pradesh",
      "wikidataId": "Q1162"
     },
     {
-     "name": "Demchok sector",
+     "name": "Demchok (held by India)",
      "wikidataId": "Q1057797"
     },
     {
@@ -607,10 +586,6 @@
     {
      "name": "Manipur",
      "wikidataId": "Q1193"
-    },
-    {
-     "name": "Minicoy (Lakshadweep)",
-     "wikidataId": "Q162448"
     },
     {
      "name": "Mizoram",
@@ -837,7 +812,15 @@
   },
   {
    "name": "Marshall Islands",
-   "wikidataId": "Q709"
+   "children": [
+    {
+     "name": "Marshall Islands",
+     "wikidataId": "Q709"
+    },
+    {
+     "name": "Kwajalein Atoll: islands leased to the United States"
+    }
+   ]
   },
   {
    "name": "Martinique",
@@ -1048,7 +1031,15 @@
   },
   {
    "name": "Philippines",
-   "wikidataId": "Q928"
+   "children": [
+    {
+     "name": "Philippines",
+     "wikidataId": "Q928"
+    },
+    {
+     "name": "Spratly Islands held by the Philippines"
+    }
+   ]
   },
   {
    "name": "Pitcairn",
@@ -1298,20 +1289,7 @@
   },
   {
    "name": "Taiwan",
-   "children": [
-    {
-     "name": "Taiwan",
-     "wikidataId": "Q865"
-    },
-    {
-     "name": "Kinmen, Matsu and Wuqiu",
-     "wikidataId": "Q249870"
-    },
-    {
-     "name": "Penghu County",
-     "wikidataId": "Q198525"
-    }
-   ]
+   "wikidataId": "Q865"
   },
   {
    "name": "Tajikistan",
@@ -1464,6 +1442,9 @@
     {
      "name": "Phu Quoc Island",
      "wikidataId": "Q146695"
+    },
+    {
+     "name": "Spratly Islands held by Vietnam"
     }
    ]
   },
@@ -1529,10 +1510,6 @@
     {
      "name": "Migingo Island and nearby Lake Victoria islets",
      "wikidataId": "Q1568935"
-    },
-    {
-     "name": "Spratly Islands",
-     "wikidataId": "Q215664"
     },
     {
      "name": "UN Buffer Zone in Cyprus",

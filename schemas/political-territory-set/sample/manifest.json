@@ -3,7 +3,7 @@
   "release": "sample",
   "status": "draft",
   "cutoff": "2026-12-31",
-  "rules": "docs/spec.md 0.4.23-draft (D038-D093)",
+  "rules": "docs/spec.md 0.4.26-draft (D038-D098)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"
@@ -48,7 +48,6 @@
     "AZ",
     "BF",
     "BJ",
-    "BR",
     "BZ",
     "CL",
     "CN",
@@ -92,7 +91,6 @@
     "TW",
     "UA",
     "UG",
-    "UY",
     "VE",
     "VN",
     "XK",

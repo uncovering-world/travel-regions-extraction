@@ -264,6 +264,7 @@ area/ceuta,Q5823,register wikidata_id
 area/crimea,Q7835,Natural Earth disputed-area feature
 area/cyprus-buffer-zone,Q116970,register wikidata_id
 area/demchok,Q1057797,Natural Earth disputed-area feature
+area/demchok-china,Q1270766,reviewed override
 area/east-jerusalem,Q212938,reviewed override
 area/essequibo,Q816253,"name search, reviewed"
 area/ghajar,Q1261045,"name search, reviewed"
@@ -279,28 +280,26 @@ area/junagadh,Q19807103,"name search, reviewed"
 area/kafia-kingi,Q844262,"name search, reviewed"
 area/kalapani,Q6350651,"name search, reviewed"
 area/karki,Q201557,"name search, reviewed"
-area/kinmen-matsu,Q249870,"name search, reviewed"
 area/koalou,,"name search, reviewed"
 area/korean-dmz,Q331990,"name search, reviewed"
 area/kosovo,Q1246,Natural Earth disputed-area feature
 area/kuril-islands,Q80389,Natural Earth disputed-area feature
-area/lawa-headwaters,,"name search, reviewed"
+area/kwajalein-leased-islands,,reviewed override: no item
 area/melilla,Q5831,register wikidata_id
 area/migingo,Q1568935,"name search, reviewed"
 area/moldovan-held-left-bank,,"name search, reviewed"
 area/northern-cyprus,Q23681,Natural Earth disputed-area feature
 area/paracel-islands,Q274388,Natural Earth disputed-area feature
-area/rincon-de-artigas,Q11703222,Natural Earth disputed-area feature
 area/shaksgam,Q1819167,Natural Earth disputed-area feature
 area/somaliland,Q34754,Natural Earth disputed-area feature
 area/south-ossetia,Q23427,Natural Earth disputed-area feature
-area/spratly-islands,Q215664,register wikidata_id
+area/spratly-vietnam,,reviewed override: no item
+area/spratly-philippines,,reviewed override: no item
 area/tigri,Q5671580,"name search, reviewed"
 area/transnistria,Q907112,"name search, reviewed"
 area/tunbs,Q1475754,"name search, reviewed"
 area/undof-zone,,"name search, reviewed"
 area/western-sahara-moroccan-controlled,,reviewed override: no item
-rule/az-nakhchivan,Q131083,"name search, reviewed"
 rule/bd-saint-martins-island,Q254495,"name search, reviewed"
 rule/cl-rapa-nui,Q115116609,"name search, reviewed"
 rule/cn-hainan,Q42200,"name search, reviewed"
@@ -313,10 +312,8 @@ rule/fm-kosrae,Q459848,"name search, reviewed"
 rule/fm-pohnpei,Q7771127,"name search, reviewed"
 rule/fm-yap,Q11342951,"name search, reviewed"
 rule/gr-mount-athos,Q780149,"name search, reviewed"
-rule/in-andaman-nicobar,Q40888,"name search, reviewed"
 rule/in-lakshadweep,Q26927,"name search, reviewed"
 rule/in-manipur,Q1193,"name search, reviewed"
-rule/in-minicoy-maldivians,Q162448,"name search, reviewed"
 rule/in-mizoram,Q1502,"name search, reviewed"
 rule/in-nagaland,Q1599,"name search, reviewed"
 rule/in-sikkim,Q1505,"name search, reviewed"
@@ -333,7 +330,6 @@ rule/sh-tristan-da-cunha,Q220982,"name search, reviewed"
 rule/so-puntland,Q485112,"name search, reviewed"
 rule/tg-savanes,Q279945,"name search, reviewed"
 rule/tj-gbao,Q207319,"name search, reviewed"
-rule/tw-penghu,Q198525,"name search, reviewed"
 rule/tz-zanzibar,Q1774,"name search, reviewed"
 rule/vn-phu-quoc,Q146695,"name search, reviewed"
 rule/ye-socotra,Q15728745,"name search, reviewed"

@@ -13,9 +13,9 @@ SS,South Sudan,South Sudan,Q958,ISO 3166-1 entry,R045,South Sudan,SS,,,,,,regist
 UA,Ukraine,Ukraine,Q212,ISO 3166-1 entry,R045,Ukraine,UA,,,,,,registry,,ordinary,unverified
 area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),Belize south of the Sibun River,,residents,R051,none,,disputed,BZ,GT,,,secondary,,ordinary,unverified
 area/bir-tawil,Bir Tawil,Bir Tawil,Q620634,unclaimed land,R058,none,,unclaimed,,,,,secondary,,ordinary,unverified
-area/crimea,Crimea and Sevastopol,Crimea,Q7835,registry,R045,none,,disputed,RU,UA,,,secondary,,ordinary,unverified
+area/crimea,Crimea and Sevastopol,Crimea,Q7835,residents,R051,none,,disputed,RU,UA,,,secondary,,ordinary,unverified
 area/guantanamo-bay,Guantanamo Bay Naval Base,Guantanamo Bay Naval Base,Q762570,leased area held by the lessee,R053,Cuba,CU,,,,US,no fixed end,secondary,,ordinary,unverified
-area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,registry,R045,none,,disputed,SD,SS,,,secondary,since when it is held,ordinary,unverified
+area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,residents,R051,none,,disputed,SD,SS,,,secondary,,ordinary,unverified
 area/korean-dmz,Korean Demilitarized Zone,Korean Demilitarized Zone,Q331990,residents,R052,none,,own_regime,,KP KR,,,secondary,,ordinary,unverified
 area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,Q1819167,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
 rule/kr-jeju,Jeju Province,Jeju Island,Q41164,entry rule,R056,South Korea,KR,,,,,,cited_secondary,,ordinary,unverified

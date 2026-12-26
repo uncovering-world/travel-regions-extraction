@@ -57,6 +57,17 @@
   {
    "region": "CN",
    "source": "custom geometry",
+   "unit": "hughes-reef.geojson",
+   "polygon_km2": 0.08,
+   "on_gadm_land_km2": 0.0,
+   "donors": [
+    "area/spratly-philippines"
+   ],
+   "taken_from": {}
+  },
+  {
+   "region": "CN",
+   "source": "custom geometry",
    "unit": "scarborough-shoal.geojson",
    "polygon_km2": 0.36,
    "on_gadm_land_km2": 0.0,
@@ -152,6 +163,21 @@
    "taken_from": {}
   },
   {
+   "region": "GF",
+   "source": "custom geometry",
+   "unit": "lawa-headwaters.geojson",
+   "polygon_km2": 3494.54,
+   "on_gadm_land_km2": 3494.54,
+   "donors": [
+    "SR"
+   ],
+   "taken_from": {
+    "already its own": 3291.09,
+    "SR": 131.66,
+    "clipped away: BR": 71.78
+   }
+  },
+  {
    "region": "GL",
    "source": "custom geometry",
    "unit": "hans-island.geojson",
@@ -222,11 +248,11 @@
    "polygon_km2": 163.31,
    "on_gadm_land_km2": 163.31,
    "donors": [
-    "rule/az-nakhchivan"
+    "AZ"
    ],
    "taken_from": {
     "already its own": 146.56,
-    "rule/az-nakhchivan": 16.76
+    "AZ": 16.76
    }
   },
   {
@@ -285,10 +311,10 @@
    "polygon_km2": 31.16,
    "on_gadm_land_km2": 28.4,
    "donors": [
-    "rule/in-andaman-nicobar"
+    "IN"
    ],
    "taken_from": {
-    "rule/in-andaman-nicobar": 28.4
+    "IN": 28.4
    }
   },
   {
@@ -303,6 +329,17 @@
    "taken_from": {
     "CN": 0.71
    }
+  },
+  {
+   "region": "MY",
+   "source": "custom geometry",
+   "unit": "mariveles-reef.geojson",
+   "polygon_km2": 0.03,
+   "on_gadm_land_km2": 0.0,
+   "donors": [
+    "area/spratly-philippines"
+   ],
+   "taken_from": {}
   },
   {
    "region": "NC",
@@ -534,6 +571,32 @@
    }
   },
   {
+   "region": "TW",
+   "source": "custom geometry",
+   "unit": "itu-aba.geojson",
+   "polygon_km2": 0.41,
+   "on_gadm_land_km2": 0.4,
+   "donors": [
+    "area/spratly-philippines"
+   ],
+   "taken_from": {
+    "area/spratly-philippines": 0.4
+   }
+  },
+  {
+   "region": "TW",
+   "source": "custom geometry",
+   "unit": "kinmen-matsu-islets.geojson",
+   "polygon_km2": 1.41,
+   "on_gadm_land_km2": 1.39,
+   "donors": [
+    "CN"
+   ],
+   "taken_from": {
+    "CN": 1.39
+   }
+  },
+  {
    "region": "UM",
    "source": "custom geometry",
    "unit": "wake.geojson",
@@ -734,12 +797,14 @@
    "on_gadm_land_km2": 532.89,
    "donors": [
     "CN",
+    "area/demchok-china",
     "area/indian-jammu-kashmir-ladakh",
     "rule/cn-tibet"
    ],
    "taken_from": {
-    "rule/cn-tibet": 448.15,
-    "area/indian-jammu-kashmir-ladakh": 84.74
+    "area/demchok-china": 434.74,
+    "area/indian-jammu-kashmir-ladakh": 84.74,
+    "rule/cn-tibet": 13.41
    }
   },
   {
@@ -948,19 +1013,6 @@
    }
   },
   {
-   "region": "area/kinmen-matsu",
-   "source": "custom geometry",
-   "unit": "kinmen-matsu-islets.geojson",
-   "polygon_km2": 1.41,
-   "on_gadm_land_km2": 1.39,
-   "donors": [
-    "CN"
-   ],
-   "taken_from": {
-    "CN": 1.39
-   }
-  },
-  {
    "region": "area/koalou",
    "source": "custom geometry",
    "unit": "koalou.geojson",
@@ -1017,19 +1069,16 @@
    }
   },
   {
-   "region": "area/lawa-headwaters",
+   "region": "area/kwajalein-leased-islands",
    "source": "custom geometry",
-   "unit": "lawa-headwaters.geojson",
-   "polygon_km2": 3494.54,
-   "on_gadm_land_km2": 3494.54,
+   "unit": "kwajalein-leased-islands.geojson",
+   "polygon_km2": 6.27,
+   "on_gadm_land_km2": 6.19,
    "donors": [
-    "GF",
-    "SR"
+    "MH"
    ],
    "taken_from": {
-    "GF": 3291.09,
-    "SR": 131.66,
-    "clipped away: BR": 71.78
+    "MH": 6.19
    }
   },
   {
@@ -1076,20 +1125,6 @@
    }
   },
   {
-   "region": "area/rincon-de-artigas",
-   "source": "custom geometry",
-   "unit": "rincon-de-artigas.geojson",
-   "polygon_km2": 267.54,
-   "on_gadm_land_km2": 267.54,
-   "donors": [
-    "BR"
-   ],
-   "taken_from": {
-    "BR": 244.67,
-    "clipped away: UY": 22.87
-   }
-  },
-  {
    "region": "area/somaliland",
    "source": "custom geometry",
    "unit": "somaliland.geojson",
@@ -1116,6 +1151,30 @@
    "taken_from": {
     "GE": 3841.24,
     "clipped away: RU": 13.96
+   }
+  },
+  {
+   "region": "area/spratly-philippines",
+   "source": "custom geometry",
+   "unit": "spratly-philippines.geojson",
+   "polygon_km2": 1.87,
+   "on_gadm_land_km2": 0.87,
+   "donors": [],
+   "taken_from": {
+    "already its own": 0.87
+   }
+  },
+  {
+   "region": "area/spratly-vietnam",
+   "source": "custom geometry",
+   "unit": "spratly-vietnam.geojson",
+   "polygon_km2": 0.69,
+   "on_gadm_land_km2": 0.24,
+   "donors": [
+    "area/spratly-philippines"
+   ],
+   "taken_from": {
+    "area/spratly-philippines": 0.24
    }
   },
   {
@@ -1246,7 +1305,7 @@
   },
   {
    "unit": "coco-islands.geojson",
-   "pair": "rule/in-andaman-nicobar>MM",
+   "pair": "IN>MM",
    "result": "no leftover found or no receiver polygon"
   },
   {
@@ -1285,6 +1344,11 @@
    "result": "no leftover found or no receiver polygon"
   },
   {
+   "unit": "kinmen-matsu-islets.geojson",
+   "pair": "CN>TW",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
    "unit": "northwestern-hawaiian-islands.geojson",
    "pair": "UM>US",
    "result": "no leftover found or no receiver polygon"
@@ -1304,11 +1368,6 @@
    "pair": "AM>AZ",
    "leftover_km2": 13.39,
    "share_in_receiver_per_source": 1.0
-  },
-  {
-   "unit": "kinmen-matsu-islets.geojson",
-   "pair": "CN>area/kinmen-matsu",
-   "result": "no leftover found or no receiver polygon"
   },
   {
    "unit": "kuril-islets.geojson",

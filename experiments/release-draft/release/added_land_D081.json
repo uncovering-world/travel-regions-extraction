@@ -1,24 +1,24 @@
 {
  "bbox": null,
  "wp_parts": 352608,
- "pieces": 554120,
+ "pieces": 554102,
  "below_floor": {
   "floor_km2": 0.01,
-  "pieces": 1772242,
-  "km2": 3038.595
+  "pieces": 1772160,
+  "km2": 3038.503
  },
  "by_basis": {
-  "country_code": 79824,
+  "country_code": 79813,
   "hand_decided": 4,
-  "longest_border": 474288,
+  "longest_border": 474281,
   "undecided": 4
  },
- "regions_gaining_land": 241,
- "added_km2": 155627.055,
+ "regions_gaining_land": 236,
+ "added_km2": 155625.506,
  "undecided_km2": 48.04,
  "pieces_by_km2": {
-  "<0.1": 429632,
-  "<1": 107825,
+  "<0.1": 429617,
+  "<1": 107822,
   "<10": 15236,
   ">=10": 1427
  },

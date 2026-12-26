@@ -246,27 +246,28 @@ YT,Mayotte,Mayotte,Q17063,ISO 3166-1 entry,R045,none,,disputed,YT,KM,,,registry,
 ZA,South Africa,South Africa,Q258,ISO 3166-1 entry,R045,South Africa,ZA,,,,,,registry,,ordinary,unverified
 ZM,Zambia,Zambia,Q953,ISO 3166-1 entry,R045,Zambia,ZM,,,,,,registry,,ordinary,unverified
 ZW,Zimbabwe,Zimbabwe,Q954,ISO 3166-1 entry,R045,Zimbabwe,ZW,,,,,,registry,,ordinary,unverified
-area/abkhazia,Abkhazia,Abkhazia,Q23334,registry,R045,none,,disputed,abkhazia,GE,,,secondary,,ordinary,unverified
+area/abkhazia,Abkhazia,Abkhazia,Q23334,residents,R051,none,,disputed,abkhazia,GE,,,secondary,,ordinary,unverified
 area/abu-musa,Abu Musa,Abu Musa,Q167217,residents,R051,none,,disputed,IR,AE,,,secondary,,ordinary,unverified
 area/abyei,Abyei Area,Abyei,Q336494,residents,R052,none,,own_regime,,SD SS,,,secondary,,ordinary,unverified
-area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,Akrotiri and Dhekelia,Q9206745,registry,R045,none,,disputed,GB,CY,,,secondary,,ordinary,unverified
+area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,Akrotiri and Dhekelia,Q9206745,residents,R051,none,,disputed,GB,CY,,,secondary,,ordinary,unverified
 area/aksai-chin,Aksai Chin,Aksai Chin,Q230830,residents,R051,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
 area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave","1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",,residents,R051,none,,disputed,IL,PS,,,secondary,,ordinary,unverified
-area/artsvashen,Artsvashen (Bashkend),Artsvashen,Q514729,registry,R045,none,,disputed,AZ,AM,,,secondary,,ordinary,unverified
+area/artsvashen,Artsvashen (Bashkend),Artsvashen,Q514729,residents,R051,none,,disputed,AZ,AM,,,secondary,,ordinary,unverified
 area/arunachal-pradesh,Arunachal Pradesh,Arunachal Pradesh,Q1162,residents,R051,none,,disputed,IN,CN,,,secondary,,ordinary,unverified
 area/azad-kashmir,Azad Jammu and Kashmir,Azad Kashmir,Q200130,residents,R051,none,,disputed,PK,IN,,,secondary,,ordinary,unverified
 area/baikonur,Baikonur Cosmodrome and city,Baikonur,Q165413,leased area held by the lessee,R053,Kazakhstan,KZ,,,,RU,2050,secondary,,ordinary,unverified
 area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),Belize south of the Sibun River,,residents,R051,none,,disputed,BZ,GT,,,secondary,,ordinary,unverified
 area/bir-tawil,Bir Tawil,Bir Tawil,Q620634,unclaimed land,R058,none,,unclaimed,,,,,secondary,,ordinary,unverified
 area/ceuta,Ceuta,Ceuta,Q5823,residents,R051,none,,disputed,ES,MA,,,secondary,,ordinary,unverified
-area/crimea,Crimea and Sevastopol,Crimea,Q7835,registry,R045,none,,disputed,RU,UA,,,secondary,,ordinary,unverified
+area/crimea,Crimea and Sevastopol,Crimea,Q7835,residents,R051,none,,disputed,RU,UA,,,secondary,,ordinary,unverified
 area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,UN Buffer Zone in Cyprus,Q116970,residents,R052,none,,own_regime,,CY,,,secondary,,ordinary,unverified
-area/demchok,Demchok sector,Demchok,Q1057797,residents,R050,none,,disputed,IN,CN,,,secondary,,ordinary,unverified
-area/east-jerusalem,East Jerusalem,East Jerusalem,Q212938,registry,R045,none,,disputed,IL,PS,,,secondary,,ordinary,unverified
+area/demchok,Demchok (held by India),Demchok (held by India),Q1057797,residents,R051,none,,disputed,IN,CN,,,secondary,,ordinary,unverified
+area/demchok-china,Demchok (held by China),Demchok (held by China),Q1270766,residents,R051,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
+area/east-jerusalem,East Jerusalem,East Jerusalem,Q212938,residents,R051,none,,disputed,IL,PS,,,secondary,,ordinary,unverified
 area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),Guayana Esequiba,Q816253,residents,R051,none,,disputed,GY,VE,,,secondary,,ordinary,unverified
-area/ghajar,Ghajar (northern part),Ghajar,Q1261045,registry,R045,none,,disputed,IL,LB,,,secondary,,ordinary,unverified
+area/ghajar,Ghajar (northern part),Ghajar,Q1261045,residents,R051,none,,disputed,IL,LB,,,secondary,,ordinary,unverified
 area/gilgit-baltistan,Gilgit-Baltistan,Gilgit-Baltistan,Q200697,residents,R051,none,,disputed,PK,IN,,,secondary,,ordinary,unverified
-area/golan-heights,Golan Heights,Golan Heights,Q83210,registry,R045,none,,disputed,IL,SY,,,secondary,,ordinary,unverified
+area/golan-heights,Golan Heights,Golan Heights,Q83210,residents,R051,none,,disputed,IL,SY,,,secondary,,ordinary,unverified
 area/gornja-siga,Gornja Siga and other west-bank pockets,Gornja Siga,Q102285156,unclaimed land,R058,none,,unclaimed,,,,,secondary,,ordinary,unverified
 area/guantanamo-bay,Guantanamo Bay Naval Base,Guantanamo Bay Naval Base,Q762570,leased area held by the lessee,R053,Cuba,CU,,,,US,no fixed end,secondary,,ordinary,unverified
 area/halaib-triangle,Hala'ib Triangle,Halaib Triangle,Q796684,residents,R051,none,,disputed,EG,SD,,,secondary,,ordinary,unverified
@@ -274,64 +275,59 @@ area/hatay,Hatay Province,Hatay Province,Q83274,residents,R051,none,,disputed,TR
 area/ilemi-triangle,Ilemi Triangle,Ilemi Triangle,Q973527,residents,R051,none,,disputed,KE,SS,,,secondary,,ordinary,unverified
 area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),Jammu and Kashmir and Ladakh (Indian-administered),,residents,R051,none,,disputed,IN,PK,,,secondary,,ordinary,unverified
 area/junagadh,Junagadh and Manavadar,Junagadh and Manavadar,Q19807103,residents,R051,none,,disputed,IN,PK,,,secondary,,ordinary,unverified
-area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,registry,R045,none,,disputed,SD,SS,,,secondary,since when it is held,ordinary,unverified
-area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",Kalapani territory,Q6350651,residents,R050,none,,disputed,IN,NP,,,secondary,,ordinary,unverified
-area/karki,Karki (Tigranashen),Karki,Q201557,registry,R045,none,,disputed,AM,AZ,,,secondary,,ordinary,unverified
-area/kinmen-matsu,"Kinmen, Matsu and Wuqiu","Kinmen, Matsu and Wuqiu",Q249870,registry,R045,none,,disputed,TW,CN,,,secondary,,ordinary,unverified
+area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,residents,R051,none,,disputed,SD,SS,,,secondary,,ordinary,unverified
+area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",Kalapani territory,Q6350651,residents,R051,none,,disputed,IN,NP,,,secondary,,ordinary,unverified
+area/karki,Karki (Tigranashen),Karki,Q201557,residents,R051,none,,disputed,AM,AZ,,,secondary,,ordinary,unverified
 area/koalou,Koalou (Kourou) neutral zone,Koalou,,residents,R052,none,,own_regime,,BF BJ,,,secondary,,ordinary,unverified
 area/korean-dmz,Korean Demilitarized Zone,Korean Demilitarized Zone,Q331990,residents,R052,none,,own_regime,,KP KR,,,secondary,,ordinary,unverified
-area/kosovo,Kosovo,Kosovo,Q1246,registry,R045,none,,disputed,XK,RS,,,secondary,,ordinary,unverified
+area/kosovo,Kosovo,Kosovo,Q1246,residents,R051,none,,disputed,XK,RS,,,secondary,,ordinary,unverified
 area/kuril-islands,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",South Kuril Islands,Q80389,residents,R051,none,,disputed,RU,JP,,,secondary,,ordinary,unverified
-area/lawa-headwaters,Marouini-Litani area (Lawa headwaters),Marouini-Litani area (Lawa headwaters),,residents,R050,none,,disputed,FR,SR,,,secondary,,ordinary,unverified
+area/kwajalein-leased-islands,Kwajalein Atoll: islands leased to the United States,Kwajalein Atoll (islands leased to the United States),,leased area held by the lessee,R053,Marshall Islands,MH,,,,US,2066,secondary,,ordinary,unverified
 area/melilla,Melilla,Melilla,Q5831,residents,R051,none,,disputed,ES,MA,,,secondary,,ordinary,unverified
-area/migingo,Migingo Island and nearby Lake Victoria islets,Migingo Island,Q1568935,residents,R050,none,,several_holders,,KE UG,,,secondary,,ordinary,unverified
+area/migingo,Migingo Island and nearby Lake Victoria islets,Migingo Island,Q1568935,residents,R051,none,,several_holders,,KE UG,,,secondary,,ordinary,unverified
 area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca","Moldovan-controlled Dubăsari villages, Varnița and Copanca",,residents,R051,none,,disputed,MD,transnistria,,,secondary,,ordinary,unverified
-area/northern-cyprus,Turkish Republic of Northern Cyprus,Northern Cyprus,Q23681,registry,R045,none,,disputed,northern-cyprus,CY,,,secondary,,ordinary,unverified
+area/northern-cyprus,Turkish Republic of Northern Cyprus,Northern Cyprus,Q23681,residents,R051,none,,disputed,northern-cyprus,CY,,,secondary,,ordinary,unverified
 area/paracel-islands,Paracel Islands,Paracel Islands,Q274388,residents,R051,none,,disputed,CN,TW VN,,,secondary,,ordinary,unverified
-area/rincon-de-artigas,Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz,Rincón de Artigas,Q11703222,residents,R050,none,,disputed,BR,UY,,,secondary,,ordinary,unverified
 area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,Q1819167,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
-area/somaliland,Somaliland,Somaliland,Q34754,registry,R045,none,,disputed,somaliland,SO,,,secondary,,ordinary,unverified
-area/south-ossetia,South Ossetia,South Ossetia,Q23427,registry,R045,none,,disputed,south-ossetia,GE,,,secondary,,ordinary,unverified
-area/spratly-islands,Spratly Islands,Spratly Islands,Q215664,residents,R051,none,,several_holders,,CN TW VN,,,secondary,,ordinary,unverified
-area/tigri,New River Triangle (Tigri),Tigri Area,Q5671580,residents,R050,none,,disputed,GY,SR,,,secondary,,ordinary,unverified
-area/transnistria,Transnistria (including Bender),Transnistria,Q907112,registry,R045,none,,disputed,transnistria,MD,,,secondary,,ordinary,unverified
+area/somaliland,Somaliland,Somaliland,Q34754,residents,R051,none,,disputed,somaliland,SO,,,secondary,,ordinary,unverified
+area/south-ossetia,South Ossetia,South Ossetia,Q23427,residents,R051,none,,disputed,south-ossetia,GE,,,secondary,,ordinary,unverified
+area/spratly-philippines,Spratly Islands held by the Philippines,Spratly Islands (held by the Philippines),,residents,R051,none,,disputed,PH,CN MY TW VN,,,secondary,,ordinary,unverified
+area/spratly-vietnam,Spratly Islands held by Vietnam,Spratly Islands (held by Vietnam),,residents,R051,none,,disputed,VN,CN MY PH TW,,,secondary,,ordinary,unverified
+area/tigri,New River Triangle (Tigri),Tigri Area,Q5671580,residents,R051,none,,disputed,GY,SR,,,secondary,,ordinary,unverified
+area/transnistria,Transnistria (including Bender),Transnistria,Q907112,residents,R051,none,,disputed,transnistria,MD,,,secondary,,ordinary,unverified
 area/tunbs,Greater and Lesser Tunb,Greater and Lesser Tunbs,Q1475754,residents,R051,none,,disputed,IR,AE,,,secondary,,ordinary,unverified
 area/undof-zone,UNDOF area of separation,UNDOF Zone,,residents,R052,none,,own_regime,,IL SY,,,secondary,,ordinary,unverified
-area/western-sahara-moroccan-controlled,Western Sahara west of the berm,Western Sahara west of the berm,,registry,R045,none,,disputed,MA,EH,,,secondary,,ordinary,unverified
-rule/az-nakhchivan,Nakhchivan Autonomous Republic,Nakhchivan,Q131083,entry rule,R056,Azerbaijan,AZ,,,,,,cited_secondary,,ordinary,unverified
+area/western-sahara-moroccan-controlled,Western Sahara west of the berm,Western Sahara west of the berm,,residents,R051,none,,disputed,MA,EH,,,secondary,,ordinary,unverified
 rule/bd-saint-martins-island,St. Martin's Island,St. Martin's Island,Q254495,entry rule,R056,Bangladesh,BD,,,,,,cited_secondary,,ordinary,unverified
 rule/cl-rapa-nui,Rapa Nui (Easter Island),Easter Island,Q115116609,entry rule,R056,Chile,CL,,,,,,cited_secondary,,ordinary,unverified
 rule/cn-hainan,Hainan Province,Hainan,Q42200,entry rule,R056,China,CN,,,,,,cited_secondary,,ordinary,unverified
 rule/cn-tibet,Tibet Autonomous Region,Tibet Autonomous Region,Q17269,entry rule,R056,China,CN,,,,,,cited_secondary,,ordinary,unverified
 rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",San Andrés and Providencia,Q26855,entry rule,R056,Colombia,CO,,,,,,cited_secondary,,ordinary,unverified
 rule/ec-galapagos,Galápagos Province,Galápagos Islands,Q475038,entry rule,R056,Ecuador,EC,,,,,,cited_secondary,,ordinary,unverified
-rule/er-maekel,"Maekel (Central Region, with Asmara)",Central Region (Eritrea),Q27710,entry rule,R056,Eritrea,ER,,,,,,confirmed_primary,,ordinary,unverified
-rule/fm-chuuk,Chuuk,Chuuk,Q221684,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,confirmed_primary,,ordinary,unverified
-rule/fm-kosrae,Kosrae,Kosrae,Q459848,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,confirmed_primary,,ordinary,unverified
-rule/fm-pohnpei,Pohnpei,Pohnpei,Q7771127,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,confirmed_primary,,ordinary,unverified
-rule/fm-yap,Yap,Yap,Q11342951,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,confirmed_primary,,ordinary,unverified
+rule/er-maekel,"Maekel (Central Region, with Asmara)",Central Region (Eritrea),Q27710,entry rule,R056,Eritrea,ER,,,,,,cited_secondary,,ordinary,unverified
+rule/fm-chuuk,Chuuk,Chuuk,Q221684,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
+rule/fm-kosrae,Kosrae,Kosrae,Q459848,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
+rule/fm-pohnpei,Pohnpei,Pohnpei,Q7771127,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
+rule/fm-yap,Yap,Yap,Q11342951,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
 rule/gr-mount-athos,Mount Athos,Mount Athos,Q780149,entry rule,R056,Greece,GR,,,,,,cited_secondary,,ordinary,unverified
-rule/in-andaman-nicobar,Andaman and Nicobar Islands,Andaman and Nicobar Islands,Q40888,entry rule,R056,India,IN,,,,,,confirmed_primary,,ordinary,unverified
-rule/in-lakshadweep,Lakshadweep,Lakshadweep,Q26927,entry rule,R056,India,IN,,,,,,conflicted,,ordinary,unverified
+rule/in-lakshadweep,Lakshadweep,Lakshadweep,Q26927,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
 rule/in-manipur,Manipur,Manipur,Q1193,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
-rule/in-minicoy-maldivians,Minicoy (Lakshadweep),Minicoy (Lakshadweep),Q162448,entry rule,R056,India,IN,,,,,,unconfirmed,,ordinary,unverified
 rule/in-mizoram,Mizoram,Mizoram,Q1502,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
 rule/in-nagaland,Nagaland,Nagaland,Q1599,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
 rule/in-sikkim,Sikkim,Sikkim,Q1505,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
 rule/iq-kurdistan,Kurdistan Region of Iraq,Kurdistan Region,Q205047,entry rule,R056,Iraq,IQ,,,,,,cited_secondary,,ordinary,unverified
 rule/kr-jeju,Jeju Province,Jeju Island,Q41164,entry rule,R056,South Korea,KR,,,,,,cited_secondary,,ordinary,unverified
-rule/my-labuan,Labuan,Labuan,Q214504,entry rule,R056,Malaysia,MY,,,,,,unconfirmed,,ordinary,unverified
+rule/my-labuan,Labuan,Labuan,Q214504,entry rule,R056,Malaysia,MY,,,,,,cited_secondary,,ordinary,unverified
 rule/my-sabah,Sabah,Sabah,Q179029,entry rule,R056,none,,disputed,MY,PH,,,cited_secondary,,ordinary,unverified
 rule/my-sarawak,Sarawak,Sarawak,Q170462,entry rule,R056,Malaysia,MY,,,,,,cited_secondary,,ordinary,unverified
 rule/ps-gaza,Gaza Strip,Gaza Strip,Q39760,entry rule,R056,"Palestine, State of",PS,,,,,,cited_secondary,,ordinary,unverified
-rule/ru-chukotka,Chukotka Autonomous Okrug,Chukotka,Q7984,entry rule,R056,Russian Federation,RU,,,,,,confirmed_primary,,ordinary,unverified
-rule/sh-ascension,Ascension Island,Ascension Island,Q46197,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,confirmed_primary,,ordinary,ordinary: scheduled transport; experiments/expedition-regions
+rule/ru-chukotka,Chukotka Autonomous Okrug,Chukotka,Q7984,entry rule,R056,Russian Federation,RU,,,,,,cited_secondary,,ordinary,unverified
+rule/sh-ascension,Ascension Island,Ascension Island,Q46197,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,ordinary: scheduled transport; experiments/expedition-regions
 rule/sh-saint-helena,Saint Helena,Saint Helena,Q34497,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,unverified
-rule/sh-tristan-da-cunha,Tristan da Cunha,Tristan da Cunha,Q220982,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,confirmed_primary,,ordinary,ordinary: residents; experiments/expedition-regions
+rule/sh-tristan-da-cunha,Tristan da Cunha,Tristan da Cunha,Q220982,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,ordinary: residents; experiments/expedition-regions
 rule/so-puntland,Puntland,Puntland,Q485112,entry rule,R056,Somalia,SO,,,,,,cited_secondary,,ordinary,unverified
-rule/tg-savanes,Savanes Region,Savanes Region,Q279945,entry rule,R056,Togo,TG,,,,,,confirmed_primary,,ordinary,unverified
+rule/tg-savanes,Savanes Region,Savanes Region,Q279945,entry rule,R056,Togo,TG,,,,,,cited_secondary,,ordinary,unverified
 rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),Gorno-Badakhshan,Q207319,entry rule,R056,Tajikistan,TJ,,,,,,cited_secondary,,ordinary,unverified
-rule/tw-penghu,Penghu County,Penghu,Q198525,entry rule,R056,Taiwan,TW,,,,,,cited_secondary,,ordinary,unverified
 rule/tz-zanzibar,Zanzibar,Zanzibar,Q1774,entry rule,R056,Tanzania,TZ,,,,,,cited_secondary,,ordinary,unverified
 rule/vn-phu-quoc,Phu Quoc Island,Phú Quốc,Q146695,entry rule,R056,Vietnam,VN,,,,,,cited_secondary,,ordinary,unverified
 rule/ye-socotra,Socotra Archipelago,Socotra Archipelago,Q15728745,entry rule,R056,Yemen,YE,,,,,,cited_secondary,,ordinary,unverified

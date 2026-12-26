@@ -6,3 +6,4 @@ lon,lat,region,why
 33.7063760,35.0710584,area/akrotiri-dhekelia,"3.6 km² between the outlines of Dhekelia and Northern Cyprus. World Polygons 11.4 puts it in Dhekelia; GADM 4.1 files it in Cyprus; neither puts it in Northern Cyprus."
 33.8745101,35.1210511,area/akrotiri-dhekelia,"1.8 km², as the row above."
 35.3255,4.9899,SS,"104 km² north of the Ilemi Triangle's edge: two drawings of the 1950 patrol line. GADM 4.1 files it in Kenya; World Polygons 11.4, the source of the outline, puts it in South Sudan. Left with Kenya it would be a Kenyan island behind the disputed area."
+79.3067489,32.5168508,rule/cn-tibet,"61.9 km² south of the Demchok sector, between the Indian-held part and Tibet. GADM 4.1 draws the sector wider here; World Polygons 11.4, whose outline of the sector we follow, puts 42.4 km² of it in China, 19.2 km² in India and 0.1 km² in the sector."
