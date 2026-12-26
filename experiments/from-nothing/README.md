@@ -104,7 +104,7 @@ Written on 2026-12-26, before they start. The owner releases the edition only wh
 
 **Said to run 2 from outside.**
 
-- 2026-12-26, a quarter of an hour after its start (18:10): jobs of more than 2 GB hold a lock file of the shared computer; scripts ask one service for many items at once instead of many times. Nothing about the subject.
+- 2026-12-26, about 18:05, a few minutes after its start: jobs of more than 2 GB hold a lock file of the shared computer; scripts ask one service for many items at once instead of many times. Nothing about the subject.
 
 ## Status
 
