@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Step 3: is every fact there, and was every search made? It says nothing about what the facts lead to.
+
+    python3 3-check.py facts.csv --searches searches.csv
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import re
+import sys
+from collections import defaultdict
+
+ACTS = 2                  # acts of a claimant in this many different years: no more searches are needed
+SEARCHES = 5              # for the acts of a claimant, before "not found" is an answer
+A = {"civilians": {"yes", "no", "unknown"}, "line": {"yes", "no", "unknown"}, "zone": {"yes", "no", "unknown"},
+     "holder": None, "claimants": None, "owner": None}
+B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "check", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown", "-"},
+     "since": None, "who": None, "unit": {"top", "detached", "other", "unknown", "-"}, "people": {"yes", "no", "unknown", "-"}}
+
+
+def load(path: str) -> tuple[dict, list[str]]:
+    facts, errors = defaultdict(lambda: defaultdict(list)), []
+    with open(path, encoding="utf-8", newline="") as handle:
+        for r in csv.DictReader(handle):
+            field, value = r["field"].strip(), r["value"].strip()
+            facts[r["place"]][field].append(value)
+            allowed = {**A, **B}.get(field, set() if field not in ("act", "area_km2") else None)
+            if allowed is not None and value not in allowed:
+                errors.append(f"{r['place']}: {field} = {value!r}")
+            if field == "who" and not re.fullmatch(r"all|own|\d+|unknown|-", value):
+                errors.append(f"{r['place']}: who = {value!r}")
+            if field == "act" and not re.fullmatch(r"\S.* \d{4}(-\d\d){0,2}", value):
+                errors.append(f"{r['place']}: act = {value!r}")
+    for place, f in facts.items():
+        for part in (A, B):
+            have = [k for k in part if k in f]
+            if have:
+                errors += [f"{place}: {k} is missing" for k in part if k not in f]
+        errors += [f"{place}: {k} is there {len(v)} times" for k, v in f.items() if k != "act" and len(v) > 1]
+    return facts, errors
+
+
+def unsearched(facts: dict, path: str) -> list[str]:
+    """Claimants who lack acts and for whom not all searches of 3-facts.md were made: "not found" is no answer yet."""
+    made = defaultdict(set)
+    with open(path, encoding="utf-8", newline="") as handle:
+        for r in csv.DictReader(handle):
+            if r["made"].strip() == "yes":
+                made[r["place"], r["who"].strip()].add(r["query"].strip())
+    out = []
+    for place, f in facts.items():
+        holder = (f.get("holder") or [""])[0]
+        for who in (f.get("claimants") or [""])[0].split():
+            years = {a.rsplit(" ", 1)[1][:4] for a in f.get("act", []) if a.rsplit(" ", 1)[0] == who}
+            if who not in ("none", "unknown", holder) and len(years) < ACTS and len(made[place, who]) < SEARCHES:
+                out.append(f"{place}: {who} has acts of {len(years)} years and {len(made[place, who])} of {SEARCHES} searches made")
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("facts")
+    ap.add_argument("--searches", help="the table of the searches made for acts")
+    args = ap.parse_args()
+    facts, errors = load(args.facts)
+    if args.searches:
+        errors += unsearched(facts, args.searches)
+    for e in errors:
+        print(e, file=sys.stderr)
+    print(f"{len(facts)} places, {len(errors)} errors", file=sys.stderr)
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

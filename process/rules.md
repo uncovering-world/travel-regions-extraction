@@ -18,7 +18,7 @@ The first that applies decides. Somebody lives there (`civilians` = `yes`) if an
 5. **Zones.** A `zone` is a territory if somebody lives there; otherwise not. (R052)
 6. **Unclaimed land.** Land that no state claims is a territory: there is no country that it could be drawn with. (R058)
 7. **Leased land.** Land that the `holder` runs for another `owner` is a territory if somebody lives there; otherwise not. (R053)
-8. **Parts.** Where several states or authorities each hold a part, each part is a place of its own, with its own facts. If nobody can say where the parts end, the whole is no territory. But land whose holders have agreed to treat it as one unit stays one place. (R048, R072)
+8. **Parts.** Land under the same holder and with the same claimants that hangs together is judged as one piece: it may stand in several rows, but no cut changes what the rules 4 and 9 say about it. Where several states or authorities each hold a part, each part is a place of its own, with its own facts. If nobody can say where the parts end, the whole is no territory. But land whose holders have agreed to treat it as one unit stays one place. (R048, R072)
 9. **Claimed land** is a territory if at least one state or authority other than its holder claims it, that claim is kept up (rule 10), and somebody lives there or one unbroken piece of it measures at least 2,500 km². (R045, R050, R051, R069, R070)
 10. **A claim is kept up** if the claimant itself said so officially in at least 2 different calendar years of the last 10, the year of the edition counted. This is asked of every claim, by whichever government the acts were made. (D071, D095)
 11. **A claim ends** only by an explicit act in force: a treaty, a judgment that binds the claimant, or a change of the claimant's own constitution or law. What a government says, draws on a map or leaves out ends nothing; if it stops raising the claim, rule 10 sees to it. (D068, D093)
@@ -48,7 +48,7 @@ A place that the rules 4 to 12 do not make a territory may still become one here
 
 ## The land
 
-24. An outline is a line that the parties state: a claim, a ceasefire or armistice line, a treaty or lease line, a unit of administration that they name, or a shore. The front of a war that goes on is none. Where the holder is known but publishes no line, the best line of actual control that has held since a ceasefire decides. (R047, D066)
+24. An outline is a line that the parties state: a claim, a ceasefire or armistice line, a treaty or lease line, a unit of administration that they name, or a shore. The front of a war that goes on is none. The land that the official outlines of both sides include has a stated edge. Where the holder is known but publishes no line, the best line of actual control that has held since a ceasefire, or since the fighting there ended, decides. (R047, D061, D066)
 25. Where two outlines overlap or leave a gap, [5-land.md](5-land.md) says who gets the land.
 
 ## From one edition to the next

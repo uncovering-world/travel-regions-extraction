@@ -15,14 +15,14 @@ No other member of the United Nations belongs in this table, even if some states
 `recognition.csv`: `entity,state,answer,since,source_url,quote,doubt`, one row for each member of the United Nations and each entity. `answer`:
 
 - `recognises`: the latest word of the state is that the entity is a state;
-- `withdrew`: it recognised it and took that back;
-- `no`: a list that claims to be complete does not have it among those that recognise.
+- `withdrew`: it recognised it and took that back. Breaking off diplomatic relations takes nothing back;
+- `no`: a list that claims to be complete does not have it among those that recognise. If the only complete list names those that do not recognise it, turn this round: `no` for those it names, `recognises` for all others.
 
 ## 2. How states voted
 
 For every disputed territory: find the latest resolution of the General Assembly of the United Nations that was put to a recorded vote and whose title names the territory together with the state it belongs to, or calls it that state's. Take the vote of every member from the record of the United Nations.
 
-If the newest vote cannot be opened, take the newest that can, and write into `doubt` which one is missing. A title that names two places counts for both.
+If the newest vote cannot be opened, take the newest that can, and write into `doubt` which one is missing. A title that names two places counts for both. A title that names a wider piece of disputed land, or "the occupied territories" of a state, counts for every territory that lies in it and that this state claims; say so in `doubt`.
 
 `votes.csv`: `place,resolution,date,owner,state,vote,source_url,doubt`. `owner` is the state that the title names, as a code; `vote` is `yes`, `no`, `abstained` or `absent`. If there is no such resolution, no rows: write the place into `no_vote.csv` (`place,searched`).
 

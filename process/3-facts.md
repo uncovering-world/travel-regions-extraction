@@ -1,6 +1,6 @@
 # Step 3: find the facts about each place
 
-What the answers are used for stands in [rules.md](rules.md); you do not need it here, and you should answer without thinking of the result.
+What the answers are used for stands in [rules.md](rules.md). Do not open it, nor `4-decide.py`, while you do this step: answer without knowing the result.
 
 **Under test** (`experiments/rule-agreement` in the project): the wording changes where two people who followed it came to different results.
 
@@ -9,6 +9,8 @@ For each row of `places.csv` with a number from 1 to 5 in `questions`, answer th
 ## A. Whose land
 
 Write one row for each place and field.
+
+**A cut must not change an answer.** If other land with the same holder and the same claimants hangs together with the place, whether `places.csv` has it as another row or leaves it out, answer `civilians`, `line` and later `area_km2` for all of it as one piece and give each row of it the same answer; name the rows in `doubt`. A district, a province or a valley cut out of a larger claim by its name is not judged for itself.
 
 **`civilians`**: does anybody have a home there? `yes` or `no`.
 
@@ -26,32 +28,43 @@ Write one row for each place and field.
 - An armed group that fights the government of its own state and does not call itself a state is not an authority: its land is held by the state. Name the group in `doubt`.
 - Two of them in the same part, or both only send ships or patrols and neither keeps the other out, or nobody ever: `none`. You found no source that says who is there: `unknown`.
 
-**`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is among them only if it says so itself: some states run land that they do not claim. If the holder says that it does not claim the land, quote that in `doubt`, with its address; it decides whose land the place is drawn with. Codes in alphabetical order, separated by spaces; `none` if there is none.
+**`claimants`**: every state or authority whose government says that the land, or a part of it, is its own. The holder is among them only if it says so itself: some states run land that they do not claim. If the holder says that it does not claim the land, quote that in `doubt`, with its address; it decides whose land the place is drawn with. Codes in alphabetical order, separated by spaces; `none` only if a source says that nobody claims it. You found nothing about it: `unknown`.
 
-- To claim means to say "this is our territory". Owning a road or a building there is not a claim. Nor is a protest against what the other side does there, or a border left out of a map, if it does not say whose the land is.
+- To claim means to say "this is our territory". Owning a road or a building there is not a claim. Nor is a protest against what the other side does there, a demand that it leave, a word like "colonial", or a border left out of a map, if it does not say whose the land is.
 - A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one, as long as it runs some land; a government in exile that runs none is not.
 - A resolution that binds nobody, a bill not yet adopted, or a plan or call to annex the land is no claim: it says that the land is not yet its own.
 - If a treaty in force has divided the place, each side is a claimant of its own part only.
 - A claim ends only by an act in force: a treaty, a judgment that decides whose the land is and binds the claimant, or a change of the claimant's own constitution or law (rule 11). What its government or a politician says does not end it, also if they say that the land is the other's: the state stays a claimant, and such a statement is no `act`. Nor do maps, logos or school books on which the claimant leaves the land out; and acts of an earlier government count like those of the present one.
 - A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
 
-**`act`**: for each claimant except a sole holder (if `holder` is `split`, `none` or `unknown`: for every claimant): when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. If you do not find them after one search with the name of the place and the claimant's foreign ministry, one with the United Nations, one in the claimant's language, stop too, and write the acts that you found.
+**`act`**: for each claimant except a sole holder (if `holder` is `split`, `none` or `unknown`: for every claimant): when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. Look in this order, and stop as soon as you have two years:
 
-  Write each of these searches into `searches.csv` when you make it: `place,who,query,made`; `who` is the claimant, `made` is `yes`, or `no` if the search engine refused or you left it out. Without all three, "no act found" is not an answer: the claim would look given up although nobody looked. Rows with `no` are made up before step 4.
+  1. the encyclopaedia's articles on the place and on the dispute: open every footnote of the last ten years that reports what the claimant's government did or said (no search needed);
+  2. a search with the name of the place and the claimant's foreign ministry;
+  3. one with the United Nations or the regional organisation;
+  4. one in the claimant's language;
+  5. two for the head of state, the government or parliament and the place, one naming the first five of the ten years, one naming the last five.
+
+  Then write the acts that you found.
+
+  Write each of the five searches into `searches.csv` when you make it: `place,who,query,made`; `who` is the claimant, `made` is `yes`, or `no` if the search engine refused or you left it out. Without all five, "no act found" is not an answer: the claim would look given up although nobody looked. Rows with `no` are made up before step 4.
 
 - An act is: a law, decree or official map issued in that year; an application, written pleading or hearing before an international court, each in its year; a letter, note or speech to another state or an international organisation; a statement or press release of the head of state, the government, any ministry or government agency speaking for it, or a resolution of parliament. A draft that was not adopted is none, nor is a word of somebody not yet in office.
-- It names the place, or a wider piece of land that the place is part of and that it claims. Talks "about the border" that do not name the place are none. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
+- It names the place, or a wider piece of land that the place is part of and that it claims. Official talks with the other side about whose the place is, which the report names, are an act of both, in the year in which they were held. Talks "about the border" that do not name the place are none. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
 
-**`line`**: do you know the whole edge of the place, all the way round? `yes` or `no`. Ask these questions in this order; the first that is true gives the answer:
+**`line`**: does the place have a known edge, all the way round? `yes` or `no`. You never draw or guess a line yourself; you look whether somebody has stated one. Ask these questions in this order; the first that is true gives the answer:
 
-1. `no`: a front in a war that still goes on is part of the edge. A war goes on if a source of the last twelve months reports people killed in fighting between the two sides there; a line that has not moved since a ceasefire is no front. The front takes the edge away only from the land between it and the nearest line behind it that stands still: a state border, a coast, a ceasefire line, or the border of a first-level unit that one side holds whole. The land behind that line is a place of its own, with that line as its edge: go on with 2 for it.
-2. `no`: both governments say themselves that no border has been agreed on this stretch and that they still have to settle where it runs. It is not enough that they negotiate: if one of them says that the border is fixed already, by a treaty, by custom or by an old line, go on.
-3. `no`: the land that the holder really runs ends somewhere inside the place, and nobody states where.
-4. `yes`: the place is an island, a rock or a reef: its shore is the edge.
-5. `yes`: the claimant itself says how far its claim goes: in a treaty that it invokes, on its official map, by the borders of administrative units that it names, by a river; or each side states a line of its own and the place is the land between them. Quote where the claimant says so. A district, a park or a former state that happens to have the name of the place does not tell how far the claim goes.
-6. `no`: everything else, for instance if sources give only a name, a direction or a size.
+1. `no`: a front in a war that still goes on is part of the edge. A war goes on if a source of the last twelve months reports people killed in fighting between the two sides there. A line that has not moved since a ceasefire is no front, also if the ceasefire was broken later. The front takes the edge away from the whole piece of land that lies behind it and hangs together under the same holder and claimants, up to the nearest line that stands still: a state border, a coast between the piece and the front, a ceasefire line, or the border of a first-level unit that one side holds whole. The border of a unit that it holds in part is no such line. What lies beyond the line that stands still is a place of its own, with that line as its edge: go on with 2 for it.
+2. `yes`: the place is an island, a rock or a reef: its shore is the edge. If a list joins an island with other land, make it a place of its own.
+3. `no`: both governments say themselves that no border has been agreed on this stretch and that they still have to settle where it runs. It is not enough that they negotiate: if one of them says that the border is fixed already, by a treaty, by custom or by an old line, go on. Go on too if `zone` is `yes`: there the two have agreed about the land itself.
+4. `yes`: every stretch of the edge is one of these. Write in `doubt` which stretch is which.
+   - A line that a claimant states: in a treaty that it invokes, on its official map, by the borders of administrative units that it names, by a river. Its own words, or a source that reports them (Sources 0). A district, a park or a former state that happens to have the name of the place does not tell how far the claim goes.
+   - The national outline that each side publishes, if the place is the land that both include.
+   - Where the place ends inside disputed land because another holder begins: the line up to which each holds, as a party, a neutral publisher or an open map draws it, if nobody has been killed there in fighting between the two for twelve months. Look for a map or a dataset before you say that there is none; names of towns are no line.
+   - A state border that nobody disputes, or a coast.
+5. `no`: everything else, for instance if sources give only a name, a direction or a size.
 
-If the holder does not claim the land, or nobody does, 5 asks the same of whoever states the edge.
+If the holder does not claim the land, or nobody does, 4 asks the same of whoever states the edge.
 
 **`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`. Land leased together with a town is one place with the town.
 
@@ -80,7 +93,7 @@ If a front (`line`, question 1) cuts the place off from the rest of a piece of l
 **`unit`**: what is the place that you were given? Look at this place only, even if other places have the same rule. The first that is true:
 
 - `top`: one whole unit of the first level below the state (as ISO 3166-2 lists them), or several whole units that are one place (see step 2), and the rule holds in all of it for the group in `who`. If sources disagree about how far the rule reaches, the text of the rule or the authority that applies it wins over travel advice, and travel advice that names exceptions wins over one that names none.
-- `detached`: an island, a group of islands or a part without a land connection to the rest of the country, and the rule was made for this place alone. A rule made for a kind of place (all reserves, all border zones, a list of islands, a model law that many councils or communities apply) is not, even if the list names it.
+- `detached`: an island, a group of islands or a part without a land connection to the rest of the country; the rule was made for this place alone, and it holds in all of it for the group in `who`, as for `top`. A rule made for a kind of place (all reserves, all border zones, a list of islands, a model law that many councils or communities apply) is not, even if the list names it.
 - `other`: everything else.
 
 **`people`**: does anybody live there? The same question, with the same answers, as `civilians` in part A. If the place has part A too, copy the answer.
@@ -101,4 +114,4 @@ If a front (`line`, question 1) cuts the place off from the rest of a piece of l
 
 - Every place has exactly one row for `civilians`, `holder`, `claimants`, `line`, `owner`, `zone`, and/or for `rule`, `who`, `in_force`, `since`, `unit`, `people`. `act` may have none or several.
 - Every quote is on the page that its row names: open each page again with a script and look for the passage.
-- `python3 process/4-decide.py --check facts.csv --searches searches.csv` finds no unknown value and no claimant without acts for whom a search is missing.
+- `python3 process/3-check.py facts.csv --searches searches.csv` finds no unknown value and no claimant without acts for whom a search is missing.

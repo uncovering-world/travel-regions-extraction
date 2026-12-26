@@ -8,7 +8,7 @@ The set describes the world on one day. Take the day you begin, unless you were 
 
 ## The countries
 
-Every entry of ISO 3166-1, the standard's list of countries and dependent territories with two-letter codes, is a territory from the start, whatever its status. Get the list from the standard's publisher; if its site cannot be read by a program, from a published copy that names its version, and compare the number of entries with the number the publisher states.
+Every entry of ISO 3166-1, the standard's list of countries and dependent territories with two-letter codes, is a territory from the start, whatever its status. Get the list from the standard's publisher; if its site cannot be read by a program, from a published copy that names its version, and compare the number of entries with the number the publisher states (if its page cannot be opened either, as an encyclopaedia quotes it).
 
 `countries.csv`: `code,code3,name`, sorted by code. `name` is the English short name as the list gives it.
 

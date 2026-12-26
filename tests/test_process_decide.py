@@ -9,6 +9,9 @@ step = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(step)
 CLAIMED = {"civilians": "yes", "holder": "XA", "claimants": "XA XB", "line": "yes", "zone": "no", "owner": "-",
            "act": ["XB 2029-03-01", "XB 2024"]}
+CHECK = importlib.util.spec_from_file_location("check", SPEC.origin.replace("4-decide", "3-check"))
+check = importlib.util.module_from_spec(CHECK)
+CHECK.loader.exec_module(check)
 RULE = {"rule": "permit", "who": "all", "in_force": "yes", "since": "2010", "unit": "top", "people": "yes"}
 
 
@@ -53,6 +56,11 @@ def test_a_place_with_both_may_become_a_territory_by_its_entry_rule():
     assert answer({**CLAIMED, **RULE}, act=[]) == "territory"
 
 
+def test_a_place_with_both_that_is_none_keeps_both_reasons():
+    f = {k: v if isinstance(v, list) else [v] for k, v in {**CLAIMED, **RULE, "line": "no", "unit": "other"}.items()}
+    assert step.decide(f, 2030) == ("no", "nobody can draw its edge; the land stays with its holder; and the entry rule does not cover a whole unit")
+
+
 @pytest.mark.parametrize("holder,claimants,owner,expected", [
     ("AA", "AA BB", "-", "AA"),                                  # the holder says that it is its own
     ("AA", "AA", "-", "AA"),
@@ -67,10 +75,10 @@ def test_whose_land_a_special_place_is_drawn_with(holder, claimants, owner, expe
 
 @pytest.mark.parametrize("acts, made, missing", [
     (["XB 2029", "XB 2024"], 0, 0),       # two years found: no search is missing
-    (["XB 2029"], 3, 0),                  # looked everywhere
-    (["XB 2029"], 2, 1), ([], 0, 1)])
+    (["XB 2029"], 5, 0),                  # looked everywhere
+    (["XB 2029"], 4, 1), ([], 0, 1)])
 def test_a_claim_without_acts_needs_all_its_searches(tmp_path, acts, made, missing):
     table = tmp_path / "searches.csv"
     table.write_text("place,who,query,made\n" + "".join(f"P,XB,query {i},yes\n" for i in range(made)) + "P,XB,refused,no\n")
     facts = {"P": {"holder": ["XA"], "claimants": ["XA XB"], "act": acts}}
-    assert len(step.unsearched(facts, str(table))) == missing
+    assert len(check.unsearched(facts, str(table))) == missing

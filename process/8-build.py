@@ -279,7 +279,7 @@ def main() -> int:
             claimants = [c for c in (f.get("claimants") or [""])[0].split() if c not in ("none", "unknown")]
             owner = (f.get("owner") or [""])[0]
             leased = owner in countries and owner != holder
-            silent = t in countries and decided.get(place, ("", ""))[1] in (step4.SILENT, step4.EMPTY_ZONE)
+            silent = t in countries and decided.get(place, ("", ""))[1] .split("; and ")[0] in (step4.SILENT, step4.EMPTY_ZONE)
             disputed = bool(set(claimants) - {holder}) and not leased and not silent
             if disputed and names.get(t, {}).get("country", "none") != "none" and t not in countries:
                 errors.append(f"names.csv, {t}: it is disputed, so its country is none")
