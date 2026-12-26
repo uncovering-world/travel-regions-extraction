@@ -194,7 +194,7 @@ Written before the readers start. 35 places: those where run 2 and our edition d
 - **Not good enough** if one field has three or more differences that come from its words.
 - Facts on which both agree, and whose quotes are found on their pages, go into our register, whatever they do to the list.
 
-**Result: not good enough.** The same outcome for 26 of 35 (`answers/round5_a.csv`, `round5_b.csv`). `line`, the word that had caused most differences in run 2, has the same answer for all 22 places.
+**Result: not good enough.** The same outcome for 26 of 35 (`answers/round5_a.csv`, `round5_b.csv`). `line`, the word that had caused most differences in run 2, has the same answer for all 20 places that were asked it.
 
 | Place | Difference | Cause |
 |---|---|---|
