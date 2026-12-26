@@ -5,7 +5,8 @@
     python3 experiments/from-nothing/compare.py lists RUN      after step 4: territories in one set and not in the other
     python3 experiments/from-nothing/compare.py set RUN        after step 8: points of view and areas
 
-RUN is the folder of the run. `propose` writes inputs/matches.csv unless it is there; a person reads every row and
+RUN is the folder of the run; its last part (run1, run2) names the folder of its tables here, inputs/<run>/ and
+outputs/<run>/. `propose` writes inputs/<run>/matches.csv unless it is there; a person reads every row and
 corrects it. The two other commands use only that table: `ours,theirs,read`, one row for each pair (a territory may stand
 in several rows if the land is divided differently), and one with an empty side where nothing fits.
 """
@@ -20,11 +21,19 @@ sys.path.insert(0, str(HERE.parent / "rule-agreement"))
 from compare_places import km, read, words  # noqa: E402
 
 RELEASE = REPO / "experiments/release-draft/release"
-MATCHES = HERE / "inputs/matches.csv"
 AREA_TOLERANCE = 0.05
 
 
+def matches(run: Path) -> Path:
+    return HERE / "inputs" / run.resolve().name / "matches.csv"
+
+
+def output(run: Path, name: str) -> Path:
+    return HERE / "outputs" / run.resolve().name / name
+
+
 def write(path: Path, head: list[str], body: list) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
         w = csv.writer(handle, lineterminator="\n")
         w.writerow(head)
@@ -57,13 +66,15 @@ def propose(run: Path) -> None:
         used.add(best)
         out.append([i, best, "", r["common_name"], "; ".join(f"{n} ({d:.0f} km)" for _, d, n in near[:4])])
     out += [["", n, "", "", d["because"]] for n, d in decided(run).items() if d["decision"] == "territory" and n not in used]
-    target = MATCHES if not MATCHES.exists() else MATCHES.with_name("matches_new.csv")
+    target = matches(run)
+    if target.exists():
+        target = target.with_name("matches_new.csv")
     write(target, ["ours", "theirs", "read", "our_name", "note"], out)
     print(f"{len(out)} rows in {target}; read them all")
 
 
 def lists(run: Path) -> None:
-    mine, theirs, pairs = ours(), decided(run), read(MATCHES)
+    mine, theirs, pairs = ours(), decided(run), read(matches(run))
     known = {r["theirs"] for r in pairs}
     territory = {n for n, d in theirs.items() if d["decision"] == "territory"}
     for n in sorted(territory - known):
@@ -83,18 +94,19 @@ def lists(run: Path) -> None:
     rows = [["ours", i, mine[i]["common_name"], "; ".join(sorted(a[i] - {""})),
              "; ".join(theirs[n]["because"] if n in theirs else "not decided" for n in sorted(a[i] - {""})) or "not found"] for i in lost]
     rows += [["theirs", n, "", "; ".join(sorted(b[n] - {""})), theirs[n]["because"]] for n in extra]
-    write(HERE / "outputs/list_differences.csv", ["only_in", "territory", "name", "counterpart", "reason_in_the_run"], rows)
+    write(output(run, "list_differences.csv"), ["only_in", "territory", "name", "counterpart", "reason_in_the_run"], rows)
     print(*rows, sep="\n")
 
 
 def compare_set(run: Path) -> None:
     pairs = defaultdict(set)
-    for r in read(MATCHES):
+    for r in read(matches(run)):
         if r["ours"] and r["theirs"]:
             pairs[r["ours"]].add(r["theirs"])
     new = {r["territory"]: r for r in read(run / "set/territories.csv")}
     # A disputed ISO entry may stand in the run under its code or under the name of its place.
-    pairs.update({i: {i} for i in new if i in ours()})
+    # If all its land stands under other names, its own row is empty and the pairs of the table hold.
+    pairs.update({i: {i} for i in new if i in ours() and (float(new[i]["area_km2"] or 0) or i not in pairs)})
     single = {o: next(iter(t)) for o, t in pairs.items() if len(t) == 1 and next(iter(t)) in new}
     times = defaultdict(int)
     for t in single.values():
@@ -126,7 +138,7 @@ def compare_set(run: Path) -> None:
             only[key in b] += 1
     total = same + len(differ)
     print(f"views known to both: {total}, equal {same} ({100 * same / max(1, total):.1f}%); only ours {only[0]}, only theirs {only[1]}")
-    write(HERE / "outputs/view_differences.csv", ["region_id", "state", "ours", "theirs"], differ)
+    write(output(run, "view_differences.csv"), ["region_id", "state", "ours", "theirs"], differ)
 
     size, rows = {r["region_id"]: float(r["area_km2"]) for r in read(RELEASE / "areas.csv")}, []
     for o, t in sorted(single.items()):
@@ -134,7 +146,7 @@ def compare_set(run: Path) -> None:
         rows.append([o, t, f"{x:.2f}", f"{y:.2f}", f"{100 * (y / x - 1):.1f}" if x else ""])
     off = [r for r in rows if not r[4] or abs(float(r[4])) > 100 * AREA_TOLERANCE]
     print(f"areas compared: {len(rows)}, within {100 * AREA_TOLERANCE:.0f}%: {len(rows) - len(off)} ({100 * (1 - len(off) / max(1, len(rows))):.1f}%)")
-    write(HERE / "outputs/area_differences.csv", ["ours", "theirs", "our_km2", "their_km2", "percent"], off)
+    write(output(run, "area_differences.csv"), ["ours", "theirs", "our_km2", "their_km2", "percent"], off)
     unknown = sorted({w for w in b.values()} - set(code) - set(a.values()))
     if unknown:
         print("names of holders that our edition does not use:", *unknown)

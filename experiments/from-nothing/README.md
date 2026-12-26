@@ -38,7 +38,7 @@ Limits: the agents run in a session that shows them the name of the project and 
 
 ### After step 4: the list, 2026-12-24 (preliminary, before the areas are measured)
 
-373 places found, 135 of them territories. Matched by hand (`inputs/matches.csv`, with the cause of each extra); `outputs/list_differences.csv`.
+373 places found, 135 of them territories. Matched by hand (`inputs/run1/matches.csv`, with the cause of each extra); `outputs/run1/list_differences.csv`.
 
 - **Of our 79 territories without an ISO entry, 67 are in the new list (85%).** Two more, Aksai Chin and Shaksgam, are found and only wait for their area. All but two of the 79 were found as places: Nakhchivan was not, Minicoy is inside Lakshadweep. Saint Helena is what remains of its entry.
 - **Of its 135, only 88 are in ours or are the land of an ISO entry (65%).** The goal was 95% both ways. This fails, and most of the 47 extras fall into groups with one cause each:
@@ -66,11 +66,11 @@ The agent came to the end of all eight steps in five and a half hours (08:37 to 
 | Its territories that we have | 95% | 93 of 135, 69% |
 | Equal answers to "whose is it for this state", where both have one | 95% | 1342 of 1606, 84% |
 | Areas that differ by less than 5% | 95% | 219 of 302, 73% |
-| Every difference has a named cause | yes | yes (`inputs/matches.csv`, and below) |
+| Every difference has a named cause | yes | yes (`inputs/run1/matches.csv`, and below) |
 
 **So the process was not good enough: whoever followed it got another set.** The facts were mostly the same; the pages and the scripts lacked rules that our edition follows.
 
-**A correction to the table above.** It blames six extras on the script not reading that a dispute is settled. The facts show another cause: only one of them (the Saudi–Kuwaiti zone) is marked as settled. Seven extras, the zone among them, are land that two sides hold in parts with no known line between them. One (Nagorno-Karabakh) is claimed by an authority that runs no land. One (Hatay) is a claim whose government fell. The notes in `inputs/matches.csv` are mended.
+**A correction to the table above.** It blames six extras on the script not reading that a dispute is settled. The facts show another cause: only one of them (the Saudi–Kuwaiti zone) is marked as settled. Seven extras, the zone among them, are land that two sides hold in parts with no known line between them. One (Nagorno-Karabakh) is claimed by an authority that runs no land. One (Hatay) is a claim whose government fell. The notes in `inputs/run1/matches.csv` are mended.
 
 **Points of view.** Nearly all of the 264 different answers have one cause, on the Golan Heights and East Jerusalem: by the words of step 6, a state that recognises Israel counted all land that Israel holds as Israel's, although 134 states voted otherwise. The lead agent saw this and warned of it. With the mended script the run's own tables give 1403 equal answers of 1410 (99.5%). Of the seven others, five write the same party in two ways (Gibraltar as `GI` or `GB`), and two are Grenada and Suriname, whose recognition of Kosovo is suspended or withdrawn according to the notes of the source; our table counts them as recognising: to be checked in ours.
 
@@ -106,6 +106,37 @@ Written on 2026-12-26, before they start. The owner releases the edition only wh
 
 - 2026-12-26, about 18:05, a few minutes after its start: jobs of more than 2 GB hold a lock file of the shared computer; scripts ask one service for many items at once instead of many times. Nothing about the subject.
 
+- 2026-12-26, 22:00, during the last build: the computer was short of memory, so no other job over 1 GB before 23:30. Nothing about the subject.
+
+### Run 2 against our edition, 2026-12-26 (preliminary: the lead's own report is still to come)
+
+All eight steps were done between 18:03 and 22:03: 330 places, 108 territories by the rules 4 to 20, 350 territories in the whole set. The tables are matched by hand in `inputs/run2/matches.csv`; the note of a row is the cause of the difference as it looks before both sources are opened again.
+
+| Criterion | Asked for | Run 1 | Run 2 |
+|---|---|---|---|
+| Ours without an ISO entry that it has | 95% | 69 of 79, 87% | 74 of 85, 87% |
+| Its territories that we have | 95% | 93 of 135, 69% | 86 of 108, 80% |
+| Equal answers to "whose is it for this state" | 95% | 84% | 1644 of 1650, 99.6% |
+| Areas that differ by less than 5% | 95% | 73% | 258 of 316, 82% |
+
+**Not reproducible yet**: two of the criteria for the list fail, and step 3 causes far more than three differences. The points of view are reproducible. The areas are not explained one by one yet.
+
+The 33 differences of the list (11 only ours, 22 only its):
+
+| Cause | Count | Places |
+|---|---|---|
+| Our census of entry rules lacks the place | 10 | Agaléga, Coco Islands, Dahlak, Dashoguz, Gorgona, Kharg, Mergui, N'Djamena, Pyongyang, Red Sea State |
+| The question `line` answered in two ways | 6 | Koalou, Somaliland, Al-Fashaga, Kinburn, Snihurivka, Siachen |
+| Statements of the claimant that one side did not find | 4 | Ilemi, Kafia Kingi, Migingo, the Moldovan-held left bank |
+| Our register never answered the question, or answered it against the rules | 5 | Ankoko, Orange River, Rukwanzi, Nagorno-Karabakh, Pechory |
+| Another word of step 3 read in two ways | 3 | Akrotiri and Dhekelia (`claimants`), Socotra (`rule`), Western New Guinea (`unit`) |
+| The two sides have different facts | 3 | Artsvashen, Rason, Andaman Islands |
+| Step 2 of the run did not list it | 2 | the no-man's-lands of 1949, Labuan |
+
+**What this says about our edition.** Fifteen of the 22 extras do not come from the run's reading but from holes on our side. Not all of them have to become territories: some rest on old or weak sources (Coco Islands 2015, Mergui 2016, a travel guide for Dahlak), which must be opened first. In our own table (`stage1-list/outputs/facts.csv`), 205 of the 230 places that are no territory have at least one fact `unknown` that the rules ask for. Until now a territory of ours was checked closely, and a place left out was not. So our list is not yet the result of the written process, and agreement with it is not the right measure alone.
+
+**What it says about the rules.** Rule 10 depends on how many statements a search happens to find: four territories fall out only because the second one was not found, and the run did make all the searches that the page asks for. A longer search makes this rarer, but no search proves silence.
+
 ## Status
 
-The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages have not been tried again.
+The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial, whose list is compared above; the causes are being checked.

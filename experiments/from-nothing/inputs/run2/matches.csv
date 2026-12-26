@@ -1,0 +1,126 @@
+ours,theirs,read,our_name,note
+area/abkhazia,Abkhazia,yes,Abkhazia,
+area/abu-musa,Abu Musa,yes,Abu Musa,
+area/abyei,Abyei Area,yes,Abyei,
+area/akrotiri-dhekelia,Akrotiri,yes,Akrotiri and Dhekelia,"words: it found the same statement of Cyprus of 2026 and did not read 'colonial remnant' as 'this is ours'; we did, with a doubt"
+area/akrotiri-dhekelia,Dhekelia,yes,Akrotiri and Dhekelia,
+area/aksai-chin,Aksai Chin,yes,Aksai Chin,
+area/armistice-no-mans-lands,,yes,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",not found: no list of step 2 names it
+area/artsvashen,Artsvashen,yes,Artsvashen,"facts: a report of 2024 says abandoned, our source says settled by Azerbaijanis; the date decides, to be checked"
+area/arunachal-pradesh,Arunachal Pradesh (claimed by China),yes,Arunachal Pradesh,
+area/azad-kashmir,Azad Kashmir,yes,Azad Kashmir,
+area/baikonur,Baikonur (city and cosmodrome),yes,Baikonur,
+area/belize-guatemala-claim,Southern Belize (Sibun to Sarstoon),yes,Belize south of the Sibun River,
+area/bir-tawil,Bir Tawil,yes,Bir Tawil,
+area/ceuta,Ceuta,yes,Ceuta,
+area/crimea,Crimea with Sevastopol,yes,Crimea,
+area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,yes,UN Buffer Zone in Cyprus,
+area/demchok,Demchok (land held by India),yes,Demchok (held by India),
+area/demchok-china,"Demchok (Dêmqog, land held by China)",yes,Demchok (held by China),
+area/east-jerusalem,East Jerusalem,yes,East Jerusalem,
+area/essequibo,Guayana Esequiba,yes,Guayana Esequiba,
+area/ghajar,"Ghajar, part north of the Blue Line",yes,Ghajar,
+area/gilgit-baltistan,Gilgit-Baltistan,yes,Gilgit-Baltistan,
+area/golan-heights,Golan Heights (annexed by Israel),yes,Golan Heights,
+area/gornja-siga,Gornja Siga and other pockets on the right bank,yes,Gornja Siga,
+area/guantanamo-bay,Guantanamo Bay Naval Base,yes,Guantanamo Bay Naval Base,
+area/halaib-triangle,Halaib Triangle,yes,Halaib Triangle,
+area/hatay,Hatay,yes,Hatay Province,
+area/ilemi-triangle,Ilemi Triangle,yes,Ilemi Triangle,"search: it found the statement of 2026, not that of 2023"
+area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (land held by India),yes,Jammu and Kashmir and Ladakh (Indian-administered),
+area/junagadh,Junagadh and Manavadar,yes,Junagadh and Manavadar,
+area/kafia-kingi,Kafia Kingi,yes,Kafia Kingi,"search and words: it found the talks of 2021, not those of 2020; whether talks count as an act is doubtful in both"
+area/kalapani,"Kalapani, Kuthi valley and Limpiyadhura",yes,Kalapani territory,
+area/karki,Karki (Tigranashen),yes,Karki,
+area/koalou,Koalou (Kourou),yes,Koalou,"words: `line`; a zone by agreement, whose edge both states leave open"
+area/korean-dmz,"Korean Demilitarized Zone, southern half (South Korea)",yes,Korean Demilitarized Zone,
+area/korean-dmz,"Korean Demilitarized Zone, northern half (North Korea)",yes,Korean Demilitarized Zone,
+area/kosovo,Kosovo,yes,Kosovo,
+area/kuril-islands,Southern Kuril Islands,yes,South Kuril Islands,
+area/kwajalein-leased-islands,Leased islands of Kwajalein Atoll,yes,Kwajalein Atoll (islands leased to the United States),
+area/melilla,Melilla,yes,Melilla,
+area/migingo,Migingo Island,yes,Migingo Island,"search: it found the statement of 2025, not that of 2017"
+area/moldovan-held-left-bank,Moldovan-held villages of Dubăsari district,yes,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",search: it found no act; we have laws and decrees of Transnistria
+area/moldovan-held-left-bank,Varnița,yes,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",
+area/moldovan-held-left-bank,Copanca,yes,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",
+area/northern-cyprus,Northern Cyprus,yes,Northern Cyprus,
+area/paracel-islands,Paracel Islands,yes,Paracel Islands,
+area/shaksgam,Shaksgam (Trans-Karakoram Tract),yes,Trans-Karakoram Tract,
+area/somaliland,Somaliland (land it holds),yes,Somaliland,"words: `line`; where the land it holds ends in the east is not stated (question 3), we take an outline"
+area/south-ossetia,South Ossetia,yes,South Ossetia,
+area/spratly-philippines,Spratly Islands: held by the Philippines,yes,Spratly Islands (held by the Philippines),
+area/spratly-vietnam,"Spratly Islands: held by Vietnam, claimed by the Philippines",yes,Spratly Islands (held by Vietnam),
+area/spratly-vietnam,"Spratly Islands: held by Vietnam, not claimed by the Philippines",yes,Spratly Islands (held by Vietnam),
+area/tigri,New River Triangle (Tigri),yes,Tigri Area,
+area/transnistria,Transnistria,yes,Transnistria,
+area/tunbs,Greater and Lesser Tunbs,yes,Greater and Lesser Tunbs,
+area/undof-zone,UNDOF zone (Syria),yes,UNDOF Zone,
+area/western-sahara-moroccan-controlled,Western Sahara west of the berm,yes,Western Sahara west of the berm,
+rule/bd-saint-martins-island,St. Martin's Island,yes,St. Martin's Island,
+rule/cl-rapa-nui,Easter Island,yes,Easter Island,
+rule/cn-hainan,Hainan,yes,Hainan,
+rule/cn-tibet,Tibet Autonomous Region,yes,Tibet Autonomous Region,
+rule/co-san-andres,"San Andrés, Providencia and Santa Catalina",yes,San Andrés and Providencia,
+rule/ec-galapagos,Galápagos Islands,yes,Galápagos Islands,
+rule/er-maekel,Central Region (Maekel),yes,Central Region (Eritrea),
+rule/fm-chuuk,Chuuk,yes,Chuuk,
+rule/fm-kosrae,Kosrae,yes,Kosrae,
+rule/fm-pohnpei,Pohnpei,yes,Pohnpei,
+rule/fm-yap,Yap,yes,Yap,
+rule/gr-mount-athos,Mount Athos,yes,Mount Athos,
+rule/in-lakshadweep,Lakshadweep,yes,Lakshadweep,
+rule/in-manipur,Manipur,yes,Manipur,
+rule/in-mizoram,Mizoram,yes,Mizoram,
+rule/in-nagaland,Nagaland,yes,Nagaland,
+rule/in-sikkim,Sikkim,yes,Sikkim,
+rule/iq-kurdistan,Kurdistan Region,yes,Kurdistan Region,
+rule/kr-jeju,Jeju,yes,Jeju Island,
+rule/my-labuan,,yes,Labuan,not found: step 2 opened the page of Labuan and left it out
+rule/my-sabah,Sabah,yes,Sabah,
+rule/my-sabah,Sabah (eastern part claimed by the Philippines),yes,Sabah,
+rule/my-sarawak,Sarawak,yes,Sarawak,
+rule/ps-gaza,Gaza Strip,yes,Gaza Strip,
+rule/ps-gaza,"Gaza Strip, the rest",yes,Gaza Strip,
+rule/ps-gaza,"Gaza Strip, part held by Israel",yes,Gaza Strip,
+rule/ru-chukotka,Chukotka Autonomous Okrug,yes,Chukotka,
+rule/sh-ascension,Ascension Island,yes,Ascension Island,
+rule/sh-saint-helena,Saint Helena,yes,Saint Helena,
+rule/sh-tristan-da-cunha,Tristan da Cunha,yes,Tristan da Cunha,
+rule/so-puntland,Puntland,yes,Puntland,
+rule/tg-savanes,Savanes Region,yes,Savanes Region,
+rule/tj-gbao,Gorno-Badakhshan Autonomous Region,yes,Gorno-Badakhshan,
+rule/tz-zanzibar,Zanzibar,yes,Zanzibar,
+rule/vn-phu-quoc,Phú Quốc,yes,Phú Quốc,
+rule/ye-socotra,Socotra,yes,Socotra Archipelago,"words: a visa for the island alone beside the ordinary visa of Yemen, which is valid there too; we call it a permit"
+IO,British Indian Ocean Territory (Chagos Archipelago),yes,,
+YT,Mayotte,yes,,
+FK,Falkland Islands,yes,,
+AQ,Antarctica,yes,,
+KP,North Korea,yes,,
+TW,"Taiwan with Penghu, Kinmen, Matsu and Pratas",yes,,
+GI,Gibraltar,yes,,
+EH,Western Sahara east of the berm,yes,,
+PS,"West Bank, Area C",yes,,
+PS,"West Bank, Areas A and B",yes,,
+,Agaléga,yes,,our census lacks it
+,Al-Fashaga,yes,,"words: `line`; it takes the rivers named in reports of the claim, we found no line that Ethiopia states"
+,Andaman Islands,yes,,"facts: a look at the passports of all foreigners on arrival, which our census does not have; ours is the permit for three nationalities"
+,Ankoko Island,yes,,our facts: `line` and `civilians` were never asked; an island has a shore
+,Coco Islands,yes,,our census lacks it; its own source is of 2015
+,Dahlak Archipelago,yes,,our census lacks it; its own source is a travel guide
+,Dashoguz Region,yes,,our census lacks it
+,Gorgona,yes,,our census lacks it; a prison island: landowner or state?
+,Kharg Island,yes,,our census lacks it
+,Kinburn Spit (Mykolaiv Oblast),yes,,words: `line`; whether the front is the edge
+,Mergui Archipelago,yes,,our census lacks it; its newest source is of 2016
+,N'Djamena,yes,,our census lacks it; the unit where nothing is needed (rule 13)
+,Nagorno-Karabakh and the seven districts around it,yes,,"our facts: we call the dispute settled; by rule 11 the claim has not ended, and acts of 2019 and 2020 keep it up"
+,Orange River north-bank strip,yes,,our facts: `line` and `civilians` were never asked
+,Pechory district,yes,,our facts or words: we have no such place; whether its two Estonian statements are acts is doubtful
+,Pyongyang,yes,,our census lacks it; a rule for the state's own citizens
+,Rason,yes,,"facts: we say that the permit was suspended in March 2025, it found it in force in January 2025"
+,Red Sea State,yes,,our census lacks it; the unit where nothing is needed (rule 13)
+,Rukwanzi Island,yes,,"our facts: an island has a shore, but we joined it with the Semliki valley, which has no line"
+,Siachen Glacier and Saltoro Ridge,yes,,"words and our facts: `line`; we say that there is none. Its area is near the threshold: 2,088 to 2,773 km² by the outline taken"
+,Snihurivka (Mykolaiv Oblast),yes,,words: `line`; the claimed district behind the front. We have no such place
+,Western New Guinea,yes,,"words: `unit` and ""the place as a whole""; the permit is asked for in parts of it"
