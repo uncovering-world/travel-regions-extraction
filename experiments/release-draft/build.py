@@ -59,6 +59,7 @@ INPUTS = [
     "data/state-positions/positions.csv",
     "data/custom-geometries/sources.csv",
     "experiments/stage1-list/inputs/claims.csv",
+    "experiments/stage1-list/inputs/parts.csv",
     "data/custom-geometries/sources.json",
     "experiments/expedition-regions/outputs/summary.json",
     "data/names/common_names.csv",
@@ -161,6 +162,8 @@ def main() -> None:
     # a leased region's lessee and the lease's end (D047, D057; TYR request 11): from the register, see inputs/leases.csv
     leases = {r["region_id"]: r for r in read("experiments/release-draft/inputs/leases.csv")}
     claims = {r["area_id"]: r for r in read("experiments/stage1-list/inputs/claims.csv")}
+    for p in read("experiments/stage1-list/inputs/parts.csv"):       # land held in parts: each part has its own holder
+        claims[p["area_id"]] = {**claims[p["part_of"]], "area_id": p["area_id"], "holder": p["holder"], "claimants": p["claimants"]}
 
     def single(holder: str) -> bool:
         return holder not in ("", "none", "unclear") and not holder.startswith("split")
@@ -210,6 +213,7 @@ def main() -> None:
     CLAIMS_AS_OVERLAY = {"AQ": "D040"}
     links = {r["area_id"]: r for r in read("experiments/stage1-list/inputs/links.csv")}
     kinds = {r["area_id"]: r["kind"] for r in read("data/disputed-areas/registry.csv")}
+    kinds |= {p["area_id"]: kinds[p["part_of"]] for p in read("experiments/stage1-list/inputs/parts.csv")}
     # D090: a holder that says it does not claim the land is no party to it; its view is its own statement (positions.csv)
     disclaimed = {r["area_id"] for r in read("experiments/stage1-list/inputs/holder_does_not_claim.csv")}
     overlay_parties: set[str] = set()

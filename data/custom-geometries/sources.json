@@ -629,7 +629,7 @@
   {
    "place": "demchok",
    "region": "area/demchok",
-   "donors": "CN;rule/cn-tibet;area/indian-jammu-kashmir-ladakh",
+   "donors": "CN;rule/cn-tibet;area/demchok-china;area/indian-jammu-kashmir-ladakh",
    "rank": 3,
    "whose_line": "OpenStreetMap mappers: the part of the Demchok sector controlled by India (west of the Line of Actual Control)",
    "publisher": "OpenStreetMap contributors",
@@ -660,7 +660,7 @@
     ]
    },
    "file": "demchok.geojson",
-   "notes": "Contradiction with the canon's input: custom_assignments gives Natural Earth's whole 'Demchok' (2,268 km², 'Admin. by India') to India's region, but the register says each side holds its side of the LAC, and DoS (fid 78) and OSM (relation 2713466) draw the whole disputed sector at about 1,474 km². This file takes OSM's India-controlled 'Demchok Western Sector' (claimed_by CN, controlled_by IN). The LAC is not a line both parties state (R047). Alternative: relation 2713466 (whole sector). Since D063 (2026-10-04) Demchok is a region of its own (inhabited; China’s point of view differs).",
+   "notes": "Contradiction with the canon's input: custom_assignments gives Natural Earth's whole 'Demchok' (2,268 km², 'Admin. by India') to India's region, but the register says each side holds its side of the LAC, and DoS (fid 78) and OSM (relation 2713466) draw the whole disputed sector at about 1,474 km². This file takes OSM's India-controlled 'Demchok Western Sector' (claimed_by CN, controlled_by IN). The LAC is not a line both parties state (R047). Alternative: relation 2713466 (whole sector). Since D063 (2026-10-04) Demchok is a region of its own (inhabited; China’s point of view differs). Since 2026-12-26 the part held by China is a political territory too (area/demchok-china): GADM's unit Z08 without this file.",
    "remnants_to": ""
   },
   {
@@ -3754,6 +3754,259 @@
    },
    "file": "puntland.geojson",
    "notes": "116,039 km²: GADM's Bari and Nugaal without the west of Garoowe district. OSM leaves out the north of Mudug (Galkayo) and the parts of Sanaag and Sool that Puntland claims; who runs them is not checked here.",
+   "remnants_to": ""
+  },
+  {
+   "place": "spratly-vietnam",
+   "region": "area/spratly-vietnam",
+   "donors": "area/spratly-philippines",
+   "rank": 2,
+   "whose_line": "the coastline, as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-26",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 275 (Spratly Islands): Spratly Island, West London Reef, Pearson Reef, Sin Cowe Island, Namyit Island, Southwest Cay, Grierson Reef, Sand Cay",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     275
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      111.920136,
+      8.644699
+     ],
+     [
+      112.257068,
+      8.866959
+     ],
+     [
+      113.709256,
+      8.97524
+     ],
+     [
+      114.329866,
+      9.885223
+     ],
+     [
+      114.365826,
+      10.179287
+     ],
+     [
+      114.331132,
+      11.428775
+     ],
+     [
+      114.56407,
+      9.902238
+     ],
+     [
+      114.480209,
+      10.374869
+     ]
+    ]
+   },
+   "file": "spratly-vietnam.geojson",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that Vietnam holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which.",
+   "remnants_to": ""
+  },
+  {
+   "place": "spratly-philippines",
+   "region": "area/spratly-philippines",
+   "donors": "",
+   "rank": 2,
+   "whose_line": "the coastline, as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-26",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 275 (Spratly Islands): Thitu Island, Northeast Cay, Loaita Cay (two pieces), Loaita Island, Lankiam Cay, Nanshan Island, Flat Island, West York Island, Commodore Reef",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     275
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      114.285201,
+      11.053392
+     ],
+     [
+      114.354305,
+      11.452604
+     ],
+     [
+      114.352529,
+      10.728489
+     ],
+     [
+      114.356609,
+      10.728781
+     ],
+     [
+      114.423923,
+      10.667511
+     ],
+     [
+      114.533756,
+      10.716313
+     ],
+     [
+      115.803022,
+      10.732409
+     ],
+     [
+      115.821488,
+      10.816604
+     ],
+     [
+      115.024211,
+      11.081425
+     ],
+     [
+      115.240059,
+      8.357362
+     ]
+    ]
+   },
+   "file": "spratly-philippines.geojson",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that the Philippines holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which.",
+   "remnants_to": ""
+  },
+  {
+   "place": "itu-aba",
+   "region": "TW",
+   "donors": "area/spratly-philippines",
+   "rank": 2,
+   "whose_line": "the coastline, as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-26",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 275 (Spratly Islands): Itu Aba (Taiping Island)",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     275
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      114.365692,
+      10.377089
+     ]
+    ]
+   },
+   "file": "itu-aba.geojson",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that Taiwan holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. No civilians are known to live on them, so they are no political territory and are drawn with their holder (R070).",
+   "remnants_to": ""
+  },
+  {
+   "place": "hughes-reef",
+   "region": "CN",
+   "donors": "area/spratly-philippines",
+   "rank": 2,
+   "whose_line": "the coastline, as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-26",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 275 (Spratly Islands): Hughes Reef",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     275
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      114.49825,
+      9.908375
+     ]
+    ]
+   },
+   "file": "hughes-reef.geojson",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that China holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. No civilians are known to live on them, so they are no political territory and are drawn with their holder (R070).",
+   "remnants_to": ""
+  },
+  {
+   "place": "mariveles-reef",
+   "region": "MY",
+   "donors": "area/spratly-philippines",
+   "rank": 2,
+   "whose_line": "the coastline, as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-26",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 275 (Spratly Islands): Mariveles Reef (two pieces)",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     275
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      113.916799,
+      7.966322
+     ],
+     [
+      113.915867,
+      7.96647
+     ]
+    ]
+   },
+   "file": "mariveles-reef.geojson",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that Malaysia holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. No civilians are known to live on them, so they are no political territory and are drawn with their holder (R070).",
    "remnants_to": ""
   }
  ]
