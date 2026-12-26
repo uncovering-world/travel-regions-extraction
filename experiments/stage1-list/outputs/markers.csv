@@ -98,7 +98,6 @@ kr-yangyang-groups,Gangwon Province + Seoul metropolitan area (Yangyang airport 
 la-golden-triangle-sez,Golden Triangle Special Economic Zone (Bokeo),"entry rule that does not make a region: visa_exemption, zone_or_band"
 lb-south-of-litani,Lebanon south of the Litani River,"entry rule that does not make a region: permit_whole_territory, zone_or_band"
 ly-eastern-libya,Eastern Libya (Benghazi-based government),"entry rule that does not make a region: own_visa_system, de_facto_territory"
-mh-kwajalein,"Kwajalein Missile Range (US defense sites, Kwajalein Atoll)","entry rule that does not make a region: permit_whole_territory, site_list"
 mm-wa-state,Wa State,"entry rule that does not make a region: own_visa_system, de_facto_territory"
 mx-southern-border-tvr,Mexico southern border states (Regional Visitor Card),"entry rule that does not make a region: visa_exemption, admin_unit"
 np-restricted-areas,"Nepal restricted trekking areas (Upper Mustang, Upper Dolpo, Manaslu, Humla, etc.)","entry rule that does not make a region: permit_whole_territory, zone_or_band"

@@ -284,6 +284,7 @@ area/koalou,Koalou (Kourou) neutral zone,residents; no single holder,none,second
 area/korean-dmz,Korean Demilitarized Zone,residents; no single holder,holder,secondary,
 area/kosovo,Kosovo,residents; points of view differ,Kosovo (its authorities set and enforce the entry rules) (accepted 2002),secondary,
 area/kuril-islands,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",residents; points of view differ,holder,secondary,
+area/kwajalein-leased-islands,Kwajalein Atoll: islands leased to the United States,leased area held by the lessee,holder,secondary,
 area/melilla,Melilla,residents; points of view differ,holder,secondary,
 area/migingo,Migingo Island and nearby Lake Victoria islets,residents; points of view differ,none,secondary,
 area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",residents; points of view differ,holder,secondary,

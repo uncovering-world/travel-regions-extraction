@@ -13,8 +13,8 @@ Write one row for each place and field.
 **`civilians`**: does anybody have a home there? `yes` or `no`.
 
 - `yes`: a census, an official count or a report by someone who was there names residents, or a village that is lived in, in the last ten years.
-- `no`: a source says that the place is uninhabited, abandoned or under water; or it names only people who are there for their work: soldiers, police, scientists, rangers, lighthouse keepers, crews and workers on shifts, however long they stay.
-- Families that are there only as long as one of them works there count with the workers. Somebody who stays on without such work, for instance after retiring, has a home there.
+- `yes` too: families live there, even if only as long as one of them works there. A school or houses for families are enough.
+- `no`: a source says that the place is uninhabited, abandoned or under water; or it names only people who are there without a family for their work: soldiers, police, scientists, rangers, lighthouse keepers, crews and workers on shifts, however long they stay.
 - Living there without a permission of the holder, or as a settler of one side, is living there.
 - No source says anything about it: `unknown`. Do not conclude `no` from silence.
 
@@ -44,7 +44,7 @@ Write one row for each place and field.
 
 **`line`**: do you know the whole edge of the place, all the way round? `yes` or `no`. Ask these questions in this order; the first that is true gives the answer:
 
-1. `no`: a front in a war that still goes on is part of the edge, or runs through the land that one side claims there as one piece. Then it is `no` for that whole piece and for every part of it, on both sides of the front, even if some of its borders are well known. (A line that has not moved since a ceasefire is no such front.)
+1. `no`: a front in a war that still goes on is part of the edge. A war goes on if a source of the last twelve months reports people killed in fighting between the two sides there; a line that has not moved since a ceasefire is no front. The front takes the edge away only from the land between it and the nearest line behind it that stands still: a state border, a coast, a ceasefire line, or the border of a first-level unit that one side holds whole. The land behind that line is a place of its own, with that line as its edge: go on with 2 for it.
 2. `no`: both governments say themselves that no border has been agreed on this stretch and that they still have to settle where it runs. It is not enough that they negotiate: if one of them says that the border is fixed already, by a treaty, by custom or by an old line, go on.
 3. `no`: the land that the holder really runs ends somewhere inside the place, and nobody states where.
 4. `yes`: the place is an island, a rock or a reef: its shore is the edge.
@@ -70,7 +70,7 @@ If a front (`line`, question 1) cuts the place off from the rest of a piece of l
 - `closed` means that no traveller gets in, with or without a permission. If a permission exists, it is `permit`, however hard it is to get. A place open for part of the year with a pass is `permit`.
 - `permit` also for a card or a registration without which nobody may board or enter; if all that is asked for is money, it is `none`. A place that can be reached only by booking with a tour company is `permit`.
 - `visa` also if the visa for this part is one that the rest of the country does not have. An offer that a traveller may choose beside the ordinary visa, which is valid here too, is `none`.
-- If the rest of the country asks for a permit and this part does not, it is `permit` too, with a word in `doubt`.
+- "The rest of the country" is what holds in most of its units of the first level. A unit where something else holds is the one that differs, also if it is the only one where nothing is needed: if the others ask for a permit and this one does not, answer `permit` for this one, with a word in `doubt`, and `none` for the others. Where nothing holds in more than half of the units, or officers check passports on arrival in every one of them, each unit differs from its neighbours: answer for each.
 - The rule is that of whoever holds the place.
 
 **`who`**: whom does the rule concern? `all`: every foreigner, or every foreigner except the citizens of listed states or people with listed reasons, or simply every visitor. `own`: not that, but the state's own citizens from elsewhere in the country. Otherwise the rule is for the citizens of listed states: write how many states the list has, as a number. A list that has other limits as well (age, sex, a reason of travel open to every tourist) is counted like one without them. A rule for the citizens of a few states makes no territory; the script knows from how many on it does. With `none`, write `-`.
@@ -83,13 +83,11 @@ If a front (`line`, question 1) cuts the place off from the rest of a piece of l
 - `detached`: an island, a group of islands or a part without a land connection to the rest of the country, and the rule was made for this place alone. A rule made for a kind of place (all reserves, all border zones, a list of islands, a model law that many councils or communities apply) is not, even if the list names it.
 - `other`: everything else.
 
-**`people`**: does anybody live there? `yes` or `no`.
-
-- `yes`: somebody has a home there (`civilians` in part A), or families live there, even if only as long as one of them works there. A school is enough.
-- `no`: a source says that the place is uninhabited, or it names only soldiers, scientists, rangers or crews who take turns.
-- No source says anything about it: `unknown`.
+**`people`**: does anybody live there? The same question, with the same answers, as `civilians` in part A. If the place has part A too, copy the answer.
 
 ## Sources
+
+0. A fact needs one source that says it itself: the authority concerned, the text of the rule, somebody who was there, or a publisher that names where it has it from. A page that anybody can edit, without a footnote for the sentence, a forum or a travel agent's page is not enough for `rule`, `who`, `in_force`, `civilians` or `act`: look for a better one, and if there is none, write `unknown` and the weak source in `doubt`.
 
 1. Use the newest source that speaks about the day of the edition, not the most famous one. Where two sources disagree, the one whose observation is later wins (a newer article that only mentions the fact in passing has not observed anything); where both are from the same year, the one that was there or the authority concerned wins over one that repeats others. Name the losing source in `doubt`.
 2. Wikipedia is a way in and may be quoted (with the address of the revision you read, `oldid`), but follow its footnote when the fact decides something and the footnote can be opened.

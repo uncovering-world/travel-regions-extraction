@@ -1328,6 +1328,19 @@ area/kuril-islands,act,JP 2026-03-04
 area/kuril-islands,act,JP 2026-07-01
 area/kuril-islands,act,JP 2026-08-14
 area/kuril-islands,area_km2,0
+area/kwajalein-leased-islands,civilians,yes
+area/kwajalein-leased-islands,holder,US
+area/kwajalein-leased-islands,claimants,unknown
+area/kwajalein-leased-islands,line,yes
+area/kwajalein-leased-islands,zone,no
+area/kwajalein-leased-islands,owner,another_state
+area/kwajalein-leased-islands,area_km2,0
+area/kwajalein-leased-islands,rule,permit
+area/kwajalein-leased-islands,who,unknown
+area/kwajalein-leased-islands,in_force,yes
+area/kwajalein-leased-islands,since,1964
+area/kwajalein-leased-islands,unit,detached
+area/kwajalein-leased-islands,people,unknown
 area/kyrgyz-tajik-border,civilians,yes
 area/kyrgyz-tajik-border,holder,unknown
 area/kyrgyz-tajik-border,claimants,unknown
@@ -2853,12 +2866,6 @@ rule/ly-eastern-libya,in_force,unknown
 rule/ly-eastern-libya,since,2014
 rule/ly-eastern-libya,unit,unknown
 rule/ly-eastern-libya,people,unknown
-rule/mh-kwajalein,rule,permit
-rule/mh-kwajalein,who,unknown
-rule/mh-kwajalein,in_force,yes
-rule/mh-kwajalein,since,1964
-rule/mh-kwajalein,unit,detached
-rule/mh-kwajalein,people,unknown
 rule/mm-wa-state,rule,permit
 rule/mm-wa-state,who,unknown
 rule/mm-wa-state,in_force,unknown

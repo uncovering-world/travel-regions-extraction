@@ -12,7 +12,7 @@ The rules have no exceptions. No rule names a place, and none may be left aside 
 
 ## Whose land: rules for a place of the questions 1 to 5
 
-The first that applies decides. "Lives there" means `civilians` = `yes`; `unknown` counts as nobody.
+The first that applies decides. Somebody lives there (`civilians` = `yes`) if anybody has a home there; the families of people who work there count, people who are there alone for their work do not. The same holds for rule 17. `unknown` counts as nobody.
 
 4. **No edge, no territory.** A place whose `line` is not `yes` is no territory. The project draws no line of its own. (R047, R049, R058)
 5. **Zones.** A `zone` is a territory if somebody lives there; otherwise not. (R052)
@@ -28,7 +28,7 @@ The first that applies decides. "Lives there" means `civilians` = `yes`; `unknow
 
 A place that the rules 4 to 12 do not make a territory may still become one here. It must meet all of 13 to 17.
 
-13. **What counts as a rule.** A visa, a permit, entry without a visa, a limit of stay, no entry, or a check of passports between the place and the rest of the country, made by the state or the government of that part for the place as a whole. Payments, transit, organised groups, residents of the other side of a border, and permissions of landowners or reserves do not count. (R056)
+13. **What counts as a rule.** A visa, a permit, entry without a visa, a limit of stay, no entry, or a check of passports between the place and the rest of the country, made by the state or the government of that part for the place as a whole. Payments, transit, organised groups, residents of the other side of a border, and permissions of landowners or reserves do not count. "The rest of the country" is what holds in most of its units of the first level; the unit that differs from it is the place, also if it is the one where nothing is needed. (R056)
 14. **For whom.** The rule concerns foreigners at large (`who` = `all`), the state's own citizens from elsewhere (`own`), or the citizens of at least 20 listed states. (D098)
 15. **Where.** The place is one or more whole units of the first level below the state, or an island, a group of islands or a part without a land connection for which the rule was made alone (`unit` = `top` or `detached`). Border zones, districts, closed towns and lists of places are none. (R056)
 16. **How long.** The rule is in force and began before the year of the edition; an unknown beginning is not enough. (R055)

@@ -4008,6 +4008,83 @@
    "file": "mariveles-reef.geojson",
    "notes": "The islands of the State Department's feature \"Spratly Islands\" that Malaysia holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. No civilians are known to live on them, so they are no political territory and are drawn with their holder (R070).",
    "remnants_to": ""
+  },
+  {
+   "place": "kwajalein-leased-islands",
+   "region": "area/kwajalein-leased-islands",
+   "donors": "MH",
+   "rank": 2,
+   "whose_line": "the coastline, as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-26",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 187 (Marshall Islands): Kwajalein, Meck, Eniwetak, Omelek, Gellinam, Gagan, Ennugarret, Roi-Namur, Ennylabegan, Legan, Illeginni",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     187
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      167.739224,
+      8.730562
+     ],
+     [
+      167.72632,
+      9.002584
+     ],
+     [
+      167.715346,
+      9.016421
+     ],
+     [
+      167.743172,
+      9.048426
+     ],
+     [
+      167.728264,
+      9.098655
+     ],
+     [
+      167.537584,
+      9.286956
+     ],
+     [
+      167.488043,
+      9.384535
+     ],
+     [
+      167.475977,
+      9.396194
+     ],
+     [
+      167.614416,
+      8.799894
+     ],
+     [
+      167.577839,
+      8.984296
+     ],
+     [
+      167.473522,
+      9.086643
+     ]
+    ]
+   },
+   "file": "kwajalein-leased-islands.geojson",
+   "notes": "The eleven islands leased to the United States, named in https://en.wikipedia.org/w/index.php?title=Kwajalein_Atoll&oldid=1389426284 (read 2026-12-26) and matched by position with OpenStreetMap's place names (Legan is Ambo there, the island's Marshallese name in the same article). The agreement's own list, Annex A of the Military Use and Operating Rights Agreement of 2003, could not be opened: state.gov refuses programs.",
+   "remnants_to": ""
   }
  ]
 }

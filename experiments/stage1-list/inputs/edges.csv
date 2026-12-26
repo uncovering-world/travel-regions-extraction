@@ -15,6 +15,7 @@ ceuta,GADM ESP.7.1_1
 crimea,GADM UKR.4_1 UKR.20_1
 cyprus-buffer-zone,data/custom-geometries: cyprus-buffer-zone
 demchok,data/custom-geometries: demchok
+demchok-china,the Line of Actual Control and the claim line of India; not drawn yet
 east-jerusalem,data/custom-geometries: east-jerusalem
 essequibo,data/custom-geometries: essequibo
 ghajar,data/custom-geometries: ghajar
@@ -35,6 +36,7 @@ koalou,data/custom-geometries: koalou
 korean-dmz,data/custom-geometries: korean-dmz
 kosovo,GADM XKO
 kuril-islands,"data/custom-geometries: kuril-islands, kuril-islets"
+kwajalein-leased-islands,data/custom-geometries: kwajalein-leased-islands
 lawa-headwaters,data/custom-geometries: lawa-headwaters
 melilla,GADM ESP.7.2_1
 migingo,data/custom-geometries: migingo
@@ -45,14 +47,13 @@ rincon-de-artigas,data/custom-geometries: rincon-de-artigas
 shaksgam,outline in GADM 4.1 unit Z02 (inputs/large_uninhabited.csv)
 somaliland,data/custom-geometries: somaliland
 south-ossetia,data/custom-geometries: south-ossetia
+spratly-china,shores of the features it holds; GADM XSP has the group undivided
+spratly-malaysia,shores of the features it holds; GADM XSP has the group undivided
+spratly-philippines,shores of the features it holds; GADM XSP has the group undivided
+spratly-taiwan,shores of the features it holds; GADM XSP has the group undivided
+spratly-vietnam,shores of the features it holds; GADM XSP has the group undivided
 tigri,data/custom-geometries: tigri
 transnistria,GADM MDA.36_1 MDA.4_1
 tunbs,GADM IRN.11.7_1 IRN.11.12_1
 undof-zone,data/custom-geometries: undof-zone
 western-sahara-moroccan-controlled,data/custom-geometries: western-sahara-moroccan-controlled
-demchok-china,"the Line of Actual Control and the claim line of India; not drawn yet"
-spratly-vietnam,shores of the features it holds; GADM XSP has the group undivided
-spratly-philippines,shores of the features it holds; GADM XSP has the group undivided
-spratly-china,shores of the features it holds; GADM XSP has the group undivided
-spratly-malaysia,shores of the features it holds; GADM XSP has the group undivided
-spratly-taiwan,shores of the features it holds; GADM XSP has the group undivided

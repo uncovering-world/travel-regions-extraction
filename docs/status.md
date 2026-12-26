@@ -24,7 +24,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- One at a time, from the audit: what "the rest of the country" means (5), whether a government's statement ends a claim (9a), the size rule (10), the settling time (13), unclaimed land (15).
+- The questions of the audit that were marked for the owner turned out to be decided already: a claim ends only by an act in force (D068); the size of 2,500 km² (D089); unclaimed land is a territory without a test of size or people (D054); the settling time is information, because disputed land has no country of ours (D086). "The rest of the country" and "somebody lives there" have one written meaning now; the second brings in the leased islands of Kwajalein Atoll.
 - After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).

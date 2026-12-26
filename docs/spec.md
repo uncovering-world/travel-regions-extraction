@@ -662,6 +662,7 @@ Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not c
 
    Its land is drawn with the territory of its country. The rule stays recorded as a marker (R046).
 2. *Nobody lives there* is a fact with a source and a quoted passage (`people` = `no` in [data/entry-rules/facts.csv](../data/entry-rules/facts.csv)): the source says that the place is uninhabited, or names only soldiers, scientists, rangers or crews who take turns. Where families live, even only as long as one of them works there, somebody lives. If no source says anything, the place counts as lived in.
+   Note, 2026-12-26: this is the meaning of "civilians live there" in R050–R053 and R069 too. The process had two definitions, and by the narrower one Guantánamo Bay hung on nineteen refugees counted in 2021 ([audit](reviews/2026-12-24-rules-audit.md), finding 8). With one definition the islands of Kwajalein Atoll that are leased to the United States, where employees live with their families, are a political territory by R053 like Guantánamo Bay.
 3. Such places are candidates for travel regions (Stage 2). This rule says nothing about whether they become one.
 
 ### R072 — Land that its holders treat as one unit [accepted; D092]

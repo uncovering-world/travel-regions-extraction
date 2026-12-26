@@ -104,6 +104,7 @@ area/kostajnica-island,no,nobody can draw its edge; the land stays with its hold
 area/kpeaba,no,nobody can draw its edge; the land stays with its holder,False
 area/kula-kangri,no,nobody can draw its edge; the land stays with its holder,False
 area/kuril-islands,territory,"claimed by JP, and people live there",True
+area/kwajalein-leased-islands,territory,"run by another state than its owner, and people live there",False
 area/kyrgyz-tajik-border,no,nobody can draw its edge; the land stays with its holder,False
 area/kyrgyz-uzbek-border,no,nobody can draw its edge; the land stays with its holder,False
 area/la-guera,no,nobody can draw its edge; the land stays with its holder,False
@@ -292,7 +293,6 @@ rule/kr-yangyang-groups,no,no entry rule of its own in force,False
 rule/la-golden-triangle-sez,no,no entry rule of its own in force,False
 rule/lb-south-of-litani,no,no entry rule of its own in force,False
 rule/ly-eastern-libya,no,no entry rule of its own in force,False
-rule/mh-kwajalein,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/mm-wa-state,no,no entry rule of its own in force,False
 rule/mx-northern-border-zone,no,no entry rule of its own in force,False
 rule/mx-southern-border-tvr,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
