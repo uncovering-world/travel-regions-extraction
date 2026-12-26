@@ -104,6 +104,13 @@ def entry_rules() -> dict:
     return out
 
 
+def rule_evidence(rid: str) -> str:
+    """The weakest evidence among the facts that an entry rule rests on."""
+    found = {r["field"]: r["evidence"] for r in read("data/entry-rules/facts.csv") if r["id"] == rid}
+    levels = [found.get(k, "unconfirmed") for k in ("in_force", "who", "start_date", "unit_level", "people") if k in found or k in ("in_force", "who")]
+    return "unconfirmed" if "unconfirmed" in levels else "confirmed_primary" if set(levels) == {"primary"} else "cited_secondary"
+
+
 def places() -> tuple[dict, dict, dict]:
     """Disputed places, places with an entry rule only, and what the disputed ones lie inside of. A disputed place that
     has an entry rule too is one place with the facts of both."""

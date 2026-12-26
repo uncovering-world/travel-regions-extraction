@@ -213,7 +213,7 @@ def main() -> None:
         answer, because = decide(entries[rid], RELEASE_YEAR)
         if answer == "territory":
             regions.append({"id": "rule/" + rid, "name": row["name"], "basis": "entry rule: " + row["regime_kind"], "country": row["iso_code"],
-                            "evidence": row["evidence"], "open": ""})
+                            "evidence": to_facts.rule_evidence(rid), "open": ""})
         elif row["regime_kind"] not in ("none",):
             markers.append({"area_id": rid, "name": row["name"], "marker": "entry rule that does not make a region: " + row["regime_kind"] + ", " + row["unit_kind"]
                             + ("; nobody lives there (R071)" if "nobody lives there" in because else "")})
