@@ -55,7 +55,7 @@ If the parties agree that only a part of an area named in a treaty is open, the 
 
 ## 3. Measure
 
-`python3 process/8-build.py measure` writes `areas.csv`. For each place that `decided.csv` calls small, add its area to `facts.csv` as a row with the field `area_km2`, and run step 4 again. If a place is not a territory now, set `to` in `land.csv` to what `drawn_with` says.
+`python3 process/8-build.py measure` writes `areas.csv`: for each outline the area of its largest unbroken piece (rule 9). For each place that `decided.csv` calls small, add its area to `facts.csv` as a row with the field `area_km2` (if it has several outlines, the largest number), and run step 4 again. If a place is not a territory now, set `to` in `land.csv` to what `drawn_with` says.
 
 ## Check
 

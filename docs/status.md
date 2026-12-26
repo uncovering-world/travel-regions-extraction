@@ -31,13 +31,10 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Next step
 
-**Paused on 2026-12-24 until 2026-12-26, 16:00 Berlin (the account's weekly limit).** Everything is committed on the branch `one-rule-set`; `main` still has the consistent package of 336 territories. No helper or build is running. Go on here, in this order:
+**On the branch `one-rule-set`** (resumed 2026-12-26); `main` still has the consistent package of 336 territories. Done: `process/` agrees with D068; one page of rules, [process/rules.md](../process/rules.md); what lies inside what is decided by comparing holder and claimants, and the flag `whole_named_unit` no longer decides. Go on here, in this order:
 
-1. Bring `process/` in line with decisions already made. First: a claim ends only by an explicit act in force (D068); `process/3-facts.md`, `claimants`, also accepts a government's statement (audit, finding 9a).
-2. One page of rules in `process/`; the pages, the skill `ctr-build` and spec.md point to it (D096).
-3. Replace the hand tables that still hold a judgement: `links.csv`, `no_outline.csv`, `whole_named_unit`.
-4. Outlines for `demchok-china`, `spratly-vietnam`, `spratly-philippines`; file the three statements on the Spratly Islands in `data/state-positions/positions.csv` under the parts; full build; numbers in the release page; then merge into `main`. Until then `test_package` and `test_state_positions` fail on the branch.
-5. Two independent runs from nothing, compared with each other and with the edition.
+1. Outlines for `demchok-china`, `spratly-vietnam`, `spratly-philippines`; file the three statements on the Spratly Islands in `data/state-positions/positions.csv` under the parts; full build; numbers in the release page; then merge into `main`. Until then `test_package` and `test_state_positions` fail on the branch.
+2. Two independent runs from nothing, compared with each other and with the edition.
 
 The reasons and details:
 
@@ -47,7 +44,6 @@ The reasons and details:
    - Done, on the branch `one-rule-set`: `process/4-decide.py` alone decides the edition; `experiments/stage1-list/to_facts.py` gives it our tables, `run.py` only writes the answers down. Of 336 territories 333 stay. The Lawa headwaters and Rincón de Artigas become special places (D095: one year of acts and none found otherwise). Land held in parts is cut into the part of each holder (R048, `inputs/parts.csv`): Demchok gets a second territory, held by China; the Spratly Islands become two, held by Vietnam and by the Philippines, and three special places. By D098 Nakhchivan, the Andaman and Nicobar Islands, Penghu, Minicoy, and Kinmen with Matsu are no territories any more. That makes 333. The release page and the package still show 336.
    - To do before the branch goes to `main`: outlines of the new parts, the statements on the Spratly Islands filed under the parts (`data/state-positions/positions.csv`), a full build. Until then two tests fail on the branch, because the package is older than the list.
    - To do: the rules of spec.md that `process/` lacks go into one page of rules there; spec.md and the pages point to it.
-   - Hand tables that still hold a judgement: `links.csv` (what lies inside what), `no_outline.csv`, `whole_named_unit` in the census.
 2. Mend what it finds; what is a choice goes to the owner.
 3. Two new independent runs from nothing, compared with each other and with the edition. Repeat 2 and 3 until they agree.
 4. The owner reviews the rules; release.

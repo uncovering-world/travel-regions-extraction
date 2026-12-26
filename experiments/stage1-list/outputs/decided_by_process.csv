@@ -216,7 +216,7 @@ area/varosha,inside,land of northern-cyprus,False
 area/wadi-halfa-salient,no,nobody can draw its edge; the land stays with its holder,False
 area/wake-island,no,nobody can draw its edge; the land stays with its holder,False
 area/west-bank,inside,land of PS,False
-area/western-sahara-moroccan-controlled,inside,land of EH,True
+area/western-sahara-moroccan-controlled,territory,"claimed by EH, and people live there",True
 area/yalu-tumen-islands,no,nobody can draw its edge; the land stays with its holder,False
 area/yenga,no,nobody can draw its edge; the land stays with its holder,False
 area/zaporizhzhia-occupied,no,nobody can draw its edge; the land stays with its holder,False

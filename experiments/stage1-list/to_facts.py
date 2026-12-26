@@ -75,6 +75,12 @@ def register() -> tuple[dict, dict]:
             "act": acts[a.get("part_of", i)], "area_km2": [size.get(i, "0")]}
         if link.get("iso") or link.get("part_of"):
             inside[i] = link.get("iso") or link["part_of"]
+    # rule 12: a part with another holder or other claimants than the whole is a place of its own, whatever links.csv says
+    entry = {inside[i]: i for i in inside if links[i]["basis"].startswith("own ISO entry")}
+    for i in list(inside):
+        whole = out.get(entry.get(inside[i], inside[i]))
+        if whole and any(out[i][k] != whole[k] for k in ("holder", "claimants")) and whole is not out[i] and inside[i] != "AQ":
+            del inside[i]
     return out, inside
 
 
@@ -90,7 +96,7 @@ def entry_rules() -> dict:
         none = kind in ("none", "customs_or_tax_only", "transit_only") or r["id"] in group_only \
             or re.search(r"in approved tour groups|^tour groups", r["affected_classes"], re.I)
         years = [int(y) for y in re.findall(r"1[5-9]\d\d|20[0-2]\d", f.get("start_date", "") or r["since"])]
-        unit = "other" if r["whole_named_unit"] == "no" else "top" if f.get("unit_level") == "top_level" \
+        unit = "top" if f.get("unit_level") == "top_level" \
             else "detached" if f.get("detached") in ("island", "exclave") and f.get("own_rule") == "own" \
             else "other" if f.get("unit_level") else "unknown"
         out[r["id"]] = {"rule": ["none" if none else "permit"], "who": [f.get("who", "unknown")], "in_force": [(re.match(r"yes|no", f.get("in_force", "")) or ["unknown"])[0]],

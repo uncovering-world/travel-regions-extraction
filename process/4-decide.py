@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Step 4: which places are territories of their own. The rules are here and nowhere else in the process.
+"""Step 4: which places are territories of their own, by the rules 4 to 20 of rules.md.
 
     python3 4-decide.py facts.csv --day 2030-01-01 > decided.csv
     python3 4-decide.py --check facts.csv --searches searches.csv

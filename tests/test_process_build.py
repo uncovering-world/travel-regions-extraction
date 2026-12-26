@@ -138,3 +138,13 @@ def test_an_entry_whose_claim_is_not_kept_up_is_not_disputed(tmp_path):
     assert r.returncode == 0, r.stderr
     rows = {x["territory"]: x for x in csv.DictReader((tmp_path / "set" / "territories.csv").open())}
     assert rows["BB"]["country"] == "BB" and rows["BB"]["claimants"] == ""
+
+
+def test_pieces_are_measured_one_by_one(tmp_path):
+    world(tmp_path)
+    two = {"type": "MultiPolygon", "coordinates": [box(30, 0, 31, 1)["coordinates"], box(32, 0, 32.5, 0.5)["coordinates"]]}
+    (tmp_path / "outlines" / "islet.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": [
+        {"type": "Feature", "properties": {}, "geometry": two}]}))
+    assert run(tmp_path, "measure").returncode == 0
+    areas = {r["place"]: float(r["area_km2"]) for r in csv.DictReader((tmp_path / "areas.csv").open())}
+    assert areas["Islet"] == pytest.approx(12364, rel=0.002)

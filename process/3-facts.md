@@ -1,5 +1,7 @@
 # Step 3: find the facts about each place
 
+What the answers are used for stands in [rules.md](rules.md); you do not need it here, and you should answer without thinking of the result.
+
 **Under test** (`experiments/rule-agreement` in the project): the wording changes where two people who followed it came to different results.
 
 For each row of `places.csv` with a number from 1 to 5 in `questions`, answer the questions of part A; for each row with the number 6, those of part B; for a row with both, both. Places whose status is `settled` need part A too: it shows whether the claims have really ended.
@@ -30,7 +32,7 @@ Write one row for each place and field.
 - A province or a member state of a federation is not an authority of its own; what it says counts as said by its state only if the state says it too. An authority that calls itself an independent state is one, as long as it runs some land; a government in exile that runs none is not.
 - A resolution that binds nobody, a bill not yet adopted, or a plan or call to annex the land is no claim: it says that the land is not yet its own.
 - If a treaty in force has divided the place, each side is a claimant of its own part only.
-- A claim ends only by a treaty in force, by a law, or by a judgment that decides whose the land is, once that is binding on the claimant; or when the claimant's own government states that the land is the other's or that it has no claim. Remarks by a single politician do not end it, nor do maps, logos or school books on which the claimant leaves the land out; and acts of an earlier government count like those of the present one.
+- A claim ends only by an act in force: a treaty, a judgment that decides whose the land is and binds the claimant, or a change of the claimant's own constitution or law (rule 11). What its government or a politician says does not end it, also if they say that the land is the other's: the state stays a claimant, and such a statement is no `act`. Nor do maps, logos or school books on which the claimant leaves the land out; and acts of an earlier government count like those of the present one.
 - A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
 
 **`act`**: for each claimant except a sole holder (if `holder` is `split`, `none` or `unknown`: for every claimant): when did it last say so officially? One row for each act, `value` = code and day, for instance `XX 2020-05-17` (`2020-05` or `2020` if the source gives no more). Find two acts in two different calendar years among the last ten years, this year counted; then stop. If you do not find them after one search with the name of the place and the claimant's foreign ministry, one with the United Nations, one in the claimant's language, stop too, and write the acts that you found.

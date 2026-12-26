@@ -64,7 +64,7 @@ def decider():
 
 def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[dict], outlines: dict,
              join: bool = True) -> tuple[dict, dict, list[str]]:
-    """(land of each territory, area of each outline as cut, errors).
+    """(land of each territory, area of the largest unbroken piece of each outline as cut, errors).
 
     The land is kept as single polygons, each with its owner now and the country it has on the base map, so that an
     outline touches only the polygons near it. Without `join` the first result is empty: joining the land takes long.
@@ -109,7 +109,7 @@ def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[
         if not taken:
             errors.append(f"land.csv, {r['file']}: the outline has no land in {r['from'] or 'no country'}")
             continue
-        sizes[r["file"]] = sum(km2(s) for s, *_ in taken)
+        sizes[r["file"]] = max(km2(s) for s in singles(unary_union([q for q, *_ in taken])))    # rule 9: one unbroken piece
         gone = set(near)
         pieces = [q for k, q in enumerate(pieces) if k not in gone] + kept + taken
     owned = defaultdict(list)

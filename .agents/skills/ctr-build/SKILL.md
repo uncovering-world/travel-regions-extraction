@@ -5,7 +5,7 @@ description: Use when asked to make the political territory set of the world, wh
 
 # Build the political territory set
 
-The process is written once, for people and agents alike. This skill only says which page is yours; follow that page to the letter and add nothing of your own.
+The process is written once, for people and agents alike. The rules are on one page, `process/rules.md`; this skill holds none. It only says which page is yours; follow that page to the letter and add nothing of your own.
 
 | You were asked to | Read and follow |
 |---|---|
