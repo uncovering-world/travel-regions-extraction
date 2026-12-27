@@ -302,6 +302,8 @@ All have the page as it stands: round 8 did not show that other words of the sam
 
 `python3 experiments/rule-agreement/compare_readers.py round9 --readers t1 t2 --day 2026-12-27`
 
+**Where it stands (2026-12-27): paused for the weekly limit of tokens.** Readers `t1a` (Opus) and `t2b` (Sonnet) were started and may finish; their tables go to `answers/round9_t1a.csv` and `round9_t2b.csv`. Not started, until the owner says so: readers `t1b` and `t2a` (both Opus, folders ready in `~/.cache/ctr-from-nothing/round9/`, same task text as the first two with the other folder), then one third for each team. For the third: `process/3-join.py` on the two tables of a team, a folder with `open.csv`, both readers' `cache/`, `3-facts.md`, `3-settle.md` and `3-check.py`; its result becomes `answers/round9_t1.csv` and `round9_t2.csv`. Do not change `process/3-facts.md` before both teams have finished, or the teams have read different pages.
+
 ## Status
 
 Rounds 5 to 7 tried the pages after run 2; the last one was good enough, and run 3 from nothing followed. It did not reach the 95% asked for. Round 8 showed why: one reader overlooks sources, and some words were open. Round 9 tries the mended page with two readers and a third. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
