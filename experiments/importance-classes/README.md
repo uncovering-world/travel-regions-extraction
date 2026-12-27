@@ -30,6 +30,67 @@ Written down on 2026-12-27 after seeing the figures of residents and languages f
 - If class 1 has fewer than about 60 places, a share of 95% cannot be shown for it in one run.
 - If the differences lie in class 1 as often as elsewhere, the division does not help.
 
+## Method
+
+`inputs/places.csv` holds the figures for our 95 territories without an ISO 3166-1 entry and for every other place on which a run differed or which round 9 used; read from Wikidata on 2026-12-27, tied to the places by hand. `python3 experiments/importance-classes/run.py` counts and writes `outputs/`. Territories with an ISO entry are not counted: they come from a fixed list. No new run was made.
+
+## Result
+
+The share of our territories that the run has, and of its territories that we have, by class:
+
+| Class | Our edition | Run 1 | Run 2 | Run 3 |
+|---|---|---|---|---|
+| 1, large or widely known | 67 | 91%, 72% | 93%, 83% | **91% (61 of 67), 94% (61 of 65)** |
+| 2, small but known | 18 | 80%, 48% | 79%, 65% | 73% (16 of 22), 84% (16 of 19) |
+| 3, tiny or hardly known | 10 | 80%, 44% | 67%, 67% | 10 of 10, 48% (10 of 21) |
+
+(Run 3 was compared with the edition of that morning, before D099 took four places out.) Round 9, two whole teams: 11 of 11 in class 1, 5 of 5 in class 2, 11 of 12 in class 3 (Bhasan Char).
+
+- **The differences are not spread evenly.** Of all territories in one of the two lists, run 3 and our edition differ on 14% in class 1, 36% in class 2 and 52% in class 3.
+- **Class 1 is near the bar and under it.** Ten differences in run 3: Labuan, Kosrae, the Red Sea State, Daşoguz, the east of Somaliland and Ivangorod on our side; Balochistan, Khartoum, Niamey, and Kinmen with Matsu and Penghu on its side. Only two of them are about whose land a place of ours is (32 of 34 of those agree). Seven of the ten are entry rules, and six arose in step 2, finding the places.
+- **Too few for a share:** class 3 in our edition (10), class 2 (18: one place is 5 to 6 points), every class in round 9.
+
+### Against what was written beforehand
+
+- *Do places change their class when the thresholds are halved or doubled?* Yes, 104 of 221 do. The sign is weak for a single place. The result for class 1 hardly moves: run 3 gives 86% and 93% halved, 93% and 93% doubled.
+- *Has class 1 at least 60 places?* Yes, 67.
+- *Do the differences lie in class 1 as often as elsewhere?* No.
+
+## What others do
+
+| Source | What it says |
+|---|---|
+| ICH E6(R3), rules for clinical trials ([PDF](https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf)), 6.2 and 4.2.1 | "Factors critical to the quality of the trial should be identified prospectively"; "the extent of data verification should take the criticality of the data into account" |
+| US rules for sampling plans, [7 CFR 43.106](https://www.law.cornell.edu/cfr/text/7/43.106) | "Major defects would generally require lower AQL's than those for minor defects" (AQL: the share of defects that is still accepted) |
+| [iSixSigma on AQL](https://www.isixsigma.com/dictionary/acceptable-quality-level-aql/) (summary of a search, page not read) | customary: 0% for critical defects, 2.5% for major, 4% for minor ones |
+| Cohen 1968, weighted kappa ([abstract](https://pubmed.ncbi.nlm.nih.gov/19673146)) (summary of a search, article not read) | disagreements may be weighted by how serious they are; the weights must be set before the data are collected. A criticism named by Warrens: the weights are arbitrary |
+| ICOW, a data set of territorial claims ([manual](https://paulhensel.org/Data/icowman.pdf), [coding rules](https://paulhensel.org/Data/terrcode.pdf)) | every claim gets an index of salience from 0 to 12, with low, moderate and high; population is one of its parts: none, limited, or "one or more cities of 100,000+ population" |
+| Travelers' Century Club ([rules](https://travelerscenturyclub.org/countries-and-territories/territory-status/)) | some kinds of territory count only if "their population exceeds 100,000"; disputed areas count without a size; an area without residents does not, except in Antarctica |
+| Natural Earth ([policy](https://www.naturalearthdata.com/about/disputed-boundaries-policy/)) | some polities are states in the main layer, "several of the geographically small and politically isolated polities" stand in auxiliary downloads |
+
+So both halves have a precedent: a stricter bar for what matters more, and ranking places by importance. I found nobody who publishes agreement between runs by class for a list like ours.
+
+## What speaks against it
+
+- **The travellers this is for value the small places too.** Class 3 must mean "we are less sure", not "it does not matter".
+- **The line between the classes is arbitrary,** and I knew the differences when I drew it. It can be trusted only for a run that starts after it is fixed.
+- **The sign has its own errors.** Wikidata gives the village of Karki 154,986 residents and Al-Fashaga those of a whole state; both land one class too high. Languages of Wikipedia favour what editors write about. A new place that nobody has written about falls into class 3 although it may matter.
+- **A softer bar for some is a way to pass.** It would not have helped run 3: classes 1 and 2 fail the bars below.
+
+## Proposal (not adopted; the owner decides)
+
+| Class | Condition |
+|---|---|
+| 1 | At least 95% both ways, as now: at most 3 places of about 65 each way. **And none left open:** the cause of every difference is found and mended, and two fresh readers and a third come to the same result there and at the places with the same cause. One mistake does not throw the run away, but the release waits for it. |
+| 2 | At least 80% both ways: at most 4 of about 20. The cause of every difference is looked at; the same words may not cause two. |
+| 3 | No share, too few places. A place on which the teams differ makes no territory; it stays among the special places with the mark "not settled". |
+
+Safeguards: the class is given by a script right after step 2, from figures saved with their day, before anybody answers a question; no figure, or a doubt between two classes, means the stricter one; the thresholds are fixed before the run and not touched after it; a place never changes its class because of a difference; the share for the whole list is published beside the classes.
+
+80% is a choice, not a finding: with about 20 places 95% would allow a single difference.
+
+**For the trial of step 2:** a mistake of class 1 there is mostly a large unit with an entry rule that was overlooked. So not simply half of the countries: all those that had an entry-rule place of class 1 or 2 in any list so far, and as many others drawn blindly, so that new places can still be found; the result counted by class.
+
 ## Status
 
-Planned.
+Concluded; the proposal waits for the owner.
