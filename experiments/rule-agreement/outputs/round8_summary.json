@@ -1,0 +1,450 @@
+{
+ "pairs": {
+  "ab": {
+   "civilians": {
+    "compared": 18,
+    "agree": 18,
+    "kappa": 1.0
+   },
+   "holder": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.88
+   },
+   "claimants": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.88
+   },
+   "front": {
+    "compared": 18,
+    "agree": 17,
+    "kappa": 0.64
+   },
+   "unsettled": {
+    "compared": 18,
+    "agree": 18,
+    "kappa": null
+   },
+   "stated": {
+    "compared": 18,
+    "agree": 17,
+    "kappa": 0.77
+   },
+   "owner": {
+    "compared": 18,
+    "agree": 18,
+    "kappa": null
+   },
+   "zone": {
+    "compared": 18,
+    "agree": 18,
+    "kappa": 1.0
+   },
+   "rule": {
+    "compared": 10,
+    "agree": 8,
+    "kappa": 0.75
+   },
+   "who": {
+    "compared": 10,
+    "agree": 9,
+    "kappa": 0.62
+   },
+   "in_force": {
+    "compared": 10,
+    "agree": 9,
+    "kappa": 0.81
+   },
+   "since": {
+    "compared": 10,
+    "agree": 6,
+    "kappa": 0.57
+   },
+   "unit": {
+    "compared": 10,
+    "agree": 9,
+    "kappa": 0.86
+   },
+   "people": {
+    "compared": 10,
+    "agree": 10,
+    "kappa": null
+   },
+   "upheld": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.87
+   },
+   "decision": {
+    "compared": 24,
+    "agree": 20,
+    "kappa": 0.66
+   }
+  },
+  "ac": {
+   "civilians": {
+    "compared": 18,
+    "agree": 15,
+    "kappa": 0.69
+   },
+   "holder": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.88
+   },
+   "claimants": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.88
+   },
+   "front": {
+    "compared": 18,
+    "agree": 17,
+    "kappa": 0.65
+   },
+   "unsettled": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.0
+   },
+   "stated": {
+    "compared": 18,
+    "agree": 14,
+    "kappa": 0.25
+   },
+   "owner": {
+    "compared": 18,
+    "agree": 18,
+    "kappa": null
+   },
+   "zone": {
+    "compared": 18,
+    "agree": 17,
+    "kappa": 0.73
+   },
+   "rule": {
+    "compared": 10,
+    "agree": 7,
+    "kappa": 0.62
+   },
+   "who": {
+    "compared": 10,
+    "agree": 8,
+    "kappa": 0.29
+   },
+   "in_force": {
+    "compared": 10,
+    "agree": 5,
+    "kappa": 0.14
+   },
+   "since": {
+    "compared": 10,
+    "agree": 6,
+    "kappa": 0.56
+   },
+   "unit": {
+    "compared": 10,
+    "agree": 7,
+    "kappa": 0.57
+   },
+   "people": {
+    "compared": 10,
+    "agree": 10,
+    "kappa": null
+   },
+   "upheld": {
+    "compared": 18,
+    "agree": 14,
+    "kappa": 0.74
+   },
+   "decision": {
+    "compared": 24,
+    "agree": 18,
+    "kappa": 0.5
+   }
+  },
+  "bc": {
+   "civilians": {
+    "compared": 18,
+    "agree": 15,
+    "kappa": 0.69
+   },
+   "holder": {
+    "compared": 18,
+    "agree": 17,
+    "kappa": 0.94
+   },
+   "claimants": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.88
+   },
+   "front": {
+    "compared": 18,
+    "agree": 17,
+    "kappa": 0.73
+   },
+   "unsettled": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.0
+   },
+   "stated": {
+    "compared": 18,
+    "agree": 14,
+    "kappa": 0.33
+   },
+   "owner": {
+    "compared": 18,
+    "agree": 18,
+    "kappa": null
+   },
+   "zone": {
+    "compared": 18,
+    "agree": 17,
+    "kappa": 0.73
+   },
+   "rule": {
+    "compared": 10,
+    "agree": 9,
+    "kappa": 0.86
+   },
+   "who": {
+    "compared": 10,
+    "agree": 9,
+    "kappa": 0.47
+   },
+   "in_force": {
+    "compared": 10,
+    "agree": 6,
+    "kappa": 0.22
+   },
+   "since": {
+    "compared": 10,
+    "agree": 6,
+    "kappa": 0.57
+   },
+   "unit": {
+    "compared": 10,
+    "agree": 8,
+    "kappa": 0.7
+   },
+   "people": {
+    "compared": 10,
+    "agree": 10,
+    "kappa": null
+   },
+   "upheld": {
+    "compared": 18,
+    "agree": 16,
+    "kappa": 0.87
+   },
+   "decision": {
+    "compared": 24,
+    "agree": 18,
+    "kappa": 0.5
+   }
+  }
+ },
+ "expected": {
+  "a": {
+   "civilians": {
+    "asked": 7,
+    "right": 7
+   },
+   "holder": {
+    "asked": 7,
+    "right": 7
+   },
+   "claimants": {
+    "asked": 7,
+    "right": 7
+   },
+   "front": {
+    "asked": 7,
+    "right": 7
+   },
+   "unsettled": {
+    "asked": 7,
+    "right": 7
+   },
+   "stated": {
+    "asked": 6,
+    "right": 5
+   },
+   "owner": {
+    "asked": 7,
+    "right": 7
+   },
+   "zone": {
+    "asked": 7,
+    "right": 7
+   },
+   "rule": {
+    "asked": 3,
+    "right": 3
+   },
+   "who": {
+    "asked": 3,
+    "right": 3
+   },
+   "in_force": {
+    "asked": 3,
+    "right": 3
+   },
+   "since": {
+    "asked": 3,
+    "right": 3
+   },
+   "unit": {
+    "asked": 3,
+    "right": 3
+   },
+   "people": {
+    "asked": 3,
+    "right": 3
+   },
+   "upheld": {
+    "asked": 5,
+    "right": 5
+   },
+   "decision": {
+    "asked": 10,
+    "right": 9
+   }
+  },
+  "b": {
+   "civilians": {
+    "asked": 7,
+    "right": 7
+   },
+   "holder": {
+    "asked": 7,
+    "right": 7
+   },
+   "claimants": {
+    "asked": 7,
+    "right": 7
+   },
+   "front": {
+    "asked": 7,
+    "right": 7
+   },
+   "unsettled": {
+    "asked": 7,
+    "right": 7
+   },
+   "stated": {
+    "asked": 6,
+    "right": 6
+   },
+   "owner": {
+    "asked": 7,
+    "right": 7
+   },
+   "zone": {
+    "asked": 7,
+    "right": 7
+   },
+   "rule": {
+    "asked": 3,
+    "right": 3
+   },
+   "who": {
+    "asked": 3,
+    "right": 3
+   },
+   "in_force": {
+    "asked": 3,
+    "right": 3
+   },
+   "since": {
+    "asked": 3,
+    "right": 3
+   },
+   "unit": {
+    "asked": 3,
+    "right": 3
+   },
+   "people": {
+    "asked": 3,
+    "right": 3
+   },
+   "upheld": {
+    "asked": 5,
+    "right": 5
+   },
+   "decision": {
+    "asked": 10,
+    "right": 10
+   }
+  },
+  "c": {
+   "civilians": {
+    "asked": 7,
+    "right": 7
+   },
+   "holder": {
+    "asked": 7,
+    "right": 7
+   },
+   "claimants": {
+    "asked": 7,
+    "right": 7
+   },
+   "front": {
+    "asked": 7,
+    "right": 7
+   },
+   "unsettled": {
+    "asked": 7,
+    "right": 7
+   },
+   "stated": {
+    "asked": 6,
+    "right": 5
+   },
+   "owner": {
+    "asked": 7,
+    "right": 7
+   },
+   "zone": {
+    "asked": 7,
+    "right": 7
+   },
+   "rule": {
+    "asked": 3,
+    "right": 3
+   },
+   "who": {
+    "asked": 3,
+    "right": 3
+   },
+   "in_force": {
+    "asked": 3,
+    "right": 3
+   },
+   "since": {
+    "asked": 3,
+    "right": 3
+   },
+   "unit": {
+    "asked": 3,
+    "right": 3
+   },
+   "people": {
+    "asked": 3,
+    "right": 3
+   },
+   "upheld": {
+    "asked": 5,
+    "right": 5
+   },
+   "decision": {
+    "asked": 10,
+    "right": 9
+   }
+  }
+ }
+}

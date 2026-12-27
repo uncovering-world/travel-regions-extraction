@@ -24,7 +24,7 @@ Do them in this order. Each step starts from the files of the steps before, ends
 |---|---|---|---|---|
 | 1 | Fix the day the set describes, and the list of countries | you | `edition.json`, `countries.csv` | [1-start.md](1-start.md) |
 | 2 | Find every place whose status is not ordinary | you | `places.csv`, `left_out.csv`, `lists.csv`, `entry_checked.csv` | [2-places.md](2-places.md) |
-| 3 | Find the facts about each place | you | `facts.csv`, `searches.csv` | [3-facts.md](3-facts.md) |
+| 3 | Find the facts about each place | two, each alone; a third settles what differs | `facts.csv`, `searches.csv` | [3-facts.md](3-facts.md), then [3-settle.md](3-settle.md) |
 | 4 | Decide which places are territories | a script | `decided.csv` | `python3 process/4-decide.py facts.csv --day <the day> > decided.csv` |
 | 5 | Find the land of each territory | you, then a script | `base.geojson`, `base.csv`, `land.csv`, `outlines/`, `areas.csv` | [5-land.md](5-land.md) |
 | 6 | Find what each state says about each disputed territory | you | `recognition.csv`, `votes.csv`, `no_vote.csv` | [6-views.md](6-views.md) |
@@ -35,7 +35,7 @@ All pages have been tried by people who knew nothing of the project, and mended 
 
 ## Before you begin
 
-The work needs about 2500 web searches, most of them in step 3, and several times as many pages opened. A person needs days for that; an agent runs into the limit of its program, and a search that was refused looks afterwards like a fact that does not exist. So look first:
+The work needs about 4000 web searches, most of them in step 3, which two people do, and several times as many pages opened. A person needs days for that; an agent runs into the limit of its program, and a search that was refused looks afterwards like a fact that does not exist. So look first:
 
 1. **How many searches do you have?** In Claude Code the limit is for the whole session, all helpers together: the variable `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION`; look with `printenv CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION`. For another program read its documentation.
 2. **If the variable is missing or below 4000,** and a person can answer you, say so once, before step 1, and advise them to leave the program and start it again with `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION=4000 claude`. Do not change their settings yourself.
@@ -50,7 +50,7 @@ When a search is refused, do not go round the limit: no search engine opened by 
 Steps 2 and 3 are too long for one sitting. Whoever leads may share them with helpers, people or agents:
 
 - step 2: one takes the questions 1 to 5, the others take question 6, each for a run of rows of `countries.csv`;
-- step 3: each takes a run of about 25 rows of `places.csv`.
+- step 3: each takes a run of about 25 rows of `places.csv`; every run goes to two helpers, who are not told of each other and write into folders of their own; a third, who did not have these rows, settles them ([3-settle.md](3-settle.md)). One person alone does the step twice, the second time without looking at the first, and says so in `log.md`.
 
 A helper gets this folder, the number of the step and its rows, and nothing else: no explanation, no example, no expected answer. Nobody runs step 4 before all shares of step 3 are joined: whoever knows the outcome reads the facts with it in mind. It writes files named after its rows (`facts_001-025.csv`) and nothing into the files of others. No more than four work at the same time, each with one request at a time to one site. Whoever leads joins the files, checks that an authority without a code has the same name everywhere and that no place is there twice (if two shares cut the same land differently, the cut for the questions 1 to 5 stays and the other share's facts go to it; but a part for which 6 is true and the rest of the piece not stays a place of its own), runs the check of the step, and decides nothing that a helper has decided already: what is missing or fails the check goes back to a helper.
 

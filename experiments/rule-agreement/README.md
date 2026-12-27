@@ -267,8 +267,43 @@ Written before the readers start. All readers so far were the same model with th
 
 `python3 experiments/rule-agreement/compare_readers.py round8 --readers a b c --day 2026-12-27`
 
+**Result: not good enough.** Real places with the same outcome: a and b 20 of 24, a and c 18, b and c 18 (`answers/round8_*.csv`, `outputs/round8_differences.csv`). Of the 20 drawn blindly: 18, 14 and 16. On the invented places a and c were right in 9 of 10, b in 10. The one is a mistake of the file, not of the readers: the treaty for Port Osk names an annexed map that the file does not contain, and `unknown` is what the page asks for then.
+
+| Place | Difference | Cause |
+|---|---|---|
+| Nagorno-Karabakh | is Armenia a claimant | search: a found no word of its government, b and c found the prime minister's of 2019 and 2020. Words: nothing told a to look for the act that ended an old claim |
+| Abu Musa | `stated` | search: a and b opened the map of 1971, c did not find it |
+| Pohnpei, Chuuk | `since` | search: b found no source older than this year |
+| Croatian land east of the Danube | is the claim kept up; does anybody live there | words: does a statement about the line count for the land behind it? Search: a source of 2010 that names residents |
+| Ingwavuma | `stated` | words: which land is meant, the town, the district or the whole claim? |
+| Foulness | `unit` | words: the rule is that of a military range larger than the island |
+| Guernsey | `rule` | words: is a limit of 90 days for everybody a limit of stay, if a permit to live there lifts it? |
+
+- On the same dossiers all three understood the page alike, on the open web they did not. So four of the eight differences come from what one of them did not find, and no wording mends that.
+- c, with other words and another model, differs from both others more often than they do from each other, as was to be expected; its own differences come from the search or from words that a and b had also noted in `doubt`. No case was found where the reworded page itself was understood differently.
+
+**Mended.** The words named above, and 17 smaller ones that the helper who reworded the page had found. And the step itself: two readers for every place and a third who settles what they do not agree on ([3-settle.md](../../process/3-settle.md), `process/3-join.py`). On the tables of this round 9 to 17% of the answers would go to the third.
+
+### Round 9, 2026-12-27: two whole teams
+
+Written before the readers start. What has to be reproducible is now the result of a team, so two teams are compared: each has two readers and a third who settles. They know nothing of each other.
+
+| Team | Readers | Third |
+|---|---|---|
+| 1 | Opus, Opus | Opus |
+| 2 | Opus, Sonnet | Opus |
+
+All have the page as it stands: round 8 did not show that other words of the same page lead to other answers. The two models stay in, because a and b were closer to each other than to c.
+
+**Places** (`inputs/round9_places.csv`): 24 of the table of run 3 that no reader of rounds 5 to 8 had, 16 with a question of whose land and 8 with an entry rule, all drawn blindly (seed 20261229); and the invented places of round 8, with the map for Port Osk put in, and Guernsey, Foulness, Ingwavuma and Nagorno-Karabakh once more, to see whether the mended words hold. These four and the invented ones are counted apart.
+
+- **Good enough:** the two teams have the same outcome for at least 23 of the 24 new places (95.8%), both are right on all 10 invented ones, and no two differences come from the same words. Then the whole run starts.
+- **Not good enough** otherwise.
+
+`python3 experiments/rule-agreement/compare_readers.py round9 --readers t1 t2 --day 2026-12-27`
+
 ## Status
 
-Rounds 5 to 7 tried the pages after run 2; the last one was good enough. Next is run 3 from nothing. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Rounds 5 to 7 tried the pages after run 2; the last one was good enough, and run 3 from nothing followed. It did not reach the 95% asked for. Round 8 showed why: one reader overlooks sources, and some words were open. Round 9 tries the mended page with two readers and a third. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.
