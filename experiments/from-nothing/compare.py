@@ -3,6 +3,7 @@
 
     python3 experiments/from-nothing/compare.py propose RUN    after step 4: which of its places may be which of our territories
     python3 experiments/from-nothing/compare.py lists RUN      after step 4: territories in one set and not in the other
+    python3 experiments/from-nothing/compare.py runs RUN OTHER two runs: territories in one and not in the other
     python3 experiments/from-nothing/compare.py set RUN        after step 8: points of view and areas
 
 RUN is the folder of the run; its last part (run1, run2) names the folder of its tables here, inputs/<run>/ and
@@ -98,6 +99,25 @@ def lists(run: Path) -> None:
     print(*rows, sep="\n")
 
 
+def runs(run: Path, other: Path) -> None:
+    """Uses inputs/<run>/matches_<other>.csv: <other>,<run>,note. ISO entries are in every set and are not counted."""
+    a, b = (other.resolve().name.split("-")[0], run.resolve().name)
+    pairs = read(HERE / "inputs" / b / f"matches_{a}.csv")
+    iso = {(k, r[k]) for r in pairs if r["note"] == "ISO entry" for k in (a, b)}
+    sets = {k: {n for n, d in decided(f).items() if d["decision"] == "territory" and (k, n) not in iso} for k, f in ((a, other), (b, run))}
+    for k, name in ((a, other), (b, run)):
+        for n in sorted(sets[k] - {r[k] for r in pairs}):
+            print(f"the table has no row for {n!r} of {name.name}")
+    rows = []
+    for k, o, name in ((a, b, other.name), (b, a, run.name)):
+        found = {r[k] for r in pairs if r[o] in sets[o] or (o, r[o]) in iso and r[o]}
+        lost = sorted(sets[k] - found)
+        print(f"{name}: {len(sets[k])} without an ISO entry, in both {len(sets[k]) - len(lost)} ({100 * (1 - len(lost) / len(sets[k])):.1f}%)")
+        rows += [[name, n, "; ".join(sorted(r[o] for r in pairs if r[k] == n and r[o]))] for n in lost]
+    write(output(run, f"differences_{a}.csv"), ["only_in", "territory", "counterpart"], rows)
+    print(*rows, sep="\n")
+
+
 def compare_set(run: Path) -> None:
     pairs = defaultdict(set)
     for r in read(matches(run)):
@@ -153,4 +173,4 @@ def compare_set(run: Path) -> None:
 
 
 if __name__ == "__main__":
-    {"propose": propose, "lists": lists, "set": compare_set}[sys.argv[1]](Path(sys.argv[2]))
+    {"propose": propose, "lists": lists, "runs": runs, "set": compare_set}[sys.argv[1]](*map(Path, sys.argv[2:]))

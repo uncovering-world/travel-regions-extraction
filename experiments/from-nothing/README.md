@@ -168,8 +168,30 @@ Then no further full run is needed, and the owner's review of the rules follows 
 
 **Limit of cost.** Run 2 weighed about 150 to 190 units of `session-spend` (list price in dollars; 40 units are about 1% of the weekly limit). At 200 units run 3 is stopped, and what it has shown by then is written down.
 
+### Run 3, the list after step 4, 2026-12-27
+
+Interim: the run has not finished. Step 5 measures the uninhabited places, and steps 6 to 8 follow. Pairs matched by hand: `inputs/run3/matches.csv` (our edition, commit `11cce3a`) and `inputs/run3/matches_run2.csv` (run 2, mended by `mend_run2.py`); one cause for each difference: `inputs/run3/causes.csv`.
+
+| Compared with | It has of theirs | They have of its |
+|---|---|---|
+| Our edition | 87 of 99, 87.9% | 103 of 125, 82.4% |
+| Run 2, mended (without the ISO entries that are disputed) | 90 of 102, 88.2% | 88 of 111, 79.3% |
+
+Aksai Chin and the Trans-Karakoram Tract wait for their size; with both the first column becomes 89.9% and 90.2%. **Criterion 1 fails whatever step 5 brings, and criterion 4 with it.**
+
+The differences from the two lists together, one row for each cause, without those two:
+
+| Page | Causes | What |
+|---|---|---|
+| Step 2, finding places | 12 | Four of ours not found (Dahlak, Dashoguz, Labuan, Red Sea State, for which it has Khartoum); six that only run 3 found (Niamey, Bhasan Char, Guernsey, Hei Ling Chau, Riems, Sokh); Latrun, which run 2 lacks; Kinmen, Matsu and Penghu cut from Taiwan |
+| Step 3, `line` | 8 | The front in the east of Somaliland, the border of Bhutan and China, Ghajar, Naktuka, Rukwanzi, Orange River, Banteay Meanchey, Jebel Megeinis |
+| Step 3, `civilians` | 3 | Chumar, Lundo and Mbamba, Mbanie |
+| Step 3, the rest | 5 | `since` in the four states of Micronesia (one cause), `rule` at Coco Islands, `unit` in Balochistan, `claimants` at the Mura, `act` at Migingo |
+
+What it shows so far (inference): finding places with entry rules is still a matter of luck at the edge of what is published. Each run finds a few small closed places that the others miss, mostly with one source. The core is steady: the large disputed lands, and the entry rules that states publish themselves, are in all three lists. The run and our edition disagree about small, closed or thinly documented places.
+
 ## Status
 
-Run 3 is at work since 2026-12-27.
+Run 3 is at work since 2026-12-27. Its list has already failed criterion 1; it goes on to the end, because the points of view and the areas have criteria of their own.
 
-Run 1 has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial. It has ended too; run 3 waits for round 5 and for the holes of our own register to be filled.
+Run 1 has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial. It has ended too.
