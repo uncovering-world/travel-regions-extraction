@@ -79,7 +79,7 @@ def allowed(n, p):
             return m
 
 
-def main():
+def main(suffix="2"):
     keys = sorted(SIGNS)
     c = cuts(keys)
     of = {k: klass(k, c) for k in keys}
@@ -130,11 +130,11 @@ def main():
         m = allowed(len(rows), p)
         out["bars"][n] = {"places": len(rows), "differences": dict(count), "unavoidable": round(p, 3), "at_most": round(upper, 3), "allowed": m, "must_agree_percent": round(100 * (1 - m / len(rows)))}
         print("class", n, out["bars"][n], [k for k, s in rows if not s])
-    with (HERE / "outputs/classes2.csv").open("w", encoding="utf-8", newline="") as handle:
+    with (HERE / f"outputs/classes{suffix}.csv").open("w", encoding="utf-8", newline="") as handle:
         w = csv.writer(handle, lineterminator="\n")
         w.writerow(["key", "class", "points", "guide_areas", "article_areas", "last_fighting"])
         w.writerows([k, of[k], SIGNS[k]["points"], SIGNS[k]["guides"], SIGNS[k]["known"], SIGNS[k]["fighting"] or ""] for k in keys)
-    (HERE / "outputs/summary2.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (HERE / f"outputs/summary{suffix}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

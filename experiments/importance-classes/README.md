@@ -170,10 +170,42 @@ The new candidate: things that a Wikivoyage guide in any of 27 languages names, 
 | TYR's catalogue | 0.76 (0.53 to 0.90) | 982, 25% |
 | things that guides name | 0.78 (0.57 to 0.92) | 2,597, 67% |
 
-Both follow the lists about equally well; the second holds far more of what is expected, and is not empty for the Galápagos (20) or Zanzibar (50). It is not independent: Wikivoyage is one of the sources of every list, which flatters it.
+The counts are in `inputs/surveyed_regions.csv` (things within the reach of each region; TYR's lists as of 2026-12-27). Both follow the lists about equally well; the second holds far more of what is expected, and is not empty for the Galápagos (20) or Zanzibar (50). It is not independent: Wikivoyage is one of the sources of every list, which flatters it.
 
 **Written down before counting agreement by it.** The third version is the second one with two signs replaced: *places to go* is the number of things named by guides inside the outline (`named_places` in `inputs/guide_places.csv`), and *guides* is in how many of the ten areas a language names at least one of them (`naming_areas`; no guide has to be found by its title any more). Being known, fighting, the way of cutting and the bars stay as they were.
 
+### Result of the third version
+
+Cuts from the data: **places to go** 0 or 1 / 2 to 15 / 16 and more; **guides** in 0 to 2 / 3 to 6 / 7 and more areas; **known** as before. Our 95 territories: 50 in class 1, 42 in class 2, 3 in class 3 (`outputs/classes3.csv`). A place changes its class in 3.2% of the draws.
+
+| Class | Run 1 | Run 2 | Run 3 | Round 9, teams | Differences of run 3, of them from thin sources | Must agree |
+|---|---|---|---|---|---|---|
+| 1 | 93%, 69% | 92%, 83% | **96% (48 of 50), 89% (48 of 54)** | 8 of 8 | 8 of 56, 1 | 95% |
+| 2 | 81%, 60% | 86%, 71% | 78% (36 of 46), 86% (36 of 42) | 17 of 18 | 16 of 52, 3 | 88% |
+| 3 | 2 of 3, 2 of 9 | 0 of 2, 0 of 1 | 3 of 3, 3 of 9 | 2 of 2 | 6 of 9, 1 | – |
+
+The order of the classes stays, and stays without any single sign. The bars move by two points against the second version (93% and 90%), which is how firm they are.
+
+### Why run 3 differs on 8 of the 56 important places
+
+| Place | In which list | Why |
+|---|---|---|
+| Red Sea State; Khartoum (Sudan) | ours; the run's | one question counted twice: permits are needed to travel between states, and the travel advice of different governments leads to different states |
+| Niamey (Niger) | the run's | foreigners may leave the capital only with a permit, so the capital is the unit that differs; we had not found the rule |
+| Guernsey (island) | the run's | a law of 2017 limits everybody's stay to 90 days; we had not found it. Both teams of round 9 also call it a territory |
+| Balochistan (Pakistan) | the run's | the travel advice asks for a permission for the whole province; nobody found the rule itself |
+| Pohnpei (Micronesia) | ours | the run did not find the regulation |
+| Kinmen, Matsu and Penghu | the run's | the run made a place of its own of what the page counts to Taiwan |
+| Northern Ghajar | the run's | whether the edge counts as a front |
+
+- **On disputed land the important places agree on 27 of 29; on entry rules on 21 of 27.** The weak side is finding entry rules inside a country, not whose land it is.
+- Six of the eight are places that the run has and our edition lacks; at least Guernsey looks like a miss of ours.
+- Run 3 had one searcher and one reader for each place, and the page of step 2 let a searcher drop a part without a word. Since then it asks for a written reason, and step 3 has two readers and a third. Step 2 as mended has not been tried.
+
+## Proposal as it stands (not adopted)
+
+As the second one, with the third version's classes. The bars (95% and 88% now) are counted again after step 2 has been tried, and fixed before run 4.
+
 ## Status
 
-Third version running. The first is kept as it was; he did not adopt it.
+Concluded, three versions; the proposal as it stands waits for the owner and for the trial of step 2. The first is kept as it was; he did not adopt it.
