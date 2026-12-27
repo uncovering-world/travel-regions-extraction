@@ -1,0 +1,60 @@
+country,place,key,class,territory_in,t1a,t1b,t2a,t2b,team1,team2
+AU,Torres Strait Island Region,Torres Strait Island Region,2,run 1 or 2 only,0,0,1,0,0,1
+AZ,Nagorno-Karabakh,rule/az-karabakh-east-zangezur,1,edition,0,0,0,0,0,0
+BD,Bhasan Char,Bhasan Char,2,run 3,0,0,0,0,0,0
+BD,St. Martin's Island,rule/bd-saint-martins-island,2,edition,1,1,1,1,1,1
+CL,Easter Island,rule/cl-rapa-nui,1,edition,1,1,1,1,1,1
+CN,Hainan,rule/cn-hainan,1,edition,1,1,1,1,1,1
+CN,Tibet Autonomous Region,rule/cn-tibet,1,edition,1,1,1,1,1,1
+CO,San Andrés and Providencia,rule/co-san-andres,2,edition,1,1,1,1,1,1
+DE,Riems,Riems,2,run 3,1,1,1,0,1,1
+EC,Galápagos Islands,rule/ec-galapagos,1,edition,1,1,1,1,1,1
+ER,Central Region (Eritrea),rule/er-maekel,1,edition,1,1,1,1,1,1
+ER,Dahlak Archipelago,Dahlak Archipelago,2,run 1 or 2 only,1,1,0,0,1,0
+FM,Chuuk,rule/fm-chuuk,2,edition,1,0,1,0,1,1
+FM,Kosrae,rule/fm-kosrae,2,edition,1,0,1,0,1,1
+FM,Pohnpei,rule/fm-pohnpei,1,edition,1,0,1,0,1,1
+FM,Yap,rule/fm-yap,2,edition,1,0,1,0,1,1
+GG,Guernsey (island),Guernsey (island),1,run 3,0,1,1,0,1,1
+GR,Mount Athos,rule/gr-mount-athos,1,edition,1,1,1,1,1,1
+HK,Hei Ling Chau,Hei Ling Chau,2,run 3,1,0,1,0,1,1
+ID,Riau Islands,Riau Islands,1,run 1 or 2 only,1,1,1,1,1,1
+ID,Western New Guinea,Western New Guinea,1,run 1 or 2 only,1,1,1,1,1,1
+IN,Andaman and Nicobar Islands,Andaman and Nicobar Islands,1,run 1 or 2 only,1,1,1,1,1,1
+IN,Lakshadweep,rule/in-lakshadweep,2,edition,1,1,1,1,1,1
+IN,Manipur,rule/in-manipur,1,edition,1,1,1,1,1,1
+IN,Mizoram,rule/in-mizoram,1,edition,1,1,1,1,1,1
+IN,Nagaland,rule/in-nagaland,1,edition,1,1,1,1,1,1
+IN,North Sentinel Island,North Sentinel Island,2,run 1 or 2 only,1,1,1,0,1,1
+IN,Sikkim,rule/in-sikkim,1,edition,1,1,1,1,1,1
+IQ,Kurdistan Region,rule/iq-kurdistan,1,edition,1,1,1,1,1,1
+IR,Kharg Island,rule/ir-kharg,2,edition,1,1,1,1,1,1
+IT,Gorgona,rule/it-gorgona,2,edition,1,1,1,1,1,1
+KP,Pyongyang,rule/kp-pyongyang,1,edition,1,1,1,0,1,1
+KP,Rason,rule/kp-rason,2,edition,1,1,1,1,1,1
+KR,Jeju Island,rule/kr-jeju,1,edition,1,1,1,1,1,1
+MM,Coco Islands,Coco Islands,2,run 1 or 2 only,1,1,0,1,1,1
+MM,Mergui Archipelago,Mergui Archipelago,2,run 1 or 2 only,1,1,1,1,1,1
+MU,Agaléga,Agaléga,2,run 1 or 2 only,1,1,1,1,1,1
+MX,Guadalupe Island (Mexico),Guadalupe Island (Mexico),2,run 1 or 2 only,1,1,1,0,1,1
+MY,Labuan,rule/my-labuan,2,edition,1,1,1,1,1,1
+MY,Sabah,rule/my-sabah,1,edition,1,1,1,1,1,1
+MY,Sarawak,rule/my-sarawak,1,edition,1,1,1,1,1,1
+NE,Niamey,Niamey,1,run 3,1,1,1,1,1,1
+PK,Balochistan,Balochistan,1,run 3,1,0,1,0,1,1
+PS,Gaza Strip,rule/ps-gaza,1,edition,1,1,1,1,1,1
+RU,Chukotka,rule/ru-chukotka,1,edition,1,1,1,1,1,1
+SD,Khartoum (state),Khartoum (state),1,run 3,0,0,1,0,0,1
+SD,Red Sea State,rule/sd-red-sea,1,edition,1,1,1,1,1,1
+SH,Ascension Island,rule/sh-ascension,2,edition,1,1,1,1,1,1
+SH,Saint Helena,rule/sh-saint-helena,2,edition,1,1,1,1,1,1
+SH,Tristan da Cunha,rule/sh-tristan-da-cunha,2,edition,1,1,1,1,1,1
+SO,Puntland,rule/so-puntland,2,edition,1,1,1,1,1,1
+TD,N'Djamena,rule/td-ndjamena,1,edition,1,1,1,1,1,1
+TG,Savanes Region,rule/tg-savanes,2,edition,1,1,1,1,1,1
+TJ,Gorno-Badakhshan,rule/tj-gbao,1,edition,1,1,1,1,1,1
+TM,Daşoguz Region,rule/tm-dashoguz,2,edition,0,1,1,0,1,1
+TZ,Zanzibar,rule/tz-zanzibar,1,edition,1,1,1,0,1,1
+UZ,Sokh,Sokh,2,run 3,1,0,0,0,1,0
+VN,Phú Quốc,rule/vn-phu-quoc,2,edition,1,1,1,1,1,1
+MU,Rodrigues,Rodrigues,2,"new, see README",1,0,0,0,1,0

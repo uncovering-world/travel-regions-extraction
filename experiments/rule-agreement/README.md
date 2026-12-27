@@ -341,8 +341,31 @@ Two teams of two searchers. Nobody knows of the others. What a team has found is
 
 **What it cannot show:** the questions 1 to 5 (whose land); countries where nobody has ever found such a place are only 24 of 211.
 
+**Result (2026-12-27): the numbers are met, the third condition is not. Not good enough by the letter; the page is mended.**
+
+| | Team 1 – team 2, the same | Allowed to differ |
+|---|---|---|
+| class 1, 27 known places | **26** | 1 |
+| class 2, 21 known places and 1 new | **20** | 2 |
+
+| Found of the 48 known | Opus (t1a) | Opus (t1b) | Opus (t2a) | Sonnet (t2b) | Team 1 | Team 2 |
+|---|---|---|---|---|---|---|
+| | 43 | 38 | 45 | 33 | **45** | **45** |
+
+- **A pair is worth its price.** Two single searchers have the same for 36 to 44 of the 48 places, the two teams for 46.
+- **The three differences.** *Khartoum*: only team 2 read "the requirements for each state are different" as a rule for each of the 18 states of Sudan. *Sokh* (an exclave of Uzbekistan) and *Rodrigues* (an autonomous island of Mauritius, new; immigration officers check passports on the flight from the main island, by [travellers of May 2024](https://flight-report.com/fr/report/67773/air-mauritius-mk127-port-mathurin-rrg-port-louis-mru/) and [January 2025](https://flight-report.com/fr/report/75146/air-mauritius-mk127-port-mathurin-rrg-port-louis-mru/)): only t1a found them.
+- **Sokh and Rodrigues have one cause.** All four had opened or could open the encyclopaedia's page, which says nothing. t1a alone then searched for the part by its name; the page did not ask for it. The same search gave it Dahlak, which team 2 lacks as well (one of the ten counted apart). The search that the page does ask for, one for each country, showed the pages that tell of them to nobody.
+- **Both teams miss two.** *Nagorno-Karabakh and the districts around it*: all four left it out as "districts on the mainland", but in Azerbaijan the districts are the units of the first level. *Bhasan Char*: the page about it speaks only of refugees who may not leave.
+- **Of the places that one team alone has,** about 50 (17 of them states of Sudan), I judged by the words of step 3 from the pages the searchers gave, with a few searches of my own; no reader has gone through them: most are no territory, because the rule has ended (Phú Quý, Cồn Cỏ, Changdao), belongs to a border zone (Kolguyev, Vaygach, Seskar), concerns only residents of the other side (Torres Strait), or nobody lives there. For Sokh the only source is of 2021, so by today's words it is a special place with the mark "little information"; it counts as a difference all the same, as written beforehand.
+- **What it does not show:** the questions 1 to 5; whether the mended words work. That step 2 agrees says nothing yet about the facts found afterwards.
+- **Cost:** 11.7 million weighted tokens for the four searchers, about 0.7% of the weekly limit by our conversion; with preparing and comparing about 0.9% by the count of the whole session. The forecast for run 4 (8 to 8.5%) leaves out the same things and may come to 10 or 11%; 70 to 91 searches for each searcher.
+
+**Mended after the round** in [2-places.md](../../process/2-places.md): a silent page is no answer, and which parts are searched for by name; a first-level unit counts also if it is called a district; three governments' advice where permits are needed between parts; a rule that by its page has ended is left out (all four asked how far back "old" goes); two searchers for question 6, and what one finds is kept. The searches by name have to be counted into the 4,000 of the README before run 4.
+
+**Proposed next:** one new pair on the same 62 countries with the mended page (about 0.5% of the weekly limit with the comparing). Good if it has every place that the two teams have together, Sokh, Rodrigues and Karabakh with them, except one of class 1 and two of class 2.
+
 ## Status
 
-Rounds 5 to 7 tried the pages after run 2; the last one was good enough, and run 3 from nothing followed. It did not reach the 95% asked for. Round 8 showed why: one reader overlooks sources, and some words were open. Round 9 tried the mended page with two whole teams of two readers and a third: good enough (23 of 24 new places, all 10 invented ones right). Proposed next: the same trial for step 2, which round 9 did not touch, then run 4 from nothing; both on the owner's word. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Rounds 5 to 7 tried the pages after run 2; the last one was good enough, and run 3 from nothing followed. It did not reach the 95% asked for. Round 8 showed why: one reader overlooks sources, and some words were open. Round 9 tried the mended page with two whole teams of two readers and a third: good enough (23 of 24 new places, all 10 invented ones right). Round 10 tried step 2: two teams agree on 46 of 48 known places with entry rules, but two of the three differences had one cause; the page is mended. Proposed next: one new pair on the mended page, then run 4 from nothing; both on the owner's word. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), and finding the places with entry rules (step 2) is close to it for a pair of searchers. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.
