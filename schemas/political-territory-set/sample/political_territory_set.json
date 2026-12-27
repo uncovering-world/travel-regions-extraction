@@ -72,7 +72,12 @@
   },
   {
    "name": "North Korea",
-   "wikidataId": "Q423"
+   "children": [
+    {
+     "name": "North Korea",
+     "wikidataId": "Q423"
+    }
+   ]
   },
   {
    "name": "Russian Federation",
@@ -98,7 +103,12 @@
   },
   {
    "name": "South Sudan",
-   "wikidataId": "Q958"
+   "children": [
+    {
+     "name": "South Sudan",
+     "wikidataId": "Q958"
+    }
+   ]
   },
   {
    "name": "Sudan",

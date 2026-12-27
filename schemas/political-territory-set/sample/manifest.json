@@ -33,10 +33,10 @@
   "added_land": {
     "file": "added_land_D081.geojson",
     "table": "added_land_D081.csv",
-    "bytes": 271829,
-    "sha256": "8fe1435aef0052cea9f46be33c189b525f5439ad2f7c213d16d4909b905e5272",
-    "table_sha256": "82fdf162b5c81a593f3587fe99b0549176492845243d51b4f2a732f67dd87a28",
-    "pieces": 35,
+    "bytes": 269692,
+    "sha256": "f9e8d3e2df4e8232862ae5b47ef33af1cb2e91738dcb0b4395cae97ab0a9a840",
+    "table_sha256": "38ba4acac86f9395cdcaf8f0dfe5abaec5320bb8d31d3fa8e20dc47e62df8e69",
+    "pieces": 32,
     "undecided_pieces": 0
   },
   "views": "views.csv: whose a disputed region (one with claimants in regions.csv) is under each state's view, with its basis; a pair not listed is unknown for a disputed region, never the controller, and the region's own country (or none, if unclaimed) for every other region",
@@ -52,9 +52,11 @@
     "CL",
     "CN",
     "CY",
+    "EE",
     "EG",
     "EH",
     "ES",
+    "ET",
     "FR",
     "GB",
     "GE",
@@ -69,7 +71,6 @@
     "KM",
     "KP",
     "KR",
-    "LB",
     "MA",
     "MD",
     "MU",
@@ -104,7 +105,7 @@
   "counts": {
     "regions": 20,
     "countries_in_tree": 15,
-    "membership_rows": 45,
+    "membership_rows": 47,
     "gaps": 0
   },
   "inputs": {},
