@@ -1,27 +1,27 @@
-place,differs_from,page,question,cause,note
-"Sool, eastern Sanaag and Ayn",both,3-facts,line,words,is a front that moves an edge
-Jebel Megeinis,run 2,3-facts,line,found,an overview map that one of three readers found
-"Chuuk, Kosrae, Pohnpei, Yap",both,3-facts,since,found,"one cause: the regulation of the immigration office was not found, and older copies of the travel page lack the sentence"
-Coco Islands,both,3-facts,rule,found,the article of 2015 was not opened
-Dahlak Archipelago,both,2-places,-,found,no row in step 2
-Dashoguz Region,both,2-places,-,found,no row in step 2
-Labuan,our edition,2-places,-,found,no row in step 2; run 2 did not find it either
-Red Sea State and Khartoum,both,2-places,rule,words,"rule 13: which unit is the one that differs; the sources contradict each other, and all of them are travel advice of other states"
-Niamey,both,2-places,-,found,only run 3 found it; rule 13 again
-Balochistan,both,3-facts,unit and in_force,found,the text of the rule was not found by either run; run 2 read it as a rule for parts of the province
-Bhasan Char,both,2-places,-,found,only run 3 found it; one source of 2020
-Guernsey (island),both,2-places,-,found,only run 3 found it; a law on residence that also limits visits
-Hei Ling Chau,both,2-places,-,found,only run 3 found it; a prison island
-Riems,both,2-places,-,found,only run 3 found it; an island of laboratories
-Sokh,both,2-places,-,found,only run 3 found it; one source of 2021
-"Beyul Khenpajong, Doklam with the western border area, Chagdzom",both,3-facts,line,words,"is the line of a claim known if it is only on small maps in reports, in more than one version; four rows of run 3"
-Northern Ghajar,both,3-facts,line,words,"run 2 said yes, both readers of round 6 said no (a front), run 3 says yes, with the note that no map of the fence was opened"
-Orange River,our edition,3-facts,line,ours,both runs say territory; we left it out because no outline can be drawn from what is published
-Chumar,both,3-facts,civilians,found,herders near the place; the page read does not say that they live inside the claimed strip
-Lundo and Mbamba Islands,both,3-facts,civilians,words,"the name of an elder stands for residents, against the page's own condition"
-"Mbanie, Conga and Cocoteros",both,3-facts,civilians,words,"run 3 and our register have the same sentence of Wikipedia, run 2 followed the press that calls the islands uninhabited; our register holds the dispute settled by the judgment of 2025"
-"Kinmen, Matsu and Penghu",both,2-places,-,words,"one claim with Taiwan, parted by the sea; run 3 gave it a row of its own"
-Migingo Island,run 2,3-facts,act,found,statements of the claimant
-No man's land of Latrun,run 2,2-places,-,found,run 2 did not find it; we have it
-Abu Musa,both,3-facts,holder and line,words,"run 3 made two places of the two halves of the island; no source draws the line between them, so step 5 took both away and with them the whole island"
-Ivangorod,both,5-land,outline,found,territory after step 4; step 5 found no polygon and the page then makes it none. We close the land with the line of 1920 from OpenHistoricalMap
+place,differs_from,page,question,cause,kind,note
+"Sool, eastern Sanaag and Ayn",both,3-facts,line,words,page,is a front that moves an edge
+Jebel Megeinis,run 2,3-facts,line,found,sources,an overview map that one of three readers found
+"Chuuk, Kosrae, Pohnpei, Yap",both,3-facts,since,found,page,"one cause: the regulation of the immigration office was not found, and older copies of the travel page lack the sentence"
+Coco Islands,both,3-facts,rule,found,sources,the article of 2015 was not opened
+Dahlak Archipelago,both,2-places,-,found,page,"no row in step 2. Its helper had opened the page about the islands and wrote ""none"" for them, without a reason"
+Dashoguz Region,both,2-places,-,found,page,"no row in step 2. Its helper had opened two pages about the region and wrote ""none"", without a reason"
+Labuan,our edition,2-places,-,found,page,"no row in step 2; run 2 did not find it either. Both runs had opened the page about it and named only Sabah and Sarawak, without a reason"
+Red Sea State and Khartoum,both,2-places,rule,words,page,"rule 13: which unit is the one that differs; the sources contradict each other, and all of them are travel advice of other states"
+Niamey,both,2-places,-,found,page,only run 3 found it; rule 13 again
+Balochistan,both,3-facts,unit and in_force,found,sources,the text of the rule was not found by either run; run 2 read it as a rule for parts of the province
+Bhasan Char,both,2-places,-,found,sources,only run 3 found it; one source of 2020. Run 2 had opened its page too and named nothing
+Guernsey (island),both,2-places,-,found,page,only run 3 found it; a law on residence that also limits visits
+Hei Ling Chau,both,2-places,-,found,page,only run 3 found it; a prison island
+Riems,both,2-places,-,found,page,only run 3 found it; an island of laboratories
+Sokh,both,2-places,-,found,sources,only run 3 found it; one source of 2021
+"Beyul Khenpajong, Doklam with the western border area, Chagdzom",both,3-facts,line,words,page,"is the line of a claim known if it is only on small maps in reports, in more than one version; four rows of run 3"
+Northern Ghajar,both,3-facts,line,words,reader,"run 2 said yes, both readers of round 6 said no (a front), run 3 says yes, with the note that no map of the fence was opened. The page asks to judge all land under one holder and claimant that hangs together as one piece, here with southern Lebanon, where the front is"
+Orange River,our edition,3-facts,line,ours,ours,both runs say territory; we left it out because no outline can be drawn from what is published
+Chumar,both,3-facts,civilians,found,reader,herders near the place; the page read does not say that they live inside the claimed strip
+Lundo and Mbamba Islands,both,3-facts,civilians,words,reader,"the name of an elder stands for residents, against the page's own condition"
+"Mbanie, Conga and Cocoteros",both,3-facts,civilians,words,sources,"run 3 and our register have the same sentence of Wikipedia, run 2 followed the press that calls the islands uninhabited; our register holds the dispute settled by the judgment of 2025"
+"Kinmen, Matsu and Penghu",both,2-places,-,words,reader,"one claim with Taiwan, parted by the sea; run 3 gave it a row of its own. The page says that a part with the same holder and claimants as its entry is no place of its own"
+Migingo Island,run 2,3-facts,act,found,sources,statements of the claimant
+No man's land of Latrun,run 2,2-places,-,found,reader,run 2 did not find it; we have it
+Abu Musa,both,3-facts,holder and line,words,page,"run 3 made two places of the two halves of the island; no source draws the line between them, so step 5 took both away and with them the whole island"
+Ivangorod,both,5-land,outline,found,page,territory after step 4; step 5 found no polygon and the page then makes it none. We close the land with the line of 1920 from OpenHistoricalMap

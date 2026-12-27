@@ -192,7 +192,16 @@ The differences from the two lists together, one row for each cause:
 | Step 3, the rest | 5 | `since` in the four states of Micronesia (one cause), `rule` at Coco Islands, `unit` in Balochistan, `act` at Migingo, the two halves of Abu Musa that no source divides |
 | Step 5, outlines | 1 | Ivangorod: no polygon found, so no territory |
 
-What it shows (inference): finding places with entry rules is still a matter of luck at the edge of what is published. Each run finds a few small closed places that the others miss, mostly with one source. The large disputed lands, and the entry rules that states publish themselves, are mostly in all three lists.
+The same 26 causes by who could have prevented them (column `kind`; one judge, me, after the run, so no measurement):
+
+| Kind | Causes | Examples |
+|---|---|---|
+| The page is unclear or says nothing | 13 | the start of a rule in Micronesia, the front beside Somaliland, a border drawn only on small maps (Bhutan), which unit is the exception (Khartoum, Niamey) |
+| Sources are thin or contradict each other, two careful readers may differ | 7 | Balochistan, Mbanie, Sokh |
+| The page answers, and the reader did otherwise | 5 | Kinmen, Lundo, Ghajar |
+| Our edition | 1 | Orange River |
+
+What it shows (inference): step 2 is less a matter of luck than it looked. Labuan, Dashoguz and Dahlak are not in run 3 although their pages were opened: the helper saw no rule of their own there and wrote no reason, because the page does not ask for one. The large disputed lands, and the entry rules that states publish themselves, are mostly in all three lists. If every cause but the seven of thin sources were gone, about 98 of our 99 and about 96% of its territories would agree; that is a ceiling, not a forecast.
 
 **What it found wrong on our side.**
 
