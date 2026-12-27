@@ -35,8 +35,9 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).**
 
+0. **On hold since 2026-12-27:** the owner is deciding what the first version needs, reproducibility from nothing included. Until then no trial, no run and no further mending of the pages. The list to go on from: [causes.csv](../experiments/from-nothing/inputs/run3/causes.csv), one row for each cause with its `kind` (12 the page, 6 the reader, 7 thin sources, 1 ours).
 1. Two readers try the mended pages on a small sample of the places on which the runs differed.
-2. Still open in the rules, each to be counted over all places first: a rule in force whose beginning nobody can find (rule 16), islands closed by the institution that uses them, two halves without a line between them (rule 8), how a state that claims all of another counts for its pieces. Another full run only with the owner's word.
+2. Still open in the rules, each to be counted over all places first: a rule in force whose beginning nobody can find (rule 16; counted on 2026-12-27: over our edition and all runs it decides four places only, the states of Micronesia in run 3), islands closed by the institution that uses them, two halves without a line between them (rule 8), how a state that claims all of another counts for its pieces. Another full run only with the owner's word.
 3. The owner reviews the rules ([process/rules.md](../process/rules.md)); release.
 
 Also:
