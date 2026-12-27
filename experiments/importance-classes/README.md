@@ -91,6 +91,29 @@ Safeguards: the class is given by a script right after step 2, from figures save
 
 **For the trial of step 2:** a mistake of class 1 there is mostly a large unit with an entry rule that was overlooked. So not simply half of the countries: all those that had an entry-rule place of class 1 or 2 in any list so far, and as many others drawn blindly, so that new places can still be found; the result counted by class.
 
+## Second version, 2026-12-27: the owner's signs
+
+The owner is for the division, but wants no number picked at will, and another measure of importance: not residents and not the share of the audience (that would favour Europe), but how many places to go to lie there, whether different cultures care, and how serious the conflict and the claim are.
+
+**Written down after seeing the signs of each place (`inputs/signs.csv`) and before counting agreement by them.**
+
+| Sign | Taken from | Why |
+|---|---|---|
+| Places to go | points of TYR's catalogue inside the outline (25,274 on 2026-12-27; only the counts are published) | something a traveller does lies there |
+| Guides | in how many of ten cultural areas a language has a Wikivoyage article | people of different cultures go there; every area has one voice, however many readers or languages it has |
+| Known | in how many of the ten areas a language has a Wikipedia article | the same for being known at all |
+| Fighting | the last year of an armed conflict over the land in UCDP/PRIO 26.1 | a serious dispute; that a state claims the land at all is a sign too weak to rank by |
+
+The ten areas and their languages: `AREAS` in `run2.py`.
+
+- **Class 1:** in the top group by places to go or by guides, or fighting in the last ten years (the span that the rules use for acts, D090).
+- **Class 3:** in the bottom group by places to go, by guides and by being known, and no fighting in the last ten years.
+- **Class 2:** everything else.
+- **The groups are not picked:** each sign is cut into three where the values themselves have their gaps (Fisher–Jenks natural breaks, on the logarithm for the points). How firm the cuts are is tested by drawing the places again 1,000 times.
+- **The share that must agree is not picked either.** From the causes of the differences of run 3: those that lie in thin or contradicting sources cannot be mended by rules. The bar for a class is the number of differences that such causes alone would stay under in 95 of 100 runs; everything above it is something that we can mend, so it has to be mended.
+
+What would change our mind: if the differences do not become rarer from class 3 to class 1; if a class changes for more than about a tenth of the places when the places are drawn again; if one sign alone does the work.
+
 ## Status
 
-Concluded; the proposal waits for the owner.
+Second version running. The first one is kept as it was; the owner did not adopt it.
