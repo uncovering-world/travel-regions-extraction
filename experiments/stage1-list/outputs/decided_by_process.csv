@@ -255,7 +255,7 @@ rule/dz-great-south-voa,no,"the entry rule concerns the citizens of a few states
 rule/ec-galapagos,territory,entry rule of its own,True
 rule/eg-south-sinai-resorts,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/eh-polisario-free-zone,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/er-dahlak,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",True
+rule/er-dahlak,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
 rule/er-maekel,territory,entry rule of its own,True
 rule/er-outside-asmara,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/es-canary-islands,no,no entry rule of its own in force,False
@@ -299,10 +299,10 @@ rule/kr-yangyang-groups,no,no entry rule of its own in force,False
 rule/la-golden-triangle-sez,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/lb-south-of-litani,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/ly-eastern-libya,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/mm-coco-islands,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",True
-rule/mm-mergui,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",True
+rule/mm-coco-islands,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
+rule/mm-mergui,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
 rule/mm-wa-state,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/mu-agalega,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",True
+rule/mu-agalega,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
 rule/mx-northern-border-zone,no,no entry rule of its own in force,False
 rule/mx-southern-border-tvr,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
 rule/my-labuan,territory,entry rule of its own,True
