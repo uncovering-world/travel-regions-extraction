@@ -10,6 +10,8 @@ For each territory the set says: its name, its land, its country or that it has 
 
 A separate territory does not mean a separate country. You take no side: you record who says what, with the source.
 
+Whose land it is comes first. An edition waits until that part comes out the same for everybody who makes it; the places that are territories only because of a rule about entry are in the set too, but an edition does not wait for them (rules 29 and 30).
+
 ## The rules
 
 What makes a piece of land a territory stands in [rules.md](rules.md), once, and nowhere else. The pages of the steps tell how to find what the rules ask for; the scripts of steps 4 and 8 apply them. Nobody decides about a place by hand.

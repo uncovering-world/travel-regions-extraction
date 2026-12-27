@@ -72,6 +72,21 @@ def test_release():
             assert (rid, party) in views, (rid, party)
 
 
+def test_a_claim_to_a_whole_entry_is_a_claim_to_its_parts():
+    """R067: a territory by an entry rule that nobody claims by itself is seen as the ISO entry it lies in is seen."""
+    regions, views = {r["region_id"]: r for r in rows("regions.csv")}, {}
+    for v in rows("views.csv"):
+        views.setdefault(v["region_id"], {})[v["view"]] = v["country"]
+    inside = [(rid, r["controller"]) for rid, r in regions.items() if r["basis"] == "entry rule" and r["controller"]
+              and regions.get(r["controller"], {}).get("claimants")]
+    assert inside
+    for rid, whole in inside:
+        assert views[rid] == views[whole] and regions[rid]["claimants"] == regions[whole]["claimants"], rid
+    for rid, r in regions.items():
+        if r["basis"] == "entry rule" and r["country_code"]:
+            assert not regions.get(r["country_code"], {}).get("claimants"), rid
+
+
 def test_party_spelling():
     """R067: a two-letter code, or the region id without its area/ prefix, everywhere."""
     regions = rows("regions.csv")

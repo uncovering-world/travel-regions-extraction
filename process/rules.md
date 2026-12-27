@@ -43,7 +43,7 @@ A place that the rules 4 to 12 do not make a territory may still become one here
 ## The country of a territory, and what states say
 
 21. A territory that somebody else claims, a zone and unclaimed land have no country of ours: the set says who holds them and who claims them. Leased land has its owner's country, a territory by an entry rule has its state's. (R052, R053, R058, R067)
-22. **Each party** says that its own claim is right.
+22. **Each party** says that its own claim is right. A claim to a whole country is a claim to its parts: a territory by an entry rule that nobody claims by itself is seen by every state as the country it lies in. (R045, R067)
 23. **Every other state** is asked in the order of [6-views.md](6-views.md); where nothing is found, the answer is `unknown`, never the holder. (R065, R066)
 
 ## The land
@@ -56,3 +56,8 @@ A place that the rules 4 to 12 do not make a territory may still become one here
 26. An edition describes the world at the end of a year. Between editions only errors are corrected. (R055)
 27. A territory whose entry rule was lifted, or whose last residents left, stays for three more years, marked; if nothing came back by then, it goes. (R055) This needs the edition before; the script does not do it yet.
 28. A territory of claimed land leaves by the rules 9 to 11 alone: the ten years are its delay. (D093)
+
+## What an edition waits for
+
+29. **Two groups.** Beside the countries the set has territories because of *whose land* it is (rules 3 to 12) and territories only because of *who may enter* (rules 13 to 18). The second group is marked in the set: its `basis` is `entry rule`. Such a territory tells nothing new about whose land it is; what states say of it follows rule 22. (R074)
+30. **Whose land it is comes first.** An edition is released only when people who start from nothing, by these pages, get the same territories of the first group and the same answers of the states. It does not wait for the second group: rules about entry are many, change often and are written down in few places, so their list is the best that was found, and it is worked on from edition to edition. If a place is not in it, that does not mean that anybody may go there freely. How well each group agreed is said with every edition. (D094, D100)

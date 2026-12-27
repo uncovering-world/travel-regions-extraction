@@ -230,6 +230,11 @@ def without_land(here: Path, pieces: list) -> str:
     return f"{len(lost)} of {len(given)} points of points.csv are away from all land: no_land.csv"
 
 
+def one_of(facts: dict, field: str) -> list[str]:
+    """The states or authorities that a field of a place names."""
+    return [c for c in (facts.get(field) or [""])[0].split() if c not in ("none", "unknown", "-")]
+
+
 def view(state: str, holder: str, claimants: list[str], entry: str, recognition: dict, votes: dict, countries: list[str],
          members: set[str] = frozenset()) -> tuple[str, str]:
     """(whose it is for this state, how that is known); ("", "") if unknown. The rules are in 6-views.md."""
@@ -314,15 +319,21 @@ def main() -> int:
         table, views = [], []
         for t in sorted(result):
             place = back.get(t, t)
-            f = facts.get(place, {})
+            f, part_of = facts.get(place, {}), ""
+            country = names.get(t, {}).get("country", "none")
+            if t not in countries and country in countries and not one_of(f, "owner") \
+                    and not set(one_of(f, "claimants")) - set(one_of(f, "holder")):
+                place, part_of = back.get(country, country), country      # a claim to a whole country is a claim to its parts
+                f = facts.get(place, {})
             holder = (f.get("holder") or [""])[0]
             holder = "" if holder in ("none", "split", "unknown") else holder
             claimants = [c for c in (f.get("claimants") or [""])[0].split() if c not in ("none", "unknown")]
             owner = (f.get("owner") or [""])[0]
             leased = owner in countries and owner != holder
-            silent = t in countries and decided.get(place, ("", ""))[1] .split("; and ")[0] in (step4.SILENT, step4.EMPTY_ZONE)
+            entry_code = t if t in countries else part_of
+            silent = bool(entry_code) and decided.get(place, ("", ""))[1] .split("; and ")[0] in (step4.SILENT, step4.EMPTY_ZONE)
             disputed = bool(set(claimants) - {holder}) and not leased and not silent
-            if disputed and names.get(t, {}).get("country", "none") != "none" and t not in countries:
+            if disputed and names.get(t, {}).get("country", "none") != "none" and not entry_code:
                 errors.append(f"names.csv, {t}: it is disputed, so its country is none")
             if leased and names.get(t, {}).get("country") != owner:
                 errors.append(f"names.csv, {t}: it is leased land of {owner}, so that is its country")
@@ -330,7 +341,7 @@ def main() -> int:
             table.append([t, names.get(t, {}).get("name", ""), "none" if disputed else names.get(t, {}).get("country", ""), holder,
                           " ".join(claimants) if disputed else "", why, f"{km2(result[t]):.2f}"])
             for s in states if disputed else []:
-                whose, how = view(s, holder, claimants, t if t in countries else "", recognition, votes[place], countries, members)
+                whose, how = view(s, holder, claimants, entry_code, recognition, votes[place], countries, members)
                 if whose:
                     views.append([t, s, whose, how])
         if not errors:

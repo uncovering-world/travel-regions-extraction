@@ -64,6 +64,24 @@ def test_small_world(tmp_path):
     assert land["BB"].area == pytest.approx(101)                                             # not cut: it is not in `from`; the islet is added
 
 
+def test_a_claim_to_a_whole_country_is_a_claim_to_its_parts(tmp_path):
+    world(tmp_path)
+    with (tmp_path / "facts.csv").open("a", newline="") as f:
+        csv.writer(f).writerows([["AA", k, v, "", "", ""] for k, v in {
+            "civilians": "yes", "holder": "AA", "claimants": "AA BB", "stated": "yes", "drawn": "yes", "front": "no",
+            "unsettled": "no", "zone": "no", "owner": "-", "act": "BB 2028"}.items()] + [["AA", "act", "BB 2029", "", "", ""]])
+    with (tmp_path / "recognition.csv").open("a", newline="") as f:
+        csv.writer(f).writerow(["AA", "CC", "recognises", "", "", "", ""])
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 0, r.stderr
+    rows = {x["territory"]: x for x in csv.DictReader((tmp_path / "set" / "territories.csv").open())}
+    views = {}
+    for v in csv.DictReader((tmp_path / "set" / "views.csv").open()):
+        views.setdefault(v["territory"], {})[v["state"]] = v["belongs_to"]
+    assert views["AA"] == views["Town"] == {"AA": "AA", "BB": "BB", "CC": "AA"}
+    assert (rows["Town"]["country"], rows["Town"]["holder"], rows["Town"]["claimants"]) == ("none", "AA", "AA BB")
+
+
 def test_measure(tmp_path):
     world(tmp_path)
     assert run(tmp_path, "measure").returncode == 0

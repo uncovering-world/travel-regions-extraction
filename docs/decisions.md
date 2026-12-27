@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.22-draft. Date: 2026-12-27. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.23-draft. Date: 2026-12-27. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -890,7 +890,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Decision: an edition of the political territory set is released only when (1) somebody who knows nothing about it, following the written rules from nothing, gets the same set, and (2) the owner has then reviewed the rules for nonsense, for fitting to a wanted result and for hardcoded cases. This comes before the wish to have the 2026 edition by the end of the year.
 - Rationale: the run from nothing of 2026-12-24 did not give our set: it had 87% of our territories without an ISO 3166-1 entry, and 69% of its own were in ours. The rules were mended after it, but nobody has shown since that they now lead to one result. A set that only its makers can make is an opinion, not a method.
 - Not from the owner, a proposal: how "the same set" is measured. As in [from-nothing](../experiments/from-nothing/README.md), at least 95% of the territories without an ISO entry in common, in both directions, and a named cause for every difference; measured between two new independent runs, and between each of them and the edition.
-- Status: accepted (the condition); the measure is proposed.
+- Status: accepted (the condition); the measure is proposed. Amended by D100: the condition is asked of whose land it is and of the points of view; places with an entry rule do not hold the release.
 - Basis: owner, 2026-12-24: "я хочу, чтобы критерием выпуска … было то, что она воспроизводима. … только потом, если мы будем знать, что подложка реально воспроизводима, то тогда ее надо выпускать".
 
 ### D095 — Every claim must be kept up, not only a "paper claim"
@@ -943,3 +943,19 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the rule probably still holds in some of the four, and a traveller there will meet it. The next edition looks again; a fresh source is enough to bring the place back.
 - Status: accepted.
 - Basis: owner decision, 2026-12-27: "Надо поставить какую-нибудь особую метку, да, их не выделять. Оставь в списке особых и пометку, что типа мало информации."
+
+### D100 — The release waits for the disputed land and the points of view, not for the places with an entry rule
+
+- Decision: the reproducibility that D094 asks for before a release is asked of the disputed land and of what each state says about it. The territories that exist only by an entry rule of their own are in the same set, but the release does not wait for them; they are worked on afterwards. This is written in the published rules, so that whoever uses the set knows it, and it is agreed with Track Your Regions, which records it too.
+- Rationale: Track Your Regions takes two things from this set, whose land a place is and how each state sees that ([#2979](https://github.com/uncovering-world/track-your-regions/issues/2979), [#2983](https://github.com/uncovering-world/track-your-regions/issues/2983), [#3399](https://github.com/uncovering-world/track-your-regions/issues/3399)). A territory by an entry rule changes neither: every state sees Hainan as it sees China. The set moves no visit, since visits are counted on other regions. And the entry rules are where compilers differ most: in run 3 the important places agreed on 27 of 29 for disputed land, on 21 of 27 for entry rules.
+- How it is read (not from the owner):
+  - *Whose land* is what the rules 4 to 12 of [rules.md](../process/rules.md) make, with the points of view (22, 23); *who may enter* is what the rules 13 to 18 make. In the package the second group is `basis` = `entry rule` in `regions.csv`. No change of the format is needed.
+  - The measure proposed in D094, 95% in both directions and a named cause for every difference, is asked of the first group alone. For the second the share is published with each release.
+  - The owner's review of the rules (D094) covers both groups.
+  - A missing or wrong territory of the second group is an error of ours and is corrected like any other (R055).
+  - A claim to a whole ISO entry is a claim to its parts. The package had this wrong for two territories: South Korea's view gave it all of North Korea but Pyongyang and Rason. Both builds do it by rule now (rule 22 of [rules.md](../process/rules.md)), and tests hold it.
+- Where it stands: in run 3 the first group has 52 of our 55 (94.5%), and 52 of the run's 62 are ours (84%). So the condition is not met yet for the disputed land either; the pages were mended after that run.
+- Rules: R074 added.
+- Counterarguments: the travel canon will be built inside these territories (R041), so a missing one can be felt there; most such places are units of the first level, which the canon can tell apart by itself. A set with a surer and a less sure half asks more of its reader; therefore the mark in every row and the words in the rules.
+- Status: accepted.
+- Basis: owner decision, 2026-12-27: "Да, согласен. Только это всё надо формализовать и тоже чтобы было понятно из опубликованных правил. Спорные земли нам сейчас важнее на первых порах, а второе — мы можем дорабатывать потом." (spelling corrected)

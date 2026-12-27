@@ -255,7 +255,9 @@ def main() -> None:
         canon = r["country_code"] or ("none" if r["country"] == "none" else slug if "area/" + slug in parties else
                                      next((view_name[p] for p in parties if p.startswith("area/") and
                                            attribution.get(p, {}).get("country") == r["country"]), ""))
-        sides = own.get(rid, {})
+        # a claim to a whole ISO entry is a claim to its parts: a region by an entry rule that nobody claims by itself
+        whole = canon if r["basis"] == "entry rule" and rid not in own and canon in own and canon in ids else rid
+        sides = own.get(whole, {})
         if attribution.get(rid, {}).get("basis", "").endswith("(R058)"):
             sides = {}                                    # land nobody claims: who administers it does not count it its own
         party = claims.get(slug, {}).get("holder", "")
@@ -271,7 +273,7 @@ def main() -> None:
                 views.append({"region_id": rid, "view": view_name.get(viewer, viewer), "country": country,
                               "basis": "party", "evidence": "", "source_url": ""})
             else:
-                country, basis, evidence, source = third.view(rid, viewer, sides, holder)
+                country, basis, evidence, source = third.view(whole, viewer, sides, holder)
                 if country != "unknown":
                     views.append({"region_id": rid, "view": view_name.get(viewer, viewer), "country": country,
                                   "basis": basis, "evidence": evidence, "source_url": source})

@@ -2,7 +2,7 @@
 
 **Not tested yet.**
 
-A territory is disputed if `facts.csv` names a claimant other than its holder, and `decided.csv` calls it a territory. What the parties say is already in `facts.csv`: for each claimant the land is its own. This step is about all other states.
+A territory is disputed if `facts.csv` names a claimant other than its holder, and `decided.csv` calls it a territory. A territory by an entry rule that nobody claims by itself, inside a country that somebody claims as a whole, is seen by every state as that country is; the script does this, you write nothing for it. What the parties say is already in `facts.csv`: for each claimant the land is its own. This step is about all other states.
 
 What a state "really thinks" is not to be found out for every state and every place. Two kinds of lists answer for all states at once; use them completely, and nothing else. A single statement that you happen to meet does not go in: somebody else would meet another.
 

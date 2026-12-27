@@ -322,8 +322,8 @@ rule/in-sikkim,Sikkim,Sikkim,Q1505,entry rule,R056,India,IN,,,,,,cited_secondary
 rule/iq-kurdistan,Kurdistan Region of Iraq,Kurdistan Region,Q205047,entry rule,R056,Iraq,IQ,,,,,,cited_secondary,,ordinary,unverified
 rule/ir-kharg,Kharg Island,Kharg Island,Q913355,entry rule,R056,Iran,IR,,,,,,cited_secondary,,ordinary,unverified
 rule/it-gorgona,Gorgona,Gorgona,Q19347,entry rule,R056,Italy,IT,,,,,,cited_secondary,,ordinary,unverified
-rule/kp-pyongyang,Pyongyang,Pyongyang,Q18808,entry rule,R056,North Korea,KP,,,,,,cited_secondary,,ordinary,unverified
-rule/kp-rason,Rason,Rason,Q221734,entry rule,R056,North Korea,KP,,,,,,cited_secondary,,ordinary,unverified
+rule/kp-pyongyang,Pyongyang,Pyongyang,Q18808,entry rule,R056,none,,disputed,KP,KR,,,cited_secondary,,ordinary,unverified
+rule/kp-rason,Rason,Rason,Q221734,entry rule,R056,none,,disputed,KP,KR,,,cited_secondary,,ordinary,unverified
 rule/kr-jeju,Jeju Province,Jeju Island,Q41164,entry rule,R056,South Korea,KR,,,,,,cited_secondary,,ordinary,unverified
 rule/my-labuan,Labuan,Labuan,Q214504,entry rule,R056,Malaysia,MY,,,,,,cited_secondary,,ordinary,unverified
 rule/my-sabah,Sabah,Sabah,Q179029,entry rule,R056,none,,disputed,MY,PH,,,cited_secondary,,ordinary,unverified
