@@ -1,6 +1,6 @@
 only_in,territory,name,counterpart,reason_in_the_run
-ours,area/aksai-chin,Aksai Chin,Aksai Chin,"claimed, but nobody is known to live there; not measured yet"
-ours,area/shaksgam,Trans-Karakoram Tract,Trans-Karakoram Tract,"claimed, but nobody is known to live there; not measured yet"
+ours,area/abu-musa,Abu Musa,Abu Musa (Iran); Abu Musa (United Arab Emirates),nobody can draw its edge; the land stays with its holder; and no entry rule of its own in force; nobody can draw its edge; the land stays with its holder
+ours,area/ivangorod,Ivangorod,Ivangorod area,nobody can draw its edge; the land stays with its holder
 ours,area/sool-sanaag-cayn,North Eastern State of Somalia,"Sool, eastern Sanaag and Ayn (not held by Somaliland)",nobody can draw its edge; the land stays with its holder
 ours,rule/er-dahlak,Dahlak Archipelago,,not found
 ours,rule/fm-chuuk,Chuuk,Chuuk State,the entry rule is younger than a year or its beginning is unknown
@@ -14,7 +14,6 @@ ours,rule/tm-dashoguz,Daşoguz Region,,not found
 theirs,Balochistan,,,entry rule of its own
 theirs,Beyul Khenpajong and Menchuma Valley,,,"claimed by BT TW, and people live there"
 theirs,Bhasan Char,,,entry rule of its own
-theirs,Border villages of Banteay Meanchey held by Thailand,,,"claimed by KH, and people live there"
 theirs,Chagdzom,,,"claimed by CN, and people live there"
 theirs,Chumar,,,"claimed by CN PK, and people live there"
 theirs,Doklam,,,"claimed by BT TW, and people live there"
@@ -25,11 +24,8 @@ theirs,Khartoum (state),,,entry rule of its own
 theirs,"Kinmen, Matsu and Penghu",,,"claimed by CN, and people live there"
 theirs,Lundo and Mbamba Islands,,,"claimed by MW, and people live there"
 theirs,"Mbanie, Conga and Cocoteros",,,"claimed by GQ, and people live there"
-theirs,Mura River area between Slovenia and Croatia,,,"claimed by SI, and people live there"
-theirs,Naktuka (Citrana Triangle),,,"claimed by ID, and people live there"
 theirs,Niamey,,,entry rule of its own
 theirs,Northern Ghajar,,,"claimed by LB SY, and people live there"
 theirs,Riems,,,entry rule of its own
-theirs,Rukwanzi Island,,,"a zone of its own, and people live there"
 theirs,Sokh,,,entry rule of its own
 theirs,Western border area of Bhutan (held by China),,,"claimed by BT TW, and people live there"

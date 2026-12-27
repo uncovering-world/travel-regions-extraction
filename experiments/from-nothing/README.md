@@ -168,30 +168,40 @@ Then no further full run is needed, and the owner's review of the rules follows 
 
 **Limit of cost.** Run 2 weighed about 150 to 190 units of `session-spend` (list price in dollars; 40 units are about 1% of the weekly limit). At 200 units run 3 is stopped, and what it has shown by then is written down.
 
-### Run 3, the list after step 4, 2026-12-27
+### Run 3 against our edition and run 2, 2026-12-27
 
-Interim: the run has not finished. Step 5 measures the uninhabited places, and steps 6 to 8 follow. Pairs matched by hand: `inputs/run3/matches.csv` (our edition, commit `11cce3a`) and `inputs/run3/matches_run2.csv` (run 2, mended by `mend_run2.py`); one cause for each difference: `inputs/run3/causes.csv`.
+All eight steps were done between 02:35 and 10:12, with a pause of 38 minutes for the machine: 308 places, 120 territories by the rules 4 to 20, 355 territories in the whole set, 159 units of cost. Pairs matched by hand: `inputs/run3/matches.csv` (our edition, commit `11cce3a`) and `inputs/run3/matches_run2.csv` (run 2, mended by `mend_run2.py`); one cause for each difference: `inputs/run3/causes.csv`.
 
-| Compared with | It has of theirs | They have of its |
-|---|---|---|
-| Our edition | 87 of 99, 87.9% | 103 of 125, 82.4% |
-| Run 2, mended (without the ISO entries that are disputed) | 90 of 102, 88.2% | 88 of 111, 79.3% |
+| Criterion | Asked for | Against our edition | Against run 2, mended |
+|---|---|---|---|
+| Territories of the other list that run 3 has | 95% | 87 of 99, 87.9% | 90 of 102, 88.2% |
+| Its territories that the other list has | 95% | 102 of 120, 85.0% | 87 of 106, 82.1% (without disputed ISO entries) |
+| Equal answers to "whose is it for this state" | 95% | 1659 of 1664, 99.7% | – |
+| Areas that differ by less than 5% | 95% | 263 of 329, 79.9% | – |
+| Differences from one page | fewer than 3 | step 2: 12, step 3: 13, step 5: 1 | |
 
-Aksai Chin and the Trans-Karakoram Tract wait for their size; with both the first column becomes 89.9% and 90.2%. **Criterion 1 fails whatever step 5 brings, and criterion 4 with it.**
+**Not reproducible yet: criteria 1 and 4 fail.** The points of view hold again. Of the 66 areas that differ, 52 are islands and pieces below 5,000 km²; not each of them was looked into. The 14 larger ones: another cut of the same land or an artefact of the matching (Pakistan without Balochistan, Turkmenistan without Dashoguz, Somalia, Svalbard), one side draws less (Baikonur is the town only, southern Belize with the rest of Belize, the 14-mile area, the Kurdistan Region), the coast or water (Antarctica, the Bahamas, the Netherlands, Crimea), and Sudan, which was our own mistake, see below.
 
-The differences from the two lists together, one row for each cause, without those two:
+The differences from the two lists together, one row for each cause:
 
 | Page | Causes | What |
 |---|---|---|
 | Step 2, finding places | 12 | Four of ours not found (Dahlak, Dashoguz, Labuan, Red Sea State, for which it has Khartoum); six that only run 3 found (Niamey, Bhasan Char, Guernsey, Hei Ling Chau, Riems, Sokh); Latrun, which run 2 lacks; Kinmen, Matsu and Penghu cut from Taiwan |
-| Step 3, `line` | 8 | The front in the east of Somaliland, the border of Bhutan and China, Ghajar, Naktuka, Rukwanzi, Orange River, Banteay Meanchey, Jebel Megeinis |
+| Step 3, `line` | 5 | The front in the east of Somaliland, the border of Bhutan and China, Ghajar, Orange River, Jebel Megeinis |
 | Step 3, `civilians` | 3 | Chumar, Lundo and Mbamba, Mbanie |
-| Step 3, the rest | 5 | `since` in the four states of Micronesia (one cause), `rule` at Coco Islands, `unit` in Balochistan, `claimants` at the Mura, `act` at Migingo |
+| Step 3, the rest | 5 | `since` in the four states of Micronesia (one cause), `rule` at Coco Islands, `unit` in Balochistan, `act` at Migingo, the two halves of Abu Musa that no source divides |
+| Step 5, outlines | 1 | Ivangorod: no polygon found, so no territory |
 
-What it shows so far (inference): finding places with entry rules is still a matter of luck at the edge of what is published. Each run finds a few small closed places that the others miss, mostly with one source. The core is steady: the large disputed lands, and the entry rules that states publish themselves, are in all three lists. The run and our edition disagree about small, closed or thinly documented places.
+What it shows (inference): finding places with entry rules is still a matter of luck at the edge of what is published. Each run finds a few small closed places that the others miss, mostly with one source. The large disputed lands, and the entry rules that states publish themselves, are mostly in all three lists.
+
+**What it found wrong on our side.**
+
+- The package of 27 December (`c81d241`) gives the Halaib Triangle 82 km² instead of about 17,900: the new Red Sea State took the land, because the outline of the triangle did not name it as a donor. No check of ours saw it. `check_custom.py` now stops when an entry-rule territory takes land from an outline cut from the same country; it also found 5 km² of Bir Tawil. The package has to be built again.
+- Our votes lacked three roll calls that both runs used and that our own rule asks for: Chagos (A/RES/73/295), Mayotte (A/RES/49/18) and Karki (A/RES/62/243). They are in `data/state-positions/votes.csv` now, with the newest vote on the Golan Heights and East Jerusalem.
+- Two territories are open to doubt: the Orange River strip, a territory for both runs, and Red Sea State, where rule 13 can be read in two ways.
 
 ## Status
 
-Run 3 is at work since 2026-12-27. Its list has already failed criterion 1; it goes on to the end, because the points of view and the areas have criteria of their own.
+Run 3 has ended on 2026-12-27: the points of view are reproducible, the list is not. Next: the pages of steps 2 and 3 are mended by the causes above and tried on a small set of places. Another full run is for the owner to decide.
 
 Run 1 has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial. It has ended too.

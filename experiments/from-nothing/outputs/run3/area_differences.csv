@@ -1,0 +1,67 @@
+ours,theirs,our_km2,their_km2,percent
+AI,AI,82.86,78.24,-5.6
+AQ,AQ,12378494.71,13842336.62,11.8
+BL,BL,21.02,22.52,7.1
+BM,BM,68.28,54.14,-20.7
+BS,BS,13433.57,12706.54,-5.4
+BV,BV,77.73,50.45,-35.1
+BZ,BZ,11501.31,12748.31,10.8
+CK,CK,287.48,248.69,-13.5
+GG,GG,89.74,15.82,-82.4
+GI,GI,7.42,6.20,-16.4
+GS,GS,4279.50,3941.61,-7.9
+HM,HM,369.33,389.74,5.5
+IO,IO,66.44,62.54,-5.9
+MC,MC,2.44,2.08,-14.9
+MH,MH,308.41,197.13,-36.1
+MV,MV,318.74,272.14,-14.6
+NL,NL,37839.82,35081.92,-7.3
+NR,NR,24.33,22.78,-6.4
+PF,PF,4471.09,3571.03,-20.1
+PK,PK,792614.88,447740.42,-43.5
+PN,PN,56.31,43.71,-22.4
+SC,SC,598.51,468.55,-21.7
+SD,SD,1621989.45,1803485.08,11.2
+SJ,SJ,62103.19,368.69,-99.4
+SO,SO,367686.48,432645.72,17.7
+TK,TK,113.86,15.95,-86.0
+TM,TM,412919.80,488868.72,18.4
+TO,TO,781.70,718.54,-8.1
+TV,TV,41.94,32.73,-22.0
+UM,UM,50.31,38.56,-23.4
+VG,VG,170.19,155.72,-8.5
+WF,WF,157.53,142.26,-9.7
+area/al-fashaga,Al-Fashaga,4082.86,5204.84,27.5
+area/armistice-no-mans-lands,No man's land of Latrun,62.09,49.34,-20.5
+area/baikonur,Baikonur,6438.17,38.03,-99.4
+area/belize-guatemala-claim,Belize south of the Sibun River,10563.28,9691.54,-8.3
+area/ceuta,Ceuta,20.93,19.72,-5.8
+area/crimea,Crimea,27118.22,25656.88,-5.4
+area/cyprus-buffer-zone,United Nations Buffer Zone in Cyprus,244.05,338.67,38.8
+area/east-jerusalem,East Jerusalem,67.12,71.52,6.5
+area/fourteen-mile-area,14-mile area south of the Kiir river,6027.61,5485.67,-9.0
+area/gornja-siga,Gornja Siga and the other pockets west of the Danube,5.96,8.63,44.8
+area/halaib-triangle,Halaib Triangle,82.48,18009.50,21734.7
+area/koalou,Koalou (Kourou),64.13,7.76,-87.9
+area/korean-dmz,Korean Demilitarized Zone (southern half),902.68,447.43,-50.4
+area/kwajalein-leased-islands,Kwajalein Atoll islands used by the United States,8.85,6.20,-30.0
+area/melilla,Melilla,7.59,13.60,79.3
+area/migingo,Migingo Island,0.01,0.01,25.0
+area/paracel-islands,Paracel Islands,24.85,11.23,-54.8
+area/petserimaa,Pechory district,1149.76,1513.01,31.6
+area/shaksgam,Trans-Karakoram Tract,4576.95,4859.90,6.2
+area/spratly-philippines,Spratly Islands (held by the Philippines),2.44,1.43,-41.3
+area/spratly-vietnam,Spratly Islands (held by Vietnam),0.72,8.87,1128.5
+area/tunbs,Greater and Lesser Tunbs,13.49,12.22,-9.4
+area/undof-zone,UNDOF zone in Syria,241.12,224.27,-7.0
+rule/bd-saint-martins-island,Saint Martin's Island,4.26,3.38,-20.7
+rule/co-san-andres,"San Andrés, Providencia and Santa Catalina",53.56,49.44,-7.7
+rule/in-lakshadweep,Lakshadweep,35.53,31.12,-12.4
+rule/iq-kurdistan,Kurdistan Region,39968.39,37831.85,-5.3
+rule/ir-kharg,Kharg Island,23.18,21.57,-6.9
+rule/it-gorgona,Gorgona,2.45,2.24,-8.7
+rule/kp-pyongyang,Pyongyang,2714.61,1760.60,-35.1
+rule/mm-mergui,Mergui Archipelago,4957.72,3156.44,-36.3
+rule/ps-gaza,Gaza Strip,342.73,367.56,7.2
+rule/sh-tristan-da-cunha,Tristan da Cunha,189.30,178.98,-5.5
+rule/tz-zanzibar,Zanzibar,2716.40,2541.22,-6.4
