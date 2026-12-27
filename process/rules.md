@@ -22,7 +22,7 @@ The first that applies decides. Somebody lives there (`civilians` = `yes`) if an
 9. **Claimed land** is a territory if at least one state or authority other than its holder claims it, that claim is kept up (rule 10), and somebody lives there or one unbroken piece of it measures at least 2,500 km². (R045, R050, R051, R069, R070)
 10. **A claim is kept up** if the claimant itself said so officially in at least 2 different calendar years of the last 10, the year of the edition counted. This is asked of every claim, by whichever government the acts were made. (D071, D095)
 11. **A claim ends** only by an explicit act in force: a treaty, a judgment that the claimant accepts, or a change of the claimant's own constitution or law. What a government says, draws on a map or leaves out ends nothing; if it stops raising the claim, rule 10 sees to it. (D068, D093)
-12. **A part like the whole.** A part of a country's entry, or of a wider place, with the same holder and the same claimants as the whole is no territory of its own. (R045)
+12. **A part like the whole.** A part of a country's entry, or of a wider place, with the same holder and the same claimants as the whole is no territory of its own. For whole entries the script of step 8 finds such parts. (R045)
 
 ## Who may enter: rules for a place of the question 6
 

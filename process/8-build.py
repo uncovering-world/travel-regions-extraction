@@ -235,6 +235,16 @@ def one_of(facts: dict, field: str) -> list[str]:
     return [c for c in (facts.get(field) or [""])[0].split() if c not in ("none", "unknown", "-")]
 
 
+def like_the_whole(facts: dict, decided: dict, entry: dict[str, str]) -> dict[str, str]:
+    """Rule 12: {place: entry} of claimed places that have the holder and the claimants of a whole entry that is claimed."""
+    def sides(place: str) -> tuple[frozenset, frozenset]:
+        f = facts.get(place, {})
+        return frozenset(one_of(f, "holder")), frozenset(one_of(f, "claimants")) - frozenset(one_of(f, "holder"))
+    whole = {sides(p): p for p in entry if all(sides(p))}
+    return {p: whole[sides(p)] for p, d in decided.items()
+            if p not in entry and d[0] == "territory" and d[1].startswith("claimed by ") and sides(p) in whole}
+
+
 def view(state: str, holder: str, claimants: list[str], entry: str, recognition: dict, votes: dict, countries: list[str],
          members: set[str] = frozenset()) -> tuple[str, str]:
     """(whose it is for this state, how that is known); ("", "") if unknown. The rules are in 6-views.md."""
@@ -289,6 +299,9 @@ def main() -> int:
         year = int(args.day[:4])
         decided = {p: step4.decide(f, year) for p, f in facts.items()}
         entry = {r["place"]: r["to"] for r in land if r["source"] == "entry"}
+        for p, whole in like_the_whole(facts, decided, entry).items():
+            errors.append(f"{p} has the holder and the claimants of {whole}: by rule 12 it is no territory of its own; "
+                          f"put `to` = {entry[whole]} in its rows of land.csv and take its rows of the questions 1 to 5 out of facts.csv")
         wanted = {p for p, d in decided.items() if d[0] == "territory" and p not in entry}
         errors += [f"{p} is a territory and has no land" for p in sorted(wanted - set(result))]
         errors += [f"{p} has land but is not a territory" for p in sorted(set(result) - wanted - set(countries))]

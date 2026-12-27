@@ -211,6 +211,25 @@ What it shows (inference): step 2 is less a matter of luck than it looked. Labua
 - Our votes lacked three roll calls that both runs used and that our own rule asks for: Chagos (A/RES/73/295), Mayotte (A/RES/49/18) and Karki (A/RES/62/243). They are in `data/state-positions/votes.csv` now, with the newest vote on the Golan Heights and East Jerusalem.
 - Two territories are open to doubt: the Orange River strip, a territory for both runs, and Red Sea State, where rule 13 can be read in two ways.
 
+### The thirteen differences on disputed land, gone through on 2026-12-27
+
+D100 makes this group the condition of the release. Each difference between run 3 and our edition is held against what every other reader said about the same place (run 2, rounds 5 to 9). No new sources were opened for it.
+
+| Place | Only in | What the others said | Where it stands |
+|---|---|---|---|
+| Western border area of Bhutan, Doklam, Beyul Khenpajong, Chagdzom (four) | run 3 | the question `unsettled` was made for them; all four readers of round 9 answer `yes` for the neighbouring piece | mended; tried on a neighbour, not on these four |
+| Chumar | run 3 | both teams of round 9: no territory | mended and tried |
+| Abu Musa | ours | two of three readers of round 8 found the line between the halves on the map of 1971 | mended and tried |
+| Lundo and Mbamba | run 3 | run 2 and both readers of round 6: nobody lives there | a slip of one reader; the second reader and the third are there for it |
+| Northern Ghajar | run 3 | both readers of round 6: its edge is a front | words of rule 8 mended after that |
+| North Eastern State of Somalia | ours | both readers of round 5: an edge | words about a front mended, not tried since |
+| Ivangorod | ours | all: an edge; run 3 alone looked for a polygon and found none | step 5 names an open map of history now, not tried |
+| Kinmen, Matsu and Penghu | run 3 | rule 12 says no | the script of step 8 finds it now; over runs 2 and 3 it finds this place and no other |
+| Mbanie, Conga and Cocoteros | run 3 | run 2 quotes the judgment of 2025: "never been permanently inhabited" | run 3 rested on an encyclopaedia, and so does our register: to be corrected there |
+| Orange River | run 3 | an edge for all readers of rounds 5 to 7; homes there for six of the eight readers so far | **our mistake, probably:** we left it out because nobody publishes the two lines, but rule 24 and step 3 let the parties state an edge by a shore or a river, and run 3 drew it from the open map of the river (84 km²). The other 15 places that we leave out for want of an outline have to be read again by the same words. Isla Santa Rosa, a river island, has a stated edge too, but stays out: in runs 2 and 3 the claim is not kept up |
+
+So nine of the thirteen are answered by what readers or the script have done since, one (Mbanie) by a better source that one run had found, one is probably ours, and two rest on mended words that nobody has tried (Ivangorod, the North Eastern State). This is a judgement after the event by one judge who knows both lists. It shows no agreement; only a new run can.
+
 ## Status
 
 Run 3 has ended on 2026-12-27: the points of view are reproducible, the list is not. Next: the pages of steps 2 and 3 are mended by the causes above and tried on a small set of places. Another full run is for the owner to decide.

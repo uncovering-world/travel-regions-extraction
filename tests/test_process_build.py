@@ -82,6 +82,15 @@ def test_a_claim_to_a_whole_country_is_a_claim_to_its_parts(tmp_path):
     assert (rows["Town"]["country"], rows["Town"]["holder"], rows["Town"]["claimants"]) == ("none", "AA", "AA BB")
 
 
+def test_a_part_like_the_whole_is_no_place_of_its_own():
+    side = lambda holder, claimants: {"holder": [holder], "claimants": [claimants]}
+    facts = {"Whole": side("AA", "AA BB"), "Isle": side("AA", "BB"), "Shoal": side("AA", "AA BB CC"), "Zone": side("AA", "AA BB")}
+    claimed = ("territory", "claimed by BB, and people live there")
+    decided = {"Whole": claimed, "Isle": claimed, "Shoal": claimed, "Zone": ("territory", "a zone of its own, and people live there")}
+    assert build_module().like_the_whole(facts, decided, {"Whole": "AA"}) == {"Isle": "Whole"}
+    assert build_module().like_the_whole(facts, decided, {}) == {}
+
+
 def test_measure(tmp_path):
     world(tmp_path)
     assert run(tmp_path, "measure").returncode == 0
