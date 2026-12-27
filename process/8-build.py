@@ -254,6 +254,10 @@ def main() -> int:
             w = csv.writer(handle, lineterminator="\n")
             w.writerow(["place", "file", "area_km2"])
             w.writerows([r["place"], r["file"], f"{sizes[r['file']]:.2f}"] for r in land if r["file"] in sizes)
+            for r in land:                                         # all the land of an entry, so that it has no outline
+                whole = [q for q, _, origin, _ in pieces if origin == r["to"]] if r["source"] == "entry" else []
+                if whole:
+                    w.writerow([r["place"], "", f"{max(km2(s) for s in singles(unary_union(whole))):.2f}"])
     if args.command == "build":
         del pieces, outlines
         step4 = decider()
@@ -265,6 +269,7 @@ def main() -> int:
         wanted = {p for p, d in decided.items() if d[0] == "territory" and p not in entry}
         errors += [f"{p} is a territory and has no land" for p in sorted(wanted - set(result))]
         errors += [f"{p} has land but is not a territory" for p in sorted(set(result) - wanted - set(countries))]
+        errors += [f"{p} is not measured: add its area_km2 (step 5)" for p, d in sorted(decided.items()) if step4.UNMEASURED in d[1]]
         errors += overlaps(result)
         names = {r["territory"]: r for r in rows(here / "names.csv")}
         errors += [no_name(t, result[t], countries) for t in result if t not in names]

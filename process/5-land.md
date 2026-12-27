@@ -24,7 +24,7 @@ Go through every row of `places.csv`:
 |---|---|
 | is all the land of an entry of `countries.csv` | a row in `land.csv` with `source` = `entry` and the code in `to`; no outline |
 | is a territory by `decided.csv` | an outline; `to` = the place's name |
-| is not, "claimed, but nobody is known to live there and it is small" | an outline, to measure it; `to` = the place's name |
+| is not, "claimed, but nobody is known to live there; not measured yet" | an outline, to measure it; `to` = the place's name |
 | is not, for another reason, and the base map gives its land to somebody else than `drawn_with` in `decided.csv` says | an outline; `to` = that code |
 | any other | nothing |
 
@@ -55,7 +55,7 @@ If the parties agree that only a part of an area named in a treaty is open, the 
 
 ## 3. Measure
 
-`python3 process/8-build.py measure` writes `areas.csv`: for each outline the area of its largest unbroken piece (rule 9). For each place that `decided.csv` calls small, add its area to `facts.csv` as a row with the field `area_km2` (if it has several outlines, the largest number), and run step 4 again. If a place is not a territory now, set `to` in `land.csv` to what `drawn_with` says.
+`python3 process/8-build.py measure` writes `areas.csv`: for each outline, and each entry that has a row in `land.csv`, the area of its largest unbroken piece (rule 9). For each place that `decided.csv` calls not measured, add its area to `facts.csv` as a row with the field `area_km2` (if it has several outlines, the largest number), and run step 4 again. A place that is all the land of an entry stands in `areas.csv` too, without a file. If a place is not a territory now, set `to` in `land.csv` to what `drawn_with` says.
 
 ## Check
 

@@ -235,8 +235,19 @@ Written before the readers start. The five places above with Joda, and 14 drawn 
 
 These places are the doubtful ones of run 2, so the share says how the words work and not how well two whole runs would agree.
 
+**Result: good enough.** The same outcome for 18 of 20 (`answers/round7_a.csv`, `round7_b.csv`), the least that was asked. `rule`, `who`, `unit`, `claimants`, `zone` and `owner` have the same answer everywhere.
+
+| Place | Difference | Cause |
+|---|---|---|
+| Jebel Megeinis | `line` | one reader found a small overview map with both lines, the other found none. At Joda the same map makes the same difference, without a different outcome |
+| South Georgia | does anybody live there | one reader found two officers with their spouses on a page without a date, the other a dated page that names employees only |
+
+Whether `line` meets the second condition depends on the count: it has two differences. Both come from the map that only one reader found, so they are counted as a matter of sources. The words are made clearer all the same: a map must be good enough to draw the place from, and a dated source wins over one without a date.
+
+South Georgia would have become a territory in both cases: its largest island has 3,537 km² on the base map of run 2, more than the 2,500 km² of rule 9. Nobody had measured it, and `4-decide.py` called it small. The script now says "not measured yet", `8-build.py measure` measures such entries too, and `build` stops until the area is entered.
+
 ## Status
 
-Round 7 is under way. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Rounds 5 to 7 tried the pages after run 2; the last one was good enough. Next is run 3 from nothing. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.

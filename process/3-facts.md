@@ -16,7 +16,7 @@ Write one row for each place and field.
 
 - `yes`: a census, an official count or a report by someone who was there names residents, or a village that is lived in, in the last ten years.
 - A source older than ten years, if nothing newer speaks of residents and nothing says that they left: `yes`, with the year in `doubt`.
-- `yes` too: families live there, even if only as long as one of them works there. A school or houses for families are enough.
+- `yes` too: families live there, even if only as long as one of them works there. A school, houses for families or a spouse who came along are enough. But if a dated source says that only employees live there, it wins over a page without a date that names families.
 - `no`: a source says that the place is uninhabited, abandoned or under water; or it names only people who are there without a family for their work: soldiers, police, scientists, rangers, lighthouse keepers, crews and workers on shifts, however long they stay.
 - Living there without a permission of the holder, or as a settler of one side, is living there. One family is enough, also if the place is long and empty otherwise.
 - People who fled or were driven out and cannot go back do not live there, also if their houses stand; those who have come back do.
@@ -61,7 +61,7 @@ Write one row for each place and field.
 3. `no`: both governments say themselves that no border has been agreed on this stretch and that they still have to settle where it runs. It is not enough that they negotiate: if one of them says that the border is fixed already, by a treaty, by custom or by an old line, go on. Go on too if `zone` is `yes`: there the two have agreed about the land itself.
 4. `yes`: every stretch of the edge is one of these. Write in `doubt` which stretch is which.
    - A line that a claimant states: in a treaty that it invokes, on its official map, by the borders of administrative units that it names, by a river. Its own words, or a source that reports them (Sources 0). A district, a park or a former state that happens to have the name of the place does not tell how far the claim goes.
-   - The national outline that each side publishes, if the place is the land that both include. That such maps exist is not enough: you have opened a map, or a text that says where both lines run at this place.
+   - The national outline that each side publishes, if the place is the land that both include. That such maps exist is not enough: you have opened a map, or a text that says where both lines run at this place. It must be good enough to draw the place from it in step 5: a text that names the points of the lines is; an overview map on which the place is a mark or a thin strip is not. If one side has named more than one line, take the one that it stated last.
    - Where the place ends inside disputed land because another holder begins: the line up to which each holds, as a party, a neutral publisher or an open map draws it, if nobody has been killed there in fighting between the two for twelve months. Look for a map or a dataset before you say that there is none; names of towns are no line.
    - A state border that nobody disputes, or a coast.
 5. `no`: everything else, for instance if sources give only a name, a direction or a size.

@@ -194,3 +194,21 @@ def test_an_island_that_the_outlines_leave_is_named_with_its_place(tmp_path):
     r = run(tmp_path, "build", "--day", "2030-01-01")
     assert r.returncode == 1 and "names.csv has no row for AA, of which the outlines leave" in r.stderr
     assert ", 0.5000: name the entry" in r.stderr and "1 errors" in r.stderr
+
+
+def test_a_large_empty_entry_must_be_measured_before_the_build(tmp_path):
+    world(tmp_path)
+    with (tmp_path / "land.csv").open("a", newline="") as f:
+        csv.writer(f).writerow(["", "All of B", "BB", "", "", "entry", "", "", "", ""])
+    with (tmp_path / "facts.csv").open("a", newline="") as f:
+        csv.writer(f).writerows([["All of B", k, v, "", "", ""] for k, v in (
+            ("civilians", "no"), ("holder", "BB"), ("claimants", "AA BB"), ("line", "yes"), ("owner", "-"), ("zone", "no"),
+            ("act", "AA 2028"), ("act", "AA 2029"))])
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert "All of B is not measured" in r.stderr
+    assert run(tmp_path, "measure").returncode == 0
+    area = {x["place"]: float(x["area_km2"]) for x in csv.DictReader((tmp_path / "areas.csv").open())}["All of B"]
+    assert area > 1_000_000
+    with (tmp_path / "facts.csv").open("a", newline="") as f:
+        csv.writer(f).writerow(["All of B", "area_km2", area, "", "", ""])
+    assert "is not measured" not in run(tmp_path, "build", "--day", "2030-01-01").stderr

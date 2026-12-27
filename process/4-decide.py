@@ -22,6 +22,7 @@ YEARS, ACTS = 10, 2       # a claim counts if its claimant acted in this many di
 STATES = 20               # an entry rule for citizens of listed states counts from this many states
 SILENT = "the claim is not kept up"                       # 8-build.py asks for these two
 EMPTY_ZONE = "a zone where nobody is known to live"
+UNMEASURED = "claimed, but nobody is known to live there; not measured yet"      # step 5 measures it; 8-build.py stops at these
 
 
 def load(path: str) -> tuple[dict, list[str]]:
@@ -84,6 +85,8 @@ def whose(f: dict, year: int) -> tuple[str, str]:
         place = ("territory", "claimed by " + " ".join(pressed) + ", and people live there")
     elif pressed and float(one("area_km2") or 0) >= LARGE_KM2:
         place = ("territory", "claimed by " + " ".join(pressed) + ", uninhabited but large")
+    elif pressed and not one("area_km2"):
+        place = ("no", UNMEASURED)
     elif pressed:
         place = ("no", "claimed, but nobody is known to live there and it is small")
     elif others:
