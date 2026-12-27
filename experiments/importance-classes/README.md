@@ -159,6 +159,21 @@ Weak points:
 
 The safeguards of the first proposal stay: a script gives the class before anybody answers a question, a doubt means the stricter class, cuts and bars are fixed before the run, and the share for the whole list is published too.
 
+## Third version, 2026-12-27: places that guides name
+
+The owner pointed to TYR's expectation lists and gold guides: `db/catalogue-coverage/expectations/`, for each surveyed region the things that several independent guides send a traveller to, filed under 85 kinds, of which the catalogue holds 12. So far 37 regions of the world are surveyed, and of our places only Zanzibar and Sanya (Hainan) are among them. They cannot rank our places, but they can say **which cheap sign comes closest to what a traveller expects**.
+
+The new candidate: things that a Wikivoyage guide in any of 27 languages names, of whatever kind, and that lie inside the outline (TYR's table of Wikivoyage articles, 288,808 Wikidata items; 250,935 of them have coordinates in Wikidata, read 2026-12-27 through QLever).
+
+| Over the 37 surveyed regions | Rank correlation with the number of expected things (95% interval) | Expected places (3,865 with a Wikidata item) that it holds |
+|---|---|---|
+| TYR's catalogue | 0.76 (0.53 to 0.90) | 982, 25% |
+| things that guides name | 0.78 (0.57 to 0.92) | 2,597, 67% |
+
+Both follow the lists about equally well; the second holds far more of what is expected, and is not empty for the Galápagos (20) or Zanzibar (50). It is not independent: Wikivoyage is one of the sources of every list, which flatters it.
+
+**Written down before counting agreement by it.** The third version is the second one with two signs replaced: *places to go* is the number of things named by guides inside the outline (`named_places` in `inputs/guide_places.csv`), and *guides* is in how many of the ten areas a language names at least one of them (`naming_areas`; no guide has to be found by its title any more). Being known, fighting, the way of cutting and the bars stay as they were.
+
 ## Status
 
-Concluded, both versions; the second proposal waits for the owner. The first is kept as it was; he did not adopt it.
+Third version running. The first is kept as it was; he did not adopt it.

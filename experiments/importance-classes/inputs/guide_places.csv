@@ -1,0 +1,222 @@
+key,named_places,naming_areas,outline_from
+area/abkhazia,82,9,our edition
+area/abu-musa,1,1,our edition
+area/abyei,1,5,our edition
+area/akrotiri-dhekelia,17,4,our edition
+area/aksai-chin,6,5,our edition
+area/al-fashaga,0,0,our edition
+area/armistice-no-mans-lands,25,4,our edition
+area/artsvashen,,,
+area/arunachal-pradesh,21,5,our edition
+area/azad-kashmir,19,8,our edition
+area/baikonur,3,8,our edition
+area/belize-guatemala-claim,60,6,our edition
+area/bir-tawil,3,4,our edition
+area/ceuta,26,6,our edition
+area/crimea,276,9,our edition
+area/cyprus-buffer-zone,4,3,our edition
+area/demchok,0,0,our edition
+area/demchok-china,0,0,our edition
+area/east-jerusalem,120,9,our edition
+area/essequibo,23,9,our edition
+area/fourteen-mile-area,0,0,our edition
+area/ghajar,,,
+area/gilgit-baltistan,88,8,our edition
+area/golan-heights,49,5,our edition
+area/gornja-siga,1,4,our edition
+area/guantanamo-bay,3,4,our edition
+area/halaib-triangle,6,1,our edition
+area/hatay,28,6,our edition
+area/ilemi-triangle,0,0,our edition
+area/indian-jammu-kashmir-ladakh,199,8,our edition
+area/ivangorod,7,5,our edition
+area/junagadh,32,5,our edition
+area/kafia-kingi,2,2,our edition
+area/kalapani,0,0,our edition
+area/karki,0,0,our edition
+area/kinmen-matsu,,,
+area/koalou,0,0,our edition
+area/korean-dmz,13,7,our edition
+area/kosovo,140,9,our edition
+area/kuril-islands,13,3,our edition
+area/kwajalein-leased-islands,1,1,our edition
+area/lawa-headwaters,,,
+area/melilla,59,9,our edition
+area/migingo,0,0,our edition
+area/moldovan-held-left-bank,0,0,our edition
+area/northern-cyprus,72,9,our edition
+area/paracel-islands,3,2,our edition
+area/petserimaa,11,4,our edition
+area/rincon-de-artigas,,,
+area/shaksgam,1,2,our edition
+area/somaliland,30,7,our edition
+area/sool-sanaag-cayn,11,4,our edition
+area/south-ossetia,9,8,our edition
+area/spratly-islands,,,
+area/spratly-philippines,1,1,our edition
+area/spratly-vietnam,0,0,our edition
+area/tigri,0,0,our edition
+area/transnistria,39,7,our edition
+area/tunbs,0,0,our edition
+area/undof-zone,2,2,our edition
+area/western-sahara-moroccan-controlled,30,8,our edition
+rule/az-karabakh-east-zangezur,41,7,our edition
+rule/az-nakhchivan,,,
+rule/bd-saint-martins-island,3,4,our edition
+rule/cl-rapa-nui,35,7,our edition
+rule/cn-hainan,80,8,our edition
+rule/cn-tibet,165,9,our edition
+rule/co-san-andres,6,5,our edition
+rule/ec-galapagos,20,5,our edition
+rule/er-dahlak,,,
+rule/er-maekel,21,8,our edition
+rule/fm-chuuk,4,5,our edition
+rule/fm-kosrae,8,5,our edition
+rule/fm-pohnpei,10,9,our edition
+rule/fm-yap,6,2,our edition
+rule/gr-mount-athos,25,3,our edition
+rule/in-lakshadweep,8,4,our edition
+rule/in-manipur,36,4,our edition
+rule/in-minicoy-maldivians,,,
+rule/in-mizoram,19,4,our edition
+rule/in-nagaland,19,4,our edition
+rule/in-sikkim,49,6,our edition
+rule/iq-kurdistan,54,8,our edition
+rule/ir-kharg,2,1,our edition
+rule/it-gorgona,6,2,our edition
+rule/kp-pyongyang,36,9,our edition
+rule/kp-rason,5,3,our edition
+rule/kr-jeju,55,6,our edition
+rule/mm-coco-islands,,,
+rule/mm-mergui,,,
+rule/mu-agalega,,,
+rule/my-labuan,4,4,our edition
+rule/my-sabah,96,7,our edition
+rule/my-sarawak,102,7,our edition
+rule/ps-gaza,26,8,our edition
+rule/ru-chukotka,22,8,our edition
+rule/sd-red-sea,6,7,our edition
+rule/sh-ascension,6,3,our edition
+rule/sh-saint-helena,15,6,our edition
+rule/sh-tristan-da-cunha,4,2,our edition
+rule/so-puntland,13,6,our edition
+rule/td-ndjamena,4,8,our edition
+rule/tg-savanes,9,5,our edition
+rule/tj-gbao,33,8,our edition
+rule/tm-dashoguz,7,6,our edition
+rule/tw-penghu,,,
+rule/tz-zanzibar,50,6,our edition
+rule/vn-phu-quoc,3,3,our edition
+rule/ye-socotra,,,
+14-Mile Area (Kiir / Bahr al-Arab),0,0,run1
+Abu Musa,1,1,run2
+Agaléga,1,3,run3
+Al-Fashaga,0,0,run3
+Andaman Islands,29,7,run2
+Andaman and Nicobar Islands,18,5,run1
+Ankoko Island,0,0,run2
+Antarctica,,,
+Balochistan,38,8,run3
+"Batam, Bintan and Karimun",,,
+Beyul Khenpajong and Menchuma Valley,0,0,run3
+"Beyul Khenpajong, Menchuma and Chagdzom",0,0,run1
+Bhasan Char,0,0,run3
+Central Papua,42,5,run1
+Chagdzom,0,0,run3
+Chumar,0,0,run3
+Chuuk,4,5,run2
+Chuuk State,4,5,run1
+Coco Islands,1,3,run2
+Dahlak Archipelago,3,2,run2
+Dashoguz Region,7,6,run2
+Doklam,1,1,run3
+"Donetsk Oblast, Russian-held",53,6,run1
+"Donetsk Oblast, Ukrainian-held",6,2,run1
+Foulness Island,,,
+Gabon-Equatorial Guinea land border at Ebebiyín and Médouneu,0,0,run1
+Gibraltar,,,
+Golan Heights,47,5,run3
+Gorgona,6,2,run3
+Gornja Siga and the other pockets west of the Danube,1,4,run3
+Guadalupe Island (Mexico),1,5,run1
+Guernsey (island),13,7,run3
+Hatay,27,6,run2
+Hei Ling Chau,0,0,run3
+Highland Papua,34,6,run1
+Ingwavuma,,,
+Isla Portillos,,,
+Islands and north bank of the Orange River,0,0,run3
+Islands in the Yalu and Tumen,0,0,run1
+Ivangorod and the land east of the Narva,,,
+Jebel Megeinis (Magenis),,,
+Kharg Island,2,1,run3
+Khartoum (state),23,9,run3
+"Kherson Oblast, Russian-held",19,6,run1
+"Kherson Oblast, Ukrainian-held",3,2,run1
+Kinburn Peninsula,1,1,run1
+Kinburn Spit (Mykolaiv Oblast),1,1,run2
+"Kinmen, Matsu and Penghu",171,3,run3
+Kolguyev Island,,,
+Kosrae,7,5,run2
+Luhansk Oblast,50,4,run1
+Lundo and Mbamba Islands,0,0,run3
+Maekel Region (Asmara),21,8,run3
+Mazraat Deir al-Ashayer,,,
+"Mbanie, Conga and Cocoteros",0,0,run3
+Melilla,65,9,run3
+Mergui Archipelago,0,0,run3
+Migingo Island,0,0,run3
+N'Djamena,4,8,run3
+Nagorno-Karabakh,,,
+Nagorno-Karabakh and the districts around it,43,7,run1
+Nagorno-Karabakh and the seven districts around it,41,7,run2
+Niamey,18,7,run3
+Nicobar Islands,8,2,run1
+No man's land of Latrun,2,2,run3
+North Sentinel Island,1,1,run1
+Northern Ghajar,0,0,run3
+Orange River north-bank strip,0,0,run2
+Other west-bank pockets of the Danube,0,0,run1
+Oyster Pond,0,0,run1
+Pechory district,12,4,run3
+Pechory district (Petserimaa),13,4,run1
+Pohnpei,10,9,run2
+Pohnpei State,9,9,run1
+Pyongyang,36,9,run3
+Rason,6,3,run3
+Red Sea State,6,7,run2
+Riau Islands,36,5,run1
+Riems,0,0,run3
+Rockall,,,
+Rukwanzi Island,0,0,run2
+"Russian-held parts of Kharkiv, Sumy and Dnipropetrovsk oblasts",,,
+Saint Martin's Island,3,4,run3
+Saudi-Kuwaiti Partitioned Zone,1,1,run1
+Savanes Region,9,5,run3
+Sections along the Drina (held by RS),,,
+Siachen Glacier and Saltoro Ridge,2,2,run2
+Sirri Island,,,
+Snihurivka (Mykolaiv Oblast),0,0,run2
+Snihurivka area,0,0,run1
+Sokh,1,1,run3
+"Sool, Sanaag and Cayn (North Eastern State)",9,4,run1
+"Sool, Sanaag and Cayn (land not held by Somaliland)",,,
+Sorlumba area on the Makona River,,,
+South Ossetia,9,8,run3
+South Papua,19,3,run1
+Southern Patagonian Ice Field,4,2,run1
+St. Martin's Island,3,4,run2
+Sudan-South Sudan Safe Demilitarized Border Zone,0,0,run1
+Tigri Area,0,0,run3
+Torres Strait Island Region,0,0,run1
+Transnistria,39,7,run3
+Truso Gorge and Kobi,,,
+United Nations Buffer Zone in Cyprus,16,6,run3
+Western Haa and the Chumbi salient,1,4,run1
+Western New Guinea,163,7,run2
+Western border area of Bhutan (held by Bhutan),,,
+Western border area of Bhutan (held by China),0,0,run3
+Yap,6,2,run2
+Yap State,6,2,run1
+"Zaporizhzhia Oblast, Russian-held",19,3,run1
+"Zaporizhzhia Oblast, Ukrainian-held",10,3,run1
