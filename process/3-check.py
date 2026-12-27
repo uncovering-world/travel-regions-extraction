@@ -13,7 +13,7 @@ from collections import defaultdict
 
 ACTS = 2                  # acts of a claimant in this many different years: no more searches are needed
 SEARCHES = 5              # for the acts of a claimant, before "not found" is an answer
-UNKNOWN = {"civilians": 2, "in_force": 2}     # for people who live there, and for a rule: before `unknown` is an answer
+UNKNOWN = {"civilians": 2, "in_force": 3}     # for people who live there, and for a rule: before `unknown` is an answer
 EDGE = ("front", "unsettled", "stated")     # tables from before the split have one field `line` in their place
 A = {"civilians": {"yes", "no", "unknown"}, **{k: {"yes", "no", "unknown"} for k in EDGE}, "zone": {"yes", "no", "unknown"},
      "holder": None, "claimants": None, "owner": None}

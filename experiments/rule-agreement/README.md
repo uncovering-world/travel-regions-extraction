@@ -302,10 +302,26 @@ All have the page as it stands: round 8 did not show that other words of the sam
 
 `python3 experiments/rule-agreement/compare_readers.py round9 --readers t1 t2 --day 2026-12-27`
 
-**Where it stands (2026-12-27): running, at most two helpers at a time.** Readers `t1a` (Opus) and `t2b` (Sonnet) were started first; their tables go to `answers/round9_t1a.csv` and `round9_t2b.csv`. Next, one whenever another ends: readers `t1b` and `t2a` (both Opus, folders ready in `~/.cache/ctr-from-nothing/round9/`, same task text as the first two with the other folder), then one third for each team. For the third: `process/3-join.py` on the two tables of a team, a folder with `open.csv`, both readers' `cache/`, `3-facts.md`, `3-settle.md` and `3-check.py`; its result becomes `answers/round9_t1.csv` and `round9_t2.csv`. Do not change `process/3-facts.md` before both teams have finished, or the teams have read different pages.
+**Result (2026-12-27): good enough, exactly at the bar.**
+
+| Compared | 24 new places | 4 old hard ones | 10 invented, right |
+|---|---|---|---|
+| **team 1 – team 2** | **23** | 4 | **10 and 10** |
+| t1a – t1b (Opus, Opus) | 24 | 4 | 10 and 10 |
+| t2a – t2b (Opus, Sonnet) | 22 | 2 | 10 and 10 |
+
+All three conditions are met: 23 of 24, all invented places right, and with a single difference no two can share their words. In the 23 the two teams give the same reason too, not only the same outcome.
+
+- **The one difference, Bhasan Char** (Bangladesh): both found that a permission is needed. Team 2 has a visitor's account of October 2023, so the rule is in force; team 1 found nothing newer than January 2021 and wrote `unknown`, which makes it a special place with the mark "little information". A matter of search.
+- **What the third is good for:** t2b was alone with its answer on Savanes and Guernsey, and the third of team 2 put both right from the sources; the teams agree on all four old hard places, the readers did not. The third had 12 answers of 9 places to settle in team 1, 32 of 13 in team 2.
+- **Single answers still differ** where the outcome does not: `civilians` in 3 of 21 places, `claimants` in 2, `stated` in 2, `unsettled` in 1, `since` in 3 of 10. In another year such an answer may decide.
+- **What it does not show.** 23 of 24 is 96%, with a 95% interval of about 80 to 99%: the whole set may agree less well. The bar was met with nothing to spare. The teams started from the same table of places, so step 2 (finding the places) is not tried here. All readers are Claude models. For Drey Valley both teams wrote `split` where our expected `holder` was one side; by the letter of the page `split` is right, the outcome is the same.
+- **Cost:** in tokens weighted by price about 6.4 million for each reader of 38 places and 1.6 million for each third; run 3 as a whole was 64 million. With two readers and a third, run 4 comes to about 130 million, twice run 3.
+
+**Mended after the round:** the words that the two thirds noted ([team 1](guides/round9_t1_defects.md), [team 2](guides/round9_t2_defects.md)): what kind of statement makes a claimant, which treaty ends a claim, `permit` when nobody tells who can get it, a third search for newer sources of a rule, what does not show the year of its beginning, `split` with a small foothold, open maps. No reader has tried these words yet.
 
 ## Status
 
-Rounds 5 to 7 tried the pages after run 2; the last one was good enough, and run 3 from nothing followed. It did not reach the 95% asked for. Round 8 showed why: one reader overlooks sources, and some words were open. Round 9 tries the mended page with two readers and a third. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
+Rounds 5 to 7 tried the pages after run 2; the last one was good enough, and run 3 from nothing followed. It did not reach the 95% asked for. Round 8 showed why: one reader overlooks sources, and some words were open. Round 9 tried the mended page with two whole teams of two readers and a third: good enough (23 of 24 new places, all 10 invented ones right). Next is run 4 from nothing, on the owner's word. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
 
 The script was tried on a world-sized map on 2026-12-23: the finished display map as the base, 89 of our own outlines, `measure` in 38 seconds. 37 of the outlines could be compared with the areas in the package; 29 agree within 2%. The base map already holds the finished set, so some outlines find their land gone or under another code (17 are reported as having no land; Bir Tawil, Gornja Siga, Lawa and Western Sahara come out near zero). The other four differ by 3 to 15% and were not looked into. It shows that the script copes with the size, not that a set built from nothing is right.

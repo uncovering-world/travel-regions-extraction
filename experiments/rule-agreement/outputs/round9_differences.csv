@@ -1,0 +1,16 @@
+field,place,drawn_from,reader_t1,reader_t2,expected
+civilians,Isla Portillos,random_land,no,unknown,
+civilians,Chumar,random_land,no,unknown,
+civilians,Western border area of Bhutan (held by Bhutan),random_land,no,unknown,
+holder,drey_valley,invented,split,split,XV
+claimants,Chumar,random_land,CN IN,CN IN PK,
+claimants,"Russian-held parts of Kharkiv, Sumy and Dnipropetrovsk oblasts",random_land,UA,RU UA,
+unsettled,Mazraat Deir al-Ashayer,random_land,no,yes,
+stated,Mazraat Deir al-Ashayer,random_land,no,unknown,
+stated,Western border area of Bhutan (held by Bhutan),random_land,no,yes,
+in_force,Bhasan Char,random_entry,unknown,yes,
+since,Bhasan Char,random_entry,2020,2021,
+since,Kolguyev Island,random_entry,2007,2006,
+since,Foulness Island,again,1935,1914,
+upheld,Chumar,random_land,CN,CN PK,
+decision,Bhasan Char,random_entry,no,territory,

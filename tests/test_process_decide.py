@@ -139,8 +139,8 @@ def test_little_information_marks_only_what_would_be_a_territory_otherwise(chang
     assert decision == "no" and because.startswith("little information") == marked
 
 
-@pytest.mark.parametrize("made, missing", [(1, 1), (2, 0)])
-def test_a_rule_of_unknown_force_needs_two_searches(tmp_path, made, missing):
+@pytest.mark.parametrize("made, missing", [(2, 1), (3, 0)])
+def test_a_rule_of_unknown_force_needs_three_searches(tmp_path, made, missing):
     table = tmp_path / "searches.csv"
     table.write_text("place,who,query,made\n" + "".join(f"P,in_force,query {i},yes\n" for i in range(made)))
     assert len(check.unsearched({"P": {"in_force": ["unknown"]}}, str(table))) == missing
