@@ -10,7 +10,7 @@ For each row of `places.csv` with a number from 1 to 5 in `questions`, answer th
 
 Write one row for each place and field.
 
-**A cut must not change an answer.** If other land with the same `holder`, `claimants`, `zone` and `owner` hangs together with the place, whether `places.csv` has it as another row or leaves it out, answer `civilians`, `line` and later `area_km2` for all of it as one piece and give each row of it the same answer; name the rows in `doubt`. The same for `act`: an act about any part of the piece, or about all of it, is an act for each of its rows. So look at `places.csv` for such rows before you answer these, also at rows that are not yours: an empty valley or glacier beside villages of the same piece gets `yes`. `3-check.py` lists the rows that may belong together and have different answers. A district, a province or a valley cut out of a larger claim by its name is not judged for itself.
+**A cut must not change an answer.** If other land with the same `holder`, `claimants`, `zone` and `owner` hangs together with the place, whether `places.csv` has it as another row or leaves it out, answer `civilians`, `front`, `unsettled`, `stated` and later `area_km2` for all of it as one piece and give each row of it the same answer; name the rows in `doubt`. The same for `act`: an act about any part of the piece, or about all of it, is an act for each of its rows. So look at `places.csv` for such rows before you answer these, also at rows that are not yours: an empty valley or glacier beside villages of the same piece gets `yes`. `3-check.py` lists the rows that may belong together and have different answers. A district, a province or a valley cut out of a larger claim by its name is not judged for itself.
 
 **`civilians`**: does anybody live there on the day of the edition? `yes` or `no`.
 
@@ -54,19 +54,37 @@ Write one row for each place and field.
 - An act is: a law, decree or official map issued in that year; an application, written pleading or hearing before an international court, each in its year; a letter, note or speech to another state or an international organisation; a statement or press release of the head of state, the government, any ministry or government agency speaking for it, or a resolution of parliament. A draft that was not adopted is none, nor is a word of somebody not yet in office.
 - It names the place; or it names a wider piece of land and says that this is the claimant's own or that its bounds are such and such, and a law, an official map or an earlier statement of the claimant, of whatever year, shows that the place lies in this wider land. Quote the act, and give the law or map with its address in `doubt`. So, for a claim that stands in the claimant's constitution or law, a statement in which the government upholds those bounds is an act for every place inside them. If the claimant's law or official map has the land as its own, a statement that the other side occupies it is an act too: it says that the claim stands. Words that only promise to protect the state, its unity or its independence, without saying what land it has, are none. Official talks with the other side about whose the place is, which the report names, are an act of both, in the year in which they were held. Talks "about the border" that do not name the place are none. An act about the sea beside it, or about another place, is none. So is a remark that the government itself called personal.
 
-**`line`**: does the place have a known edge, all the way round? `yes` or `no`. You never draw or guess a line yourself; you look whether somebody has stated one. Ask these questions in this order; the first that is true gives the answer:
+**The edge** is asked in three questions, `front`, `unsettled` and `stated`. Each has a row of its own with its own source. Answer each for itself, also if another one seems to settle the matter: `yes`, `no`, or `unknown` if you searched and could not tell. You never draw or guess a line yourself; you look whether somebody has stated one. If a list joins an island with other land, make the island a place of its own. The places in the examples are invented.
 
-1. `no`: a front in a war that still goes on is part of the edge. A war goes on if a source of the last twelve months reports people killed in fighting between the two sides there. The word of one of the two sides alone is not enough: a neutral body, the other side, or a news agency that does not only repeat it must report them too. A line that has not moved since a ceasefire is no front, also if the ceasefire was broken later. The front takes the edge away from the whole piece of land that lies behind it and hangs together under the same holder and claimants, up to the nearest line that stands still: a state border, a coast between the piece and the front, a ceasefire line, or the border of a first-level unit that one side holds whole. The border of a unit that it holds in part is no such line, nor is an older line that the holder has gone beyond in this war. What lies beyond the line that stands still is a place of its own, with that line as its edge: go on with 2 for it.
-2. `yes`: the place is an island, a rock or a reef: its shore is the edge. If a list joins an island with other land, make it a place of its own.
-3. `no`: both governments say themselves that no border has been agreed on this stretch and that they still have to settle where it runs. It is not enough that they negotiate: if one of them says that the border is fixed already, by a treaty, by custom or by an old line, go on. That the land is its own is not yet a statement that the border is fixed: it must name the treaty, the custom or the line. Go on too if `zone` is `yes`: there the two have agreed about the land itself. For every place where two states meet, search for what each government says about this, and write into `doubt` what you found, also when you go on.
-4. `yes`: every stretch of the edge is one of these. Write in `doubt` which stretch is which.
-   - A line that a claimant states: in a treaty that it invokes, on its official map, by the borders of administrative units that it names, by a river. Its own words, or a source that reports them (Sources 0). A district, a park or a former state that happens to have the name of the place does not tell how far the claim goes.
-   - The national outline that each side publishes, if the place is the land that both include. That such maps exist is not enough: you have opened a map, or a text that says where both lines run at this place. It must be good enough to draw the place from it in step 5: a text that names the points of the lines is; an overview map on which the place is a mark or a thin strip is not. If one side has named more than one line, take the one that it stated last.
-   - Where the place ends inside disputed land because another holder begins: the line up to which each holds, as a party, a neutral publisher or an open map draws it, if nobody has been killed there in fighting between the two for twelve months. Look for a map or a dataset before you say that there is none; names of towns are no line.
-   - A state border that nobody disputes, or a coast.
-5. `no`: everything else, for instance if sources give only a name, a direction or a size.
+**`front`**: is a front in a war that still goes on part of the edge?
 
-If the holder does not claim the land, or nobody does, 4 asks the same of whoever states the edge.
+- `yes`: a source of the last twelve months reports people killed in fighting between the two sides there. The word of one of the two sides alone is not enough: a neutral body, the other side, or a news agency that does not only repeat it must report them too.
+- `no`: nothing of this kind is reported; or the line has not moved since a ceasefire, also if the ceasefire was broken later.
+- How far it reaches: the front counts for the whole piece of land that lies behind it and hangs together under the same holder and claimants, up to the nearest line that stands still: a state border, a coast between the piece and the front, a ceasefire line, or the border of a first-level unit that one side holds whole. The border of a unit that it holds in part is no such line, nor is an older line that the holder has gone beyond in this war. What lies beyond the line that stands still is a place of its own, with that line as its edge and `front` = `no`.
+- *Example for `yes` (invented):* Graustark holds the west of the Orsa valley and Ruritania the east. In the spring of this year a neutral observer mission counted eleven dead in fighting along the trenches between them. The trenches are the eastern edge of the part that Graustark holds.
+- *Example for `no` (invented):* Graustark and Ruritania agreed on a ceasefire four years ago. Shots have been heard since, but the posts of both stand where they stood on that day.
+
+**`unsettled`**: do both governments say themselves that no border has been agreed on a stretch of the edge, and that they still have to settle where it runs?
+
+- `yes`: both say so. It is not enough that they negotiate.
+- `no`: not both say so; above all if one of them says that the border is fixed already, by a treaty, by custom or by an old line. That the land is its own is not yet a statement that the border is fixed: it must name the treaty, the custom or the line.
+- `no` too: the place is an island, a rock or a reef; its shore is the edge, and no border has to be agreed there.
+- For every place where two states meet, search for what each government says about this, and write into `doubt` what you found, whatever the answer is.
+- *Example for `yes` (invented):* the foreign ministries of Ruritania and Graustark publish a joint statement: the border on the Karsk plateau has never been delimited, and a commission of both will settle where it runs.
+- *Example for `no` (invented):* the same two hold talks about the Lomna meadows. Ruritania says that the border there has still to be settled; Graustark says that the treaty of 1902 fixed it along the river.
+
+**`stated`**: is every stretch of the edge, all the way round, stated by somebody?
+
+- `yes`: the place is an island, a rock or a reef: its shore is the edge.
+- `yes` too: every stretch of the edge is one of these. Write in `doubt` which stretch is which.
+  - A line that a claimant states: in a treaty that it invokes, on its official map, by the borders of administrative units that it names, by a river. Its own words, or a source that reports them (Sources 0). A district, a park or a former state that happens to have the name of the place does not tell how far the claim goes.
+  - The national outline that each side publishes, if the place is the land that both include. That such maps exist is not enough: you have opened a map, or a text that says where both lines run at this place. It must be good enough to draw the place from it in step 5: a text that names the points of the lines is; an overview map on which the place is a mark or a thin strip is not. If one side has named more than one line, take the one that it stated last.
+  - Where the place ends inside disputed land because another holder begins: the line up to which each holds, as a party, a neutral publisher or an open map draws it, if nobody has been killed there in fighting between the two for twelve months. Look for a map or a dataset before you say that there is none; names of towns are no line.
+  - A state border that nobody disputes, or a coast.
+- `no`: everything else, for instance if sources give only a name, a direction or a size.
+- If the holder does not claim the land, or nobody does, ask the same of whoever states the edge.
+- *Example for `yes` (invented):* Ruritania claims the districts of Upper and Lower Lomna, which Graustark holds, and names both in its law. Their borders are on Graustark's official map; on the fourth side the edge is a state border that nobody disputes.
+- *Example for `no` (invented):* newspapers write that Ruritania claims "about 300 km² of pasture north of the town of Karsk". No law, map or statement says where this land ends.
 
 **`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`. Land leased together with a town is one place with the town.
 
@@ -76,7 +94,7 @@ If the holder does not claim the land, or nobody does, 4 asks the same of whoeve
 
 ## B. Who may enter
 
-If a front (`line`, question 1) cuts the place off from the rest of a piece of land, the rule belongs to the whole piece: give the piece a row of its own in `places.csv` with the number 6, answer part B for it, and leave part B out for its parts.
+If a front (`front`) cuts the place off from the rest of a piece of land, the rule belongs to the whole piece: give the piece a row of its own in `places.csv` with the number 6, answer part B for it, and leave part B out for its parts.
 
 **`rule`**: is there a group of travellers who, travelling alone, need something for this part of the country that they do not need for the rest, or need not have it although the rest asks for it? A group is everybody of one or more nationalities; the state's own citizens from elsewhere in the country are one too. Ask twice, once for foreigners and once for the state's own citizens from elsewhere in the country, and write both answers into `doubt`; `none` only if it is `none` for both. If different rules hold for different groups, answer for the rule whose group is the widest (see `who`). One of `closed`, `visa`, `permit`, `visa_free`, `stay_limit`, `check` (officers of immigration look at the passports of foreigners who arrive from the rest of the country, for instance on a domestic flight or ferry; whether they also look at citizens' papers, or do the same in every other part of the country, makes no difference), `none`; if several are true, the first of them in this order. With `none`, write `-` for `who`, `in_force`, `since` and `unit`.
 
@@ -116,6 +134,6 @@ If a front (`line`, question 1) cuts the place off from the rest of a piece of l
 
 ## Check
 
-- Every place has exactly one row for `civilians`, `holder`, `claimants`, `line`, `owner`, `zone`, and/or for `rule`, `who`, `in_force`, `since`, `unit`, `people`. `act` may have none or several.
+- Every place has exactly one row for `civilians`, `holder`, `claimants`, `front`, `unsettled`, `stated`, `owner`, `zone`, and/or for `rule`, `who`, `in_force`, `since`, `unit`, `people`. `act` may have none or several. The fields `drawn` and `area_km2` are not yours: step 5 writes them.
 - Every quote is on the page that its row names: open each page again with a script and look for the passage.
 - `python3 process/3-check.py facts.csv --searches searches.csv` finds no unknown value and no claimant without acts for whom a search is missing.

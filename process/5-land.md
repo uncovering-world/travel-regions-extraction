@@ -30,7 +30,10 @@ Go through every row of `places.csv`:
 
 Whose land is a place that is no territory? `drawn_with` names a holder or claimant. If that party has a territory of its own beside the place (Ladakh beside Siachen), the land goes to that territory and not to the entry: `to` is the name of the territory of that party with the longest common border. The same holds for land of a dependency that has an entry of its own. If `drawn_with` is empty, or if no source has a line around the place, the land stays as the base map has it; a place that is only to be measured then gets no row. Name these places in the report.
 
-If no source has a polygon of a place that step 4 calls a territory, change its `line` in `facts.csv` to `no`, write "no outline found" and where you looked in `doubt`, and run step 4 again. List these places in the report: they are missing for want of a map, not by a rule.
+If no source has a polygon of a place that step 4 calls a territory, add a row `drawn` = `no` for it to `facts.csv`, write "no outline found" and where you looked in `doubt`, and run step 4 again. Leave the answers of step 3 as they are: that somebody states the edge stays true. A place without a row `drawn` counts as drawn. List these places in the report: they are missing for want of a map, not by a rule.
+
+- *For `no` (invented):* a treaty between Ruritania and Graustark describes the edge of the Orsa valley by streams and hilltops. No dataset and no open map has the valley as a polygon, and the treaty gives no coordinates.
+- *Against (invented):* no official dataset has the Orsa valley, but an open map has it as a polygon. Take that one; no row is needed.
 
 Take the outline from the first of these that has a polygon of the place:
 

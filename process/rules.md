@@ -14,7 +14,7 @@ The rules have no exceptions. No rule names a place, and none may be left aside 
 
 The first that applies decides. Somebody lives there (`civilians` = `yes`) if anybody has a home there and is not kept away from it; the families of people who work there count, people who are there alone for their work do not. The same holds for rule 17. `unknown` counts as nobody.
 
-4. **No edge, no territory.** A place whose `line` is not `yes` is no territory. The project draws no line of its own. (R047, R049, R058)
+4. **No edge, no territory.** A place has an edge if somebody states every stretch of it (`stated` = `yes`), no moving front is part of it (`front` is not `yes`), and the two governments do not both say that nothing has been agreed there (`unsettled` is not `yes`; for a `zone` this is not asked, because there the two have agreed about the land itself). A place without an edge, or of which no source has an outline (`drawn` = `no`), is no territory. The project draws no line of its own. (R047, R049, R058)
 5. **Zones.** A `zone` is a territory if somebody lives there; otherwise not. (R052)
 6. **Unclaimed land.** Land that no state claims is a territory: there is no country that it could be drawn with. (R058)
 7. **Leased land.** Land that the `holder` runs for another `owner` is a territory if somebody lives there; otherwise not. (R053)
