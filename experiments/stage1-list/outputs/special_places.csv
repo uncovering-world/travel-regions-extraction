@@ -1,6 +1,6 @@
 id,name,kind,why,drawn_with
-place/al-fashaga,Al-Fashaga district,paper_claim,nobody can draw its edge; the land stays with its holder,
 place/ankoko-island,Ankoko Island,occupied_or_annexed,nobody can draw its edge; the land stays with its holder,VE
+place/artsvashen,Artsvashen (Bashkend),occupied_or_annexed,"claimed, but nobody is known to live there and it is small",AZ
 place/aves-island,Aves Island (Bird Island),islets_for_maritime_zone,nobody can draw its edge; the land stays with its holder,VE
 place/azerbaijani-held-armenian-border-areas,Border heights inside Armenia held by Azerbaijan since 2021-2022,occupied_or_annexed,nobody can draw its edge; the land stays with its holder,AZ
 place/baikonur-dalny-water-intake,Baikonur lease: the 'Dalny' water intake (plot No. 2),lease_or_base,nobody can draw its edge; the land stays with its holder,
@@ -26,10 +26,10 @@ place/dokdo,Liancourt Rocks (Dokdo / Takeshima),islets_for_maritime_zone,nobody 
 place/doumeira,Ras Doumeira and Doumeira Island,line_position,nobody can draw its edge; the land stays with its holder,ER
 place/durand-line,Durand Line,paper_claim,nobody can draw its edge; the land stays with its holder,
 place/eastern-ossetia-claim,"Truso Gorge, Ghuda Gorge and Kobi Plateau",paper_claim,nobody can draw its edge; the land stays with its holder,GE
-place/estonia-russia-border,Ivangorod (Jaanilinn) and Pechory district (Petserimaa),paper_claim,nobody can draw its edge; the land stays with its holder,
 place/ethiopia-somalia-provisional-line,Ethiopia-Somalia provisional administrative line,no_agreed_boundary,nobody can draw its edge; the land stays with its holder,
 place/fasht-ad-dibal-qitat-jaradah,Fasht ad Dibal and Qit'at Jaradah,islets_for_maritime_zone,nobody can draw its edge; the land stays with its holder,
 place/gazakh-exclaves,"Barkhudarli, Sofulu and Yukhari Askipara",occupied_or_annexed,nobody can draw its edge; the land stays with its holder,AZ
+place/ghajar,Ghajar (northern part),occupied_or_annexed,nobody can draw its edge; the land stays with its holder,IL
 place/glorioso-islands,Glorioso Islands,paper_claim,nobody can draw its edge; the land stays with its holder,FR
 place/guinea-liberia-makona,"Guinea-Liberia border at the Makona River (Sorlumba, Foya District)",line_position,nobody can draw its edge; the land stays with its holder,
 place/heglig,Heglig (Panthou) oil field area,paper_claim,nobody can draw its edge; the land stays with its holder,SD
@@ -98,12 +98,11 @@ place/shebaa-farms,Shebaa Farms and Kfarchouba hills,occupied_or_annexed,nobody 
 place/siachen,Siachen Glacier and Saltoro Ridge,no_agreed_boundary,nobody can draw its edge; the land stays with its holder,IN
 place/sindabezi,Sindabezi Island,line_position,nobody can draw its edge; the land stays with its holder,
 place/sir-creek,Sir Creek,line_position,nobody can draw its edge; the land stays with its holder,
-place/sool-sanaag-cayn,"Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",paper_claim,nobody can draw its edge; the land stays with its holder,SO
 place/southern-patagonian-ice-field,Southern Patagonian Ice Field (Fitz Roy - Cerro Murallón section),no_agreed_boundary,nobody can draw its edge; the land stays with its holder,
 place/spratly-china,Spratly Islands held by China,islets_for_maritime_zone,"claimed, but nobody is known to live there and it is small",CN
 place/spratly-malaysia,Spratly Islands held by Malaysia,islets_for_maritime_zone,"claimed, but nobody is known to live there and it is small",MY
 place/spratly-taiwan,Spratly Islands held by Taiwan (Taiping),islets_for_maritime_zone,"claimed, but nobody is known to live there and it is small",TW
-place/sudan-south-sudan-other-border-areas,"14-Mile Area, Jodha, Kaka, Jebel Megeinis, Bebnis",line_position,nobody can draw its edge; the land stays with its holder,
+place/sudan-south-sudan-other-places,"Jodha, Kaka, Jebel Megeinis, Bebnis",line_position,nobody can draw its edge; the land stays with its holder,
 place/suleyman-shah-tomb,Tomb of Suleyman Shah,lease_or_base,nobody can draw its edge; the land stays with its holder,TR
 place/susta,Susta,line_position,nobody can draw its edge; the land stays with its holder,NP
 place/sveta-gera,Sveta Gera (Trdinov vrh) barracks,line_position,nobody can draw its edge; the land stays with its holder,SI

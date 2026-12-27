@@ -33,7 +33,6 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 
 | Rank | Place → political territory | Whose line | Licence |
 |---|---|---|---|
-| 1 | `ye-socotra` → rule/ye-socotra | Yemen's governorate of Socotra (YEM.022), COD-AB | CC BY-IGO |
 | 1 | `koalou` → area/koalou | Burkina Faso's and Benin's national outlines: the land both include (D061) | CC BY-IGO |
 | 1 | `baikonur` → area/baikonur | the lease treaty's Appendix 2 (Plot No. 1, 31 boundary points, as restated in 2017), transcribed in `documents/`; river edges along OSM's Syr Darya | official treaty text; river edges ODbL 1.0 |
 | 2 | `armistice-no-mans-lands` → area/armistice-no-mans-lands | 1949 armistice lines, US DoS | US government work |
@@ -45,9 +44,13 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | 14 islets: `sapodilla-cayes`, `hans-island`, `doumeira-island`, `bassas-da-india`, `europa-island`, `glorioso-islands`, `juan-de-nova`, `matthew-hunter`, `mbanie`, `biot`, `senkaku`, `dokdo`, `scarborough-shoal`, `wake` | the coastline, US DoS | US government work |
 | 2 | `abyei` → area/abyei | the limits of the Abyei Area, US DoS (10,422 km²; GADM's district of that name is 30,160 km²) | US government work |
 | 2 | `abyei-south-sudan-side` → SS | South Sudan beside the Abyei Area, US DoS: land GADM files in Sudan between the Area and South Sudan | US government work |
-| 2 | land GADM files under the wrong country: `big-diomede`, `victoria-island-arctic` → RU; `saint-martins-island` → BD; `surin-islands` → TH; `coco-islands` → MM; `nukumanu`, `bougainville-islets` → PG; `reitoru` → PF; `petit-saint-vincent` → VC; `juncal-islands` → UY; `turtle-islands` → PH; `northwestern-hawaiian-islands` → US; `kuril-islets` → its area; `kinmen-matsu-islets` → TW (Kinmen and Matsu are no territory of their own since D098) | the coastline, US DoS | US government work |
+| 2 | land GADM files under the wrong country: `big-diomede`, `victoria-island-arctic` → RU; `saint-martins-island` → BD; `surin-islands` → TH; `preparis` → MM, `mm-coco-islands` → rule/mm-coco-islands; `nukumanu`, `bougainville-islets` → PG; `reitoru` → PF; `petit-saint-vincent` → VC; `juncal-islands` → UY; `turtle-islands` → PH; `northwestern-hawaiian-islands` → US; `kuril-islets` → its area; `kinmen-matsu-islets` → TW (Kinmen and Matsu are no territory of their own since D098) | the coastline, US DoS | US government work |
 | 2 | towns and exclaves GADM never cut out: `campione-ditalia` → IT; `dhekelia-enclaves` (Ormidhia, Xylotymbou) → CY; `sankovo-medvezhye` → RU; `baarle-belgian-parcels` → BE, `baarle-dutch-parcels` → NL; `macao-bridge-port` → MO | the border nobody contests, US DoS | US government work |
 | 2 | stretches where GADM's coarse border puts a town or a catalogue point in the next country (R060): `tornio` → FI; `gorizia-slovenian-side` → SI; `solinka-polish-side` → PL; `rozok-slovak-side` → SK; `jolfa-iranian-bank` → IR; `hamat-gader` → IL | the border as drawn by US DoS, inside a box | US government work |
+| 2 | islands with an entry rule of their own: `er-dahlak`, `ir-kharg`, `it-gorgona`, `mm-mergui` → the entry rule of the same name | the coastline, US DoS | US government work |
+| 3 | `al-fashaga`, `fourteen-mile-area` → areas of the same name: the land between a river and the border | the rivers as OSM draws them; the border side is the donors' own | ODbL 1.0 |
+| 3 | `ivangorod`, `petserimaa` → areas of the same name | the border of the Treaty of Tartu of 1920, as OpenHistoricalMap draws it | CC0 1.0 |
+| 3 | `sool-boocame` → area/sool-sanaag-cayn (the rest of it is districts of GADM) | the south-eastern corner of the land Somaliland claims, OSM | ODbL 1.0 |
 | 3 | `cyprus-buffer-zone`, `northern-cyprus`, `south-ossetia`, `gornja-siga`, `kuril-islands`, `somaliland`, `kalapani` → IN | OpenStreetMap mappers (`northern-cyprus` and `south-ossetia` as of 2026-12-22) | ODbL 1.0 |
 | 3 | `siachen` → area/indian-jammu-kashmir-ladakh, `demchok` → area/demchok (what is left of the sector is area/demchok-china) | OSM (`siachen` is a line of control, D066: OSM's India–Pakistan Line of Control ways north of the agreed line, along the Saltoro Ridge to the China border, with the glacier as the holder's point; Demchok is OSM's India-controlled western sector) | ODbL 1.0 |
 | 3 | `belize-south-of-sibun` → area/belize-guatemala-claim | OSM: the northern limit of Guatemala's land claim (30 ways of relation 13573970), a line that divides Belize (D066); the claim to the islands has no line in any source, so the cayes stay Belize's | ODbL 1.0 |
@@ -56,11 +59,11 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 3 | `bhutan-china-north` → BT | OSM: Bhutan-controlled part of the northern disputed area | ODbL 1.0 |
 | 3 | `bajo-nuevo`, `serranilla` → CO; `penon-de-alhucemas` → ES; `rockall` → GB; `bird-island` → VE | OSM coastlines | ODbL 1.0 |
 | 1 | `kafia-kingi` → area/kafia-kingi | the land both parties' lines include: South Sudan's 1956 line as the State Department draws it, and Sudan's official boundary (COD-AB), as for Koalou (D061) | US government work; CC BY-IGO |
-| 2 | `artsvashen`, `karki`, `gazakh-exclaves` → their areas | the exclave parts of the State Department's Armenia and Azerbaijan polygons | US government work |
+| 2 | `artsvashen` → AZ (nobody lives there, so no territory), `karki`, `gazakh-exclaves` → their areas | the exclave parts of the State Department's Armenia and Azerbaijan polygons | US government work |
 | 3 | `essequibo`, `la-guera`, `moldovan-held-left-bank`, `lawa-headwaters`, `tigri` → their areas | OSM: Venezuela's claim area; Morocco's commune of La Güera; the communes Moldova holds that Transnistria claims; the Lawa and Tigri areas between both parties' lines | ODbL 1.0 |
 | 2 | land held in parts, one outline per holder (R048): `spratly-vietnam`, `spratly-philippines` → their areas; `itu-aba` → TW, `hughes-reef` → CN, `mariveles-reef` → MY, where no source says that anybody lives | the coastline, US DoS | US government work |
 | 2 | `kwajalein-leased-islands` → area/kwajalein-leased-islands: the eleven islands of the atoll that the United States lease | the coastline, US DoS | US government work |
-| 3 | `ghajar`, `ankoko-island` → their areas | OSM's village and island outlines intersected with the State Department's Lebanon and Guyana polygons | ODbL 1.0; US government work |
+| 3 | `ankoko-island` → its area | OSM's island outline intersected with the State Department's Guyana polygon | ODbL 1.0; US government work |
 | 4 | `golan-heights-north` → area/golan-heights | Natural Earth's Golan Heights cut by the State Department's Israel–Lebanon line: Israeli-held land GADM files in Lebanon | public domain; US government work |
 | 4 | `junagadh` → area/junagadh | Natural Earth editors: the princely state of Junagadh with Manavadar, as Pakistan claims it | public domain |
 | 4 | `east-jerusalem`, `shebaa-farms`, `western-sahara-moroccan-controlled` | Natural Earth editors | public domain |
@@ -73,7 +76,7 @@ Each row of `sources.csv` gives the publisher, URL, version, feature ids and not
 
 - **ODbL 1.0** (OpenStreetMap contributors; share-alike — a database made from these files must stay under ODbL): `bajo-nuevo`, `bhutan-china-north`, `bird-island`, `cyprus-buffer-zone`, `demchok`, `gornja-siga`, `kalapani`, `kuril-islands`, `penon-de-alhucemas`, `rockall`, `serranilla`, `siachen`, `south-ossetia`, `somaliland`; the river edges of `baikonur`.
 - **US government work**, not subject to US copyright (17 U.S.C. § 105; World Polygons metadata): the 21 rank-2 files.
-- **CC BY-IGO** (HDX COD-AB; attribution required): `ye-socotra`, `kafia-kingi`, `koalou`.
+- **CC BY-IGO** (HDX COD-AB; attribution required): `kafia-kingi`, `koalou`.
 - **Official treaty text**, no licence stated: the boundary points of `baikonur`.
 - **Public domain** (Natural Earth): `east-jerusalem`, `shebaa-farms`, `western-sahara-moroccan-controlled`.
 

@@ -1,5 +1,4 @@
 area_id,name,kind,missing,undecided
-al-fashaga,Al-Fashaga district,paper_claim,whether civilians live there,region or special place
 ankoko-island,Ankoko Island,occupied_or_annexed,whether civilians live there,region or special place
 azerbaijani-held-armenian-border-areas,Border heights inside Armenia held by Azerbaijan since 2021-2022,occupied_or_annexed,whether civilians live there,region or special place
 baikonur-dalny-water-intake,Baikonur lease: the 'Dalny' water intake (plot No. 2),lease_or_base,whether civilians live there,region or special place
@@ -56,7 +55,7 @@ southern-patagonian-ice-field,Southern Patagonian Ice Field (Fitz Roy - Cerro Mu
 spratly-china,Spratly Islands held by China,islets_for_maritime_zone,whether civilians live there,region or special place
 spratly-malaysia,Spratly Islands held by Malaysia,islets_for_maritime_zone,whether civilians live there,region or special place
 spratly-taiwan,Spratly Islands held by Taiwan (Taiping),islets_for_maritime_zone,whether civilians live there,region or special place
-sudan-south-sudan-other-border-areas,"14-Mile Area, Jodha, Kaka, Jebel Megeinis, Bebnis",line_position,whether civilians live there,region or special place
+sudan-south-sudan-other-places,"Jodha, Kaka, Jebel Megeinis, Bebnis",line_position,whether civilians live there,region or special place
 suleyman-shah-tomb,Tomb of Suleyman Shah,lease_or_base,whether civilians live there,region or special place
 susta,Susta,line_position,whether civilians live there,region or special place
 sveta-gera,Sveta Gera (Trdinov vrh) barracks,line_position,whether civilians live there,region or special place

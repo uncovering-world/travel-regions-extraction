@@ -5,11 +5,11 @@
     "sha256": "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2",
     "countries": 263
   },
-  "regions": 334,
+  "regions": 348,
   "matched_by": {
     "ISO alpha-3": 246,
-    "reviewed": 32,
-    "unbound": 27,
+    "reviewed": 48,
+    "unbound": 25,
     "exact name": 22,
     "GADM pseudo-country": 7
   },
@@ -19,8 +19,8 @@
       "reviewed": 3
     },
     "entry rule": {
+      "reviewed": 25,
       "exact name": 18,
-      "reviewed": 14,
       "unbound": 1
     },
     "large uninhabited claim": {
@@ -31,8 +31,8 @@
       "unbound": 1
     },
     "residents": {
-      "unbound": 22,
-      "reviewed": 13,
+      "unbound": 20,
+      "reviewed": 18,
       "GADM pseudo-country": 7,
       "exact name": 4
     },
@@ -41,8 +41,8 @@
     }
   },
   "unbound": [
+    "area/al-fashaga: no unit of GADM: custom geometry",
     "area/armistice-no-mans-lands: no GADM unit named ['1949 no man s lands']",
-    "area/artsvashen: no GADM unit named ['artsvashen']",
     "area/baikonur: no GADM unit named for Baikonur: custom geometry",
     "area/belize-guatemala-claim: no GADM unit named ['belize south sibun river']",
     "area/bir-tawil: no GADM unit named ['bir tawil']",
@@ -51,7 +51,8 @@
     "area/demchok-china: no GADM unit named ['demchok']",
     "area/east-jerusalem: GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry",
     "area/essequibo: no GADM unit named ['guayana esequiba']",
-    "area/ghajar: no GADM unit named ['ghajar']",
+    "area/ivangorod: no unit of GADM: custom geometry",
+    "area/petserimaa: no unit of GADM: custom geometry",
     "area/gornja-siga: no GADM unit named ['gornja siga and other west bank pockets']",
     "area/guantanamo-bay: the base is not a GADM unit (it lies in Guantánamo province): custom geometry",
     "area/halaib-triangle: no GADM unit named ['hala ib triangle']",
@@ -71,12 +72,17 @@
     "area/somaliland: no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions",
     "area/south-ossetia: no GADM unit: custom geometry",
     "area/spratly-vietnam: no GADM unit named ['spratly held by vietnam']",
+    "area/fourteen-mile-area: no unit of GADM: custom geometry",
     "area/tigri: no GADM unit named ['new river triangle']",
     "area/undof-zone: no GADM unit named ['undof area separation']",
     "area/western-sahara-moroccan-controlled: GADM's units of Western Sahara are not cut at the berm: custom geometry",
     "rule/bd-saint-martins-island: GADM files the island under Myanmar: custom geometry",
-    "rule/so-puntland: no GADM unit named ['puntland']",
-    "rule/ye-socotra: GADM has no unit named for Socotra: custom geometry"
+    "rule/er-dahlak: an island or islands that are no unit of GADM: custom geometry",
+    "rule/ir-kharg: an island or islands that are no unit of GADM: custom geometry",
+    "rule/it-gorgona: an island or islands that are no unit of GADM: custom geometry",
+    "rule/mm-coco-islands: an island or islands that are no unit of GADM: custom geometry",
+    "rule/mm-mergui: an island or islands that are no unit of GADM: custom geometry",
+    "rule/so-puntland: no GADM unit named ['puntland']"
   ],
   "several_units": [],
   "gadm_countries_not_used": [

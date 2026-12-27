@@ -101,10 +101,10 @@ area/aksai-chin,act,IN 2025-01-03
 area/aksai-chin,act,IN 2025-08-08
 area/aksai-chin,act,IN 2026-07-24
 area/aksai-chin,area_km2,0
-area/al-fashaga,civilians,unknown
-area/al-fashaga,holder,unknown
+area/al-fashaga,civilians,yes
+area/al-fashaga,holder,SD
 area/al-fashaga,claimants,ET SD
-area/al-fashaga,line,no
+area/al-fashaga,line,yes
 area/al-fashaga,zone,no
 area/al-fashaga,owner,-
 area/al-fashaga,act,ET 2002
@@ -177,7 +177,7 @@ area/armistice-no-mans-lands,act,PS 2020-07-02
 area/armistice-no-mans-lands,act,PS 2025-09
 area/armistice-no-mans-lands,act,PS 2026-02
 area/armistice-no-mans-lands,area_km2,0
-area/artsvashen,civilians,yes
+area/artsvashen,civilians,no
 area/artsvashen,holder,AZ
 area/artsvashen,claimants,AM
 area/artsvashen,line,yes
@@ -738,13 +738,26 @@ area/essequibo,act,VE 2026-09
 area/essequibo,act,VE 2026-09-25
 area/essequibo,act,VE 2026-10-03
 area/essequibo,area_km2,0
-area/estonia-russia-border,civilians,yes
-area/estonia-russia-border,holder,unknown
-area/estonia-russia-border,claimants,EE
-area/estonia-russia-border,line,unknown
-area/estonia-russia-border,zone,no
-area/estonia-russia-border,owner,-
-area/estonia-russia-border,area_km2,0
+area/ivangorod,civilians,yes
+area/ivangorod,holder,RU
+area/ivangorod,claimants,EE RU
+area/ivangorod,line,yes
+area/ivangorod,zone,no
+area/ivangorod,owner,-
+area/ivangorod,act,EE 2019-05-09
+area/ivangorod,act,EE 2019-11-19
+area/ivangorod,act,EE 2020-02-02
+area/ivangorod,area_km2,0
+area/petserimaa,civilians,yes
+area/petserimaa,holder,RU
+area/petserimaa,claimants,EE RU
+area/petserimaa,line,yes
+area/petserimaa,zone,no
+area/petserimaa,owner,-
+area/petserimaa,act,EE 2019-05-09
+area/petserimaa,act,EE 2019-11-19
+area/petserimaa,act,EE 2020-02-02
+area/petserimaa,area_km2,0
 area/ethiopia-somalia-provisional-line,civilians,unknown
 area/ethiopia-somalia-provisional-line,holder,unknown
 area/ethiopia-somalia-provisional-line,claimants,ET SO
@@ -821,7 +834,7 @@ area/gazakh-four-villages,area_km2,0
 area/ghajar,civilians,yes
 area/ghajar,holder,IL
 area/ghajar,claimants,LB
-area/ghajar,line,yes
+area/ghajar,line,no
 area/ghajar,zone,no
 area/ghajar,owner,-
 area/ghajar,act,LB 2019-03
@@ -1686,7 +1699,7 @@ area/olivenza,area_km2,0
 area/orange-river-boundary,civilians,unknown
 area/orange-river-boundary,holder,unknown
 area/orange-river-boundary,claimants,NA ZA
-area/orange-river-boundary,line,unknown
+area/orange-river-boundary,line,no
 area/orange-river-boundary,zone,no
 area/orange-river-boundary,owner,-
 area/orange-river-boundary,area_km2,0
@@ -2020,7 +2033,7 @@ area/somaliland,people,unknown
 area/sool-sanaag-cayn,civilians,yes
 area/sool-sanaag-cayn,holder,SO
 area/sool-sanaag-cayn,claimants,somaliland
-area/sool-sanaag-cayn,line,no
+area/sool-sanaag-cayn,line,yes
 area/sool-sanaag-cayn,zone,no
 area/sool-sanaag-cayn,owner,-
 area/sool-sanaag-cayn,act,somaliland 2001-05-31
@@ -2188,13 +2201,24 @@ area/strovilia,line,unknown
 area/strovilia,zone,no
 area/strovilia,owner,-
 area/strovilia,area_km2,0
-area/sudan-south-sudan-other-border-areas,civilians,unknown
-area/sudan-south-sudan-other-border-areas,holder,unknown
-area/sudan-south-sudan-other-border-areas,claimants,SD SS
-area/sudan-south-sudan-other-border-areas,line,unknown
-area/sudan-south-sudan-other-border-areas,zone,no
-area/sudan-south-sudan-other-border-areas,owner,-
-area/sudan-south-sudan-other-border-areas,area_km2,0
+area/fourteen-mile-area,civilians,yes
+area/fourteen-mile-area,holder,SS
+area/fourteen-mile-area,claimants,SD SS
+area/fourteen-mile-area,line,yes
+area/fourteen-mile-area,zone,no
+area/fourteen-mile-area,owner,-
+area/fourteen-mile-area,act,SD 2019-10-22
+area/fourteen-mile-area,act,SD 2020-11-03
+area/fourteen-mile-area,area_km2,0
+area/sudan-south-sudan-other-places,civilians,unknown
+area/sudan-south-sudan-other-places,holder,unknown
+area/sudan-south-sudan-other-places,claimants,SD SS
+area/sudan-south-sudan-other-places,line,unknown
+area/sudan-south-sudan-other-places,zone,no
+area/sudan-south-sudan-other-places,owner,-
+area/sudan-south-sudan-other-places,act,SD 2019-10-22
+area/sudan-south-sudan-other-places,act,SD 2020-11-03
+area/sudan-south-sudan-other-places,area_km2,0
 area/suleyman-shah-tomb,civilians,unknown
 area/suleyman-shah-tomb,holder,TR
 area/suleyman-shah-tomb,claimants,SY
@@ -2465,11 +2489,11 @@ rule/au-torres-strait-protected-zone,since,1985
 rule/au-torres-strait-protected-zone,unit,unknown
 rule/au-torres-strait-protected-zone,people,unknown
 rule/az-karabakh-east-zangezur,rule,permit
-rule/az-karabakh-east-zangezur,who,unknown
-rule/az-karabakh-east-zangezur,in_force,unknown
+rule/az-karabakh-east-zangezur,who,all
+rule/az-karabakh-east-zangezur,in_force,yes
 rule/az-karabakh-east-zangezur,since,2020
-rule/az-karabakh-east-zangezur,unit,unknown
-rule/az-karabakh-east-zangezur,people,unknown
+rule/az-karabakh-east-zangezur,unit,top
+rule/az-karabakh-east-zangezur,people,yes
 rule/az-nakhchivan,rule,permit
 rule/az-nakhchivan,who,1
 rule/az-nakhchivan,in_force,yes
@@ -2626,6 +2650,12 @@ rule/eh-polisario-free-zone,in_force,unknown
 rule/eh-polisario-free-zone,since,1991
 rule/eh-polisario-free-zone,unit,unknown
 rule/eh-polisario-free-zone,people,unknown
+rule/er-dahlak,rule,permit
+rule/er-dahlak,who,all
+rule/er-dahlak,in_force,yes
+rule/er-dahlak,since,2016
+rule/er-dahlak,unit,detached
+rule/er-dahlak,people,yes
 rule/er-maekel,rule,permit
 rule/er-maekel,who,all
 rule/er-maekel,in_force,yes
@@ -2737,7 +2767,7 @@ rule/in-lakshadweep,people,unknown
 rule/in-manipur,rule,permit
 rule/in-manipur,who,all
 rule/in-manipur,in_force,yes
-rule/in-manipur,since,1958
+rule/in-manipur,since,2011
 rule/in-manipur,unit,top
 rule/in-manipur,people,unknown
 rule/in-minicoy-maldivians,rule,permit
@@ -2749,7 +2779,7 @@ rule/in-minicoy-maldivians,people,unknown
 rule/in-mizoram,rule,permit
 rule/in-mizoram,who,all
 rule/in-mizoram,in_force,yes
-rule/in-mizoram,since,1958
+rule/in-mizoram,since,2011
 rule/in-mizoram,unit,top
 rule/in-mizoram,people,unknown
 rule/in-nagaland,rule,permit
@@ -2782,6 +2812,12 @@ rule/iq-kurdistan,in_force,yes
 rule/iq-kurdistan,since,2023
 rule/iq-kurdistan,unit,top
 rule/iq-kurdistan,people,unknown
+rule/ir-kharg,rule,permit
+rule/ir-kharg,who,all
+rule/ir-kharg,in_force,yes
+rule/ir-kharg,since,1988
+rule/ir-kharg,unit,detached
+rule/ir-kharg,people,yes
 rule/ir-kish,rule,permit
 rule/ir-kish,who,all
 rule/ir-kish,in_force,yes
@@ -2800,6 +2836,12 @@ rule/ir-qeshm,in_force,yes
 rule/ir-qeshm,since,unknown
 rule/ir-qeshm,unit,other
 rule/ir-qeshm,people,unknown
+rule/it-gorgona,rule,permit
+rule/it-gorgona,who,all
+rule/it-gorgona,in_force,yes
+rule/it-gorgona,since,2020
+rule/it-gorgona,unit,detached
+rule/it-gorgona,people,yes
 rule/it-livigno,rule,none
 rule/it-livigno,who,unknown
 rule/it-livigno,in_force,unknown
@@ -2818,12 +2860,18 @@ rule/jo-aqaba-aseza,in_force,unknown
 rule/jo-aqaba-aseza,since,2001
 rule/jo-aqaba-aseza,unit,unknown
 rule/jo-aqaba-aseza,people,unknown
+rule/kp-pyongyang,rule,permit
+rule/kp-pyongyang,who,own
+rule/kp-pyongyang,in_force,yes
+rule/kp-pyongyang,since,2019
+rule/kp-pyongyang,unit,top
+rule/kp-pyongyang,people,yes
 rule/kp-rason,rule,permit
-rule/kp-rason,who,unknown
-rule/kp-rason,in_force,no
-rule/kp-rason,since,1990
+rule/kp-rason,who,all
+rule/kp-rason,in_force,yes
+rule/kp-rason,since,2016
 rule/kp-rason,unit,top
-rule/kp-rason,people,unknown
+rule/kp-rason,people,yes
 rule/kp-sinuiju,rule,permit
 rule/kp-sinuiju,who,unknown
 rule/kp-sinuiju,in_force,unknown
@@ -2866,12 +2914,30 @@ rule/ly-eastern-libya,in_force,unknown
 rule/ly-eastern-libya,since,2014
 rule/ly-eastern-libya,unit,unknown
 rule/ly-eastern-libya,people,unknown
+rule/mm-coco-islands,rule,permit
+rule/mm-coco-islands,who,all
+rule/mm-coco-islands,in_force,yes
+rule/mm-coco-islands,since,2015
+rule/mm-coco-islands,unit,detached
+rule/mm-coco-islands,people,yes
+rule/mm-mergui,rule,permit
+rule/mm-mergui,who,all
+rule/mm-mergui,in_force,yes
+rule/mm-mergui,since,1997
+rule/mm-mergui,unit,detached
+rule/mm-mergui,people,yes
 rule/mm-wa-state,rule,permit
 rule/mm-wa-state,who,unknown
 rule/mm-wa-state,in_force,unknown
 rule/mm-wa-state,since,1989
 rule/mm-wa-state,unit,other
 rule/mm-wa-state,people,unknown
+rule/mu-agalega,rule,permit
+rule/mu-agalega,who,all
+rule/mu-agalega,in_force,yes
+rule/mu-agalega,since,2004
+rule/mu-agalega,unit,top
+rule/mu-agalega,people,yes
 rule/mx-northern-border-zone,rule,none
 rule/mx-northern-border-zone,who,unknown
 rule/mx-northern-border-zone,in_force,unknown
@@ -3010,6 +3076,12 @@ rule/sa-mecca,in_force,unknown
 rule/sa-mecca,since,unknown
 rule/sa-mecca,unit,unknown
 rule/sa-mecca,people,unknown
+rule/sd-red-sea,rule,permit
+rule/sd-red-sea,who,all
+rule/sd-red-sea,in_force,yes
+rule/sd-red-sea,since,2025
+rule/sd-red-sea,unit,top
+rule/sd-red-sea,people,yes
 rule/sh-ascension,rule,permit
 rule/sh-ascension,who,all
 rule/sh-ascension,in_force,yes
@@ -3046,6 +3118,12 @@ rule/sy-aanes,in_force,no
 rule/sy-aanes,since,2013
 rule/sy-aanes,unit,other
 rule/sy-aanes,people,unknown
+rule/td-ndjamena,rule,permit
+rule/td-ndjamena,who,all
+rule/td-ndjamena,in_force,yes
+rule/td-ndjamena,since,2022
+rule/td-ndjamena,unit,top
+rule/td-ndjamena,people,yes
 rule/tg-savanes,rule,permit
 rule/tg-savanes,who,all
 rule/tg-savanes,in_force,yes
@@ -3058,6 +3136,12 @@ rule/tj-gbao,in_force,yes
 rule/tj-gbao,since,1997
 rule/tj-gbao,unit,top
 rule/tj-gbao,people,unknown
+rule/tm-dashoguz,rule,permit
+rule/tm-dashoguz,who,all
+rule/tm-dashoguz,in_force,yes
+rule/tm-dashoguz,since,2020
+rule/tm-dashoguz,unit,top
+rule/tm-dashoguz,people,yes
 rule/tm-restricted-zones,rule,permit
 rule/tm-restricted-zones,who,unknown
 rule/tm-restricted-zones,in_force,unknown
@@ -3118,7 +3202,7 @@ rule/xx-akrotiri-dhekelia,in_force,unknown
 rule/xx-akrotiri-dhekelia,since,1960
 rule/xx-akrotiri-dhekelia,unit,unknown
 rule/xx-akrotiri-dhekelia,people,unknown
-rule/ye-socotra,rule,permit
+rule/ye-socotra,rule,none
 rule/ye-socotra,who,all
 rule/ye-socotra,in_force,yes
 rule/ye-socotra,since,2021

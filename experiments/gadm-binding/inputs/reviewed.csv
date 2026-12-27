@@ -11,7 +11,6 @@ rule/gr-mount-athos,GRC.2_1,GID_1,GADM's unit Athos
 rule/in-minicoy-maldivians,IND.18.1.4_1,GID_3,GADM's unit Minicoy Island
 rule/iq-kurdistan,IRQ.6_1 IRQ.7_1 IRQ.12_1,GID_1,"GADM's governorates Arbil, As-Sulaymaniyah, Dihok; the region's extent is not checked against them"
 rule/tz-zanzibar,TZA.18_1 TZA.19_1 TZA.28_1 TZA.29_1 TZA.30_1,GID_1,GADM's five regions of Unguja and Pemba
-rule/ye-socotra,,,GADM has no unit named for Socotra: custom geometry
 area/somaliland,,,"no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions"
 area/south-ossetia,,,no GADM unit: custom geometry
 area/western-sahara-moroccan-controlled,,,GADM's units of Western Sahara are not cut at the berm: custom geometry
@@ -35,3 +34,20 @@ rule/in-andaman-nicobar,IND.1_1,GID_1,GADM's unit Andaman and Nicobar
 rule/ps-gaza,PSE.1_1,GID_1,GADM's unit Gaza
 rule/bd-saint-martins-island,,,GADM files the island under Myanmar: custom geometry
 area/hatay,TUR.37_1,GID_1,"GADM's province Hatay; the claim names the former Sanjak of Alexandretta, whose edge differs a little"
+rule/tm-dashoguz,TKM.6_1,GID_1,GADM's unit Daşoguz
+rule/td-ndjamena,TCD.22_1,GID_1,GADM's unit Ville de N'Djamena
+rule/kp-pyongyang,PRK.11_1,GID_1,GADM's unit P'yŏngyang
+rule/kp-rason,PRK.12_1,GID_1,GADM's unit Rasŏn
+rule/sd-red-sea,SDN.11_1,GID_1,GADM's unit Red Sea; the Hala'ib Triangle is cut out of it
+rule/mu-agalega,MUS.1_1,GID_1,GADM's unit Agalega Islands
+rule/mm-coco-islands,,,an island or islands that are no unit of GADM: custom geometry
+rule/ir-kharg,,,an island or islands that are no unit of GADM: custom geometry
+rule/it-gorgona,,,an island or islands that are no unit of GADM: custom geometry
+rule/er-dahlak,,,an island or islands that are no unit of GADM: custom geometry
+rule/mm-mergui,,,an island or islands that are no unit of GADM: custom geometry
+area/sool-sanaag-cayn,SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1,GID_2,"GADM's districts Las Anod, Taleh, Hudun, Buhodle and Badhan: the districts whose main towns the EUAA's report on territorial control of 31 March 2026 puts under forces that stand with Somalia, not with Somaliland (https://www.euaa.europa.eu/somalia-security-situation/271-sool and 272-sanaag, read 2026-12-27). The line of control crosses some of them: Qorilugud in the district of Buhodle is held by Somaliland, the south-east of Erigavo district is mixed"
+area/al-fashaga,,,no unit of GADM: custom geometry
+area/ivangorod,,,no unit of GADM: custom geometry
+area/petserimaa,,,no unit of GADM: custom geometry
+area/fourteen-mile-area,,,no unit of GADM: custom geometry
+rule/az-karabakh-east-zangezur,AZE.5_1 AZE.10_1,GID_1,GADM's Kalbajar-Lachin and Yukhari-Karabakh: together the twelve districts the British travel advice names

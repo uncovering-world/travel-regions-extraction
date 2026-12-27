@@ -1,11 +1,10 @@
 region_id,area_id,name,extent,state,holder,holder_text,held_since,settled_in,quiet_years,active_conflict,conflict_data_until
 area/abkhazia,abkhazia,Abkhazia,whole,settled,area/abkhazia,"Abkhaz authorities, with Russian forces; Georgia's government has held no part since 12 August 2008, when it left the upper Kodori gorge",1993,1996,,no,2025
-area/artsvashen,artsvashen,Artsvashen (Bashkend),whole,settled,AZ,Azerbaijan,1992,2001,,no,2025
 AM,azerbaijani-held-armenian-border-areas,Border heights inside Armenia held by Azerbaijan since 2021-2022,part,unsettled,AZ,Azerbaijan,2021,,2,no,2025
 area/crimea,crimea,Crimea and Sevastopol,whole,settled,RU,Russia,2014,2017,,yes,2025
 UA,donetsk-occupied,Russian-occupied Donetsk Oblast,part,unsettled,RU,"Russia and its Donetsk People's Republic administration, in part of the oblast (around 55% by June 2022)",2014,,0,yes,2025
 area/east-jerusalem,east-jerusalem,East Jerusalem,whole,settled,IL,Israel,1967,1999,,yes,2025
-area/ghajar,ghajar,Ghajar (northern part),whole,settled,IL,Israel (the whole village and adjacent land across the Blue Line),2006,2009,,yes,2025
+LB,ghajar,Ghajar (northern part),part,settled,IL,Israel (the whole village and adjacent land across the Blue Line),2006,2009,,yes,2025
 area/golan-heights,golan-heights,Golan Heights,whole,settled,IL,"Israel (the territory it holds was under military administration until 1981, when Israeli law was applied to it)",1967,1970,,yes,2025
 SY,israeli-held-southern-syria,Israeli-held positions in southern Syria beyond the 1974 zone (incl. Mount Hermon summit),part,unsettled,IL,Israel,2024,,0,yes,2025
 LB,israeli-posts-south-lebanon,Israeli-held points in south Lebanon,part,unsettled,IL,Israel (its forces prohibit expelled Lebanese civilians from returning),2025,,0,yes,2025

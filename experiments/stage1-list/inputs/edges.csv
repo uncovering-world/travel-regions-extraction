@@ -18,7 +18,6 @@ demchok,data/custom-geometries: demchok
 demchok-china,the Line of Actual Control and the claim line of India; not drawn yet
 east-jerusalem,data/custom-geometries: east-jerusalem
 essequibo,data/custom-geometries: essequibo
-ghajar,data/custom-geometries: ghajar
 gilgit-baltistan,GADM Z06.6_1
 golan-heights,"GADM ISR.1_1; data/custom-geometries: shebaa-farms, golan-heights-north"
 gornja-siga,data/custom-geometries: gornja-siga
@@ -57,3 +56,8 @@ transnistria,GADM MDA.36_1 MDA.4_1
 tunbs,GADM IRN.11.7_1 IRN.11.12_1
 undof-zone,data/custom-geometries: undof-zone
 western-sahara-moroccan-controlled,data/custom-geometries: western-sahara-moroccan-controlled
+al-fashaga,data/custom-geometries: al-fashaga
+ivangorod,data/custom-geometries: ivangorod
+petserimaa,data/custom-geometries: petserimaa
+fourteen-mile-area,data/custom-geometries: fourteen-mile-area
+sool-sanaag-cayn,GADM SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1

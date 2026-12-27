@@ -27,7 +27,8 @@ doi-lang,Doi Lang,line_position,,MM,a claim is recorded but Natural Earth does n
 durand-line,Durand Line,paper_claim,,AF,a claim is recorded but Natural Earth does not separate it
 eastern-ossetia-claim,"Truso Gorge, Ghuda Gorge and Kobi Plateau",paper_claim,,area/south-ossetia,a claim is recorded but Natural Earth does not separate it
 essequibo,Guayana Esequiba (Guyana west of the Essequibo River),paper_claim,,VE,a claim is recorded but Natural Earth does not separate it
-estonia-russia-border,Ivangorod (Jaanilinn) and Pechory district (Petserimaa),paper_claim,,EE,a claim is recorded but Natural Earth does not separate it
+ivangorod,Ivangorod and the land east of the Narva,paper_claim,,EE RU,a claim is recorded but Natural Earth does not separate it
+petserimaa,Pechory district (Petserimaa),paper_claim,,EE RU,a claim is recorded but Natural Earth does not separate it
 ethiopia-somalia-provisional-line,Ethiopia-Somalia provisional administrative line,no_agreed_boundary,,ET SO,a claim is recorded but Natural Earth does not separate it
 falkland-islands,Falkland Islands (Malvinas),paper_claim,,AR,a claim is recorded but Natural Earth does not separate it
 gazakh-exclaves,"Barkhudarli, Sofulu and Yukhari Askipara",occupied_or_annexed,,AZ,a claim is recorded but Natural Earth does not separate it
@@ -112,7 +113,8 @@ sir-creek,Sir Creek,line_position,,IN PK,a claim is recorded but Natural Earth d
 sool-sanaag-cayn,"Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",paper_claim,,area/somaliland,a claim is recorded but Natural Earth does not separate it
 south-georgia-south-sandwich,South Georgia and the South Sandwich Islands,paper_claim,,AR,a claim is recorded but Natural Earth does not separate it
 strovilia,Strovilia checkpoint area,line_position,,CY,a claim is recorded but Natural Earth does not separate it
-sudan-south-sudan-other-border-areas,"14-Mile Area, Jodha, Kaka, Jebel Megeinis, Bebnis",line_position,,SD SS,a claim is recorded but Natural Earth does not separate it
+fourteen-mile-area,14-Mile Area,line_position,,SD SS,a claim is recorded but Natural Earth does not separate it
+sudan-south-sudan-other-places,"Jodha, Kaka, Jebel Megeinis, Bebnis",line_position,,SD SS,a claim is recorded but Natural Earth does not separate it
 suleyman-shah-tomb,Tomb of Suleyman Shah,lease_or_base,,SY,a claim is recorded but Natural Earth does not separate it
 susta,Susta,line_position,,IN,a claim is recorded but Natural Earth does not separate it
 sveta-gera,Sveta Gera (Trdinov vrh) barracks,line_position,,HR,a claim is recorded but Natural Earth does not separate it

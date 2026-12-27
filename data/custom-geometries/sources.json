@@ -28,19 +28,6 @@
    "licence": "public domain (https://www.naturalearthdata.com/about/terms-of-use/)",
    "retrieved": "2026-10-04"
   },
-  "cod-ab-yem": {
-   "kind": "geojson-zip",
-   "cache_file": "yem_admin_boundaries_2026-12-18.geojson.zip",
-   "sha256": "bf74256250bc6daf1a37de2fe7422c0a3d4a8a3e73aa24bca36eed1511b73d07",
-   "publisher": "Central Statistical Organization (CSO) of Yemen, via OCHA's COD-AB on HDX (dataset cod-ab-yem)",
-   "version": "COD-AB Yemen, edition of 2026-12-18 (version 1, valid_from 2019-11-22)",
-   "licence": "CC BY-IGO (HDX license_title)",
-   "retrieved": "2026-12-23",
-   "hdx": {
-    "dataset": "cod-ab-yem",
-    "file": "yem_admin_boundaries.geojson.zip"
-   }
-  },
   "osm-2026-10-04": {
    "kind": "osm-overpass",
    "endpoints": [
@@ -219,6 +206,62 @@
    "version": "OpenStreetMap as of 2026-12-22T00:00:00Z",
    "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
    "retrieved": "2026-12-23"
+  },
+  "osm-2026-12-26-rivers": {
+   "kind": "osm-overpass",
+   "endpoints": [
+    "https://overpass-api.de/api/interpreter"
+   ],
+   "date": "2026-12-26T00:00:00Z",
+   "elements": {
+    "way": [
+     29205328,
+     31423640,
+     210340193,
+     228695155,
+     228695156,
+     251280082,
+     251280083,
+     308813548,
+     509058728,
+     509058732,
+     699290900,
+     753188463,
+     753188464,
+     753188465,
+     753188466,
+     764281749,
+     764281750,
+     764281751,
+     817576779
+    ]
+   },
+   "cache_file": "osm_rivers_2026-12-26T000000Z.json",
+   "sha256": "d85863f11ce29d7192b5074d91f8f5f46455f621159995cbd9016b8d10ee6b46",
+   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header and each element's last contributor are dropped)",
+   "publisher": "OpenStreetMap contributors (Overpass API attic query)",
+   "version": "OpenStreetMap as of 2026-12-26T00:00:00Z",
+   "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+   "retrieved": "2026-12-27"
+  },
+  "ohm-2026-12-26": {
+   "kind": "osm-overpass",
+   "endpoints": [
+    "https://overpass-api.openhistoricalmap.org/api/interpreter"
+   ],
+   "date": "2026-12-26T00:00:00Z",
+   "elements": {
+    "relation": [
+     2801387
+    ]
+   },
+   "cache_file": "ohm_2026-12-26T000000Z.json",
+   "sha256": "39e1fe08426ce7dca2d85f29cde47dcf7644ba0a2057b3517920b63b630fff5a",
+   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header and each element's last contributor are dropped)",
+   "publisher": "OpenHistoricalMap contributors (Overpass API attic query)",
+   "version": "OpenHistoricalMap as of 2026-12-26T00:00:00Z",
+   "licence": "CC0 1.0 (https://www.openhistoricalmap.org/copyright)",
+   "retrieved": "2026-12-27"
   }
  },
  "places": [
@@ -305,8 +348,8 @@
   },
   {
    "place": "artsvashen",
-   "region": "area/artsvashen",
-   "donors": "AZ AM",
+   "region": "AZ",
+   "donors": "AM",
    "rank": 2,
    "whose_line": "the US State Department's international boundaries (World Polygons 11.4)",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -337,7 +380,7 @@
     ]
    },
    "file": "artsvashen.geojson",
-   "notes": "Held by Azerbaijan since August 1992; Armenia claims it. GADM puts the land in Azerbaijan's Gadabay and its own Artsvashen part overlaps the State Department's outline by only 7 of 38 km²; Armenia's own COD-AB boundary has no exclave. OSM relation 10853047 (Chambarak community) agrees with this outline (37.4 km² overlap).",
+   "notes": "Since the edition of 2026 no territory of its own: nobody lives there (register fact artsvashen / inhabited), so the land is drawn with its holder. Held by Azerbaijan since August 1992; Armenia claims it. GADM puts the land in Azerbaijan's Gadabay and its own Artsvashen part overlaps the State Department's outline by only 7 of 38 km²; Armenia's own COD-AB boundary has no exclave. OSM relation 10853047 (Chambarak community) agrees with this outline (37.4 km² overlap).",
    "remnants_to": "AM>AZ"
   },
   {
@@ -863,54 +906,6 @@
    "file": "gazakh-exclaves.geojson",
    "notes": "Held by Armenia since 1992; Azerbaijan claims them. Sofulu lies inside the Barkhudarli exclave, so there are two polygons. GADM's exclave parts overlap these outlines by only 6-7 km² each. A special place, not a territory of its own; whose land it is drawn with: R070 (D090).",
    "remnants_to": "AZ>AM"
-  },
-  {
-   "place": "ghajar",
-   "region": "area/ghajar",
-   "donors": "LB area/golan-heights",
-   "rank": 3,
-   "whose_line": "OSM mappers (Ghajar local council, from Israel's Ministry of Interior) cut by the US State Department's Israel-Lebanon line",
-   "publisher": "OpenStreetMap contributors; US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
-   "source_url": "https://www.openstreetmap.org/relation/1377972",
-   "version_or_date": "snapshot 2026-10-04T06:57:51Z (Overpass attic query); relation 1377972 v35",
-   "licence": "ODbL 1.0; US government work",
-   "input": "osm-2026-10-04-claims",
-   "feature_id": "relation 1377972",
-   "select": {
-    "elements": [
-     [
-      "relation",
-      1377972,
-      35
-     ]
-    ],
-    "attributes": [
-     "name",
-     "name:en",
-     "boundary",
-     "admin_level",
-     "place",
-     "claimed_by",
-     "controlled_by",
-     "disputed_by",
-     "source",
-     "ne_id"
-    ],
-    "intersect_with": {
-     "input": "dos-worldpolygons-11.4",
-     "layer": "DoS_WP_11_4",
-     "fids": [
-      170
-     ],
-     "attributes": [
-      "WP_Name",
-      "GENC_3"
-     ]
-    }
-   },
-   "file": "ghajar.geojson",
-   "notes": "The part of the village north of the State Department's Israel-Lebanon line (taken as the Lebanese side), which Israel holds and Lebanon claims; the Blue Line itself is not published as data, and Lebanon's COD-AB puts the whole village in Lebanon. GADM puts the village in its 'Chebaa Farms' unit.",
-   "remnants_to": ""
   },
   {
    "place": "glorioso-islands",
@@ -2019,10 +2014,16 @@
      "disputed_by",
      "source",
      "ne_id"
+    ],
+    "without_box": [
+     47.9,
+     7.9,
+     49.2,
+     9.0
     ]
    },
    "file": "somaliland.geojson",
-   "notes": "No dataset of Somaliland's own line found. Candidate not used: the union of Somalia's five north-western 1984 regions in HDX COD-AB Somalia (Awdal, Woqooyi Galbeed, Togdheer, Sool, Sanaag), because Somalia states no Somaliland line and the union is a construction. Register: Somaliland lost a significant eastern part to SSC-Khatumo (sool-sanaag-cayn); this outline does not show that.",
+   "notes": "No dataset of Somaliland's own line found. Candidate not used: the union of Somalia's five north-western 1984 regions in HDX COD-AB Somalia (Awdal, Woqooyi Galbeed, Togdheer, Sool, Sanaag), because Somalia states no Somaliland line and the union is a construction. Register: Somaliland lost a significant eastern part to SSC-Khatumo (sool-sanaag-cayn); this outline does not show that. The corner east of Las Anod, which the map still gives to Somaliland, is left out: forces that stand with Somalia hold it (sool-boocame).",
    "remnants_to": ""
   },
   {
@@ -2190,37 +2191,6 @@
    },
    "file": "western-sahara-moroccan-controlled.geojson",
    "notes": "The stated outline is the berm (register). No polygon of the Moroccan-controlled part found: HDX COD-AB Morocco and OSM's Moroccan regions cover the whole territory (Morocco's claim), DoS has no separate polygon. OSM has the SADR-held part (relation 5441968) and the berm as a line (13562307); Western Sahara minus SADR (relations 2559126 − 5441968) is a construction, not used.",
-   "remnants_to": ""
-  },
-  {
-   "place": "ye-socotra",
-   "region": "rule/ye-socotra",
-   "donors": "YE",
-   "rank": 1,
-   "whose_line": "Yemen's official governorate of Socotra (adm1 YEM.022)",
-   "publisher": "Central Statistical Organization (CSO) of Yemen, via OCHA's COD-AB on HDX (cod-ab-yem)",
-   "source_url": "https://data.humdata.org/dataset/cod-ab-yem",
-   "version_or_date": "COD-AB Yemen, edition of 2026-12-18; read 2026-12-23",
-   "feature_id": "yem_admin1.geojson adm1_pcode YEM.022",
-   "licence": "CC BY-IGO",
-   "input": "cod-ab-yem",
-   "select": {
-    "member": "yem_admin1.geojson",
-    "property": "adm1_pcode",
-    "values": [
-     "YEM.022"
-    ],
-    "attributes": [
-     "adm1_name",
-     "adm1_name1",
-     "adm1_pcode",
-     "valid_from",
-     "version",
-     "area_sqkm"
-    ]
-   },
-   "file": "ye-socotra.geojson",
-   "notes": "Replaces the planned OSM relation 5486640. Not a dispute: the outline of the governorate whose entry rule makes the region.",
    "remnants_to": ""
   },
   {
@@ -2450,7 +2420,7 @@
    "remnants_to": "SB>PG"
   },
   {
-   "place": "coco-islands",
+   "place": "preparis",
    "region": "MM",
    "donors": "rule/in-andaman-nicobar",
    "rank": 2,
@@ -2477,30 +2447,6 @@
     ],
     "part_at": [
      [
-      93.22468,
-      13.99093
-     ],
-     [
-      93.35796,
-      14.19098
-     ],
-     [
-      93.36524,
-      14.05136
-     ],
-     [
-      93.36654,
-      14.18638
-     ],
-     [
-      93.36906,
-      14.10761
-     ],
-     [
-      93.38222,
-      14.12818
-     ],
-     [
       93.5502,
       14.78607
      ],
@@ -2522,8 +2468,8 @@
      ]
     ]
    },
-   "file": "coco-islands.geojson",
-   "notes": "The Coco Islands and Preparis, Myanmar. GADM 4.1 files the land under IN; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "file": "preparis.geojson",
+   "notes": "Preparis, Myanmar; the Coco Islands south of it have an entry rule of their own (mm-coco-islands). GADM 4.1 files the land under IN; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
    "remnants_to": "rule/in-andaman-nicobar>MM"
   },
   {
@@ -4084,6 +4030,1217 @@
    },
    "file": "kwajalein-leased-islands.geojson",
    "notes": "The eleven islands leased to the United States, named in https://en.wikipedia.org/w/index.php?title=Kwajalein_Atoll&oldid=1389426284 (read 2026-12-26) and matched by position with OpenStreetMap's place names (Legan is Ambo there, the island's Marshallese name in the same article). The agreement's own list, Annex A of the Military Use and Operating Rights Agreement of 2003, could not be opened: state.gov refuses programs.",
+   "remnants_to": ""
+  },
+  {
+   "place": "mm-coco-islands",
+   "region": "rule/mm-coco-islands",
+   "donors": "rule/in-andaman-nicobar",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-27",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 45 (Burma)",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     45
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      93.22468,
+      13.99093
+     ],
+     [
+      93.35796,
+      14.19098
+     ],
+     [
+      93.36524,
+      14.05136
+     ],
+     [
+      93.36654,
+      14.18638
+     ],
+     [
+      93.36906,
+      14.10761
+     ],
+     [
+      93.38222,
+      14.12818
+     ]
+    ]
+   },
+   "file": "mm-coco-islands.geojson",
+   "notes": "Great Coco, Little Coco and the islets beside them. GADM 4.1 files the land under IN; the State Department's polygon of the country and Natural Earth's nearest land put it in Myanmar.",
+   "remnants_to": "rule/in-andaman-nicobar>MM"
+  },
+  {
+   "place": "ir-kharg",
+   "region": "rule/ir-kharg",
+   "donors": "IR",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-27",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 139 (Iran)",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     139
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      50.31,
+      29.245
+     ],
+     [
+      50.327228,
+      29.267139
+     ]
+    ]
+   },
+   "file": "ir-kharg.geojson",
+   "notes": "Kharg and the islet at its shore; Kharku, the island north of it, is not named by the sources of the entry rule and stays with Iran.",
+   "remnants_to": ""
+  },
+  {
+   "place": "it-gorgona",
+   "region": "rule/it-gorgona",
+   "donors": "IT",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-27",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 144 (Italy)",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     144
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      9.88936,
+      43.427492
+     ],
+     [
+      9.898879,
+      43.429389
+     ]
+    ]
+   },
+   "file": "it-gorgona.geojson",
+   "notes": "The island and the rock beside it.",
+   "remnants_to": ""
+  },
+  {
+   "place": "er-dahlak",
+   "region": "rule/er-dahlak",
+   "donors": "ER",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-27",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 92 (Eritrea)",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     92
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "part_at": [
+     [
+      39.794191,
+      15.770912
+     ],
+     [
+      39.796375,
+      15.777796
+     ],
+     [
+      39.757876,
+      15.785226
+     ],
+     [
+      39.578592,
+      15.904837
+     ],
+     [
+      39.637684,
+      15.911623
+     ],
+     [
+      39.537562,
+      15.947312
+     ],
+     [
+      39.604602,
+      15.94852
+     ],
+     [
+      39.674878,
+      16.015364
+     ],
+     [
+      39.663256,
+      16.018969
+     ],
+     [
+      39.440874,
+      16.033142
+     ],
+     [
+      39.765616,
+      16.045673
+     ],
+     [
+      39.764954,
+      16.049701
+     ],
+     [
+      39.610849,
+      16.072277
+     ],
+     [
+      39.484383,
+      16.085304
+     ],
+     [
+      39.596588,
+      16.094246
+     ],
+     [
+      39.472417,
+      16.095493
+     ],
+     [
+      39.45316,
+      16.102283
+     ],
+     [
+      39.586493,
+      16.10707
+     ],
+     [
+      39.742895,
+      16.143788
+     ],
+     [
+      39.448959,
+      16.154786
+     ],
+     [
+      39.440848,
+      16.16382
+     ],
+     [
+      39.428001,
+      16.184071
+     ],
+     [
+      39.774016,
+      16.210001
+     ],
+     [
+      39.7532,
+      16.300256
+     ],
+     [
+      39.741264,
+      16.300301
+     ],
+     [
+      39.741832,
+      16.309446
+     ],
+     [
+      39.739334,
+      16.313233
+     ],
+     [
+      39.753935,
+      16.316411
+     ],
+     [
+      39.813347,
+      16.321968
+     ],
+     [
+      39.548521,
+      16.346311
+     ],
+     [
+      39.500263,
+      16.465445
+     ],
+     [
+      39.668677,
+      16.478975
+     ],
+     [
+      39.317574,
+      16.504038
+     ],
+     [
+      39.770991,
+      16.524969
+     ],
+     [
+      39.323422,
+      16.613989
+     ],
+     [
+      40.000203,
+      15.539848
+     ],
+     [
+      40.032726,
+      15.578909
+     ],
+     [
+      40.030866,
+      15.579175
+     ],
+     [
+      40.028334,
+      15.583509
+     ],
+     [
+      40.025906,
+      15.588986
+     ],
+     [
+      40.028068,
+      15.591041
+     ],
+     [
+      40.017651,
+      15.594305
+     ],
+     [
+      40.008121,
+      15.597632
+     ],
+     [
+      39.952198,
+      15.625539
+     ],
+     [
+      40.021184,
+      15.642691
+     ],
+     [
+      39.910529,
+      15.702977
+     ],
+     [
+      39.957883,
+      15.709435
+     ],
+     [
+      39.938612,
+      15.711191
+     ],
+     [
+      39.90372,
+      15.716383
+     ],
+     [
+      39.928454,
+      15.718347
+     ],
+     [
+      40.028206,
+      15.719334
+     ],
+     [
+      39.883794,
+      15.725673
+     ],
+     [
+      39.908508,
+      15.822362
+     ],
+     [
+      39.918256,
+      15.833035
+     ],
+     [
+      39.838902,
+      15.852564
+     ],
+     [
+      39.935731,
+      15.902953
+     ],
+     [
+      39.895882,
+      15.903352
+     ],
+     [
+      39.87587,
+      15.908881
+     ],
+     [
+      39.899537,
+      15.915569
+     ],
+     [
+      39.871583,
+      15.932852
+     ],
+     [
+      40.017578,
+      15.939151
+     ],
+     [
+      40.018787,
+      15.940036
+     ],
+     [
+      39.945524,
+      15.974848
+     ],
+     [
+      39.8325,
+      15.995923
+     ],
+     [
+      39.923118,
+      16.002615
+     ],
+     [
+      39.846619,
+      16.003764
+     ],
+     [
+      39.857954,
+      16.015422
+     ],
+     [
+      39.844378,
+      16.032666
+     ],
+     [
+      39.97334,
+      16.048603
+     ],
+     [
+      39.889459,
+      16.054642
+     ],
+     [
+      39.97712,
+      16.05936
+     ],
+     [
+      39.984458,
+      16.09488
+     ],
+     [
+      39.855652,
+      16.133359
+     ],
+     [
+      39.968095,
+      16.144577
+     ],
+     [
+      39.97414,
+      16.172854
+     ],
+     [
+      39.939387,
+      16.174054
+     ],
+     [
+      40.014863,
+      16.212826
+     ],
+     [
+      39.820451,
+      16.30677
+     ],
+     [
+      39.897384,
+      16.318012
+     ],
+     [
+      39.829903,
+      16.340459
+     ],
+     [
+      40.167853,
+      15.560458
+     ],
+     [
+      40.169908,
+      15.562123
+     ],
+     [
+      40.161489,
+      15.562422
+     ],
+     [
+      40.10283,
+      15.566976
+     ],
+     [
+      40.073354,
+      15.571757
+     ],
+     [
+      40.041576,
+      15.573952
+     ],
+     [
+      40.038714,
+      15.576088
+     ],
+     [
+      40.086206,
+      15.724159
+     ],
+     [
+      40.160789,
+      15.742057
+     ],
+     [
+      40.157494,
+      15.744232
+     ],
+     [
+      40.154752,
+      15.747689
+     ],
+     [
+      40.164182,
+      15.747922
+     ],
+     [
+      40.153645,
+      15.758646
+     ],
+     [
+      40.107945,
+      15.792459
+     ],
+     [
+      40.087141,
+      15.793159
+     ],
+     [
+      40.111663,
+      15.797752
+     ],
+     [
+      40.106198,
+      15.798472
+     ],
+     [
+      40.110477,
+      15.804664
+     ],
+     [
+      40.111341,
+      15.805758
+     ],
+     [
+      40.207613,
+      15.838576
+     ],
+     [
+      40.190228,
+      15.845461
+     ],
+     [
+      40.122916,
+      15.861566
+     ],
+     [
+      40.085989,
+      15.888451
+     ],
+     [
+      40.183489,
+      15.904559
+     ],
+     [
+      40.162904,
+      15.943188
+     ],
+     [
+      40.048085,
+      15.948343
+     ],
+     [
+      40.198589,
+      15.979828
+     ],
+     [
+      40.19992,
+      16.030837
+     ],
+     [
+      40.203671,
+      16.03311
+     ],
+     [
+      40.209869,
+      16.040774
+     ],
+     [
+      40.059918,
+      16.082061
+     ],
+     [
+      40.033857,
+      16.167991
+     ],
+     [
+      40.076206,
+      16.183945
+     ],
+     [
+      40.073615,
+      16.202861
+     ],
+     [
+      40.074761,
+      16.204213
+     ],
+     [
+      40.168658,
+      16.22595
+     ],
+     [
+      40.082951,
+      16.337141
+     ],
+     [
+      40.084001,
+      16.431523
+     ],
+     [
+      40.090896,
+      16.476513
+     ],
+     [
+      40.182066,
+      16.486784
+     ],
+     [
+      40.159303,
+      16.513727
+     ],
+     [
+      40.042009,
+      16.531441
+     ],
+     [
+      40.397065,
+      15.470639
+     ],
+     [
+      40.394789,
+      15.471941
+     ],
+     [
+      40.470329,
+      15.47287
+     ],
+     [
+      40.340378,
+      15.480069
+     ],
+     [
+      40.355509,
+      15.487074
+     ],
+     [
+      40.431707,
+      15.577063
+     ],
+     [
+      40.42786,
+      15.598163
+     ],
+     [
+      40.467545,
+      15.606982
+     ],
+     [
+      40.221813,
+      15.703653
+     ],
+     [
+      40.474389,
+      15.705268
+     ],
+     [
+      40.394063,
+      15.705252
+     ],
+     [
+      40.319446,
+      15.745886
+     ],
+     [
+      40.494015,
+      15.754496
+     ],
+     [
+      40.466044,
+      15.757534
+     ],
+     [
+      40.475324,
+      15.758731
+     ],
+     [
+      40.435877,
+      15.782705
+     ],
+     [
+      40.450561,
+      15.787752
+     ],
+     [
+      40.269502,
+      15.814228
+     ],
+     [
+      40.367459,
+      15.815077
+     ],
+     [
+      40.294428,
+      15.854764
+     ],
+     [
+      40.350554,
+      15.879549
+     ],
+     [
+      40.241923,
+      15.884601
+     ],
+     [
+      40.371438,
+      15.891824
+     ],
+     [
+      40.235253,
+      15.917993
+     ],
+     [
+      40.256292,
+      15.924199
+     ],
+     [
+      40.291074,
+      15.992337
+     ],
+     [
+      40.218873,
+      16.257908
+     ],
+     [
+      40.230811,
+      16.328928
+     ],
+     [
+      40.239337,
+      16.338154
+     ],
+     [
+      40.646969,
+      15.38388
+     ],
+     [
+      40.724549,
+      15.436137
+     ],
+     [
+      40.750399,
+      15.486959
+     ],
+     [
+      40.860836,
+      15.491787
+     ],
+     [
+      40.866066,
+      15.501867
+     ],
+     [
+      40.808186,
+      15.507076
+     ],
+     [
+      40.509232,
+      15.528293
+     ],
+     [
+      40.820484,
+      15.562438
+     ],
+     [
+      40.796692,
+      15.568591
+     ],
+     [
+      40.629702,
+      15.595798
+     ],
+     [
+      40.786848,
+      15.634199
+     ],
+     [
+      40.719032,
+      15.640355
+     ],
+     [
+      40.717715,
+      15.652459
+     ],
+     [
+      40.636491,
+      15.666854
+     ],
+     [
+      40.779753,
+      15.694451
+     ],
+     [
+      40.651882,
+      15.71154
+     ],
+     [
+      40.678282,
+      15.713781
+     ],
+     [
+      40.563347,
+      15.724974
+     ],
+     [
+      40.75064,
+      15.739665
+     ],
+     [
+      40.689222,
+      15.8088
+     ],
+     [
+      40.693135,
+      15.82869
+     ],
+     [
+      40.562689,
+      15.835232
+     ],
+     [
+      40.502751,
+      15.853182
+     ],
+     [
+      40.602565,
+      15.882972
+     ],
+     [
+      40.559635,
+      15.901442
+     ]
+    ]
+   },
+   "file": "er-dahlak.geojson",
+   "notes": "The islands of the State Department's coast that touch GADM's unit Dahlak (ERI.2.9_1), the subregion of that name. No source of the entry rule lists the islands.",
+   "remnants_to": ""
+  },
+  {
+   "place": "mm-mergui",
+   "region": "rule/mm-mergui",
+   "donors": "MM",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-27",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 45 (Burma)",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     45
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "parts_in": [
+     97.0,
+     9.65,
+     98.95,
+     13.45
+    ]
+   },
+   "file": "mm-mergui.geojson",
+   "notes": "All islands of Myanmar off the coast of Tanintharyi between 9.65 and 13.45 degrees north. No source says which islands near the shore belong to the archipelago, nor which are free of the permit for day trips.",
+   "remnants_to": ""
+  },
+  {
+   "place": "al-fashaga",
+   "region": "area/al-fashaga",
+   "donors": "SD",
+   "rank": 3,
+   "whose_line": "Ethiopia, which claims the land up to the Atbarah and the Setit (Tekezé); the rivers as drawn by OpenStreetMap mappers",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/way/29205328",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query)",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-26-rivers",
+   "feature_id": "ways 29205328, 308813548, 753188463, 753188464, 753188466, 753188465, 31423640, 699290900",
+   "select": {
+    "elements": [
+     [
+      "way",
+      29205328,
+      28
+     ],
+     [
+      "way",
+      308813548,
+      12
+     ],
+     [
+      "way",
+      753188463,
+      2
+     ],
+     [
+      "way",
+      753188464,
+      2
+     ],
+     [
+      "way",
+      753188466,
+      7
+     ],
+     [
+      "way",
+      753188465,
+      3
+     ],
+     [
+      "way",
+      31423640,
+      32
+     ],
+     [
+      "way",
+      699290900,
+      7
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "waterway"
+    ],
+    "river_ring": {
+     "prolong_deg": 0.02,
+     "close_through": [
+      [
+       36.9,
+       14.2
+      ],
+      [
+       36.9,
+       12.9
+      ],
+      [
+       36.3,
+       12.9
+      ]
+     ]
+    }
+   },
+   "file": "al-fashaga.geojson",
+   "notes": "The land between the two rivers and the border as GADM draws it, which is Sudan's line. Ethiopia's claim up to the rivers: https://en.wikipedia.org/w/index.php?title=Ethiopia%E2%80%93Sudan_border&oldid=1392136245. Sudan's locality of the same name reaches west of the Atbarah and is another land.",
+   "remnants_to": ""
+  },
+  {
+   "place": "fourteen-mile-area",
+   "region": "area/fourteen-mile-area",
+   "donors": "SD",
+   "rank": 3,
+   "whose_line": "South Sudan, which holds the land up to the river Kiir (Bahr el-Arab); the river as drawn by OpenStreetMap mappers",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/way/210340193",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query)",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-26-rivers",
+   "feature_id": "ways 817576779, 764281751, 764281750, 764281749, 210340193, 228695155, 228695156, 509058732, 509058728, 251280082, 251280083",
+   "select": {
+    "elements": [
+     [
+      "way",
+      817576779,
+      1
+     ],
+     [
+      "way",
+      764281751,
+      2
+     ],
+     [
+      "way",
+      764281750,
+      4
+     ],
+     [
+      "way",
+      764281749,
+      3
+     ],
+     [
+      "way",
+      210340193,
+      8
+     ],
+     [
+      "way",
+      228695155,
+      10
+     ],
+     [
+      "way",
+      228695156,
+      8
+     ],
+     [
+      "way",
+      509058732,
+      2
+     ],
+     [
+      "way",
+      509058728,
+      2
+     ],
+     [
+      "way",
+      251280082,
+      4
+     ],
+     [
+      "way",
+      251280083,
+      13
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "waterway"
+    ],
+    "river_ring": {
+     "prolong_deg": 0,
+     "close_through": [
+      [
+       27.8289,
+       9.77
+      ],
+      [
+       27.8289,
+       9.3
+      ],
+      [
+       25.4,
+       9.3
+      ]
+     ]
+    }
+   },
+   "file": "fourteen-mile-area.geojson",
+   "notes": "The land between the river and the line 14 miles south of it, which GADM draws as the border. It ends in the east at the Abyei Area, in the west where the river comes to that line. Both lines: Small Arms Survey, HSBA Working Paper 34 (2014).",
+   "remnants_to": ""
+  },
+  {
+   "place": "ivangorod",
+   "region": "area/ivangorod",
+   "donors": "RU",
+   "rank": 3,
+   "whose_line": "Estonia, which invokes the border of the Treaty of Tartu of 1920; the line as drawn by OpenHistoricalMap mappers",
+   "publisher": "OpenHistoricalMap contributors",
+   "source_url": "https://www.openhistoricalmap.org/relation/2801387",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); relation 2801387 v30 (2026-09-15T22:38:52Z)",
+   "licence": "CC0 1.0",
+   "input": "ohm-2026-12-26",
+   "feature_id": "relation 2801387 v30 (Estonia, 1918-02-24 to 1940-07-21)",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      2801387,
+      30
+     ]
+    ],
+    "attributes": [
+     "name:en",
+     "boundary",
+     "admin_level",
+     "start_date",
+     "end_date"
+    ],
+    "box": [
+     27.4,
+     58.9,
+     28.6,
+     59.8
+    ]
+   },
+   "file": "ivangorod.geojson",
+   "notes": "East of the Narva, from the Gulf of Finland southwards. Only what lies in Russia is taken. The mappers name no source for the line; compared with Article 3 of the treaty (https://en.wikisource.org/wiki/Treaty_of_Peace_between_Russia_and_Estonia) it passes the villages it names on the side the treaty says or within 1.6 km of it.",
+   "remnants_to": ""
+  },
+  {
+   "place": "petserimaa",
+   "region": "area/petserimaa",
+   "donors": "RU",
+   "rank": 3,
+   "whose_line": "Estonia, which invokes the border of the Treaty of Tartu of 1920; the line as drawn by OpenHistoricalMap mappers",
+   "publisher": "OpenHistoricalMap contributors",
+   "source_url": "https://www.openhistoricalmap.org/relation/2801387",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); relation 2801387 v30 (2026-09-15T22:38:52Z)",
+   "licence": "CC0 1.0",
+   "input": "ohm-2026-12-26",
+   "feature_id": "relation 2801387 v30 (Estonia, 1918-02-24 to 1940-07-21)",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      2801387,
+      30
+     ]
+    ],
+    "attributes": [
+     "name:en",
+     "boundary",
+     "admin_level",
+     "start_date",
+     "end_date"
+    ],
+    "box": [
+     27.0,
+     57.3,
+     28.6,
+     58.15
+    ]
+   },
+   "file": "petserimaa.geojson",
+   "notes": "The former county of Petseri as far as Russia holds it, with Pechory and Izborsk. Only what lies in Russia is taken. The mappers name no source for the line; compared with Article 3 of the treaty (https://en.wikisource.org/wiki/Treaty_of_Peace_between_Russia_and_Estonia) it passes the villages it names on the side the treaty says or within 1.6 km of it.",
+   "remnants_to": ""
+  },
+  {
+   "place": "sool-boocame",
+   "region": "area/sool-sanaag-cayn",
+   "donors": "SO",
+   "rank": 3,
+   "whose_line": "OpenStreetMap mappers: the south-eastern corner of the land Somaliland claims",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/relation/3586169",
+   "version_or_date": "snapshot 2026-10-04T06:57:51Z (Overpass attic query); relation 3586169 v72 (2026-03-21T21:12:06Z)",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-10-04",
+   "feature_id": "relation 3586169",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      3586169,
+      72
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level",
+     "place",
+     "claimed_by",
+     "controlled_by",
+     "disputed_by",
+     "source",
+     "ne_id"
+    ],
+    "box": [
+     47.9,
+     7.9,
+     49.2,
+     9.0
+    ]
+   },
+   "file": "sool-boocame.geojson",
+   "notes": "The corner of Sool around Boocame that GADM files in Garoowe, a district of Puntland. The EUAA's report puts it under forces that stand with Somalia, some of them with the North Eastern State, some with Puntland (https://www.euaa.europa.eu/somalia-security-situation/271-sool, map of 31 March 2026, read 2026-12-27). The rest of the territory is districts of GADM.",
    "remnants_to": ""
   }
  ]

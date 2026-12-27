@@ -314,7 +314,8 @@ def read_osm(path: Path, sel: dict) -> list:
         tags = e.get("tags", {})
         attrs = {"osm": f"{etype}/{eid}", "version": e["version"], "timestamp": e["timestamp"],
                  **{k: tags[k] for k in sel.get("attributes", []) if k in tags}}
-        out.append((f"{etype} {eid} v{version}", attrs, osm_polygon(e), None))
+        drawn = LineString([(p["lon"], p["lat"]) for p in e["geometry"]]) if "river_ring" in sel else osm_polygon(e)
+        out.append((f"{etype} {eid} v{version}", attrs, drawn, None))
     return out
 
 
@@ -361,6 +362,18 @@ def read_document(path: Path, sel: dict, inputs: dict, paths: dict) -> list:
 # ---------------------------------------------------------------- build
 
 
+def prolonged(line, step: float) -> list:
+    """The line's points, with each end prolonged straight along its last segment by step degrees."""
+    c = list(line.coords)
+
+    def beyond(a, b):
+        dx, dy = a[0] - b[0], a[1] - b[1]
+        n = (dx * dx + dy * dy) ** 0.5
+        return (round(a[0] + dx / n * step, 7), round(a[1] + dy / n * step, 7))
+
+    return [beyond(c[0], c[1])] + c + [beyond(c[-1], c[-2])]
+
+
 def control_line(path: Path, sel: dict) -> tuple[dict, str]:
     """A line of control (D066) from the member ways of a pinned OSM relation, joined into one line; each end is
     prolonged straight along its last segment by prolong_deg so that the line crosses the substrate's own line."""
@@ -373,17 +386,30 @@ def control_line(path: Path, sel: dict) -> tuple[dict, str]:
     line = linemerge([LineString([(p["lon"], p["lat"]) for p in members[w]["geometry"]]) for w in sel["control_line"]["ways"]])
     if line.geom_type != "LineString":
         raise SystemExit(f"{etype} {eid}: the control-line ways do not join into one line")
-    c, step = list(line.coords), sel["control_line"]["prolong_deg"]
-
-    def beyond(a, b):
-        dx, dy = a[0] - b[0], a[1] - b[1]
-        n = (dx * dx + dy * dy) ** 0.5
-        return (round(a[0] + dx / n * step, 7), round(a[1] + dy / n * step, 7))
-
-    line = LineString([beyond(c[0], c[1])] + c + [beyond(c[-1], c[-2])])
+    step = sel["control_line"]["prolong_deg"]
+    line = LineString(prolonged(line, step))
     ways = ", ".join(str(w) for w in sel["control_line"]["ways"])
     return mapping(line), (f"line of control (D066): ways {ways} of the relation joined into one line, each end prolonged "
                            f"by {step}° along its last segment; split the donors by it and keep the side with holder_point")
+
+
+def river_ring(path: Path, sel: dict) -> tuple[dict, str]:
+    """The land between a river and a border: the pinned OSM ways joined into one line, prolonged at both ends as a line
+    of control is, and closed through points that lie beyond the border. The consumer clips it to the donors, so the
+    border side of the outline is the donors' own border and the closing points draw nothing."""
+    ways = {e["id"]: e for e in json.loads(path.read_bytes())["elements"] if e["type"] == "way"}
+    for _, eid, version in sel["elements"]:
+        if ways[eid].get("version") != version:
+            raise SystemExit(f"OSM way {eid}: version {ways[eid].get('version')} in the input, pinned {version}")
+    line = linemerge([LineString([(p["lon"], p["lat"]) for p in ways[eid]["geometry"]]) for _, eid, _ in sel["elements"]])
+    if line.geom_type != "LineString":
+        raise SystemExit("the river's ways do not join into one line")
+    c, through = prolonged(line, sel["river_ring"]["prolong_deg"]), [tuple(q) for q in sel["river_ring"]["close_through"]]
+    ring = Polygon(c + through)
+    if not ring.is_valid:
+        raise SystemExit("the river and its closing points cross each other")
+    return mapping(ring), (f"the river's ways joined into one line, each end prolonged by {sel['river_ring']['prolong_deg']}° along "
+                           f"its last segment, closed beyond the border through {sel['river_ring']['close_through']}; clip to the donors")
 
 
 def build_place(place: dict, inputs: dict, paths: dict) -> bytes:
@@ -427,14 +453,25 @@ def build_place(place: dict, inputs: dict, paths: dict) -> bytes:
             raise SystemExit(f"{place['place']}: {len(parts)} parts contain the {len(points)} points")
         geometry = mapping(unary_union(parts))
         operation += f"; only the parts that contain the points {sel['part_at']}"
+    if "parts_in" in sel:
+        # only the islands of the source feature that lie wholly inside a box: an archipelago without a list of its own
+        whole = shape(geometry)
+        geometry = mapping(unary_union([g for g in getattr(whole, "geoms", [whole]) if shapely_box(*sel["parts_in"]).contains(g)]))
+        operation += f"; only the parts that lie wholly inside the box {sel['parts_in']}"
     if "box" in sel:
         # only the part of the source feature inside a box: a stretch of a country beside another outline of ours
         geometry = mapping(shape(geometry).intersection(shapely_box(*sel["box"])))
         operation += f"; only the part inside the box {sel['box']}"
+    if "without_box" in sel:
+        # the source feature without its part inside a box: a corner that belongs to another outline of ours
+        geometry = mapping(shape(geometry).difference(shapely_box(*sel["without_box"])))
+        operation += f"; without the part inside the box {sel['without_box']}"
     if "control_line" in sel:
         # D066: the land is divided by a line of control, not outlined: the file is that line, with a point on the
         # holder's side; the consumer splits the donors' substrate units by it and keeps the side with the point
         geometry, operation = control_line(path, sel)
+    if "river_ring" in sel:
+        geometry, operation = river_ring(path, sel)
     if shape(geometry).is_empty:
         raise SystemExit(f"{place['place']}: the outline is empty")
     geometry = json.loads(json.dumps(geometry))  # tuples -> lists
