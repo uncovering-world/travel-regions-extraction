@@ -1,0 +1,59 @@
+country,place,key,class,territory_in
+AU,Torres Strait Island Region,Torres Strait Island Region,2,run 1 or 2 only
+AZ,Nagorno-Karabakh,rule/az-karabakh-east-zangezur,1,edition
+BD,Bhasan Char,Bhasan Char,2,run 3
+BD,St. Martin's Island,rule/bd-saint-martins-island,2,edition
+CL,Easter Island,rule/cl-rapa-nui,1,edition
+CN,Hainan,rule/cn-hainan,1,edition
+CN,Tibet Autonomous Region,rule/cn-tibet,1,edition
+CO,San Andrés and Providencia,rule/co-san-andres,2,edition
+DE,Riems,Riems,2,run 3
+EC,Galápagos Islands,rule/ec-galapagos,1,edition
+ER,Central Region (Eritrea),rule/er-maekel,1,edition
+ER,Dahlak Archipelago,Dahlak Archipelago,2,run 1 or 2 only
+FM,Chuuk,rule/fm-chuuk,2,edition
+FM,Kosrae,rule/fm-kosrae,2,edition
+FM,Pohnpei,rule/fm-pohnpei,1,edition
+FM,Yap,rule/fm-yap,2,edition
+GG,Guernsey (island),Guernsey (island),1,run 3
+GR,Mount Athos,rule/gr-mount-athos,1,edition
+HK,Hei Ling Chau,Hei Ling Chau,2,run 3
+ID,Riau Islands,Riau Islands,1,run 1 or 2 only
+ID,Western New Guinea,Western New Guinea,1,run 1 or 2 only
+IN,Andaman and Nicobar Islands,Andaman and Nicobar Islands,1,run 1 or 2 only
+IN,Lakshadweep,rule/in-lakshadweep,2,edition
+IN,Manipur,rule/in-manipur,1,edition
+IN,Mizoram,rule/in-mizoram,1,edition
+IN,Nagaland,rule/in-nagaland,1,edition
+IN,North Sentinel Island,North Sentinel Island,2,run 1 or 2 only
+IN,Sikkim,rule/in-sikkim,1,edition
+IQ,Kurdistan Region,rule/iq-kurdistan,1,edition
+IR,Kharg Island,rule/ir-kharg,2,edition
+IT,Gorgona,rule/it-gorgona,2,edition
+KP,Pyongyang,rule/kp-pyongyang,1,edition
+KP,Rason,rule/kp-rason,2,edition
+KR,Jeju Island,rule/kr-jeju,1,edition
+MM,Coco Islands,Coco Islands,2,run 1 or 2 only
+MM,Mergui Archipelago,Mergui Archipelago,2,run 1 or 2 only
+MU,Agaléga,Agaléga,2,run 1 or 2 only
+MX,Guadalupe Island (Mexico),Guadalupe Island (Mexico),2,run 1 or 2 only
+MY,Labuan,rule/my-labuan,2,edition
+MY,Sabah,rule/my-sabah,1,edition
+MY,Sarawak,rule/my-sarawak,1,edition
+NE,Niamey,Niamey,1,run 3
+PK,Balochistan,Balochistan,1,run 3
+PS,Gaza Strip,rule/ps-gaza,1,edition
+RU,Chukotka,rule/ru-chukotka,1,edition
+SD,Khartoum (state),Khartoum (state),1,run 3
+SD,Red Sea State,rule/sd-red-sea,1,edition
+SH,Ascension Island,rule/sh-ascension,2,edition
+SH,Saint Helena,rule/sh-saint-helena,2,edition
+SH,Tristan da Cunha,rule/sh-tristan-da-cunha,2,edition
+SO,Puntland,rule/so-puntland,2,edition
+TD,N'Djamena,rule/td-ndjamena,1,edition
+TG,Savanes Region,rule/tg-savanes,2,edition
+TJ,Gorno-Badakhshan,rule/tj-gbao,1,edition
+TM,Daşoguz Region,rule/tm-dashoguz,2,edition
+TZ,Zanzibar,rule/tz-zanzibar,1,edition
+UZ,Sokh,Sokh,2,run 3
+VN,Phú Quốc,rule/vn-phu-quoc,2,edition

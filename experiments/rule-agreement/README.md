@@ -320,6 +320,27 @@ All three conditions are met: 23 of 24, all invented places right, and with a si
 
 **Mended after the round:** the words that the two thirds noted ([team 1](guides/round9_t1_defects.md), [team 2](guides/round9_t2_defects.md)): what kind of statement makes a claimant, which treaty ends a claim, `permit` when nobody tells who can get it, a third search for newer sources of a rule, what does not show the year of its beginning, `split` with a small foothold, open maps. No reader has tried these words yet.
 
+### Round 10, 2026-12-27: finding the places with entry rules
+
+Written before the searchers start (the owner's word for it: 2026-12-27). Rounds 5 to 9 gave the readers a ready table of places. 12 of the 26 causes of run 3 lie before that, in question 6 of [2-places.md](../../process/2-places.md): which parts of a country are entered under a rule of their own. The page was mended after run 3 (every part whose page speaks of a rule is written down; what is left out needs a reason) and nobody has tried it.
+
+Two teams of two searchers. Nobody knows of the others. What a team has found is what at least one of its two has in `places.csv`: step 3 judges the rest, a place that is missing here is lost for good.
+
+| Team | Searchers |
+|---|---|
+| 1 | Opus, Opus |
+| 2 | Opus, Sonnet |
+
+**Countries** (`inputs/round10_countries.csv`): all 38 in which our edition or a run had a territory by an entry rule, and 24 more drawn blindly (seed 20261231), mixed; the searchers are not told which is which.
+
+**What is compared.** 48 places known to count (`inputs/round10_known.csv`: 40 of our edition, 8 of run 3 alone), 27 of class 1 and 21 of class 2 of [importance-classes](../importance-classes/README.md). Added to them: every new place that only one team has, if by the page of step 3 and `4-decide.py` it is a territory (looked up afterwards, by me). The ten places that only runs 1 or 2 took for territories, under older words, are counted apart. A place counts as found if a row names this land, or a larger or smaller piece under the same rule; this is judged by hand and written down (`outputs/round10_found.csv`).
+
+- **Good enough:** the teams differ on at most 1 place of class 1 and at most 2 of class 2 (the bars of importance-classes, 95% and 88%), and no two differences come from the same words. A place that both teams miss is no difference, but is named.
+- **Not good enough** otherwise: mend the words and the way of searching, then try again.
+- **Also looked at:** whether two searchers find more than one. If each alone would do as well as a pair, the pair is not worth its price. The process has one searcher for step 2 today.
+
+**What it cannot show:** the questions 1 to 5 (whose land); countries where nobody has ever found such a place are only 24 of 211.
+
 ## Status
 
 Rounds 5 to 7 tried the pages after run 2; the last one was good enough, and run 3 from nothing followed. It did not reach the 95% asked for. Round 8 showed why: one reader overlooks sources, and some words were open. Round 9 tried the mended page with two whole teams of two readers and a third: good enough (23 of 24 new places, all 10 invented ones right). Proposed next: the same trial for step 2, which round 9 did not touch, then run 4 from nothing; both on the owner's word. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
