@@ -362,7 +362,9 @@ Two teams of two searchers. Nobody knows of the others. What a team has found is
 
 **Mended after the round** in [2-places.md](../../process/2-places.md): a silent page is no answer, and which parts are searched for by name; a first-level unit counts also if it is called a district; three governments' advice where permits are needed between parts; a rule that by its page has ended is left out (all four asked how far back "old" goes); two searchers for question 6, and what one finds is kept. The searches by name have to be counted into the 4,000 of the README before run 4.
 
-**Proposed next:** one new pair on the same 62 countries with the mended page (about 0.5% of the weekly limit with the comparing). Good if it has every place that the two teams have together, Sokh, Rodrigues and Karabakh with them, except one of class 1 and two of class 2.
+**How the differences are counted.** Among the 48 known places there are two (Khartoum, only team 2; Sokh, only team 1), so 46 agree. Rodrigues (only team 1) is the third; it was not known before and stands beside the 48.
+
+**Proposed next:** one new pair with the mended page (about 0.5% of the weekly limit with the comparing). The words were mended by what happened in these 62 countries, so trying them there again would be a trial on known answers. Therefore 56 countries drawn blindly from the 187 that round 10 did not have, and 6 of the old ones only to see whether the mended words are followed (Azerbaijan, Bangladesh, Eritrea, Mauritius, Sudan, Uzbekistan), counted apart. In the new countries no run has found a territory by an entry rule, so there is no list to compare with: what counts is how much each of the two finds that the other lacks, and from that how much both may have missed. If such places are as rare there as we think, the trial can show a gross gap, not a percentage.
 
 ## Status
 
