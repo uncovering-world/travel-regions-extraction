@@ -5,10 +5,10 @@
     "sha256": "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2",
     "countries": 263
   },
-  "regions": 348,
+  "regions": 344,
   "matched_by": {
     "ISO alpha-3": 246,
-    "reviewed": 48,
+    "reviewed": 44,
     "unbound": 25,
     "exact name": 22,
     "GADM pseudo-country": 7
@@ -19,7 +19,7 @@
       "reviewed": 3
     },
     "entry rule": {
-      "reviewed": 25,
+      "reviewed": 21,
       "exact name": 18,
       "unbound": 1
     },
@@ -77,11 +77,8 @@
     "area/undof-zone: no GADM unit named ['undof area separation']",
     "area/western-sahara-moroccan-controlled: GADM's units of Western Sahara are not cut at the berm: custom geometry",
     "rule/bd-saint-martins-island: GADM files the island under Myanmar: custom geometry",
-    "rule/er-dahlak: an island or islands that are no unit of GADM: custom geometry",
     "rule/ir-kharg: an island or islands that are no unit of GADM: custom geometry",
     "rule/it-gorgona: an island or islands that are no unit of GADM: custom geometry",
-    "rule/mm-coco-islands: an island or islands that are no unit of GADM: custom geometry",
-    "rule/mm-mergui: an island or islands that are no unit of GADM: custom geometry",
     "rule/so-puntland: no GADM unit named ['puntland']"
   ],
   "several_units": [],

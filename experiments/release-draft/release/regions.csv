@@ -308,7 +308,6 @@ rule/cn-hainan,Hainan Province,Hainan,Q42200,entry rule,R056,China,CN,,,,,,cited
 rule/cn-tibet,Tibet Autonomous Region,Tibet Autonomous Region,Q17269,entry rule,R056,China,CN,,,,,,cited_secondary,,ordinary,unverified
 rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",San Andrés and Providencia,Q26855,entry rule,R056,Colombia,CO,,,,,,cited_secondary,,ordinary,unverified
 rule/ec-galapagos,Galápagos Province,Galápagos Islands,Q475038,entry rule,R056,Ecuador,EC,,,,,,cited_secondary,,ordinary,unverified
-rule/er-dahlak,Dahlak Archipelago,Dahlak Archipelago,Q639648,entry rule,R056,Eritrea,ER,,,,,,cited_secondary,,ordinary,unverified
 rule/er-maekel,"Maekel (Central Region, with Asmara)",Central Region (Eritrea),Q27710,entry rule,R056,Eritrea,ER,,,,,,cited_secondary,,ordinary,unverified
 rule/fm-chuuk,Chuuk,Chuuk,Q221684,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
 rule/fm-kosrae,Kosrae,Kosrae,Q459848,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
@@ -326,9 +325,6 @@ rule/it-gorgona,Gorgona,Gorgona,Q19347,entry rule,R056,Italy,IT,,,,,,cited_secon
 rule/kp-pyongyang,Pyongyang,Pyongyang,Q18808,entry rule,R056,North Korea,KP,,,,,,cited_secondary,,ordinary,unverified
 rule/kp-rason,Rason,Rason,Q221734,entry rule,R056,North Korea,KP,,,,,,cited_secondary,,ordinary,unverified
 rule/kr-jeju,Jeju Province,Jeju Island,Q41164,entry rule,R056,South Korea,KR,,,,,,cited_secondary,,ordinary,unverified
-rule/mm-coco-islands,Coco Islands,Coco Islands,Q1518043,entry rule,R056,Myanmar,MM,,,,,,cited_secondary,,ordinary,unverified
-rule/mm-mergui,Mergui Archipelago,Mergui Archipelago,Q1140416,entry rule,R056,Myanmar,MM,,,,,,cited_secondary,,ordinary,unverified
-rule/mu-agalega,Agaléga Islands,Agaléga,Q196042,entry rule,R056,Mauritius,MU,,,,,,cited_secondary,,ordinary,unverified
 rule/my-labuan,Labuan,Labuan,Q214504,entry rule,R056,Malaysia,MY,,,,,,cited_secondary,,ordinary,unverified
 rule/my-sabah,Sabah,Sabah,Q179029,entry rule,R056,none,,disputed,MY,PH,,,cited_secondary,,ordinary,unverified
 rule/my-sarawak,Sarawak,Sarawak,Q170462,entry rule,R056,Malaysia,MY,,,,,,cited_secondary,,ordinary,unverified

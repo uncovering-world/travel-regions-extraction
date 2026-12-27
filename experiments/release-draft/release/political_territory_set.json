@@ -399,10 +399,6 @@
      "wikidataId": "Q986"
     },
     {
-     "name": "Dahlak Archipelago",
-     "wikidataId": "Q639648"
-    },
-    {
      "name": "Maekel (Central Region, with Asmara)",
      "wikidataId": "Q27710"
     }
@@ -854,16 +850,7 @@
   },
   {
    "name": "Mauritius",
-   "children": [
-    {
-     "name": "Mauritius",
-     "wikidataId": "Q1027"
-    },
-    {
-     "name": "Agaléga Islands",
-     "wikidataId": "Q196042"
-    }
-   ]
+   "wikidataId": "Q1027"
   },
   {
    "name": "Mayotte",
@@ -940,20 +927,7 @@
   },
   {
    "name": "Myanmar",
-   "children": [
-    {
-     "name": "Myanmar",
-     "wikidataId": "Q836"
-    },
-    {
-     "name": "Coco Islands",
-     "wikidataId": "Q1518043"
-    },
-    {
-     "name": "Mergui Archipelago",
-     "wikidataId": "Q1140416"
-    }
-   ]
+   "wikidataId": "Q836"
   },
   {
    "name": "Namibia",

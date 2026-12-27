@@ -310,7 +310,6 @@ rule/cn-hainan,Hainan Province,entry rule,CHN.9_1,GID_1,exact name,searched ['ha
 rule/cn-tibet,Tibet Autonomous Region,entry rule,CHN.29_1,GID_1,exact name,searched ['tibet']
 rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",entry rule,COL.27_1,GID_1,reviewed,GADM's department San Andrés y Providencia (an exact-name match had picked three municipalities named San Andrés elsewhere)
 rule/ec-galapagos,Galápagos Province,entry rule,ECU.9_1,GID_1,exact name,searched ['galapagos']
-rule/er-dahlak,Dahlak Archipelago,entry rule,,,reviewed,an island or islands that are no unit of GADM: custom geometry
 rule/er-maekel,"Maekel (Central Region, with Asmara)",entry rule,ERI.1_1,GID_1,reviewed,GADM's unit Maekel
 rule/fm-chuuk,Chuuk,entry rule,FSM.1_1,GID_1,reviewed,GADM's unit Chuuk
 rule/fm-kosrae,Kosrae,entry rule,FSM.2_1,GID_1,reviewed,GADM's unit Kosrae
@@ -328,9 +327,6 @@ rule/it-gorgona,Gorgona,entry rule,,,reviewed,an island or islands that are no u
 rule/kp-pyongyang,Pyongyang,entry rule,PRK.11_1,GID_1,reviewed,GADM's unit P'yŏngyang
 rule/kp-rason,Rason,entry rule,PRK.12_1,GID_1,reviewed,GADM's unit Rasŏn
 rule/kr-jeju,Jeju Province,entry rule,KOR.12_1,GID_1,exact name,searched ['jeju']
-rule/mm-coco-islands,Coco Islands,entry rule,,,reviewed,an island or islands that are no unit of GADM: custom geometry
-rule/mm-mergui,Mergui Archipelago,entry rule,,,reviewed,an island or islands that are no unit of GADM: custom geometry
-rule/mu-agalega,Agaléga Islands,entry rule,MUS.1_1,GID_1,reviewed,GADM's unit Agalega Islands
 rule/my-labuan,Labuan,entry rule,MYS.5_1,GID_1,exact name,searched ['labuan']
 rule/my-sabah,Sabah,entry rule,MYS.13_1,GID_1,exact name,searched ['sabah']
 rule/my-sarawak,Sarawak,entry rule,MYS.14_1,GID_1,exact name,searched ['sarawak']

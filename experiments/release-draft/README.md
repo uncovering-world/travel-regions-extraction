@@ -47,20 +47,20 @@ An earlier run on Natural Earth's polygons alone had shown how far they were off
 
 ## Sizes
 
-From `areas.json`, the build of 2026-12-24; the file holds the current figures. The median political territory has 22,359 km².
+From `areas.json`, the build of 2026-12-27; the file holds the current figures. The median political territory has 22,359 km².
 
 | Area, km² | Political territories |
 |---|---|
 | under 1 | 3 |
-| 1 to 10 | 8 |
+| 1 to 10 | 9 |
 | 10 to 100 | 29 |
-| 100 to 1,000 | 58 |
+| 100 to 1,000 | 59 |
 | 1,000 to 10,000 | 43 |
-| 10,000 to 100,000 | 83 |
-| 100,000 to 1,000,000 | 81 |
+| 10,000 to 100,000 | 86 |
+| 100,000 to 1,000,000 | 82 |
 | 1,000,000 and more | 31 |
 
-The smallest are Migingo (0.01 km²), Vatican City (0.5) and the Spratly Islands held by Vietnam (0.7); the largest are Russia, Antarctica and Canada. How many territories one country or authority holds, disputed ones counted with whoever controls them: IN 11, CN 7, RU 6, FM 4, IL 4, IR 4, MY 4, SD 4, ER 3, ES 3, GY 3, KP 3, MM 3, PK 3, SH 3, SO 3, VN 3; 8 have no holder or several; 29 hold two, and every other one a single territory. The areas include the water that GADM draws as units (494,713 km² in all, most of it the Great Lakes, Lake Victoria and Baikal; `gadm_water_km2` in `areas.csv`), so they are not the official land areas.
+The smallest are Migingo (0.01 km²), Vatican City (0.5) and the Spratly Islands held by Vietnam (0.7); the largest are Russia, Antarctica and Canada. How many territories one country or authority holds, disputed ones counted with whoever controls them: IN 11, CN 7, RU 6, FM 4, IL 4, IR 4, MY 4, SD 4, ES 3, GY 3, KP 3, PK 3, SH 3, SO 3, VN 3; 8 have no holder or several; 29 hold two, and every other one a single territory. The areas include the water that GADM draws as units (494,713 km² in all, most of it the Great Lakes, Lake Victoria and Baikal; `gadm_water_km2` in `areas.csv`), so they are not the official land areas.
 
 ## Known gaps of the 2026 edition
 
@@ -68,7 +68,8 @@ For the release notes. Nothing here stops a consumer from loading the package.
 
 - **No holder known:** Minerva Reefs and Imia/Kardak, four pieces of added land, 48 km² in all (`gaps.csv`).
 - **Only partly outlined:** of the Baikonur lease only Plot No. 1; of Puntland Bari and Nugaal, without the north of Mudug; of Guatemala's claim the mainland, without the islands, which stay Belize's.
-- **Entry rules known only from secondary sources:** for St. Martin's Island newspapers on the ministry's directive; for Gaza a legal aid group and British travel advice; for Zanzibar a newspaper and a guide, which differ on how strict the check is. The limit around Asmara is the province in British advice and 25 km in Canadian; the province is drawn.
+- **Entry rules known only from secondary sources:** for St. Martin's Island newspapers on the ministry's directive; for Gaza a legal aid group and British travel advice; for Zanzibar a newspaper of 2024 and a guide, which differ on how strict the check is; for Labuan a news agency of December 2024, when a review of the checks was announced. The limit around Asmara is the province in British advice and 25 km in Canadian; the province is drawn.
+- **Little information (D099):** Agaléga, the Coco Islands, the Mergui and the Dahlak archipelagos had an entry rule of their own by sources of 2004 to 2020; nothing newer that holds was found, so each stands with its country and is marked in the list of special places.
 - **Looked at and left out for want of a good source:** Rodrigues, the Torres Strait Island Region and the provinces of Central, Highland and South Papua.
 - **Withdrawn recognitions of Kosovo** follow Wikipedia's list, which counts withdrawals that Serbia reported and Kosovo disputes (Grenada and Suriname among them).
 - **Hatay** is in the set because Syria claimed it officially in 2018 and 2021 (D093); the present government leaves it out of its maps.
