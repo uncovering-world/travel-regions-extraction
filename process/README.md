@@ -14,6 +14,8 @@ A separate territory does not mean a separate country. You take no side: you rec
 
 What makes a piece of land a territory stands in [rules.md](rules.md), once, and nowhere else. The pages of the steps tell how to find what the rules ask for; the scripts of steps 4 and 8 apply them. Nobody decides about a place by hand.
 
+**Whoever gathers the facts of step 3 does not open rules.md or 4-decide.py before step 3 has ended**, so that nobody looks for the fact that would give a certain result. If you do several steps yourself, read them only then.
+
 ## The steps
 
 Do them in this order. Each step starts from the files of the steps before, ends with files of its own, and has its own page. Do not start a step before the check at the end of the one before has passed.
