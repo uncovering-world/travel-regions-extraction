@@ -245,14 +245,19 @@ def roll_calls(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
         if (field("791", "a"), title) != (spec["resolution"], spec["title"]):
             raise SystemExit(f"{spec['resolution']}: the record is {field('791', 'a')} {title!r}")
         voted: dict[str, str] = {}
+        former: list[str] = []
         for state in record.findall(".//m:datafield[@tag='967']", MARC):
             cell = {x.get("code"): x.text for x in state}
+            if cell["c"] in spec.get("former", []):          # a member of that day that is no state today: counted, no row
+                former.append(VOTES[cell.get("d")])
+                continue
             if cell["c"] not in alpha2 or alpha2[cell["c"]] in voted:
                 raise SystemExit(f"{spec['resolution']}: no code for {cell} or a second row")
             voted[alpha2[cell["c"]]] = VOTES[cell.get("d")]
-        if set(voted) != members:
+        then = spec.get("members_then")                      # an old roll call: fewer members, each of them known by number
+        if len(voted) + len(former) != then or not set(voted) <= members if then else set(voted) != members:
             raise SystemExit(f"{spec['resolution']}: the roll call and the UN members differ: {sorted(set(voted) ^ members)}")
-        counts = {vote: sum(v == vote for v in voted.values()) for vote in VOTES.values()}
+        counts = {vote: sum(v == vote for v in [*voted.values(), *former]) for vote in VOTES.values()}
         stated = {vote: int(field("996", code) or 0) for vote, code in zip(VOTES.values(), "bcde")}
         if counts != stated:
             raise SystemExit(f"{spec['resolution']}: {counts} counted, {stated} stated")

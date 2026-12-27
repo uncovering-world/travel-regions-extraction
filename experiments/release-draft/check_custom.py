@@ -37,6 +37,19 @@ def km2(geom, lon, lat) -> float:
     return transform(laea.transform, geom).area / 1e6
 
 
+def swallowed(report: list[dict]) -> list[str]:
+    """Outlines that take nothing from any donor, or lose land to an entry-rule territory of a country they take from."""
+    out = []
+    for r in report:
+        taken, donors = r.get("taken_from", {}), r.get("donors", [])
+        away = {k.removeprefix("clipped away: "): v for k, v in taken.items() if k.startswith("clipped away") and v > 1}
+        idle = donors and away and not any(k in donors or k == "already its own" for k in taken)
+        cut = [k for k in away if k.startswith("rule/") and k[5:7].upper() in donors]
+        if idle or cut:
+            out.append(f"{r['unit']} ({r['region']}): donors {donors}, land under it {taken}")
+    return out
+
+
 def main():
     rows = list(csv.DictReader((ROOT / "release" / "membership.csv").open()))
     inc, exc = {}, {}
@@ -163,12 +176,10 @@ def main():
         print(r)
     print("overlaps:", overlaps)
     print("leftover copies (D072):", remnant_checks)
-    # an outline may stop taking land when a new territory takes over its donor's unit: name the new one as the donor
-    idle = [f"{r['unit']} ({r['region']}): donors {r['donors']}, land under it {r['taken_from']}" for r in report
-            if r["donors"] and any(k.startswith("clipped away") and v > 1 for k, v in r["taken_from"].items())
-            and not any(k in r["donors"] or k == "already its own" for k in r["taken_from"])]
-    if idle:
-        raise SystemExit("outlines that take no land from any of their donors:\n" + "\n".join(idle))
+    # an outline may lose land when a new territory takes over its donor's unit: name the new one as the donor
+    lost = swallowed(report)
+    if lost:
+        raise SystemExit("outlines that lose land to a territory cut out of one of their donors:\n" + "\n".join(lost))
 
 
 if __name__ == "__main__":

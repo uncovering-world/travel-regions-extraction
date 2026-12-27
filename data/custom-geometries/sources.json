@@ -567,7 +567,7 @@
   {
    "place": "bir-tawil",
    "region": "area/bir-tawil",
-   "donors": "EG;SD",
+   "donors": "EG;SD rule/sd-red-sea",
    "rank": 2,
    "whose_line": "the political boundary, which Egypt asserts, and the administrative boundary, which Sudan asserts, as drawn by the US Department of State (LSIB 'International Boundary' and 'Administrative Boundary')",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -1009,7 +1009,7 @@
   {
    "place": "halaib-triangle",
    "region": "area/halaib-triangle",
-   "donors": "SD EG",
+   "donors": "SD EG rule/sd-red-sea",
    "rank": 2,
    "whose_line": "the political boundary, which Egypt asserts, and the administrative boundary, which Sudan asserts, as drawn by the US Department of State (LSIB 'International Boundary' and 'Administrative Boundary')",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",

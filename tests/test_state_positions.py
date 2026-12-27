@@ -143,5 +143,7 @@ def test_the_collected_files_are_whole():
         assert {k for k, _ in pairs} <= check.REGIONS | {"XK"} and {s for _, s in pairs} <= check.STATES
         assert all(r["source_url"] and r["read_on"] for r in rows)
     for region in {v["region_id"] for v in votes}:
-        assert sum(v["region_id"] == region for v in votes) == 193
+        rows = [v for v in votes if v["region_id"] == region]
+        fewer = {"A/RES/62/243": 192, "A/RES/49/18": 183}     # the members of that day that are states today
+        assert len(rows) == len({v["state"] for v in rows}) == fewer.get(rows[0]["resolution"], 193)
     assert all(r["quote"] and (r["listed_under"] or len(r["quote"]) >= check.MIN_QUOTE) for r in recognition)
