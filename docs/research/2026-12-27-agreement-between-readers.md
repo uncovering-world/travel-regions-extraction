@@ -48,3 +48,18 @@ Kappa and alpha are not the same measure, and the sets differ in difficulty; the
 - Two readers for each place in steps 2 and 3; where the facts differ, a third looks only at that fact, with both sources before it. What is compared at the end is the result of two such teams.
 - Give each question one example for and one against, invented or from places that are not at the limit.
 - Report agreement for each question with kappa beside the percentage. The goal of 95% stays the owner's; it is stricter than what these fields ask for.
+
+## Readers that are all Claude: how to make them differ (added the same day)
+
+All readers so far were Claude, so their agreement shows that a result can be repeated, not that the words are clear. The owner prefers to stay with Claude and vary it.
+
+| Source (abstracts read) | What it says |
+|---|---|
+| Correlated errors ([arXiv 2506.07962](https://arxiv.org/abs/2506.07962)), over 350 models | on one dataset models "agree 60% of the time when both models err"; the same provider makes it worse, but large accurate models of different providers err together too |
+| Consensus of model judges ([arXiv 2609.22512](https://arxiv.org/abs/2609.22512)) | ten judges give "roughly as much statistical information as 3.5 independent judges"; advice: "a small set of trusted examples" to find the shared mistakes |
+| Inter-prompt reliability ([arXiv 2604.16413](https://arxiv.org/abs/2604.16413)) | the same instruction in other words changes answers in tasks of interpretation, much less in tasks of knowledge; a majority over the wordings "significantly improves reproducibility" |
+| Prompt lottery ([arXiv 2610.38076](https://arxiv.org/abs/2610.38076)) | under rephrasing the agreement of model judges falls 6 to 9 times more than that of people |
+| Personas ([arXiv 2410.11745](https://arxiv.org/abs/2410.11745)) | personas make answers more diverse; tested on subjective tasks such as toxicity |
+| Humans and models ([arXiv 2509.07869](https://arxiv.org/abs/2509.07869)) | people are shaken by other sets of labels too, less by the order of the labels |
+
+What follows (inference, proposals): on the sample the readers get the same rules in different form: one the page as it stands, one the page with its questions reworded and in another order where the order carries no meaning, one of them on another Claude model. A place where the form changes the answer points at words that are not clear, or at a reader that is not steady; the page as it stands, read twice, tells the two apart. A third reader is asked to look for a second meaning of each sentence instead of answering. Invented places whose answer is fixed beforehand catch the mistake that all readers share, as far as we thought of it; they can stand as the examples in the published rules. Personas are left out: our questions ask for facts, not for taste. None of this replaces a person who has not seen the project, before the rules are published.
