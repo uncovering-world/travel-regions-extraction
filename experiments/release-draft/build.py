@@ -237,6 +237,8 @@ def main() -> None:
         holder = c["holder"]
         if single(holder) and kinds.get(area_id) != "lease_or_base" and not rid.isupper() and area_id not in disclaimed:
             parties.add(holder)
+        elif single(holder) and area_id in disclaimed:
+            overlay_parties.add(holder)                   # it runs the land and has a view, though the land is not its own there
         for party in parties:
             own.setdefault(rid, {})[party] = party
         if rid.isupper() and parties and single(holder):

@@ -287,3 +287,19 @@ western-sahara-moroccan-controlled,register,Q6250,Western Sahara,25,-13,close,ye
 yalu-tumen-islands,register,Q706605,Wihwa Island,40.137,124.446,close,yes,"wbsearch ""Wihwa Island""; one of many; Hwanggumpyong Q706910"
 yenga,register,Q8052220,Yenga,8.49917,-10.3314,exact,yes,source page -> wikibase_item en:Yenga [item has 2 P625 values; preferred/first used]
 zaporizhzhia-occupied,register,Q111710700,Russian occupation of Zaporizhzhia Oblast,46.848889,35.3675,close,yes,source page -> wikibase_item en:Russian occupation of Zaporizhzhia Oblast
+mu-agalega,census,Q196042,Agaléga,-10.415,56.635,exact,yes,enwiki title = name -> wikibase_item
+mm-coco-islands,census,Q1518043,Coco Islands,14.116667,93.3675,exact,yes,enwiki title = name -> wikibase_item
+tm-dashoguz,census,Q487393,Daşoguz Region,41,58.5,exact,yes,enwiki title = name -> wikibase_item
+it-gorgona,census,Q19347,Gorgona,43.433333,9.9,exact,yes,enwiki title = name -> wikibase_item
+ir-kharg,census,Q913355,Kharg Island,29.245,50.31,exact,yes,enwiki title = name -> wikibase_item
+td-ndjamena,census,Q3659,N'Djamena,12.11,15.05,exact,yes,enwiki title = name -> wikibase_item
+kp-pyongyang,census,Q18808,Pyongyang,39.016667,125.7475,exact,yes,enwiki title = name -> wikibase_item
+kp-rason,census,Q221734,Rason,42.344444,130.384444,exact,yes,enwiki title = name -> wikibase_item
+sd-red-sea,census,Q310120,Red Sea,19.061944,35.639444,exact,yes,enwiki title = name -> wikibase_item
+er-dahlak,census,Q639648,Dahlak Archipelago,15.833333,40.2,exact,yes,enwiki title = name -> wikibase_item
+mm-mergui,census,Q1140416,Mergui Archipelago,12,98,exact,yes,enwiki title = name -> wikibase_item
+ivangorod,register,Q15256,Ivangorod,59.366667,28.216667,exact,yes,enwiki title = name -> wikibase_item
+petserimaa,register,Q2534084,Pechorsky District,57.816667,27.6,close,yes,enwiki Pechorsky District -> wikibase_item; the district and the claimed land differ a little
+al-fashaga,register,Q60488966,Al-Fashaga District,13.683,36.335,close,yes,the item has no coordinates: a point inside the outline (data/custom-geometries)
+fourteen-mile-area,register,,,9.934,26.313,close,yes,no item found: a point inside the outline (data/custom-geometries)
+az-karabakh-east-zangezur,census,Q44302,Nagorno-Karabakh,39.815278,46.751944,exact,yes,enwiki title = name -> wikibase_item

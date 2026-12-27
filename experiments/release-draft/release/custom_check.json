@@ -3,6 +3,20 @@
   {
    "region": "AZ",
    "source": "custom geometry",
+   "unit": "artsvashen.geojson",
+   "polygon_km2": 38.06,
+   "on_gadm_land_km2": 38.06,
+   "donors": [
+    "AM"
+   ],
+   "taken_from": {
+    "already its own": 31.1,
+    "AM": 6.96
+   }
+  },
+  {
+   "region": "AZ",
+   "source": "custom geometry",
    "unit": "gazakh-exclaves.geojson",
    "polygon_km2": 36.13,
    "on_gadm_land_km2": 36.13,
@@ -307,14 +321,14 @@
   {
    "region": "MM",
    "source": "custom geometry",
-   "unit": "coco-islands.geojson",
-   "polygon_km2": 31.16,
-   "on_gadm_land_km2": 28.4,
+   "unit": "preparis.geojson",
+   "polygon_km2": 8.25,
+   "on_gadm_land_km2": 8.23,
    "donors": [
     "IN"
    ],
    "taken_from": {
-    "IN": 28.4
+    "IN": 8.23
    }
   },
   {
@@ -687,6 +701,20 @@
    }
   },
   {
+   "region": "area/al-fashaga",
+   "source": "custom geometry",
+   "unit": "al-fashaga.geojson",
+   "polygon_km2": 12620.73,
+   "on_gadm_land_km2": 12621.4,
+   "donors": [
+    "SD"
+   ],
+   "taken_from": {
+    "clipped away: ET": 8538.57,
+    "SD": 4082.82
+   }
+  },
+  {
    "region": "area/armistice-no-mans-lands",
    "source": "custom geometry",
    "unit": "armistice-no-mans-lands.geojson",
@@ -715,21 +743,6 @@
    ],
    "taken_from": {
     "PS": 1.05
-   }
-  },
-  {
-   "region": "area/artsvashen",
-   "source": "custom geometry",
-   "unit": "artsvashen.geojson",
-   "polygon_km2": 38.06,
-   "on_gadm_land_km2": 38.06,
-   "donors": [
-    "AM",
-    "AZ"
-   ],
-   "taken_from": {
-    "AZ": 31.1,
-    "AM": 6.96
    }
   },
   {
@@ -771,7 +784,8 @@
    ],
    "taken_from": {
     "EG": 1979.21,
-    "SD": 23.02
+    "SD": 17.93,
+    "clipped away: rule/sd-red-sea": 5.09
    }
   },
   {
@@ -838,17 +852,17 @@
    }
   },
   {
-   "region": "area/ghajar",
+   "region": "area/fourteen-mile-area",
    "source": "custom geometry",
-   "unit": "ghajar.geojson",
-   "polygon_km2": 0.21,
-   "on_gadm_land_km2": 0.21,
+   "unit": "fourteen-mile-area.geojson",
+   "polygon_km2": 20453.92,
+   "on_gadm_land_km2": 20492.21,
    "donors": [
-    "LB",
-    "area/golan-heights"
+    "SD"
    ],
    "taken_from": {
-    "LB": 0.21
+    "clipped away: SS": 14465.02,
+    "SD": 6027.2
    }
   },
   {
@@ -919,7 +933,7 @@
     "SD"
    ],
    "taken_from": {
-    "SD": 17799.25,
+    "clipped away: rule/sd-red-sea": 17799.25,
     "EG": 52.34
    }
   },
@@ -952,6 +966,20 @@
     "clipped away: CN": 0.0,
     "already its own": 0.0,
     "clipped away: area/shaksgam": 0.0
+   }
+  },
+  {
+   "region": "area/ivangorod",
+   "source": "custom geometry",
+   "unit": "ivangorod.geojson",
+   "polygon_km2": 2597.78,
+   "on_gadm_land_km2": 2347.03,
+   "donors": [
+    "RU"
+   ],
+   "taken_from": {
+    "clipped away: EE": 1607.19,
+    "RU": 739.83
    }
   },
   {
@@ -1125,18 +1153,49 @@
    }
   },
   {
+   "region": "area/petserimaa",
+   "source": "custom geometry",
+   "unit": "petserimaa.geojson",
+   "polygon_km2": 3404.01,
+   "on_gadm_land_km2": 3403.27,
+   "donors": [
+    "RU"
+   ],
+   "taken_from": {
+    "clipped away: EE": 2256.37,
+    "RU": 1136.22,
+    "clipped away: LV": 10.67
+   }
+  },
+  {
    "region": "area/somaliland",
    "source": "custom geometry",
    "unit": "somaliland.geojson",
-   "polygon_km2": 187361.18,
-   "on_gadm_land_km2": 170431.43,
+   "polygon_km2": 180852.69,
+   "on_gadm_land_km2": 163924.18,
    "donors": [
     "SO"
    ],
    "taken_from": {
-    "SO": 170253.11,
-    "clipped away: ET": 175.5,
+    "SO": 120418.2,
+    "clipped away: area/sool-sanaag-cayn": 43331.23,
+    "clipped away: ET": 171.93,
     "clipped away: DJ": 2.82
+   }
+  },
+  {
+   "region": "area/sool-sanaag-cayn",
+   "source": "custom geometry",
+   "unit": "sool-boocame.geojson",
+   "polygon_km2": 6508.24,
+   "on_gadm_land_km2": 6507.27,
+   "donors": [
+    "SO"
+   ],
+   "taken_from": {
+    "already its own": 5578.07,
+    "SO": 925.65,
+    "clipped away: ET": 3.56
    }
   },
   {
@@ -1237,6 +1296,72 @@
    }
   },
   {
+   "region": "rule/er-dahlak",
+   "source": "custom geometry",
+   "unit": "er-dahlak.geojson",
+   "polygon_km2": 1393.89,
+   "on_gadm_land_km2": 1098.23,
+   "donors": [
+    "ER"
+   ],
+   "taken_from": {
+    "ER": 1098.23
+   }
+  },
+  {
+   "region": "rule/ir-kharg",
+   "source": "custom geometry",
+   "unit": "ir-kharg.geojson",
+   "polygon_km2": 21.55,
+   "on_gadm_land_km2": 21.02,
+   "donors": [
+    "IR"
+   ],
+   "taken_from": {
+    "IR": 21.02
+   }
+  },
+  {
+   "region": "rule/it-gorgona",
+   "source": "custom geometry",
+   "unit": "it-gorgona.geojson",
+   "polygon_km2": 2.16,
+   "on_gadm_land_km2": 2.15,
+   "donors": [
+    "IT"
+   ],
+   "taken_from": {
+    "IT": 2.15
+   }
+  },
+  {
+   "region": "rule/mm-coco-islands",
+   "source": "custom geometry",
+   "unit": "mm-coco-islands.geojson",
+   "polygon_km2": 22.91,
+   "on_gadm_land_km2": 20.17,
+   "donors": [
+    "IN"
+   ],
+   "taken_from": {
+    "IN": 20.17
+   }
+  },
+  {
+   "region": "rule/mm-mergui",
+   "source": "custom geometry",
+   "unit": "mm-mergui.geojson",
+   "polygon_km2": 4734.66,
+   "on_gadm_land_km2": 4697.26,
+   "donors": [
+    "MM"
+   ],
+   "taken_from": {
+    "MM": 4696.86,
+    "clipped away: TH": 0.4
+   }
+  },
+  {
    "region": "rule/so-puntland",
    "source": "custom geometry",
    "unit": "puntland.geojson",
@@ -1246,21 +1371,9 @@
     "SO"
    ],
    "taken_from": {
-    "SO": 94804.42,
+    "SO": 94788.46,
+    "clipped away: area/sool-sanaag-cayn": 15.97,
     "clipped away: ET": 3.88
-   }
-  },
-  {
-   "region": "rule/ye-socotra",
-   "source": "custom geometry",
-   "unit": "ye-socotra.geojson",
-   "polygon_km2": 3906.91,
-   "on_gadm_land_km2": 3736.56,
-   "donors": [
-    "YE"
-   ],
-   "taken_from": {
-    "YE": 3736.56
    }
   }
  ],
@@ -1298,13 +1411,19 @@
  ],
  "leftover_copies_D072": [
   {
+   "unit": "artsvashen.geojson",
+   "pair": "AM>AZ",
+   "leftover_km2": 13.39,
+   "share_in_receiver_per_source": 1.0
+  },
+  {
    "unit": "gazakh-exclaves.geojson",
    "pair": "AZ>AM",
    "leftover_km2": 13.08,
    "share_in_receiver_per_source": 0.977
   },
   {
-   "unit": "coco-islands.geojson",
+   "unit": "preparis.geojson",
    "pair": "IN>MM",
    "result": "no leftover found or no receiver polygon"
   },
@@ -1364,12 +1483,6 @@
    "result": "no leftover found or no receiver polygon"
   },
   {
-   "unit": "artsvashen.geojson",
-   "pair": "AM>AZ",
-   "leftover_km2": 13.39,
-   "share_in_receiver_per_source": 1.0
-  },
-  {
    "unit": "kuril-islets.geojson",
    "pair": "RU>area/kuril-islands",
    "result": "no leftover found or no receiver polygon"
@@ -1377,6 +1490,11 @@
   {
    "unit": "saint-martins-island.geojson",
    "pair": "MM>rule/bd-saint-martins-island",
+   "result": "no leftover found or no receiver polygon"
+  },
+  {
+   "unit": "mm-coco-islands.geojson",
+   "pair": "IN>MM",
    "result": "no leftover found or no receiver polygon"
   }
  ]

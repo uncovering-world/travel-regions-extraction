@@ -149,6 +149,7 @@ def turn(lock: Path | None):
     with lock.open("a") as handle:
         fcntl.flock(handle, fcntl.LOCK_EX)
         yield
+    time.sleep(3)                # who waits for the lock wakes up now; without the pause the next group takes it first
 
 
 def groups_from(script: str) -> list[list[str]]:

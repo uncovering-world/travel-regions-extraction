@@ -78,8 +78,8 @@
      "wikidataId": "Q227"
     },
     {
-     "name": "Artsvashen (Bashkend)",
-     "wikidataId": "Q514729"
+     "name": "Nagorno-Karabakh and the seven districts around it",
+     "wikidataId": "Q44302"
     }
    ]
   },
@@ -210,7 +210,16 @@
   },
   {
    "name": "Chad",
-   "wikidataId": "Q657"
+   "children": [
+    {
+     "name": "Chad",
+     "wikidataId": "Q657"
+    },
+    {
+     "name": "N'Djamena",
+     "wikidataId": "Q3659"
+    }
+   ]
   },
   {
    "name": "Chile",
@@ -388,6 +397,10 @@
     {
      "name": "Eritrea",
      "wikidataId": "Q986"
+    },
+    {
+     "name": "Dahlak Archipelago",
+     "wikidataId": "Q639648"
     },
     {
      "name": "Maekel (Central Region, with Asmara)",
@@ -619,6 +632,10 @@
     {
      "name": "Greater and Lesser Tunb",
      "wikidataId": "Q1475754"
+    },
+    {
+     "name": "Kharg Island",
+     "wikidataId": "Q913355"
     }
    ]
   },
@@ -658,10 +675,6 @@
      "wikidataId": "Q212938"
     },
     {
-     "name": "Ghajar (northern part)",
-     "wikidataId": "Q1261045"
-    },
-    {
      "name": "Golan Heights",
      "wikidataId": "Q83210"
     }
@@ -669,7 +682,16 @@
   },
   {
    "name": "Italy",
-   "wikidataId": "Q38"
+   "children": [
+    {
+     "name": "Italy",
+     "wikidataId": "Q38"
+    },
+    {
+     "name": "Gorgona",
+     "wikidataId": "Q19347"
+    }
+   ]
   },
   {
    "name": "Jamaica",
@@ -832,7 +854,16 @@
   },
   {
    "name": "Mauritius",
-   "wikidataId": "Q1027"
+   "children": [
+    {
+     "name": "Mauritius",
+     "wikidataId": "Q1027"
+    },
+    {
+     "name": "Agaléga Islands",
+     "wikidataId": "Q196042"
+    }
+   ]
   },
   {
    "name": "Mayotte",
@@ -909,7 +940,20 @@
   },
   {
    "name": "Myanmar",
-   "wikidataId": "Q836"
+   "children": [
+    {
+     "name": "Myanmar",
+     "wikidataId": "Q836"
+    },
+    {
+     "name": "Coco Islands",
+     "wikidataId": "Q1518043"
+    },
+    {
+     "name": "Mergui Archipelago",
+     "wikidataId": "Q1140416"
+    }
+   ]
   },
   {
    "name": "Namibia",
@@ -957,7 +1001,20 @@
   },
   {
    "name": "North Korea",
-   "wikidataId": "Q423"
+   "children": [
+    {
+     "name": "North Korea",
+     "wikidataId": "Q423"
+    },
+    {
+     "name": "Pyongyang",
+     "wikidataId": "Q18808"
+    },
+    {
+     "name": "Rason",
+     "wikidataId": "Q221734"
+    }
+   ]
   },
   {
    "name": "North Macedonia",
@@ -1081,6 +1138,14 @@
      "wikidataId": "Q7835"
     },
     {
+     "name": "Ivangorod and the land east of the Narva",
+     "wikidataId": "Q15256"
+    },
+    {
+     "name": "Pechory district (Petserimaa)",
+     "wikidataId": "Q2534084"
+    },
+    {
      "name": "Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",
      "wikidataId": "Q80389"
     }
@@ -1197,6 +1262,10 @@
     {
      "name": "Puntland",
      "wikidataId": "Q485112"
+    },
+    {
+     "name": "Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",
+     "wikidataId": "Q2621587"
     }
    ]
   },
@@ -1231,7 +1300,15 @@
   },
   {
    "name": "South Sudan",
-   "wikidataId": "Q958"
+   "children": [
+    {
+     "name": "South Sudan",
+     "wikidataId": "Q958"
+    },
+    {
+     "name": "14-Mile Area"
+    }
+   ]
   },
   {
    "name": "Spain",
@@ -1262,8 +1339,16 @@
      "wikidataId": "Q1049"
     },
     {
+     "name": "Al-Fashaga district",
+     "wikidataId": "Q60488966"
+    },
+    {
      "name": "Kafia Kingi enclave",
      "wikidataId": "Q844262"
+    },
+    {
+     "name": "Red Sea State",
+     "wikidataId": "Q310120"
     }
    ]
   },
@@ -1360,7 +1445,16 @@
   },
   {
    "name": "Turkmenistan",
-   "wikidataId": "Q874"
+   "children": [
+    {
+     "name": "Turkmenistan",
+     "wikidataId": "Q874"
+    },
+    {
+     "name": "Daşoguz Region",
+     "wikidataId": "Q487393"
+    }
+   ]
   },
   {
    "name": "Turks and Caicos Islands",
@@ -1466,16 +1560,7 @@
   },
   {
    "name": "Yemen",
-   "children": [
-    {
-     "name": "Yemen",
-     "wikidataId": "Q805"
-    },
-    {
-     "name": "Socotra Archipelago",
-     "wikidataId": "Q15728745"
-    }
-   ]
+   "wikidataId": "Q805"
   },
   {
    "name": "Zambia",

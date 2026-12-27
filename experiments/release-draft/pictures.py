@@ -33,11 +33,11 @@ LOOK = {"view": ("States disagree whose it is", "#257de0", "o"),
         "entry": ("Has an entry rule of its own", "#f47230", "D"),
         "none": ("No single holder, unclaimed or leased", "#00b894", "s")}
 LABELS = {      # region -> offset of its label from the dot, in points
-    "area/crimea": (8, 5), "area/kosovo": (-8, 5), "area/western-sahara-moroccan-controlled": (-8, 0),
+    "area/crimea": (8, 5), "area/kosovo": (-8, -9), "area/western-sahara-moroccan-controlled": (-8, 0),
     "area/essequibo": (8, 3), "area/kuril-islands": (8, 0), "area/paracel-islands": (8, 0), "area/bir-tawil": (-8, 0),
-    "area/somaliland": (8, -8), "area/guantanamo-bay": (8, 0), "area/baikonur": (0, 7), "area/korean-dmz": (0, 7),
+    "area/somaliland": (8, -8), "area/guantanamo-bay": (8, 0), "area/baikonur": (0, 7), "area/korean-dmz": (8, -2),
     "rule/fm-yap": (8, 5), "rule/tg-savanes": (-8, -3),
-    "rule/ec-galapagos": (0, 7), "rule/ye-socotra": (8, 0), "rule/tz-zanzibar": (8, 0),
+    "rule/ec-galapagos": (0, 7), "rule/kp-pyongyang": (-8, 0), "rule/tz-zanzibar": (8, 0),
     "rule/cn-tibet": (8, 3), "rule/co-san-andres": (-8, -3), "rule/cl-rapa-nui": (8, 0), "rule/ru-chukotka": (-8, 0),
     "rule/sh-tristan-da-cunha": (8, 0)}
 to_map = Transformer.from_crs(4326, "+proj=eqearth +lon_0=11", always_xy=True)
