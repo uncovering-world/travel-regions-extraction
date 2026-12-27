@@ -12,7 +12,7 @@ The rules have no exceptions. No rule names a place, and none may be left aside 
 
 ## Whose land: rules for a place of the questions 1 to 5
 
-The first that applies decides. Somebody lives there (`civilians` = `yes`) if anybody has a home there and is not kept away from it; the families of people who work there count, people who are there alone for their work do not. The same holds for rule 17. `unknown` counts as nobody.
+The first that applies decides. Somebody lives there (`civilians` = `yes`) if anybody has a home there through the year and is not kept away from it; the families of people who work there count, people who are there alone for their work do not. The same holds for rule 17. `unknown` counts as nobody.
 
 4. **No edge, no territory.** A place has an edge if somebody states every stretch of it (`stated` = `yes`), no moving front is part of it (`front` is not `yes`), and the two governments do not both say that nothing has been agreed there (`unsettled` is not `yes`; for a `zone` this is not asked, because there the two have agreed about the land itself). A place without an edge, or of which no source has an outline (`drawn` = `no`), is no territory. The project draws no line of its own. (R047, R049, R058)
 5. **Zones.** A `zone` is a territory if somebody lives there; otherwise not. (R052)
@@ -21,7 +21,7 @@ The first that applies decides. Somebody lives there (`civilians` = `yes`) if an
 8. **Parts.** Land under the same holder, with the same claimants and the same standing (zone, lease) that hangs together is judged as one piece: it may stand in several rows, but no cut changes what the rules 4 and 9 say about it. Where several states or authorities each hold a part, each part is a place of its own, with its own facts. If nobody can say where the parts end, the whole is no territory. But land whose holders have agreed to treat it as one unit stays one place. (R048, R072)
 9. **Claimed land** is a territory if at least one state or authority other than its holder claims it, that claim is kept up (rule 10), and somebody lives there or one unbroken piece of it measures at least 2,500 km². (R045, R050, R051, R069, R070)
 10. **A claim is kept up** if the claimant itself said so officially in at least 2 different calendar years of the last 10, the year of the edition counted. This is asked of every claim, by whichever government the acts were made. (D071, D095)
-11. **A claim ends** only by an explicit act in force: a treaty, a judgment that binds the claimant, or a change of the claimant's own constitution or law. What a government says, draws on a map or leaves out ends nothing; if it stops raising the claim, rule 10 sees to it. (D068, D093)
+11. **A claim ends** only by an explicit act in force: a treaty, a judgment that the claimant accepts, or a change of the claimant's own constitution or law. What a government says, draws on a map or leaves out ends nothing; if it stops raising the claim, rule 10 sees to it. (D068, D093)
 12. **A part like the whole.** A part of a country's entry, or of a wider place, with the same holder and the same claimants as the whole is no territory of its own. (R045)
 
 ## Who may enter: rules for a place of the question 6

@@ -246,6 +246,27 @@ Whether `line` meets the second condition depends on the count: it has two diffe
 
 South Georgia would have become a territory in both cases: its largest island has 3,537 km² on the base map of run 2, more than the 2,500 km² of rule 9. Nobody had measured it, and `4-decide.py` called it small. The script now says "not measured yet", `8-build.py measure` measures such entries too, and `build` stops until the area is entered.
 
+### Round 8, 2026-12-27: other words, another model, and places whose answer is known
+
+Written before the readers start. All readers so far were the same model with the same page, so they may have understood an unclear word alike ([note](../../docs/research/2026-12-27-agreement-between-readers.md)).
+
+**First, a reader who does not answer.** One helper looked for sentences of `process/3-facts.md` that two careful people can read in two ways. It found 25; four contradict another sentence of the page, and one, "a judgment that binds the claimant", said something else than the decision it comes from (D068: a ruling that the claimant accepts). All are mended; where the rules did not decide, the reading nearest to the words was taken. Our edition stays the same with the mended words, as far as its tables show the facts (327 of 327).
+
+**Then three readers**, one after the other or two at a time, who know nothing of each other or of us:
+
+| Reader | Page | Model |
+|---|---|---|
+| a, b | as it stands | the one used so far (Opus) |
+| c | the same content in other words and another order | another one (Sonnet) |
+
+**Places** (`inputs/round8_places.csv`): 24 real ones from the table of run 3 that no reader of rounds 5 to 7 had: 14 drawn from those with a question of whose land, 6 from those with an entry rule, 4 from those that run 2 and run 3 decided differently (seed 20261228). So for the first time most of the sample is drawn blindly. And 10 invented ones with a file of invented sources each (`inputs/round8_dossiers/`), whose right answers are fixed beforehand (`inputs/round8_expected.csv`); they are written to hit the mended sentences.
+
+- **Good enough:** a and b come to the same outcome for at least 23 of the 24 real places; c agrees with a, and with b, for at least 22; every reader has the expected outcome for all 10 invented places; and no field has more than one difference that comes from its words. Then the whole run with two readers for each place starts on these pages.
+- **Not good enough** otherwise: the words behind the differences are mended and tried on other places.
+- Where a and b agree and c differs, the cause is looked up in c's `doubt` and sources: the words, the model or the search. The round changes words and model together, so without that look it cannot tell them apart.
+
+`python3 experiments/rule-agreement/compare_readers.py round8 --readers a b c --day 2026-12-27`
+
 ## Status
 
 Rounds 5 to 7 tried the pages after run 2; the last one was good enough. Next is run 3 from nothing. Steps 1 to 3 have been through four rounds. Facts, and the places about whose land it is, have reached 95%; entry rules have reached it for given places (17 of 18), while finding the places with entry rules (step 2) has not. The pages of steps 5 to 8 and the script `process/8-build.py` are written and not tried by a reader yet.
