@@ -8,7 +8,10 @@ from __future__ import annotations
 
 import csv
 import sys
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent / "disputed-areas"))
@@ -18,9 +21,14 @@ from verify_quotes import page_text, squash  # noqa: E402
 def main() -> int:
     with (ROOT / "facts.csv").open(newline="", encoding="utf-8") as handle:
         facts = list(csv.DictReader(handle))
+    hosts = defaultdict(dict)                       # one request at a time to a site, several sites at once
+    for f in facts:
+        hosts[urlsplit(f["source_url"]).netloc][f["source_url"]] = None
+    with ThreadPoolExecutor(6) as pool:
+        texts = {u: t for part in pool.map(lambda urls: {u: page_text(u) for u in urls}, hosts.values()) for u, t in part.items()}
     found, missing, unchecked = 0, [], []
     for f in facts:
-        text = page_text(f["source_url"])
+        text = texts[f["source_url"]]
         if text is None:
             unchecked.append(f)
         elif squash(f["quote"]) in squash(text):

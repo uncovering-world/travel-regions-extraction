@@ -9,15 +9,19 @@ A page that cannot be fetched is reported as unchecked, not as a failure.
 from __future__ import annotations
 
 import csv
+import gzip
 import html
 import json
+import os
 import re
 import subprocess
 import sys
+import tempfile
 import time
 import unicodedata
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -33,11 +37,27 @@ def squash(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip().lower()
 
 
+def is_text(text: str) -> bool:
+    """False for an empty copy, and for bytes of a PDF or a compressed page that were kept as if they were text."""
+    start = text[:20000]
+    return bool(start.strip()) and "%PDF-" not in start[:40] and start.count("\ufffd") < len(start) / 50
+
+
+def scanned(body: bytes) -> str:
+    """The text of a PDF that has only pictures of its pages, read by tesseract (English), at most 60 pages."""
+    with tempfile.TemporaryDirectory() as folder:
+        subprocess.run(["pdftoppm", "-r", "200", "-gray", "-l", "60", "-png", "-", f"{folder}/p"], input=body, check=True, timeout=300)
+        read = lambda p: subprocess.run(["tesseract", str(p), "-", "-l", "eng"], capture_output=True, timeout=120,
+                                        env={**os.environ, "OMP_THREAD_LIMIT": "1"}).stdout.decode("utf-8", "replace")
+        with ThreadPoolExecutor(2) as pool:
+            return "\n".join(pool.map(read, sorted(Path(folder).glob("*.png"))))
+
+
 def page_text(url: str) -> str | None:
     CACHE.mkdir(parents=True, exist_ok=True)
     cached = CACHE / (re.sub(r"[^A-Za-z0-9]+", "_", url)[:150] + ".txt")
-    if cached.exists():
-        return cached.read_text()
+    if cached.exists() and is_text(kept := cached.read_text()):
+        return kept
     try:
         match = re.search(r"//([a-z-]+)\.wikipedia\.org/.*[?&]oldid=(\d+)", url)
         if match:
@@ -47,13 +67,17 @@ def page_text(url: str) -> str | None:
                 raw = json.load(response)["parse"]["text"]
             time.sleep(0.5)
         else:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=30) as response:
+            ask = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "*/*", "Accept-Encoding": "gzip"})
+            with urllib.request.urlopen(ask, timeout=60) as response:
                 body = response.read()
+            if body[:2] == b"\x1f\x8b":                # some servers and archives send gzip whatever was asked for
+                body = gzip.decompress(body)
             if body[:5] == b"%PDF-":  # read the text layer of a PDF, not its bytes
                 # -layout keeps table rows together, the plain order keeps the columns of a page apart: read both
                 done = [subprocess.run(["pdftotext", *how, "-", "-"], input=body, capture_output=True, timeout=120)
                         for how in (["-layout"], [])]
-                raw = html.escape("\n".join(d.stdout.decode("utf-8", "replace") for d in done))
+                raw = "\n".join(d.stdout.decode("utf-8", "replace") for d in done)
+                raw = html.escape(raw if raw.strip() else scanned(body))
             else:
                 raw = body.decode("utf-8", "replace")
     except Exception as error:  # noqa: BLE001 - any failure to read means "unchecked"

@@ -160,3 +160,13 @@ def test_a_file_with_other_columns_is_refused(tmp_path, monkeypatch):
     with pytest.raises(SystemExit):
         import_facts.main()
     assert sorted(p.name for p in tmp_path.iterdir()) == ["census.csv"]
+
+
+def test_a_compressed_page_is_read_and_a_bad_copy_is_fetched_again(monkeypatch, tmp_path):
+    import gzip
+    import io
+    monkeypatch.setattr(verify_quotes, "CACHE", tmp_path)
+    monkeypatch.setattr(verify_quotes.urllib.request, "urlopen", lambda *a, **k: io.BytesIO(gzip.compress(b"<p>A permit is needed.</p>")))
+    (tmp_path / "https_x_example_a.txt").write_text("%PDF-1.5 \ufffd\ufffd")
+    assert "A permit is needed." in verify_quotes.page_text("https://x.example/a")
+    assert verify_quotes.is_text((tmp_path / "https_x_example_a.txt").read_text())
