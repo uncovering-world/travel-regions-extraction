@@ -52,6 +52,17 @@ def drawn_with(f: dict) -> str:
     return claimants[0] if len(claimants) == 1 else "the neighbour claimed by " + " ".join(sorted(claimants))
 
 
+def has_edge(f: dict) -> bool:
+    """Rule 4. Only a `yes` to `front` or `unsettled` takes the edge away; `stated` must be `yes`. A table from before the split
+    has one answer, `line`, in place of the three."""
+    one = lambda k: (f.get(k) or [""])[0]
+    if one("drawn") == "no":
+        return False
+    if "line" in f:
+        return one("line") == "yes"
+    return one("front") != "yes" and (one("unsettled") != "yes" or one("zone") == "yes") and one("stated") == "yes"
+
+
 def decide(f: dict, year: int) -> tuple[str, str]:
     """(`territory` or `no`, the reason). A place with both parts that neither makes a territory has both reasons."""
     place = whose(f, year) if "holder" in f else None
@@ -72,7 +83,7 @@ def whose(f: dict, year: int) -> tuple[str, str]:
         if year - YEARS < int(day[:4]) <= year:
             acted[who].add(day[:4])
     pressed = sorted(c for c in others if len(acted[c]) >= ACTS)
-    if one("line") != "yes":
+    if not has_edge(f):
         place = ("no", "nobody can draw its edge; the land stays with its holder")
     elif one("zone") == "yes":
         place = ("territory", "a zone of its own, and people live there") if lives else ("no", EMPTY_ZONE)

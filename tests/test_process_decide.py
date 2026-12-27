@@ -52,6 +52,47 @@ def test_entry(change, expected):
     assert answer(RULE, **change) == expected
 
 
+SPLIT = {**{k: v for k, v in CLAIMED.items() if k != "line"}, "front": "no", "unsettled": "no", "stated": "yes"}
+
+
+@pytest.mark.parametrize("change, expected", [
+    ({}, "territory"),
+    ({"front": "yes"}, "no"),
+    ({"unsettled": "yes"}, "no"),
+    ({"stated": "no"}, "no"),
+    ({"stated": "unknown"}, "no"),
+    ({"front": "unknown", "unsettled": "unknown"}, "territory"),               # only a "yes" takes the edge away
+    ({"zone": "yes", "unsettled": "yes", "act": []}, "territory"),             # the two have agreed about the land itself
+    ({"zone": "yes", "front": "yes", "act": []}, "no"),
+    ({"zone": "yes", "unsettled": "yes", "stated": "no", "act": []}, "no"),
+    ({"drawn": "no"}, "no"),
+    ({"drawn": "yes"}, "territory"),
+])
+def test_the_edge_follows_from_three_questions_and_the_search_for_an_outline(change, expected):
+    assert answer(SPLIT, **change) == expected
+
+
+def test_a_place_without_an_edge_has_the_same_reason_whichever_question_took_it():
+    told = {step.decide({k: v if isinstance(v, list) else [v] for k, v in f.items()}, 2030) for f in (
+        {**CLAIMED, "line": "no"}, {**CLAIMED, "drawn": "no"}, {**SPLIT, "front": "yes"}, {**SPLIT, "unsettled": "yes"},
+        {**SPLIT, "stated": "no"}, {**SPLIT, "drawn": "no"})}
+    assert told == {("no", "nobody can draw its edge; the land stays with its holder")}
+
+
+def table(tmp_path, facts):
+    path = tmp_path / "facts.csv"
+    path.write_text("place,field,value\n" + "".join(f"P,{k},{v}\n" for k, vs in facts.items() for v in (vs if isinstance(vs, list) else [vs])))
+    return check.load(str(path))[1]
+
+
+def test_the_check_takes_the_three_questions_or_the_one_of_old_tables(tmp_path):
+    assert table(tmp_path, CLAIMED) == table(tmp_path, SPLIT) == table(tmp_path, {**SPLIT, "drawn": "no"}) == []
+    assert table(tmp_path, {k: v for k, v in SPLIT.items() if k != "unsettled"}) == ["P: unsettled is missing"]
+    assert table(tmp_path, {k: v for k, v in CLAIMED.items() if k != "line"}) == [f"P: {k} is missing" for k in ("front", "unsettled", "stated")]
+    assert table(tmp_path, {**SPLIT, "line": "yes"}) == ["P: line is there beside front, unsettled, stated"]
+    assert table(tmp_path, {**SPLIT, "stated": "maybe"}) == ["P: stated = 'maybe'"]
+
+
 def test_a_place_with_both_may_become_a_territory_by_its_entry_rule():
     assert answer({**CLAIMED, **RULE}, act=[]) == "territory"
 
@@ -112,3 +153,9 @@ def test_the_check_names_rows_of_one_holder_with_different_answers():
     assert check.one_piece({"Valley": valley, "Glacier": glacier, "Other": other}) == [
         "held by XA, claimed by XA XB, `civilians` differs. no: Glacier; yes: Valley"]
     assert check.one_piece({"Valley": valley, "Other": other}) == []
+
+
+def test_the_check_names_a_front_that_only_one_row_of_a_piece_has():
+    east = {"holder": ["XA"], "claimants": ["XA XB"], "civilians": ["yes"], "front": ["yes"], "unsettled": ["no"], "stated": ["yes"]}
+    assert check.one_piece({"East": east, "West": {**east, "front": ["no"]}}) == [
+        "held by XA, claimed by XA XB, `front` differs. no: West; yes: East"]
