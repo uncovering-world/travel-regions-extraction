@@ -1,222 +1,222 @@
-key,wikidata_id,catalogue_points,outline_from,guide_languages,guide_areas,article_areas,claimed,ucdp_conflict_ids,last_fighting
-area/abkhazia,Q31354462,11,our edition,17,7,10,yes,392,1993
-area/abu-musa,Q167217,0,our edition,0,0,9,yes,,
-area/abyei,Q336494,0,our edition,0,0,10,yes,11344,2011
-area/akrotiri-dhekelia,Q37362,1,our edition,5,4,10,yes,,
-area/aksai-chin,Q230830,0,our edition,0,0,9,yes,274,2020
-area/al-fashaga,Q60488966,0,our edition,0,0,7,yes,,
-area/armistice-no-mans-lands,Q312818,4,our edition,1,1,9,yes,301;234,2025
-area/artsvashen,Q514729,,,0,0,9,yes,388,2023
-area/arunachal-pradesh,Q1162,1,our edition,8,4,10,yes,274,2020
-area/azad-kashmir,Q200130,2,our edition,4,3,9,yes,218;364,2025
-area/baikonur,Q165413,0,our edition,6,4,10,yes,,
-area/belize-guatemala-claim,,4,our edition,0,0,0,yes,,
-area/bir-tawil,Q620634,0,our edition,4,3,9,yes,,
-area/ceuta,Q5823,2,our edition,14,6,10,yes,,
-area/crimea,Q7835,56,our edition,15,6,10,yes,13243,2025
-area/cyprus-buffer-zone,Q116970,0,our edition,0,0,9,yes,323,1974
-area/demchok,Q1057797,0,our edition,0,0,4,yes,,
-area/demchok-china,Q1270766,0,our edition,0,0,3,yes,,
-area/east-jerusalem,Q212938,48,our edition,5,2,10,yes,301;234,2025
-area/essequibo,Q816253,0,our edition,0,0,8,yes,,
-area/fourteen-mile-area,,0,our edition,0,0,0,yes,11348,2012
-area/ghajar,Q1261045,,,0,0,8,yes,302;426,2025
-area/gilgit-baltistan,Q200697,3,our edition,6,3,9,yes,218;364,2025
-area/golan-heights,Q83210,6,our edition,6,4,10,yes,302,2025
-area/gornja-siga,Q19801186,0,our edition,3,3,10,yes,,
-area/guantanamo-bay,Q762570,0,our edition,0,0,10,yes,,
-area/halaib-triangle,Q796684,0,our edition,0,0,9,yes,,
-area/hatay,Q83274,9,our edition,4,3,10,yes,,
-area/ilemi-triangle,Q973527,0,our edition,0,0,9,yes,,
-area/indian-jammu-kashmir-ladakh,Q66278313,31,our edition,10,5,9,yes,218;364,2025
-area/ivangorod,Q15256,0,our edition,6,4,9,yes,,
-area/junagadh,Q14491604,5,our edition,0,0,8,yes,,
-area/kafia-kingi,Q844262,0,our edition,0,0,6,yes,11348,2012
-area/kalapani,Q6350651,0,our edition,0,0,3,yes,,
-area/karki,Q201557,0,our edition,0,0,8,yes,388,2023
-area/kinmen-matsu,Q249870,,,4,3,10,yes,232,1958
-area/koalou,Q65131682,0,our edition,0,0,1,yes,,
-area/korean-dmz,Q331990,2,our edition,2,1,9,yes,235,1953
-area/kosovo,Q1246,21,our edition,22,8,10,yes,412,1999
-area/kuril-islands,Q80389,0,our edition,8,4,10,yes,,
-area/kwajalein-leased-islands,Q309172,0,our edition,2,2,9,yes,,
-area/lawa-headwaters,,,,0,0,0,yes,,
-area/melilla,Q5831,1,our edition,27,9,10,yes,,
-area/migingo,Q1568935,0,our edition,0,0,10,yes,,
-area/moldovan-held-left-bank,,0,our edition,0,0,0,yes,394,1992
-area/northern-cyprus,Q23681,13,our edition,15,6,10,yes,323,1974
-area/paracel-islands,Q274388,0,our edition,1,1,9,yes,334,1988
-area/petserimaa,Q179407,1,our edition,4,2,8,yes,,
-area/rincon-de-artigas,Q1004963,,,0,0,3,yes,,
-area/shaksgam,Q1819167,0,our edition,0,0,9,yes,,
-area/somaliland,Q34754,3,our edition,12,5,10,yes,14074,2018
-area/sool-sanaag-cayn,Q2621587,0,our edition,6,2,10,yes,,
-area/south-ossetia,Q23427,0,our edition,13,7,10,yes,393,2008
-area/spratly-islands,Q215664,,,1,1,10,yes,334,1988
-area/spratly-philippines,Q215664,0,our edition,1,1,10,yes,334,1988
-area/spratly-vietnam,Q215664,0,our edition,1,1,10,yes,334,1988
-area/tigri,Q5671580,0,our edition,0,0,5,yes,,
-area/transnistria,Q907112,3,our edition,16,6,10,yes,394,1992
-area/tunbs,Q1475754,0,our edition,0,0,9,yes,,
-area/undof-zone,,0,our edition,0,0,0,yes,302,2025
-area/western-sahara-moroccan-controlled,Q6250,1,our edition,21,8,10,yes,331;428,1989
-rule/az-karabakh-east-zangezur,Q44302,15,our edition,12,5,10,no,388,2023
-rule/az-nakhchivan,Q131083,,,7,3,10,no,,
-rule/bd-saint-martins-island,Q254495,0,our edition,2,2,7,no,,
-rule/cl-rapa-nui,Q14452,6,our edition,15,6,10,no,,
-rule/cn-hainan,Q42200,3,our edition,14,6,10,no,,
-rule/cn-tibet,Q17269,29,our edition,17,8,10,no,236,1959
-rule/co-san-andres,Q26855,0,our edition,4,3,10,no,,
-rule/ec-galapagos,Q38095,0,our edition,12,5,10,no,,
-rule/er-dahlak,Q639648,,,2,2,7,no,,
-rule/er-maekel,Q27710,5,our edition,0,0,10,no,,
-rule/fm-chuuk,Q221684,0,our edition,2,2,9,no,,
-rule/fm-kosrae,Q459848,0,our edition,1,1,9,no,,
-rule/fm-pohnpei,Q319836,1,our edition,2,2,8,no,,
-rule/fm-yap,Q209638,0,our edition,0,0,9,no,,
-rule/gr-mount-athos,Q780149,23,our edition,0,0,7,no,,
-rule/in-lakshadweep,Q26927,0,our edition,6,4,10,no,,
-rule/in-manipur,Q1193,3,our edition,7,4,10,no,347,2009
-rule/in-minicoy-maldivians,Q162448,,,1,1,9,no,,
-rule/in-mizoram,Q1502,1,our edition,7,4,10,no,296,1968
-rule/in-nagaland,Q1599,1,our edition,7,4,10,no,251,2000
-rule/in-sikkim,Q1505,6,our edition,11,4,10,no,,
-rule/iq-kurdistan,Q205047,6,our edition,6,3,9,no,271,1996
-rule/ir-kharg,Q913355,0,our edition,1,1,10,no,,
-rule/it-gorgona,Q19347,0,our edition,2,2,5,no,,
-rule/kp-pyongyang,Q18808,13,our edition,17,8,10,no,,
-rule/kp-rason,Q221734,0,our edition,3,2,9,no,,
-rule/kr-jeju,Q41164,9,our edition,0,0,10,no,,
-rule/mm-coco-islands,Q1518043,,,2,2,8,no,,
-rule/mm-mergui,Q1140416,,,0,0,8,no,,
-rule/mu-agalega,Q196042,,,1,1,9,no,,
-rule/my-labuan,Q214504,0,our edition,5,4,10,no,,
-rule/my-sabah,Q179029,9,our edition,9,4,10,no,280;281;11487,2013
-rule/my-sarawak,Q170462,5,our edition,9,4,10,no,280;281,1966
-rule/ps-gaza,Q39760,7,our edition,10,7,10,no,234,2025
-rule/ru-chukotka,Q7984,2,our edition,11,5,10,no,,
-rule/sd-red-sea,Q310120,0,our edition,1,1,10,no,,
-rule/sh-ascension,Q46197,0,our edition,7,4,10,no,,
-rule/sh-saint-helena,Q34497,2,our edition,13,7,10,no,,
-rule/sh-tristan-da-cunha,Q220982,2,our edition,10,7,10,no,,
-rule/so-puntland,Q485112,0,our edition,4,2,10,no,,
-rule/td-ndjamena,Q3659,0,our edition,11,6,10,no,,
-rule/tg-savanes,Q279945,0,our edition,0,0,10,no,,
-rule/tj-gbao,Q207319,2,our edition,2,1,9,no,,
-rule/tm-dashoguz,Q487393,7,our edition,3,2,9,no,,
-rule/tw-penghu,Q918799,,,1,1,9,no,232,1958
-rule/tz-zanzibar,Q1774,3,our edition,2,1,10,no,,
-rule/vn-phu-quoc,Q146695,0,our edition,5,3,10,no,,
-rule/ye-socotra,Q82859,,,6,3,10,no,,
-14-Mile Area (Kiir / Bahr al-Arab),,0,run1,0,0,0,yes,11348,2012
-Abu Musa,Q167217,0,run2,0,0,9,yes,,
-Agaléga,Q196042,0,run3,1,1,9,no,,
-Al-Fashaga,Q60488966,0,run3,0,0,7,yes,,
-Andaman Islands,Q186233,1,run2,1,1,10,no,,
-Andaman and Nicobar Islands,Q40888,1,run1,9,6,10,no,,
-Ankoko Island,Q2711269,0,run2,0,0,6,yes,,
-Antarctica,Q51,,,23,9,10,yes,,
-Balochistan,Q163239,5,run3,7,4,10,no,325,2025
-"Batam, Bintan and Karimun",Q10103,,,6,4,10,no,,
-Beyul Khenpajong and Menchuma Valley,,0,run3,0,0,0,yes,,
-"Beyul Khenpajong, Menchuma and Chagdzom",,0,run1,0,0,0,yes,,
-Bhasan Char,Q29025952,0,run3,0,0,7,no,,
-Central Papua,Q12486766,1,run1,0,0,10,no,291;276,2025
-Chagdzom,,0,run3,0,0,0,yes,,
-Chumar,Q16499643,0,run3,0,0,3,yes,,
-Chuuk,Q221684,0,run2,2,2,9,no,,
-Chuuk State,Q221684,0,run1,2,2,9,no,,
-Coco Islands,Q1518043,0,run2,2,2,8,no,,
-Dahlak Archipelago,Q639648,0,run2,2,2,7,no,,
-Dashoguz Region,Q487393,6,run2,3,2,9,no,,
-Doklam,Q32744297,0,run3,0,0,6,yes,,
-"Donetsk Oblast, Russian-held",Q2012050,4,run1,6,2,10,yes,13246;13306;13243,2025
-"Donetsk Oblast, Ukrainian-held",Q2012050,2,run1,6,2,10,yes,13246;13306;13243,2025
-Foulness Island,Q5474214,,,1,1,7,no,,
-Gabon-Equatorial Guinea land border at Ebebiyín and Médouneu,,0,run1,0,0,0,yes,,
-Gibraltar,Q1410,,,22,8,10,yes,,
-Golan Heights,Q83210,4,run3,6,4,10,yes,302,2025
-Gorgona,Q19347,0,run3,2,2,5,no,,
-Gornja Siga and the other pockets west of the Danube,Q19801186,0,run3,3,3,10,yes,,
-Guadalupe Island (Mexico),Q853909,0,run1,1,1,8,no,,
-Guernsey (island),Q3311985,2,run3,1,1,7,no,,
-Hatay,Q83274,8,run2,4,3,10,yes,,
-Hei Ling Chau,Q3270109,0,run3,0,0,3,no,,
-Highland Papua,Q112810104,0,run1,0,0,10,no,291;276,2025
-Ingwavuma,Q5138677,,,0,0,4,yes,,
-Isla Portillos,Q1674027,,,0,0,4,yes,,
-Islands and north bank of the Orange River,,0,run3,0,0,0,yes,,
-Islands in the Yalu and Tumen,,0,run1,0,0,0,yes,,
-Ivangorod and the land east of the Narva,Q15256,,,6,4,9,yes,,
-Jebel Megeinis (Magenis),,,,0,0,0,yes,11348,2012
-Kharg Island,Q913355,0,run3,1,1,10,no,,
-Khartoum (state),Q310385,2,run3,1,1,10,no,,
-"Kherson Oblast, Russian-held",Q163271,1,run1,5,2,10,yes,13243,2025
-"Kherson Oblast, Ukrainian-held",Q163271,1,run1,5,2,10,yes,13243,2025
-Kinburn Peninsula,Q4220726,0,run1,0,0,5,yes,13243,2025
-Kinburn Spit (Mykolaiv Oblast),Q65315,0,run2,0,0,6,yes,13243,2025
-"Kinmen, Matsu and Penghu",Q249870,8,run3,4,3,10,yes,232,1958
-Kolguyev Island,Q216161,,,0,0,7,no,,
-Kosrae,Q459848,0,run2,1,1,9,no,,
-Luhansk Oblast,Q171965,0,run1,6,2,10,yes,13247;13306;13243,2025
-Lundo and Mbamba Islands,,0,run3,0,0,0,yes,,
-Maekel Region (Asmara),Q27710,5,run3,0,0,10,no,,
-Mazraat Deir al-Ashayer,Q5252506,,,0,0,5,yes,,
-"Mbanie, Conga and Cocoteros",,0,run3,0,0,0,yes,,
-Melilla,Q5831,1,run3,27,9,10,yes,,
-Mergui Archipelago,Q1140416,0,run3,0,0,8,no,,
-Migingo Island,Q1568935,0,run3,0,0,10,yes,,
-N'Djamena,Q3659,0,run3,11,6,10,no,,
-Nagorno-Karabakh,Q44302,,,12,5,10,yes,388,2023
-Nagorno-Karabakh and the districts around it,Q44302,13,run1,12,5,10,yes,388,2023
-Nagorno-Karabakh and the seven districts around it,Q44302,14,run2,12,5,10,yes,388,2023
-Niamey,Q3674,1,run3,11,6,10,no,,
-Nicobar Islands,Q157286,0,run1,1,1,10,no,,
-No man's land of Latrun,Q1670976,1,run3,2,1,9,yes,301;234,2025
-North Sentinel Island,Q1260331,0,run1,0,0,10,no,,
-Northern Ghajar,Q1261045,0,run3,0,0,8,yes,302;426,2025
-Orange River north-bank strip,,0,run2,0,0,0,yes,,
-Other west-bank pockets of the Danube,,0,run1,0,0,0,yes,,
-Oyster Pond,,0,run1,0,0,0,yes,,
-Pechory district,Q179407,1,run3,4,2,8,yes,,
-Pechory district (Petserimaa),Q179407,1,run1,4,2,8,yes,,
-Pohnpei,Q319836,1,run2,2,2,8,no,,
-Pohnpei State,Q7771127,0,run1,0,0,9,no,,
-Pyongyang,Q18808,12,run3,17,8,10,no,,
-Rason,Q221734,1,run3,3,2,9,no,,
-Red Sea State,Q310120,0,run2,1,1,10,no,,
-Riau Islands,Q2223,0,run1,6,4,10,no,,
-Riems,Q315019,0,run3,0,0,3,no,,
-Rockall,Q206137,,,0,0,10,yes,,
-Rukwanzi Island,Q1714359,0,run2,0,0,6,yes,,
-"Russian-held parts of Kharkiv, Sumy and Dnipropetrovsk oblasts",,,,0,0,0,yes,13243,2025
-Saint Martin's Island,Q254495,0,run3,2,2,7,no,,
-Saudi-Kuwaiti Partitioned Zone,Q74091,0,run1,0,0,7,yes,,
-Savanes Region,Q279945,0,run3,0,0,10,no,,
-Sections along the Drina (held by RS),,,,0,0,0,yes,,
-Siachen Glacier and Saltoro Ridge,Q333946,0,run2,0,0,9,yes,218;364,2025
-Sirri Island,Q785038,,,0,0,8,no,,
-Snihurivka (Mykolaiv Oblast),Q889549,0,run2,0,0,9,yes,13243,2025
-Snihurivka area,Q889549,0,run1,0,0,9,yes,13243,2025
-Sokh,Q1027768,0,run3,0,0,9,no,,
-"Sool, Sanaag and Cayn (North Eastern State)",Q2621587,0,run1,6,2,10,yes,,
-"Sool, Sanaag and Cayn (land not held by Somaliland)",Q2621587,,,6,2,10,yes,,
-Sorlumba area on the Makona River,Q8052220,,,0,0,3,yes,,
-South Ossetia,Q23427,0,run3,13,7,10,yes,393,2008
-South Papua,Q61439296,0,run1,0,0,9,no,291;276,2025
-Southern Patagonian Ice Field,Q1031467,0,run1,0,0,8,yes,,
-St. Martin's Island,Q254495,0,run2,2,2,7,no,,
-Sudan-South Sudan Safe Demilitarized Border Zone,,0,run1,0,0,0,yes,11348,2012
-Tigri Area,Q5671580,0,run3,0,0,5,yes,,
-Torres Strait Island Region,Q1059258,0,run1,1,1,10,no,,
-Transnistria,Q907112,3,run3,16,6,10,yes,394,1992
-Truso Gorge and Kobi,Q957561,,,0,0,3,yes,,
-United Nations Buffer Zone in Cyprus,Q116970,2,run3,0,0,9,yes,323,1974
-Western Haa and the Chumbi salient,,0,run1,0,0,0,yes,,
-Western New Guinea,Q3845,1,run2,9,5,10,no,291;276,2025
-Western border area of Bhutan (held by Bhutan),,,,0,0,0,yes,,
-Western border area of Bhutan (held by China),,0,run3,0,0,0,yes,,
-Yap,Q209638,0,run2,0,0,9,no,,
-Yap State,Q11342951,0,run1,1,1,9,no,,
-"Zaporizhzhia Oblast, Russian-held",Q171334,1,run1,5,2,10,yes,13243,2025
-"Zaporizhzhia Oblast, Ukrainian-held",Q171334,1,run1,5,2,10,yes,13243,2025
+key,wikidata_id,catalogue_points,outline_from,guide_languages,guide_areas,article_areas,claimed,ucdp_conflict_ids,last_fighting,guide_from
+area/abkhazia,Q31354462,11,our edition,17,7,10,yes,392,1993,Q31354462
+area/abu-musa,Q167217,0,our edition,0,0,9,yes,,,Q167217
+area/abyei,Q336494,0,our edition,1,1,10,yes,11344,2011,Q336469
+area/akrotiri-dhekelia,Q37362,1,our edition,5,4,10,yes,,,Q37362
+area/aksai-chin,Q230830,0,our edition,0,0,9,yes,274,2020,Q230830
+area/al-fashaga,Q60488966,0,our edition,0,0,7,yes,,,Q60488966
+area/armistice-no-mans-lands,Q312818,4,our edition,1,1,9,yes,301;234,2025,Q312818
+area/artsvashen,Q514729,,,0,0,9,yes,388,2023,Q514729
+area/arunachal-pradesh,Q1162,1,our edition,8,4,10,yes,274,2020,Q1162
+area/azad-kashmir,Q200130,2,our edition,4,3,9,yes,218;364,2025,Q200130
+area/baikonur,Q165413,0,our edition,6,4,10,yes,,,Q165413
+area/belize-guatemala-claim,,4,our edition,0,0,0,yes,,,
+area/bir-tawil,Q620634,0,our edition,4,3,9,yes,,,Q620634
+area/ceuta,Q5823,2,our edition,14,6,10,yes,,,Q5823
+area/crimea,Q7835,56,our edition,15,6,10,yes,13243,2025,Q7835
+area/cyprus-buffer-zone,Q116970,0,our edition,0,0,9,yes,323,1974,Q116970
+area/demchok,Q1057797,0,our edition,0,0,4,yes,,,Q1057797
+area/demchok-china,Q1270766,0,our edition,0,0,3,yes,,,Q1270766
+area/east-jerusalem,Q212938,48,our edition,5,2,10,yes,301;234,2025,Q212938
+area/essequibo,Q816253,0,our edition,0,0,8,yes,,,Q816253
+area/fourteen-mile-area,,0,our edition,0,0,0,yes,11348,2012,
+area/ghajar,Q1261045,,,0,0,8,yes,302;426,2025,Q1261045
+area/gilgit-baltistan,Q200697,3,our edition,6,3,9,yes,218;364,2025,Q200697
+area/golan-heights,Q83210,6,our edition,6,4,10,yes,302,2025,Q83210
+area/gornja-siga,Q19801186,0,our edition,3,3,10,yes,,,Q19801186
+area/guantanamo-bay,Q762570,0,our edition,0,0,10,yes,,,Q762570
+area/halaib-triangle,Q796684,0,our edition,0,0,9,yes,,,Q796684
+area/hatay,Q83274,9,our edition,4,3,10,yes,,,Q83274
+area/ilemi-triangle,Q973527,0,our edition,0,0,9,yes,,,Q973527
+area/indian-jammu-kashmir-ladakh,Q66278313,31,our edition,10,5,9,yes,218;364,2025,Q66278313
+area/ivangorod,Q15256,0,our edition,6,4,9,yes,,,Q15256
+area/junagadh,Q14491604,5,our edition,4,3,8,yes,,,Q11864
+area/kafia-kingi,Q844262,0,our edition,0,0,6,yes,11348,2012,Q844262
+area/kalapani,Q6350651,0,our edition,0,0,3,yes,,,Q6350651
+area/karki,Q201557,0,our edition,0,0,8,yes,388,2023,Q201557
+area/kinmen-matsu,Q249870,,,4,3,10,yes,232,1958,Q249870
+area/koalou,Q65131682,0,our edition,0,0,1,yes,,,Q65131682
+area/korean-dmz,Q331990,2,our edition,2,1,9,yes,235,1953,Q331990
+area/kosovo,Q1246,21,our edition,22,8,10,yes,412,1999,Q1246
+area/kuril-islands,Q80389,0,our edition,8,4,10,yes,,,Q80389
+area/kwajalein-leased-islands,Q309172,0,our edition,2,2,9,yes,,,Q309172
+area/lawa-headwaters,,,,0,0,0,yes,,,
+area/melilla,Q5831,1,our edition,27,9,10,yes,,,Q5831
+area/migingo,Q1568935,0,our edition,0,0,10,yes,,,Q1568935
+area/moldovan-held-left-bank,,0,our edition,0,0,0,yes,394,1992,
+area/northern-cyprus,Q23681,13,our edition,15,6,10,yes,323,1974,Q23681
+area/paracel-islands,Q274388,0,our edition,1,1,9,yes,334,1988,Q274388
+area/petserimaa,Q179407,1,our edition,4,2,8,yes,,,Q179407
+area/rincon-de-artigas,Q1004963,,,0,0,3,yes,,,Q1004963
+area/shaksgam,Q1819167,0,our edition,0,0,9,yes,,,Q1819167
+area/somaliland,Q34754,3,our edition,12,5,10,yes,14074,2018,Q34754
+area/sool-sanaag-cayn,Q2621587,0,our edition,6,2,10,yes,,,Q2621587
+area/south-ossetia,Q23427,0,our edition,13,7,10,yes,393,2008,Q23427
+area/spratly-islands,Q215664,,,1,1,10,yes,334,1988,Q215664
+area/spratly-philippines,Q215664,0,our edition,1,1,10,yes,334,1988,Q215664
+area/spratly-vietnam,Q215664,0,our edition,1,1,10,yes,334,1988,Q215664
+area/tigri,Q5671580,0,our edition,0,0,5,yes,,,Q5671580
+area/transnistria,Q907112,3,our edition,16,6,10,yes,394,1992,Q907112
+area/tunbs,Q1475754,0,our edition,0,0,9,yes,,,Q1475754
+area/undof-zone,,0,our edition,0,0,0,yes,302,2025,
+area/western-sahara-moroccan-controlled,Q6250,1,our edition,21,8,10,yes,331;428,1989,Q6250
+rule/az-karabakh-east-zangezur,Q44302,15,our edition,12,5,10,no,388,2023,Q44302
+rule/az-nakhchivan,Q131083,,,7,3,10,no,,,Q131083
+rule/bd-saint-martins-island,Q254495,0,our edition,2,2,7,no,,,Q254495
+rule/cl-rapa-nui,Q14452,6,our edition,15,6,10,no,,,Q14452
+rule/cn-hainan,Q42200,3,our edition,14,6,10,no,,,Q42200
+rule/cn-tibet,Q17269,29,our edition,17,8,10,no,236,1959,Q17269
+rule/co-san-andres,Q26855,0,our edition,4,3,10,no,,,Q26855
+rule/ec-galapagos,Q38095,0,our edition,12,5,10,no,,,Q38095
+rule/er-dahlak,Q639648,,,2,2,7,no,,,Q639648
+rule/er-maekel,Q27710,5,our edition,11,6,10,no,,,Q3642
+rule/fm-chuuk,Q221684,0,our edition,2,2,9,no,,,Q221684
+rule/fm-kosrae,Q459848,0,our edition,1,1,9,no,,,Q459848
+rule/fm-pohnpei,Q319836,1,our edition,2,2,8,no,,,Q319836
+rule/fm-yap,Q209638,0,our edition,1,1,9,no,,,Q11342951
+rule/gr-mount-athos,Q780149,23,our edition,9,3,7,no,,,Q130321
+rule/in-lakshadweep,Q26927,0,our edition,6,4,10,no,,,Q26927
+rule/in-manipur,Q1193,3,our edition,7,4,10,no,347,2009,Q1193
+rule/in-minicoy-maldivians,Q162448,,,1,1,9,no,,,Q162448
+rule/in-mizoram,Q1502,1,our edition,7,4,10,no,296,1968,Q1502
+rule/in-nagaland,Q1599,1,our edition,7,4,10,no,251,2000,Q1599
+rule/in-sikkim,Q1505,6,our edition,11,4,10,no,,,Q1505
+rule/iq-kurdistan,Q205047,6,our edition,6,3,9,no,271,1996,Q205047
+rule/ir-kharg,Q913355,0,our edition,1,1,10,no,,,Q913355
+rule/it-gorgona,Q19347,0,our edition,2,2,5,no,,,Q19347
+rule/kp-pyongyang,Q18808,13,our edition,17,8,10,no,,,Q18808
+rule/kp-rason,Q221734,0,our edition,3,2,9,no,,,Q221734
+rule/kr-jeju,Q41164,9,our edition,14,6,10,no,,,Q29151
+rule/mm-coco-islands,Q1518043,,,2,2,8,no,,,Q1518043
+rule/mm-mergui,Q1140416,,,0,0,8,no,,,Q1140416
+rule/mu-agalega,Q196042,,,1,1,9,no,,,Q196042
+rule/my-labuan,Q214504,0,our edition,5,4,10,no,,,Q214504
+rule/my-sabah,Q179029,9,our edition,9,4,10,no,280;281;11487,2013,Q179029
+rule/my-sarawak,Q170462,5,our edition,9,4,10,no,280;281,1966,Q170462
+rule/ps-gaza,Q39760,7,our edition,10,7,10,no,234,2025,Q39760
+rule/ru-chukotka,Q7984,2,our edition,11,5,10,no,,,Q7984
+rule/sd-red-sea,Q310120,0,our edition,1,1,10,no,,,Q310120
+rule/sh-ascension,Q46197,0,our edition,7,4,10,no,,,Q46197
+rule/sh-saint-helena,Q34497,2,our edition,13,7,10,no,,,Q34497
+rule/sh-tristan-da-cunha,Q220982,2,our edition,10,7,10,no,,,Q220982
+rule/so-puntland,Q485112,0,our edition,4,2,10,no,,,Q485112
+rule/td-ndjamena,Q3659,0,our edition,11,6,10,no,,,Q3659
+rule/tg-savanes,Q279945,0,our edition,0,0,10,no,,,Q279945
+rule/tj-gbao,Q207319,2,our edition,2,1,9,no,,,Q207319
+rule/tm-dashoguz,Q487393,7,our edition,3,2,9,no,,,Q487393
+rule/tw-penghu,Q918799,,,3,2,9,no,232,1958,Q198525
+rule/tz-zanzibar,Q1774,3,our edition,8,3,10,no,,,Q706541
+rule/vn-phu-quoc,Q146695,0,our edition,5,3,10,no,,,Q146695
+rule/ye-socotra,Q82859,,,6,3,10,no,,,Q82859
+14-Mile Area (Kiir / Bahr al-Arab),,0,run1,0,0,0,yes,11348,2012,
+Abu Musa,Q167217,0,run2,0,0,9,yes,,,Q167217
+Agaléga,Q196042,0,run3,1,1,9,no,,,Q196042
+Al-Fashaga,Q60488966,0,run3,0,0,7,yes,,,Q60488966
+Andaman Islands,Q186233,1,run2,9,6,10,no,,,Q40888
+Andaman and Nicobar Islands,Q40888,1,run1,9,6,10,no,,,Q40888
+Ankoko Island,Q2711269,0,run2,0,0,6,yes,,,Q2711269
+Antarctica,Q51,,,23,9,10,yes,,,Q51
+Balochistan,Q163239,5,run3,7,4,10,no,325,2025,Q163239
+"Batam, Bintan and Karimun",Q10103,,,6,4,10,no,,,Q10103
+Beyul Khenpajong and Menchuma Valley,,0,run3,0,0,0,yes,,,
+"Beyul Khenpajong, Menchuma and Chagdzom",,0,run1,0,0,0,yes,,,
+Bhasan Char,Q29025952,0,run3,0,0,7,no,,,Q29025952
+Central Papua,Q12486766,1,run1,0,0,10,no,291;276,2025,Q12486766
+Chagdzom,,0,run3,0,0,0,yes,,,
+Chumar,Q16499643,0,run3,0,0,3,yes,,,Q16499643
+Chuuk,Q221684,0,run2,2,2,9,no,,,Q221684
+Chuuk State,Q221684,0,run1,2,2,9,no,,,Q221684
+Coco Islands,Q1518043,0,run2,2,2,8,no,,,Q1518043
+Dahlak Archipelago,Q639648,0,run2,2,2,7,no,,,Q639648
+Dashoguz Region,Q487393,6,run2,3,2,9,no,,,Q487393
+Doklam,Q32744297,0,run3,0,0,6,yes,,,Q32744297
+"Donetsk Oblast, Russian-held",Q2012050,4,run1,6,2,10,yes,13246;13306;13243,2025,Q2012050
+"Donetsk Oblast, Ukrainian-held",Q2012050,2,run1,6,2,10,yes,13246;13306;13243,2025,Q2012050
+Foulness Island,Q5474214,,,1,1,7,no,,,Q5474214
+Gabon-Equatorial Guinea land border at Ebebiyín and Médouneu,,0,run1,0,0,0,yes,,,
+Gibraltar,Q1410,,,22,8,10,yes,,,Q1410
+Golan Heights,Q83210,4,run3,6,4,10,yes,302,2025,Q83210
+Gorgona,Q19347,0,run3,2,2,5,no,,,Q19347
+Gornja Siga and the other pockets west of the Danube,Q19801186,0,run3,3,3,10,yes,,,Q19801186
+Guadalupe Island (Mexico),Q853909,0,run1,1,1,8,no,,,Q853909
+Guernsey (island),Q3311985,2,run3,10,5,7,no,,,Q25230
+Hatay,Q83274,8,run2,4,3,10,yes,,,Q83274
+Hei Ling Chau,Q3270109,0,run3,0,0,3,no,,,Q3270109
+Highland Papua,Q112810104,0,run1,0,0,10,no,291;276,2025,Q112810104
+Ingwavuma,Q5138677,,,0,0,4,yes,,,Q5138677
+Isla Portillos,Q1674027,,,0,0,4,yes,,,Q1674027
+Islands and north bank of the Orange River,,0,run3,0,0,0,yes,,,
+Islands in the Yalu and Tumen,,0,run1,0,0,0,yes,,,
+Ivangorod and the land east of the Narva,Q15256,,,6,4,9,yes,,,Q15256
+Jebel Megeinis (Magenis),,,,0,0,0,yes,11348,2012,
+Kharg Island,Q913355,0,run3,1,1,10,no,,,Q913355
+Khartoum (state),Q310385,2,run3,15,7,10,no,,,Q1963
+"Kherson Oblast, Russian-held",Q163271,1,run1,5,2,10,yes,13243,2025,Q163271
+"Kherson Oblast, Ukrainian-held",Q163271,1,run1,5,2,10,yes,13243,2025,Q163271
+Kinburn Peninsula,Q4220726,0,run1,0,0,5,yes,13243,2025,Q4220726
+Kinburn Spit (Mykolaiv Oblast),Q65315,0,run2,0,0,6,yes,13243,2025,Q65315
+"Kinmen, Matsu and Penghu",Q249870,8,run3,4,3,10,yes,232,1958,Q249870
+Kolguyev Island,Q216161,,,0,0,7,no,,,Q216161
+Kosrae,Q459848,0,run2,1,1,9,no,,,Q459848
+Luhansk Oblast,Q171965,0,run1,6,2,10,yes,13247;13306;13243,2025,Q171965
+Lundo and Mbamba Islands,,0,run3,0,0,0,yes,,,
+Maekel Region (Asmara),Q27710,5,run3,11,6,10,no,,,Q3642
+Mazraat Deir al-Ashayer,Q5252506,,,0,0,5,yes,,,Q5252506
+"Mbanie, Conga and Cocoteros",,0,run3,0,0,0,yes,,,
+Melilla,Q5831,1,run3,27,9,10,yes,,,Q5831
+Mergui Archipelago,Q1140416,0,run3,0,0,8,no,,,Q1140416
+Migingo Island,Q1568935,0,run3,0,0,10,yes,,,Q1568935
+N'Djamena,Q3659,0,run3,11,6,10,no,,,Q3659
+Nagorno-Karabakh,Q44302,,,12,5,10,yes,388,2023,Q44302
+Nagorno-Karabakh and the districts around it,Q44302,13,run1,12,5,10,yes,388,2023,Q44302
+Nagorno-Karabakh and the seven districts around it,Q44302,14,run2,12,5,10,yes,388,2023,Q44302
+Niamey,Q3674,1,run3,11,6,10,no,,,Q3674
+Nicobar Islands,Q157286,0,run1,9,6,10,no,,,Q40888
+No man's land of Latrun,Q1670976,1,run3,2,1,9,yes,301;234,2025,Q1670976
+North Sentinel Island,Q1260331,0,run1,0,0,10,no,,,Q1260331
+Northern Ghajar,Q1261045,0,run3,0,0,8,yes,302;426,2025,Q1261045
+Orange River north-bank strip,,0,run2,0,0,0,yes,,,
+Other west-bank pockets of the Danube,,0,run1,0,0,0,yes,,,
+Oyster Pond,,0,run1,0,0,0,yes,,,
+Pechory district,Q179407,1,run3,4,2,8,yes,,,Q179407
+Pechory district (Petserimaa),Q179407,1,run1,4,2,8,yes,,,Q179407
+Pohnpei,Q319836,1,run2,2,2,8,no,,,Q319836
+Pohnpei State,Q7771127,0,run1,2,2,9,no,,,Q319836
+Pyongyang,Q18808,12,run3,17,8,10,no,,,Q18808
+Rason,Q221734,1,run3,3,2,9,no,,,Q221734
+Red Sea State,Q310120,0,run2,1,1,10,no,,,Q310120
+Riau Islands,Q2223,0,run1,6,4,10,no,,,Q2223
+Riems,Q315019,0,run3,0,0,3,no,,,Q315019
+Rockall,Q206137,,,0,0,10,yes,,,Q206137
+Rukwanzi Island,Q1714359,0,run2,0,0,6,yes,,,Q1714359
+"Russian-held parts of Kharkiv, Sumy and Dnipropetrovsk oblasts",,,,0,0,0,yes,13243,2025,
+Saint Martin's Island,Q254495,0,run3,2,2,7,no,,,Q254495
+Saudi-Kuwaiti Partitioned Zone,Q74091,0,run1,0,0,7,yes,,,Q74091
+Savanes Region,Q279945,0,run3,0,0,10,no,,,Q279945
+Sections along the Drina (held by RS),,,,0,0,0,yes,,,
+Siachen Glacier and Saltoro Ridge,Q333946,0,run2,0,0,9,yes,218;364,2025,Q333946
+Sirri Island,Q785038,,,0,0,8,no,,,Q785038
+Snihurivka (Mykolaiv Oblast),Q889549,0,run2,0,0,9,yes,13243,2025,Q889549
+Snihurivka area,Q889549,0,run1,0,0,9,yes,13243,2025,Q889549
+Sokh,Q1027768,0,run3,0,0,9,no,,,Q1027768
+"Sool, Sanaag and Cayn (North Eastern State)",Q2621587,0,run1,6,2,10,yes,,,Q2621587
+"Sool, Sanaag and Cayn (land not held by Somaliland)",Q2621587,,,6,2,10,yes,,,Q2621587
+Sorlumba area on the Makona River,Q8052220,,,0,0,3,yes,,,Q8052220
+South Ossetia,Q23427,0,run3,13,7,10,yes,393,2008,Q23427
+South Papua,Q61439296,0,run1,0,0,9,no,291;276,2025,Q61439296
+Southern Patagonian Ice Field,Q1031467,0,run1,0,0,8,yes,,,Q1031467
+St. Martin's Island,Q254495,0,run2,2,2,7,no,,,Q254495
+Sudan-South Sudan Safe Demilitarized Border Zone,,0,run1,0,0,0,yes,11348,2012,
+Tigri Area,Q5671580,0,run3,0,0,5,yes,,,Q5671580
+Torres Strait Island Region,Q1059258,0,run1,1,1,10,no,,,Q1059258
+Transnistria,Q907112,3,run3,16,6,10,yes,394,1992,Q907112
+Truso Gorge and Kobi,Q957561,,,0,0,3,yes,,,Q957561
+United Nations Buffer Zone in Cyprus,Q116970,2,run3,0,0,9,yes,323,1974,Q116970
+Western Haa and the Chumbi salient,,0,run1,0,0,0,yes,,,
+Western New Guinea,Q3845,1,run2,9,5,10,no,291;276,2025,Q3845
+Western border area of Bhutan (held by Bhutan),,,,0,0,0,yes,,,
+Western border area of Bhutan (held by China),,0,run3,0,0,0,yes,,,
+Yap,Q209638,0,run2,1,1,9,no,,,Q11342951
+Yap State,Q11342951,0,run1,1,1,9,no,,,Q11342951
+"Zaporizhzhia Oblast, Russian-held",Q171334,1,run1,5,2,10,yes,13243,2025,Q171334
+"Zaporizhzhia Oblast, Ukrainian-held",Q171334,1,run1,5,2,10,yes,13243,2025,Q171334

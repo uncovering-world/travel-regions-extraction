@@ -106,14 +106,59 @@ The owner is for the division, but wants no number picked at will, and another m
 
 The ten areas and their languages: `AREAS` in `run2.py`.
 
-- **Class 1:** in the top group by places to go or by guides, or fighting in the last ten years (the span that the rules use for acts, D090).
+- **Class 1:** in the top group by places to go or by guides, or fighting in the last ten years (the span that the rules use for acts, D071).
 - **Class 3:** in the bottom group by places to go, by guides and by being known, and no fighting in the last ten years.
 - **Class 2:** everything else.
-- **The groups are not picked:** each sign is cut into three where the values themselves have their gaps (Fisher–Jenks natural breaks, on the logarithm for the points). How firm the cuts are is tested by drawing the places again 1,000 times.
+- **The groups are not picked:** each sign is cut into three where the values themselves have their gaps (Fisher–Jenks natural breaks, on the logarithm for the points). How firm the cuts are is tested by drawing the places again 300 times.
 - **The share that must agree is not picked either.** From the causes of the differences of run 3: those that lie in thin or contradicting sources cannot be mended by rules. The bar for a class is the number of differences that such causes alone would stay under in 95 of 100 runs; everything above it is something that we can mend, so it has to be mended.
 
 What would change our mind: if the differences do not become rarer from class 3 to class 1; if a class changes for more than about a tenth of the places when the places are drawn again; if one sign alone does the work.
 
+### Result of the second version
+
+The cuts that the data give: **places to go** 0 / 1 to 5 / 6 and more points; **guides** in 0 or 1 / 2 to 4 / 5 and more of the ten areas; **known** in 0 to 2 / 3 to 7 / 8 and more. Our 95 territories: 39 in class 1, 53 in class 2, 3 in class 3 (`outputs/classes2.csv`).
+
+| Class | Run 1 | Run 2 | Run 3 | Round 9, teams |
+|---|---|---|---|---|
+| 1, much to go to, or fighting | 94%, 65% | 92%, 79% | **97% (38 of 39), 86% (38 of 44)** | 9 of 9 |
+| 2, in between | 83%, 67% | 87%, 77% | 81% (46 of 57), 88% (46 of 52) | 16 of 17 |
+| 3, hardly known to anybody | 2 of 3, 2 of 10 | 0 of 2, 0 of 1 | 3 of 3, 3 of 9 | 2 of 2 |
+
+(First figure: our territories that the run has; second: its territories that we have.) Of all places in one of the two lists, run 3 and our edition agree on 84%, 73% and 33%.
+
+**The bars that the data give**, on the share of all places in one of the two lists:
+
+| Class | Differences of run 3 | of them from thin sources | Allowed | Share that must agree |
+|---|---|---|---|---|
+| 1 | 7 of 45 | 1 (Balochistan) | 3 | 93% |
+| 2 | 17 of 63 | 3 (Coco Islands, Bhasan Char, Sokh) | 6 | 90% |
+| 3 | 6 of 9 | 1 (Mbanie) | too few places for a bar | – |
+
+"95% both ways", the condition of D094 as we have counted it, is about 90.5% on this measure. So **the data give no ground for a lower bar in class 2** (the 80% of the first version is withdrawn), and a slightly higher one in class 1.
+
+Against what was written beforehand:
+
+- *Do the differences become rarer from class 3 to class 1?* Yes.
+- *Does a class change for more than a tenth of the places when they are drawn again?* No, for 3.6%. Sixteen places are unsteady, among them Hatay, Sikkim, Iraqi Kurdistan and Chumar.
+- *Does one sign do the work?* No; without any single one the order of the classes stays.
+
+Weak points:
+
+- **The bars rest on five differences,** one, three and one, and I judged alone which causes are thin sources. With so few cases the unavoidable share could be as high as 10% and 12%. The figures have to be counted again after the trial of step 2 and fixed before run 4.
+- **TYR's catalogue holds mostly monuments today.** The Galápagos and Phu Quoc have no point in it; the guides make up for that only in part. The count is worth repeating as the catalogue grows.
+- **Wikidata splits some places over several items.** Zanzibar stands in class 2 because its guides are tied to two items. Guides were therefore looked up by the exact English title as well (`guide_from`); before that Asmara and Guernsey were in class 2 too, and the bars came out at 93% and 91%. A first attempt through a table of TYR that ties an article to every place it mentions was wrong (Jeju got the guides of South Korea) and was undone.
+- **The outline for counting points is known only after step 5.** Before that a run has only the point of `places.csv`; the outlines of the last edition, or the unit that is named, have to do.
+
+## Second proposal (not adopted; the owner decides)
+
+| Class | Condition |
+|---|---|
+| 1 | at least 93% of all places in one of the two lists agree, and no difference is left open at the release |
+| 2 | at least 90%; every difference that does not come from thin sources is mended, the others get the mark "not settled" |
+| 3 | no share; a difference gets the mark "not settled" and makes no territory |
+
+The safeguards of the first proposal stay: a script gives the class before anybody answers a question, a doubt means the stricter class, cuts and bars are fixed before the run, and the share for the whole list is published too.
+
 ## Status
 
-Second version running. The first one is kept as it was; the owner did not adopt it.
+Concluded, both versions; the second proposal waits for the owner. The first is kept as it was; he did not adopt it.

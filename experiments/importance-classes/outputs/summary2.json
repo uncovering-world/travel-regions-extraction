@@ -1,0 +1,505 @@
+{
+ "cuts": {
+  "points": [
+   1,
+   6
+  ],
+  "guides": [
+   2,
+   5
+  ],
+  "known": [
+   3,
+   8
+  ]
+ },
+ "places": {
+  "1": 82,
+  "2": 117,
+  "3": 22
+ },
+ "our_edition": {
+  "1": [
+   "area/abkhazia",
+   "area/aksai-chin",
+   "area/armistice-no-mans-lands",
+   "area/arunachal-pradesh",
+   "area/azad-kashmir",
+   "area/ceuta",
+   "area/crimea",
+   "area/east-jerusalem",
+   "area/gilgit-baltistan",
+   "area/golan-heights",
+   "area/hatay",
+   "area/indian-jammu-kashmir-ladakh",
+   "area/karki",
+   "area/kosovo",
+   "area/melilla",
+   "area/northern-cyprus",
+   "area/somaliland",
+   "area/south-ossetia",
+   "area/transnistria",
+   "area/undof-zone",
+   "area/western-sahara-moroccan-controlled",
+   "rule/az-karabakh-east-zangezur",
+   "rule/cl-rapa-nui",
+   "rule/cn-hainan",
+   "rule/cn-tibet",
+   "rule/ec-galapagos",
+   "rule/er-maekel",
+   "rule/gr-mount-athos",
+   "rule/in-sikkim",
+   "rule/iq-kurdistan",
+   "rule/kp-pyongyang",
+   "rule/kr-jeju",
+   "rule/my-sabah",
+   "rule/ps-gaza",
+   "rule/ru-chukotka",
+   "rule/sh-saint-helena",
+   "rule/sh-tristan-da-cunha",
+   "rule/td-ndjamena",
+   "rule/tm-dashoguz"
+  ],
+  "2": [
+   "area/abu-musa",
+   "area/abyei",
+   "area/akrotiri-dhekelia",
+   "area/al-fashaga",
+   "area/baikonur",
+   "area/belize-guatemala-claim",
+   "area/bir-tawil",
+   "area/cyprus-buffer-zone",
+   "area/demchok",
+   "area/demchok-china",
+   "area/essequibo",
+   "area/gornja-siga",
+   "area/guantanamo-bay",
+   "area/halaib-triangle",
+   "area/ilemi-triangle",
+   "area/ivangorod",
+   "area/junagadh",
+   "area/kafia-kingi",
+   "area/kalapani",
+   "area/korean-dmz",
+   "area/kuril-islands",
+   "area/kwajalein-leased-islands",
+   "area/migingo",
+   "area/paracel-islands",
+   "area/petserimaa",
+   "area/shaksgam",
+   "area/sool-sanaag-cayn",
+   "area/spratly-philippines",
+   "area/spratly-vietnam",
+   "area/tigri",
+   "area/tunbs",
+   "rule/bd-saint-martins-island",
+   "rule/co-san-andres",
+   "rule/fm-chuuk",
+   "rule/fm-kosrae",
+   "rule/fm-pohnpei",
+   "rule/fm-yap",
+   "rule/in-lakshadweep",
+   "rule/in-manipur",
+   "rule/in-mizoram",
+   "rule/in-nagaland",
+   "rule/ir-kharg",
+   "rule/it-gorgona",
+   "rule/kp-rason",
+   "rule/my-labuan",
+   "rule/my-sarawak",
+   "rule/sd-red-sea",
+   "rule/sh-ascension",
+   "rule/so-puntland",
+   "rule/tg-savanes",
+   "rule/tj-gbao",
+   "rule/tz-zanzibar",
+   "rule/vn-phu-quoc"
+  ],
+  "3": [
+   "area/fourteen-mile-area",
+   "area/koalou",
+   "area/moldovan-held-left-bank"
+  ]
+ },
+ "changes_class_when_drawn_again_percent": 3.6,
+ "changes_in_more_than_a_quarter_of_the_draws": [
+  "Chumar",
+  "Dashoguz Region",
+  "Hatay",
+  "Hei Ling Chau",
+  "Kinmen, Matsu and Penghu",
+  "Riems",
+  "Sorlumba area on the Makona River",
+  "Truso Gorge and Kobi",
+  "area/demchok-china",
+  "area/junagadh",
+  "area/kalapani",
+  "area/rincon-de-artigas",
+  "rule/in-sikkim",
+  "rule/iq-kurdistan",
+  "rule/my-sarawak",
+  "rule/tm-dashoguz"
+ ],
+ "both_ways": {
+  "run1 class 1": {
+   "ours_that_it_has": [
+    32,
+    34
+   ],
+   "its_that_we_have": [
+    32,
+    49
+   ],
+   "all": [
+    32,
+    51
+   ]
+  },
+  "run1 class 2": {
+   "ours_that_it_has": [
+    35,
+    42
+   ],
+   "its_that_we_have": [
+    35,
+    52
+   ],
+   "all": [
+    35,
+    59
+   ]
+  },
+  "run1 class 3": {
+   "ours_that_it_has": [
+    2,
+    3
+   ],
+   "its_that_we_have": [
+    2,
+    10
+   ],
+   "all": [
+    2,
+    11
+   ]
+  },
+  "run2 class 1": {
+   "ours_that_it_has": [
+    34,
+    37
+   ],
+   "its_that_we_have": [
+    34,
+    43
+   ],
+   "all": [
+    34,
+    46
+   ]
+  },
+  "run2 class 2": {
+   "ours_that_it_has": [
+    40,
+    46
+   ],
+   "its_that_we_have": [
+    40,
+    52
+   ],
+   "all": [
+    40,
+    58
+   ]
+  },
+  "run2 class 3": {
+   "ours_that_it_has": [
+    0,
+    2
+   ],
+   "its_that_we_have": [
+    0,
+    1
+   ],
+   "all": [
+    0,
+    3
+   ]
+  },
+  "run3 class 1": {
+   "ours_that_it_has": [
+    38,
+    39
+   ],
+   "its_that_we_have": [
+    38,
+    44
+   ],
+   "all": [
+    38,
+    45
+   ]
+  },
+  "run3 class 2": {
+   "ours_that_it_has": [
+    46,
+    57
+   ],
+   "its_that_we_have": [
+    46,
+    52
+   ],
+   "all": [
+    46,
+    63
+   ]
+  },
+  "run3 class 3": {
+   "ours_that_it_has": [
+    3,
+    3
+   ],
+   "its_that_we_have": [
+    3,
+    9
+   ],
+   "all": [
+    3,
+    9
+   ]
+  },
+  "run3 class 1 without points": {
+   "ours_that_it_has": [
+    33,
+    33
+   ],
+   "its_that_we_have": [
+    33,
+    38
+   ],
+   "all": [
+    33,
+    38
+   ]
+  },
+  "run3 class 2 without points": {
+   "ours_that_it_has": [
+    50,
+    62
+   ],
+   "its_that_we_have": [
+    50,
+    57
+   ],
+   "all": [
+    50,
+    69
+   ]
+  },
+  "run3 class 3 without points": {
+   "ours_that_it_has": [
+    4,
+    4
+   ],
+   "its_that_we_have": [
+    4,
+    10
+   ],
+   "all": [
+    4,
+    10
+   ]
+  },
+  "run3 class 1 without guides": {
+   "ours_that_it_has": [
+    26,
+    27
+   ],
+   "its_that_we_have": [
+    26,
+    29
+   ],
+   "all": [
+    26,
+    30
+   ]
+  },
+  "run3 class 2 without guides": {
+   "ours_that_it_has": [
+    58,
+    69
+   ],
+   "its_that_we_have": [
+    58,
+    67
+   ],
+   "all": [
+    58,
+    78
+   ]
+  },
+  "run3 class 3 without guides": {
+   "ours_that_it_has": [
+    3,
+    3
+   ],
+   "its_that_we_have": [
+    3,
+    9
+   ],
+   "all": [
+    3,
+    9
+   ]
+  },
+  "run3 class 1 without known": {
+   "ours_that_it_has": [
+    38,
+    39
+   ],
+   "its_that_we_have": [
+    38,
+    44
+   ],
+   "all": [
+    38,
+    45
+   ]
+  },
+  "run3 class 2 without known": {
+   "ours_that_it_has": [
+    24,
+    31
+   ],
+   "its_that_we_have": [
+    24,
+    24
+   ],
+   "all": [
+    24,
+    31
+   ]
+  },
+  "run3 class 3 without known": {
+   "ours_that_it_has": [
+    25,
+    29
+   ],
+   "its_that_we_have": [
+    25,
+    37
+   ],
+   "all": [
+    25,
+    41
+   ]
+  },
+  "run3 class 1 without fighting": {
+   "ours_that_it_has": [
+    31,
+    32
+   ],
+   "its_that_we_have": [
+    31,
+    35
+   ],
+   "all": [
+    31,
+    36
+   ]
+  },
+  "run3 class 2 without fighting": {
+   "ours_that_it_has": [
+    52,
+    63
+   ],
+   "its_that_we_have": [
+    52,
+    60
+   ],
+   "all": [
+    52,
+    71
+   ]
+  },
+  "run3 class 3 without fighting": {
+   "ours_that_it_has": [
+    4,
+    4
+   ],
+   "its_that_we_have": [
+    4,
+    10
+   ],
+   "all": [
+    4,
+    10
+   ]
+  }
+ },
+ "run 2 as mended and run 3": {
+  "1": [
+   36,
+   44
+  ],
+  "2": [
+   46,
+   63
+  ],
+  "3": [
+   4,
+   10
+  ]
+ },
+ "round 9": {
+  "1": [
+   9,
+   9
+  ],
+  "2": [
+   16,
+   17
+  ],
+  "3": [
+   2,
+   2
+  ]
+ },
+ "bars": {
+  "1": {
+   "places": 45,
+   "differences": {
+    "page": 4,
+    "sources": 1,
+    "reader": 2
+   },
+   "unavoidable": 0.022,
+   "at_most": 0.102,
+   "allowed": 3,
+   "must_agree_percent": 93
+  },
+  "2": {
+   "places": 63,
+   "differences": {
+    "page": 12,
+    "sources": 3,
+    "reader": 2
+   },
+   "unavoidable": 0.048,
+   "at_most": 0.119,
+   "allowed": 6,
+   "must_agree_percent": 90
+  },
+  "3": {
+   "places": 9,
+   "differences": {
+    "reader": 4,
+    "ours": 1,
+    "sources": 1
+   },
+   "unavoidable": 0.111,
+   "at_most": 0.43,
+   "allowed": 3,
+   "must_agree_percent": 67
+  }
+ }
+}
