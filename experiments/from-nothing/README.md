@@ -148,6 +148,28 @@ The 33 differences of the list (11 only ours, 22 only its):
 
 The new words are tried by two new readers on 35 places: [round 5](../rule-agreement/README.md#round-5-2026-12-26-the-page-after-run-2-from-nothing).
 
+### Run 3, started 2026-12-27: what will count as agreement
+
+Written before it starts. The owner wants it now, on 2026-12-27, because the travel canon is built on this set. The pages are those after rounds 5 to 7 of [rule-agreement](../rule-agreement/README.md). A new lead, a new empty folder, all eight steps; at most two helpers at a time, to spare the account's weekly limit.
+
+**It is compared with two lists.**
+
+- *Our edition*, as it stands in the repository when run 3 has ended step 4. Until then we go on filling our register and census, only from run 2 and rounds 5 to 7, and nobody on our side opens the folder of run 3 beyond its log. What we learn from run 3 itself does not count in this comparison.
+- *Run 2, mended*: for the places that rounds 5 to 7 asked again, the answers on which both readers agree (those of the latest round) take the place of run 2's; where the readers differ, run 2's own answer stays. Nothing else is changed, and `4-decide.py` decides.
+
+**Reproducible** if all of this holds:
+
+1. list: at least 95% both ways against our edition, and at least 95% both ways against run 2 as mended, counted as before (territories without an ISO entry; another cut of the same land is no difference);
+2. points of view: at least 95% of the answers equal, against our edition;
+3. land: at least 95% of the areas within 5%, or, for islands and pieces below 5,000 km², the difference explained by the coast of the base map;
+4. no page is the cause of three or more differences.
+
+Then no further full run is needed, and the owner's review of the rules follows (D094). If 1 or 4 fails, the differences are first worked out on the finished results, and the owner decides about another full run.
+
+**Limit of cost.** Run 2 weighed about 150 to 190 units of `session-spend` (list price in dollars; 40 units are about 1% of the weekly limit). At 200 units run 3 is stopped, and what it has shown by then is written down.
+
 ## Status
 
-The run has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial. It has ended too; run 3 waits for round 5 and for the holes of our own register to be filled.
+Run 3 is at work since 2026-12-27.
+
+Run 1 has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial. It has ended too; run 3 waits for round 5 and for the holes of our own register to be filled.

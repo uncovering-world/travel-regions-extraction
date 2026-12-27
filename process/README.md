@@ -29,7 +29,7 @@ Do them in this order. Each step starts from the files of the steps before, ends
 | 7 | Give each territory a readable name | you | `names.csv` | [7-names.md](7-names.md) |
 | 8 | Build the set and check it | a script | `set/`, `report.md` | [8-build.md](8-build.md) |
 
-The pages of steps 1 to 4 have been tried by people who knew nothing of the project; those of steps 5 to 8 have not. Installing a program library that a page names is part of the work.
+All pages have been tried by people who knew nothing of the project, and mended where they were read in two ways. Installing a program library that a page names is part of the work.
 
 ## Before you begin
 
