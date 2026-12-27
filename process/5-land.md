@@ -36,7 +36,7 @@ Take the outline from the first of these that has a polygon of the place:
 
 1. a line that one of the parties published: an official dataset of boundaries, or a list of points in a treaty or law;
 2. the base map, or another dataset whose publisher is not a party, if it has a feature for this place;
-3. an open map that everybody can edit, as it was at a stated moment;
+3. an open map that everybody can edit, as it was at a stated moment; if the claimant invokes a border of the past, also an open map of history (OpenHistoricalMap);
 4. for an island: its coast in the most detailed dataset you have.
 
 If the parties state two lines, the place is the land between them. If the holders have a line of control that has not moved since a ceasefire, the land is divided along it.

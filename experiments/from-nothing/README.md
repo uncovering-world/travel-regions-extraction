@@ -196,12 +196,14 @@ The same 26 causes by who could have prevented them (column `kind`; one judge, m
 
 | Kind | Causes | Examples |
 |---|---|---|
-| The page is unclear or says nothing | 13 | the start of a rule in Micronesia, the front beside Somaliland, a border drawn only on small maps (Bhutan), which unit is the exception (Khartoum, Niamey) |
+| The page is unclear or says nothing | 12 | the start of a rule in Micronesia, the front beside Somaliland, which unit is the exception (Khartoum, Niamey) |
 | Sources are thin or contradict each other, two careful readers may differ | 7 | Balochistan, Mbanie, Sokh |
-| The page answers, and the reader did otherwise | 5 | Kinmen, Lundo, Ghajar |
+| The page answers, and the reader did otherwise | 6 | Kinmen, Lundo, Ghajar, the border of Bhutan and China |
 | Our edition | 1 | Orange River |
 
 What it shows (inference): step 2 is less a matter of luck than it looked. Labuan, Dashoguz and Dahlak are not in run 3 although their pages were opened: the helper saw no rule of their own there and wrote no reason, because the page does not ask for one. The large disputed lands, and the entry rules that states publish themselves, are mostly in all three lists. If every cause but the seven of thin sources were gone, about 98 of our 99 and about 96% of its territories would agree; that is a ceiling, not a forecast.
+
+**Mended the same day, not tried by a reader yet:** step 2 no longer decides whether a rule counts, and every part that was opened and left out gets a row with the reason; step 2 asks for the unit where nothing is needed too; at `line`, dead reported by one side alone make no front, and what both governments say about the border must be looked up and noted; step 5 names an open map of history. Still open, because they change what the rules say or need a count over all places first: a rule in force whose beginning nobody can find (rule 16), islands closed by the institution that uses them, two halves without a line between them (rule 8), and places that rest on one weak or old source.
 
 **What it found wrong on our side.**
 

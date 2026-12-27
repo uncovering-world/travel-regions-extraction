@@ -29,6 +29,8 @@ Leave out:
 
 Land for which a treaty in force sets all claims aside is one place, whatever the claims overlap.
 
+**You do not decide here whether a rule counts.** Every part for which a page that you open speaks of a permit, a visa, a check, a limit of stay, a closed or a restricted area goes into `places.csv` with the number 6, also if the page is old or you think that the rule was lifted: step 3 finds out. The same if the page says that the *rest* of the country needs something and this part does not. If you leave such a part out all the same, because it is a town, a district or another thing named under 6, write a row in `left_out.csv`: `list` = `6`, `row` = the part, `reason` with the words of the page and its address.
+
 **One place or several?** Land with the same holder and the same claimants is one place if it hangs together or is one group of islands. Where the holder or the claimants change, a new place begins. (One exception, for land that its holders have agreed to treat as one unit: see `holder` in step 3.) If there is an edition before this one, keep its division: do not join or split its territories unless a fact about them has changed. Without one, a different division of land with the same holder and the same claimants is no error, because every point of view shows both the same, and step 3 answers for the whole piece. Still, do not cut it by provinces or districts only because a list has one row for each. No two places overlap: if you know lists that cut the same land differently, take one cut and name the other in `doubt`. A part for which 6 is true is a place of its own, also inside another place, and the larger place is then the rest without it.
 
 Several units with a rule for 6 are one place if one and the same permission is valid in all of them, or if a source says that whoever was let into one may go on to the others without a new permission or check. Otherwise, also if no source says anything about it, each unit is a place of its own.
@@ -51,6 +53,7 @@ Of an entry of `countries.csv`, list the parts for which something above is true
 2. Open the entry requirements in one government's travel advice for that country, and read them for the same.
 3. List the country's units of the first level (ISO 3166-2) that are islands or have no land connection with the rest, and those that the state calls autonomous, special or federal territory. Open the encyclopaedia's page of each, and of each inhabited island or group of islands that is not a unit itself but has an article of its own as closed, military, a prison or a restricted area; look for "visa", "permit", "immigration", "passport", "entry", "restricted". For a unit that such a page or the visa page names together with others that have a rule, search once for its own rule: a page that is silent about it is no answer.
 4. Search once for `<country> region island special permit foreigners`, and open what names a part that you do not have.
+5. For each part whose page you opened and which speaks of nothing of the kind, write a row in `left_out.csv` too: `list` = `6`, `row` = the part, `reason` = "no rule on its page" and the address.
 
  Write one row for each country in `entry_checked.csv`, also when you find nothing. A script may fetch the pages and mark the names of the country's first-level units, its islands, and the words "except", "permit", "region", "island", "province", "zone"; read around every mark yourself.
 
@@ -66,5 +69,5 @@ Stop when every row of every list and every country is accounted for.
 ## Check
 
 - For every list: rows in `lists.csv` = its rows used in `places.csv` + its rows in `left_out.csv`.
-- `entry_checked.csv` has every country once.
+- `entry_checked.csv` has every country once. Every part of a country whose page stands in `pages` is in `places.csv` or has a row with `list` = `6` in `left_out.csv`.
 - No two places have the same name, or lie within one kilometre of each other, unless you can say how they differ.
