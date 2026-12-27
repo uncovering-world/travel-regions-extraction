@@ -115,9 +115,9 @@ def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[
             errors.append(f"base.csv: {to!r} is not in countries.csv")
         else:
             pieces += [(q, to, to, q.bounds) for q in singles(g)]
-    have = {p[1] for p in pieces}
-    errors += [f"{c} has no land on the base map" for c in countries if c not in have]
     drawn = [r for r in land if r["source"] != "entry"]
+    have = {p[1] for p in pieces} | {r["to"] for r in drawn}
+    errors += [f"{c} has no land on the base map and no outline in land.csv" for c in countries if c not in have]
     for r in drawn:
         if r["file"] not in outlines:
             errors.append(f"outlines/{r['file']}.geojson is missing")
@@ -125,7 +125,10 @@ def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[
         errors.append(f"land.csv has no row for outlines/{name}.geojson")
     drawn = sorted((r for r in drawn if r["file"] in outlines), key=lambda r: (-km2(outlines[r["file"]]), r["file"]))
     sizes = {}
-    for r in drawn:
+    for r in [r for r in drawn if r["adds"] == "replaces"]:   # finer coasts first: the other outlines cut what these leave
+        pieces, sizes[r["file"]], wrong = replace_coast(pieces, r, outlines[r["file"]], countries)
+        errors += wrong
+    for r in [r for r in drawn if r["adds"] != "replaces"]:
         outline, donors, taken = outlines[r["file"]], r["from"].split(), []
         errors += [f"land.csv, {r['file']}: {d!r} in `from` is not in countries.csv" for d in donors if d not in countries]
         prepare(outline)
@@ -156,6 +159,21 @@ def assemble(countries: list[str], base: list, ties: dict[str, str], land: list[
     whole = {owner: unary_union(g) for owner, g in owned.items()}
     whole = {owner: g for owner, g in whole.items() if owner not in countries or km2(g) > SLIVER_KM2}
     return whole, sizes, errors, pieces
+
+
+def replace_coast(pieces: list, r: dict, outline, countries: list[str]) -> tuple[list, float, list[str]]:
+    """The islands of the countries in `from` that the outline touches go, and the outline takes their place."""
+    donors, touched = r["from"].split(), [outline.intersects(q) for q, *_ in pieces]
+    old = [hit and p[2] in donors for p, hit in zip(pieces, touched)]
+    before, after = sum(km2(p[0]) for p, o in zip(pieces, old) if o), km2(outline)
+    if before > 2 * after:
+        return pieces, after, [f"land.csv, {r['file']}: it would replace {before:.2f} km² of land by {after:.2f}; a coast that "
+                               "replaces has to be the whole coast of the islands that it touches"]
+    others = [p[0] for p, hit, o in zip(pieces, touched, old) if hit and not o]
+    fresh = singles(outline.difference(unary_union(others)) if others else outline)
+    origin = r["to"] if r["to"] in countries else (donors or [""])[0]
+    kept = [p for p, o in zip(pieces, old) if not o]
+    return kept + [(s, r["to"], origin, s.bounds) for s in fresh], max(map(km2, fresh), default=0.0), []
 
 
 def no_name(t: str, land, countries: list[str]) -> str:
@@ -269,7 +287,11 @@ def main() -> int:
         wanted = {p for p, d in decided.items() if d[0] == "territory" and p not in entry}
         errors += [f"{p} is a territory and has no land" for p in sorted(wanted - set(result))]
         errors += [f"{p} has land but is not a territory" for p in sorted(set(result) - wanted - set(countries))]
-        errors += [f"{p} is not measured: add its area_km2 (step 5)" for p, d in sorted(decided.items()) if step4.UNMEASURED in d[1]]
+        for p in sorted(p for p, d in decided.items() if step4.UNMEASURED in d[1]):
+            if any(r["place"] == p for r in land):
+                errors.append(f"{p} is not measured: add its area_km2 (step 5)")
+            else:
+                print(f"{p} is not measured and has no outline: name it in the report", file=sys.stderr)
         errors += overlaps(result)
         names = {r["territory"]: r for r in rows(here / "names.csv")}
         errors += [no_name(t, result[t], countries) for t in result if t not in names]

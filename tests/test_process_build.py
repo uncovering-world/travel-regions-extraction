@@ -212,3 +212,62 @@ def test_a_large_empty_entry_must_be_measured_before_the_build(tmp_path):
     with (tmp_path / "facts.csv").open("a", newline="") as f:
         csv.writer(f).writerow(["All of B", "area_km2", area, "", "", ""])
     assert "is not measured" not in run(tmp_path, "build", "--day", "2030-01-01").stderr
+
+
+def put(d, name, geometry, row):
+    (d / "outlines" / f"{name}.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": [
+        {"type": "Feature", "properties": {}, "geometry": geometry}]}))
+    with (d / "land.csv").open("a", newline="") as f:
+        csv.writer(f).writerow([name, *row, "s", "", "", "", ""])
+
+
+def areas_of(d):
+    from shapely.geometry import shape
+    return {f["properties"]["territory"]: shape(f["geometry"]).area
+            for f in json.loads((d / "set" / "territories.geojson").read_text())["features"]}
+
+
+def test_a_finer_coast_replaces_the_coarse_island(tmp_path):
+    world(tmp_path)
+    base = json.loads((tmp_path / "base.geojson").read_text())
+    base["features"].append({"type": "Feature", "properties": {"feature": "c"}, "geometry": box(40, 0, 41, 1)})
+    (tmp_path / "base.geojson").write_text(json.dumps(base))
+    with (tmp_path / "base.csv").open("a") as f:
+        f.write("c,B island,BB,\n")
+    put(tmp_path, "coast", box(40.2, 0, 41.2, 0.8), ["B island", "BB", "BB", "replaces"])
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 0, r.stderr
+    assert areas_of(tmp_path)["BB"] == pytest.approx(101.8)                                  # 0.8 for the island, not 0.96
+
+
+def test_a_finer_coast_never_replaces_much_more_land_than_it_draws(tmp_path):
+    world(tmp_path)
+    put(tmp_path, "coast", box(19, 0, 21, 1), ["B cape", "BB", "BB", "replaces"])
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 1 and "coast: it would replace" in r.stderr
+
+
+def test_an_entry_missing_on_the_base_map_may_come_from_an_outline(tmp_path):
+    world(tmp_path)
+    with (tmp_path / "countries.csv").open("a") as f:
+        f.write("CC,CCC,C\n")
+    with (tmp_path / "names.csv").open("a") as f:
+        f.write("CC,C,CC,,\n")
+    assert "CC has no land" in run(tmp_path, "build", "--day", "2030-01-01").stderr
+    put(tmp_path, "c", box(18, 0, 20, 1), ["C", "CC", "BB", "no"])
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert r.returncode == 0, r.stderr
+    assert areas_of(tmp_path)["CC"] == pytest.approx(2)
+
+
+@pytest.mark.parametrize("drawn", [False, True])
+def test_a_place_that_no_source_draws_does_not_stop_the_build(tmp_path, drawn):
+    world(tmp_path)
+    with (tmp_path / "facts.csv").open("a") as f:
+        for field, value in dict(civilians="no", holder="AA", claimants="AA BB", line="yes", owner="-", zone="no").items():
+            f.write(f"Rock,{field},{value},,,\n")
+        f.write("Rock,act,BB 2028,,,\nRock,act,BB 2029,,,\n")
+    if drawn:
+        put(tmp_path, "rock", box(1, 1, 1.1, 1.1), ["Rock", "AA", "AA", "no"])
+    r = run(tmp_path, "build", "--day", "2030-01-01")
+    assert "Rock is not measured" in r.stderr and r.returncode == int(drawn), r.stderr       # drawn, but its area not entered: an error
