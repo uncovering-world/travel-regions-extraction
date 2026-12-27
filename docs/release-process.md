@@ -41,9 +41,10 @@ If a download fails or its checksum does not fit, go to [When a source has chang
 
 ## Prepare the next edition
 
-Work through the steps in this order; later steps use the results of earlier ones. After each step run the commands named there, look at `git diff`, and commit the tables together with what was regenerated from them. Two rules hold everywhere:
+Work through the steps in this order; later steps use the results of earlier ones. After each step run the commands named there, look at `git diff`, and commit the tables together with what was regenerated from them. Three rules hold everywhere:
 
 - **Nothing from memory.** A fact is entered only with a source that was opened for this purpose and a passage copied from it. No source: the fact stays out, and the gap is visible.
+- **Start where the last edition looked.** [data/search-log](../data/search-log/README.md) lists the pages read and the searches made for each place, also those that found nothing. Open these again first, then look for what is new, and add your own searches.
 - **A rule is not changed on the way.** When a case does not fit the rules of [spec.md](spec.md), write down the case and ask the owner (skill `ctr-decide`).
 
 | | Step | What you judge | How |

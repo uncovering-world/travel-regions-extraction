@@ -34,7 +34,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 **Reproducibility comes first (D094).**
 
 1. Fill our register and census with the facts on which both readers agree, and with those of run 2 for the places that we leave out; build the list again.
-2. Run 3 on the mended pages (it takes about 4 to 5% of the account's weekly limit, so the owner is asked first), compared with run 2 and with the edition. Repeat 1 and 2 until they agree.
+2. Run 3 on the mended pages is **at work since 2026-12-27**; [what counts as agreement](../experiments/from-nothing/README.md#run-3-started-2026-12-27-what-will-count-as-agreement) was written before. Another full run only with the owner's word.
 3. The owner reviews the rules ([process/rules.md](../process/rules.md)); release.
 
 Also:

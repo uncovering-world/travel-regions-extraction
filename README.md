@@ -23,6 +23,7 @@ The current normative Stage 1 production profile is **`S1-core-v1`**, containing
 - `docs/decisions.md` — decision log and current statuses;
 - `docs/open-questions.md` — unresolved model questions;
 - `docs/partition-architecture.md` — concise guide to the two-stage construction model;
+- [data/search-log](data/search-log/README.md) — where we have looked: pages read and searches made for each place, also those that found nothing;
 - `data/adversarial-test-set.csv` — adversarial corpus for future experiments;
 - `experiments/q001/` — the complete Experiment Q001 factual dataset, evaluator contract, fixtures, provenance, and validation artifacts.
 - `experiments/q001/stage1-core-adoption.md` — CR-W adoption, residual questions, accepted-regression gaps and the separate current evaluator input contract.
