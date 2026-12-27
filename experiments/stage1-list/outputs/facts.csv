@@ -2652,7 +2652,7 @@ rule/eh-polisario-free-zone,unit,unknown
 rule/eh-polisario-free-zone,people,unknown
 rule/er-dahlak,rule,permit
 rule/er-dahlak,who,all
-rule/er-dahlak,in_force,yes
+rule/er-dahlak,in_force,unknown
 rule/er-dahlak,since,2016
 rule/er-dahlak,unit,detached
 rule/er-dahlak,people,yes
@@ -2916,13 +2916,13 @@ rule/ly-eastern-libya,unit,unknown
 rule/ly-eastern-libya,people,unknown
 rule/mm-coco-islands,rule,permit
 rule/mm-coco-islands,who,all
-rule/mm-coco-islands,in_force,yes
+rule/mm-coco-islands,in_force,unknown
 rule/mm-coco-islands,since,2015
 rule/mm-coco-islands,unit,detached
 rule/mm-coco-islands,people,yes
 rule/mm-mergui,rule,permit
 rule/mm-mergui,who,all
-rule/mm-mergui,in_force,yes
+rule/mm-mergui,in_force,unknown
 rule/mm-mergui,since,1997
 rule/mm-mergui,unit,detached
 rule/mm-mergui,people,yes
@@ -2934,7 +2934,7 @@ rule/mm-wa-state,unit,other
 rule/mm-wa-state,people,unknown
 rule/mu-agalega,rule,permit
 rule/mu-agalega,who,all
-rule/mu-agalega,in_force,yes
+rule/mu-agalega,in_force,unknown
 rule/mu-agalega,since,2004
 rule/mu-agalega,unit,top
 rule/mu-agalega,people,yes

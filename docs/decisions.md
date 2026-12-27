@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.21-draft. Date: 2026-12-24. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.22-draft. Date: 2026-12-27. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -930,3 +930,16 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: a citizen of one of these few states does meet another rule there. The Andaman and Nicobar Islands were entered on the same day and leave again.
 - Status: accepted.
 - Basis: owner, 2026-12-24: "Давай", to the proposal with these numbers and the four places.
+
+### D099 — Too little information about an entry rule: a special place with a mark, no political territory
+
+- Decision: a place whose entry rule is known only from old or weak sources is no political territory. It stays in the list of special places with the mark "little information".
+- Rationale: a boundary in the set says that the rule is there today. For a few places the newest thing found was a magazine article of 2004 or a site of travel tips; two compilers who start from nothing find or miss such a page by chance, so the list did not come out the same.
+- How it is read (not from the owner): a rule is in force if the law as it stands, the page of the authority or a government's travel advice says so, or another source that holds, written in the year of the edition or one of the three before. What holds is said once, under *Sources* in [3-facts.md](../process/3-facts.md): not a page that anybody can edit without a footnote, a forum, a travel agent or a site of travel tips. The mark is given only to a place that would be a political territory otherwise.
+- The number: the newest such source was looked up for all 44 territories that rested on an entry rule. For 40 it is a law, an authority or a text of 2024 or later, for the other four of 2020 or earlier. So every span that begins in 2021, 2022, 2023 or 2024 gives the same list; three years is also what an ended rule is given (R055).
+- Rules: R073 added; R056 amended.
+- Consequence: Agaléga (2004), the Mergui Archipelago (2018), the Coco Islands of Myanmar (2020) and the Dahlak Archipelago (2016) go back to their countries. Labuan, Phu Quoc, Zanzibar, Tibet and Mount Athos had rested on open encyclopaedias; sources of 2024 to 2026 were found and they stay.
+- On the map and in the points of view: the place is drawn with its country and has no row of its own; every state's view of it is its view of the country. It is listed, with the reason, among the special places.
+- Counterarguments: the rule probably still holds in some of the four, and a traveller there will meet it. The next edition looks again; a fresh source is enough to bring the place back.
+- Status: accepted.
+- Basis: owner decision, 2026-12-27: "Надо поставить какую-нибудь особую метку, да, их не выделять. Оставь в списке особых и пометку, что типа мало информации."

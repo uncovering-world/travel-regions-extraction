@@ -1,6 +1,6 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.26-draft. Date: 2026-12-24. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.27-draft. Date: 2026-12-27. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
@@ -520,6 +520,8 @@ Amended by D097: units under one and the same entry rule are one political terri
 
 Amended by D098: a rule separates only if it concerns foreigners at large (all, or all but listed ones), the citizens of at least twenty listed states, or the state's own citizens from elsewhere in the country. "One valid class suffices" (D032) no longer holds for a smaller group; R044 is to be read with this.
 
+Amended by D099: the rule must be shown to be in force by a source that holds and is not too old (R073).
+
 ### R057 — Product profile `S1-product-v1` and evidence levels [accepted; D051]
 
 Releases are built under `S1-product-v1`:
@@ -675,3 +677,10 @@ Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not c
 2. A resolution that binds nobody, a bill not yet adopted, a plan or a call to annex the land does not make it the holder's own. It is no claim (R045, R051) either: whoever calls for the land to be made its own says that it is not so yet.
 3. Both conditions are looked up again before every release. When one of them fails, the parts are judged by R045 and R049 like any held land.
 4. The rule does not stand in the way of a boundary with another ground: a view that differs between the parts (R045) or an entry rule (R056). Where a moving front cuts a detached unit that has its own entry rule, the unit is judged as a whole.
+
+### R073 — Entry rules with little information [accepted; D099]
+
+1. An entry rule (R056) makes a political territory only if it is shown to be in force: by the law as it stands, by the page of the authority or a government's travel advice as read for the edition, or by another source that holds, written in the year of the edition or one of the three calendar years before.
+2. A place that meets every other condition, but for which there is only older or weaker evidence, is no political territory. It is a special place with the mark "little information", and its land is drawn with its country's.
+3. Before this answer is given, newer sources are looked for; the searches are recorded. The place is looked up again for every edition.
+4. A source that says that the rule was lifted is another case: R055, item 3.

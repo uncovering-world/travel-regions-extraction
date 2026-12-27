@@ -46,7 +46,7 @@ def test_whose(change, expected):
 @pytest.mark.parametrize("change, expected", [
     ({}, "territory"), ({"unit": "detached"}, "territory"), ({"unit": "other"}, "no"),
     ({"who": "own"}, "territory"), ({"who": "19"}, "no"), ({"who": "20"}, "territory"), ({"who": "unknown"}, "no"),
-    ({"in_force": "no"}, "no"), ({"since": "2030"}, "no"), ({"since": "unknown"}, "no"), ({"rule": "none"}, "no"),
+    ({"in_force": "no"}, "no"), ({"in_force": "unknown"}, "no"), ({"since": "2030"}, "no"), ({"since": "unknown"}, "no"), ({"rule": "none"}, "no"),
     ({"people": "no"}, "no"), ({"people": "unknown"}, "territory")])
 def test_entry(change, expected):
     assert answer(RULE, **change) == expected
@@ -89,6 +89,20 @@ def test_unknown_residents_need_two_searches(tmp_path, answer, made, missing):
     table = tmp_path / "searches.csv"
     table.write_text("place,who,query,made\n" + "".join(f"P,civilians,query {i},yes\n" for i in range(made)))
     assert len(check.unsearched({"P": {"holder": ["XA"], "claimants": ["XA"], "civilians": [answer]}}, str(table))) == missing
+
+
+@pytest.mark.parametrize("change, marked", [({}, True), ({"unit": "other"}, False), ({"who": "3"}, False), ({"people": "no"}, False)])
+def test_little_information_marks_only_what_would_be_a_territory_otherwise(change, marked):
+    f = {k: [v] for k, v in {**RULE, "in_force": "unknown", **change}.items()}
+    decision, because = step.decide(f, 2030)
+    assert decision == "no" and because.startswith("little information") == marked
+
+
+@pytest.mark.parametrize("made, missing", [(1, 1), (2, 0)])
+def test_a_rule_of_unknown_force_needs_two_searches(tmp_path, made, missing):
+    table = tmp_path / "searches.csv"
+    table.write_text("place,who,query,made\n" + "".join(f"P,in_force,query {i},yes\n" for i in range(made)))
+    assert len(check.unsearched({"P": {"in_force": ["unknown"]}}, str(table))) == missing
 
 
 def test_the_check_names_rows_of_one_holder_with_different_answers():

@@ -22,6 +22,7 @@ YEARS, ACTS = 10, 2       # a claim counts if its claimant acted in this many di
 STATES = 20               # an entry rule for citizens of listed states counts from this many states
 SILENT = "the claim is not kept up"                       # 8-build.py asks for these two
 EMPTY_ZONE = "a zone where nobody is known to live"
+LITTLE = "little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force"
 UNMEASURED = "claimed, but nobody is known to live there; not measured yet"      # step 5 measures it; 8-build.py stops at these
 
 
@@ -99,7 +100,7 @@ def whose(f: dict, year: int) -> tuple[str, str]:
 def who_enters(f: dict, year: int) -> tuple[str, str]:
     """The rules 13 to 18."""
     one = lambda k: (f.get(k) or [""])[0]
-    if one("rule") in ("", "none", "unknown") or one("in_force") != "yes":
+    if one("rule") in ("", "none", "unknown") or one("in_force") not in ("yes", "unknown"):
         return "no", "no entry rule of its own in force"
     who = one("who")
     if who not in ("all", "own") and not (who.isdigit() and int(who) >= STATES):
@@ -111,6 +112,8 @@ def who_enters(f: dict, year: int) -> tuple[str, str]:
         return "no", "the entry rule does not cover a whole unit"
     if one("people") == "no":
         return "no", "it has an entry rule of its own, but nobody lives there"
+    if one("in_force") == "unknown":
+        return "no", LITTLE
     return "territory", "entry rule of its own"
 
 

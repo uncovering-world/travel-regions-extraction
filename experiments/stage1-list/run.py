@@ -216,7 +216,7 @@ def main() -> None:
                             "evidence": to_facts.rule_evidence(rid), "open": ""})
         elif row["regime_kind"] not in ("none",):
             markers.append({"area_id": rid, "name": row["name"], "marker": "entry rule that does not make a region: " + row["regime_kind"] + ", " + row["unit_kind"]
-                            + ("; nobody lives there (R071)" if "nobody lives there" in because else "")})
+                            + ("; nobody lives there (R071)" if "nobody lives there" in because else "; little information (R073)" if "little information" in because else "")})
 
     out = ROOT / "outputs"
     out.mkdir(exist_ok=True)
