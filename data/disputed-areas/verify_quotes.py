@@ -34,7 +34,8 @@ def squash(text: str) -> str:
     text = unicodedata.normalize("NFKC", html.unescape(text))
     text = text.translate(str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-", " ": " "}))
     text = re.sub(r"\[\s*(?:\d+|citation needed)\s*\]", "", text)  # page_text turns tags into spaces: "[ 12 ]"
-    return re.sub(r"\s+", " ", text).strip().lower()
+    text = re.sub(r"\s+", " ", text)
+    return re.sub(r"(?<=[^\W\d_]) (?=[.,;:])", "", text).strip().lower()                        # and a link before a full stop: "Interior ."
 
 
 def is_text(text: str) -> bool:

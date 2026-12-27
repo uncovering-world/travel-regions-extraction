@@ -2,7 +2,6 @@ region_id,common_name,source_url,read
 PS,West Bank,https://en.wikipedia.org/wiki/West_Bank,2026-12-24
 area/abyei,Abyei,https://en.wikipedia.org/wiki/Abyei,2026-11-21
 area/akrotiri-dhekelia,Akrotiri and Dhekelia,https://en.wikipedia.org/wiki/Akrotiri_and_Dhekelia,2026-11-21
-area/artsvashen,Artsvashen,https://en.wikipedia.org/wiki/Artsvashen,2026-11-21
 area/azad-kashmir,Azad Kashmir,https://en.wikipedia.org/wiki/Azad_Kashmir,2026-11-21
 area/baikonur,Baikonur,https://en.wikipedia.org/wiki/Baikonur,2026-11-21
 area/belize-guatemala-claim,Belize south of the Sibun River,https://en.wikipedia.org/wiki/Belizean%E2%80%93Guatemalan_territorial_dispute,2026-12-23
@@ -10,7 +9,6 @@ area/crimea,Crimea,https://en.wikipedia.org/wiki/Crimea,2026-11-21
 area/demchok,Demchok (held by India),"https://en.wikipedia.org/wiki/Demchok,_Ladakh",2026-12-26
 area/demchok-china,Demchok (held by China),"https://en.wikipedia.org/wiki/Demchok,_Ngari_Prefecture",2026-12-26
 area/essequibo,Guayana Esequiba,https://en.wikipedia.org/wiki/Guayana_Esequiba,2026-11-21
-area/ghajar,Ghajar,https://en.wikipedia.org/wiki/Ghajar,2026-11-21
 area/gornja-siga,Gornja Siga,https://en.wikipedia.org/wiki/Gornja_Siga,2026-11-21
 area/halaib-triangle,Halaib Triangle,https://en.wikipedia.org/wiki/Halaib_Triangle,2026-11-21
 area/ilemi-triangle,Ilemi Triangle,https://en.wikipedia.org/wiki/Ilemi_Triangle,2026-12-23
@@ -44,3 +42,20 @@ rule/so-puntland,Puntland,https://en.wikipedia.org/wiki/Puntland,2026-12-23
 rule/tj-gbao,Gorno-Badakhshan,https://en.wikipedia.org/wiki/Gorno-Badakhshan,2026-11-21
 rule/tw-penghu,Penghu,https://en.wikipedia.org/wiki/Penghu,2026-11-21
 rule/vn-phu-quoc,Phú Quốc,https://en.wikipedia.org/wiki/Phú_Quốc,2026-11-21
+rule/mu-agalega,Agaléga,https://en.wikipedia.org/wiki/Agaléga,2026-12-27
+rule/mm-coco-islands,Coco Islands,https://en.wikipedia.org/wiki/Coco_Islands,2026-12-27
+rule/tm-dashoguz,Daşoguz Region,https://en.wikipedia.org/wiki/Daşoguz_Region,2026-12-27
+rule/it-gorgona,Gorgona,https://en.wikipedia.org/wiki/Gorgona_(Italy),2026-12-27
+rule/ir-kharg,Kharg Island,https://en.wikipedia.org/wiki/Kharg_Island,2026-12-27
+rule/td-ndjamena,N'Djamena,https://en.wikipedia.org/wiki/N'Djamena,2026-12-27
+rule/kp-pyongyang,Pyongyang,https://en.wikipedia.org/wiki/Pyongyang,2026-12-27
+rule/kp-rason,Rason,https://en.wikipedia.org/wiki/Rason,2026-12-27
+rule/sd-red-sea,Red Sea State,https://en.wikipedia.org/wiki/Red_Sea_State,2026-12-27
+rule/er-dahlak,Dahlak Archipelago,https://en.wikipedia.org/wiki/Dahlak_Archipelago,2026-12-27
+rule/mm-mergui,Mergui Archipelago,https://en.wikipedia.org/wiki/Mergui_Archipelago,2026-12-27
+area/al-fashaga,Al-Fashaga,https://en.wikipedia.org/wiki/Al-Fashaga_District,2026-12-27
+area/ivangorod,Ivangorod,https://en.wikipedia.org/wiki/Ivangorod,2026-12-27
+area/petserimaa,Pechory,https://en.wikipedia.org/wiki/Pechory,2026-12-27
+area/fourteen-mile-area,14-Mile Area,https://www.smallarmssurvey.org/sites/default/files/resources/HSBA-WP34-Contested-Borders.pdf,2026-12-27
+area/sool-sanaag-cayn,North Eastern State of Somalia,https://en.wikipedia.org/wiki/Northeastern_State_of_Somalia,2026-12-27
+rule/az-karabakh-east-zangezur,Nagorno-Karabakh,https://en.wikipedia.org/wiki/Nagorno-Karabakh,2026-12-27

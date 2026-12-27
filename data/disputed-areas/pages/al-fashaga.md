@@ -8,7 +8,11 @@
 | kind | paper_claim | secondary | 2026-10-03 | S0012 | Under a compromise reached in 2008, Ethiopian farmers cultivated the land while Sudan retained administrative control of it. |
 | origin | Ceded by Emperor Menelik II to the British in 1902 and incorporated into Anglo-Egyptian Sudan; Ethiopia never signed a treaty with Sudan over it. | secondary | 2026-10-03 | S0012 | However, in 1902, Emperor Menelik II ceded the region to the British, who incorporated it into Anglo-Egyptian Sudan . Ethiopia never signed a treaty with Sudan over the territory, because the government argued that the region came under Ethiopian control when Sudan was freed in 1956. |
 | on_the_ground | The 2008 compromise (Ethiopian farmers, Sudanese administration) ended in November 2020, when Sudan expelled Ethiopian farmers and border clashes followed. | secondary | 2026-10-03 | S0012 | This compromise ended in November 2020, when the Tigray War began and Sudan expelled Ethiopian farmers, resulting in border clashes between the two countries. |
+| inhabited | yes | secondary | 2026-12-27 | S0401 | Ethiopian gunmen prevented farmers of the villages Jemeiza and Um Disa from harvesting their sesame crops. |
+| holder | Sudan | secondary | 2026-12-27 | S0400 | “The armed forces have now fully recovered all Sudanese territory,” minister Omar Qamareddine told a Khartoum press conference. |
 
 Sources:
 
 - S0012: https://en.wikipedia.org/w/index.php?title=Al-Fashaga_District&oldid=1303670016
+- S0400: https://english.aawsat.com/home/article/2714731/sudan-says-back-full-control-border-ethiopia
+- S0401: https://www.dabangasudan.org/en?p=172178

@@ -10,6 +10,7 @@ A part of a country becomes a political territory when entry to it follows its o
 | `discovery-map.csv` | hand (and `--prefill`) | For every candidate: census row ids, or `ignore` with a reason, or empty (not yet looked at) |
 | `census.csv` | hand | The census of territory-specific entry rules |
 | `facts.csv`, `VERIFICATION.md` | hand / `verify_facts.py` | What each rule's text says, with sources and passages; the result of re-opening them |
+| `archived.csv` | `archive_sources.py` | An archived copy of each page that `facts.csv` rests on, where the web archive has or could make one |
 | `cache/` | `discover.py` | Downloads; not committed |
 
 A candidate is only a lead: a sentence that mentions a place near words such as visa-free, permit, restricted, transit or immigration control. Most leads are airports, border crossings or ports named in country-wide rules. Whether a lead is a rule that makes a political territory is decided by reading the rule's own text, as [UPDATING.md](UPDATING.md) describes. Nothing is entered from memory.
@@ -18,6 +19,6 @@ A candidate is only a lead: a sentence that mentions a place near words such as 
 
 See `DISCOVERY.md`. First run 2026-10-03: 183 articles read, 432 candidates, 58 mapped by name to the census, 374 not yet looked at; 33 of the census's 116 rows are reached by some candidate.
 
-## Verification state (2026-10-04)
+## Verification state (2026-12-27)
 
-`verify_facts.py` found 256 of 319 passages in their sources; 26 were not found and 37 sources could not be read (see `VERIFICATION.md`). Almost all of the 26 are in PDFs (laws and ordinances: Lakshadweep, San Andrés, Rapa Nui, Macquarie Island, Saint Helena, Tristan da Cunha, Matsu) where the text layer breaks lines or words differently from the quote, and a few are pages that have changed since they were read. They are kept, marked unverified here, because removing them would change political territories on a reading failure rather than on evidence; each needs a check by hand or a better source.
+`verify_facts.py` found 514 of 523 passages in their sources and could not open the pages of the other 9: parks.tas.gov.au, state.gov and mha.gov.in refuse programs (see `VERIFICATION.md`).
