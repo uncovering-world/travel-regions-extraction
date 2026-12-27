@@ -123,7 +123,7 @@ marie-byrd-land,Marie Byrd Land (90°W-150°W),sourced,unclaimed,none (the porti
 matthew-hunter,Matthew and Hunter Islands,sourced,islets_for_maritime_zone,France (claims as part of New Caledonia); Vanuatu (claims as part of Tafea Province),1.3,no,,secondary,2026-10-03,,
 mayotte,Mayotte,sourced,paper_claim,France (administers); Comoros (claims),374,yes,open,secondary,2026-10-03,,1159320659
 mazraat-deir-al-ashayer,Mazraat Deir al-Ashayer,sourced,no_agreed_boundary,Lebanon (administers and controls); Syria (claims),,yes,,secondary,2026-10-03,,
-mbanie,"Mbanié, Cocotiers and Conga islands",sourced,resolved_recently,"Equatorial Guinea (the territory belongs to it, per the International Court of Justice in 2025); Gabon (disputed control for decades)",0.3,yes,,secondary,2026-10-03,,
+mbanie,"Mbanié, Cocotiers and Conga islands",sourced,resolved_recently,"Equatorial Guinea (the territory belongs to it, per the International Court of Justice in 2025); Gabon (disputed control for decades)",0.3,no,,secondary,2026-10-03,,
 mekong-islands,Islands in the Mekong,sourced,line_position,Laos; Thailand,,,,secondary,2026-10-03,,
 melilla,Melilla,sourced,paper_claim,Spain (administers as an autonomous city); Morocco (claims),12.3,yes,open,secondary,2026-10-03,Q5831,1159320599
 migingo,Migingo Island and nearby Lake Victoria islets,sourced,line_position,Kenya; Uganda (both claim the island),0.002,yes,,secondary,2026-10-03,,
@@ -141,7 +141,7 @@ northern-cyprus,Turkish Republic of Northern Cyprus,sourced,de_facto_state,"Nort
 ntem-island,Island at the mouth of the Ntem River,sourced,line_position,Cameroon; Equatorial Guinea,,,,secondary,2026-10-03,,
 okpara-villages,Villages near the Okpara River,sourced,line_position,Benin; Nigeria,,yes,,secondary,2026-10-03,,
 olivenza,Olivenza and Táliga,sourced,paper_claim,Spain (administers); Portugal (claims the return of the territory),,yes,,secondary,2026-10-03,,
-orange-river-boundary,Orange River boundary,sourced,line_position,Namibia (argues for the river's median line); South Africa (maintains the northern-bank boundary),,,,secondary,2026-10-03,,
+orange-river-boundary,Orange River boundary,sourced,line_position,Namibia (argues for the river's median line); South Africa (maintains the northern-bank boundary),,yes,,secondary,2026-10-03,,
 otangav,O'Tangav area,sourced,line_position,Cambodia (claims the area as part of Stung Treng Province); Laos,,,,secondary,2026-10-03,,
 oyster-pond,Oyster Pond (Saint Martin),sourced,resolved_recently,"Netherlands (claimed the whole pond); France (claimed half, on the basis of equidistance between the coasts)",,,open,secondary,2026-10-03,,
 palanca-road,Odesa-Reni road section at Palanca,sourced,lease_or_base,Moldova (the road section lies within its territory); Ukraine (owns and controls the road section),,,open,secondary,2026-10-03,,

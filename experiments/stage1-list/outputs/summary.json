@@ -21,9 +21,9 @@
     "occupied_or_annexed": 7
   },
   "markers": 123,
-  "gaps": 65,
+  "gaps": 64,
   "gaps_by_missing_fact": {
-    "whether civilians live there": 65
+    "whether civilians live there": 64
   },
   "register_areas": 224,
   "register_areas_linked": 79,

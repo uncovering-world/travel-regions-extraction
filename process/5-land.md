@@ -35,6 +35,11 @@ If no source has a polygon of a place that step 4 calls a territory, add a row `
 - *For `no` (invented):* a treaty between Ruritania and Graustark describes the edge of the Orsa valley by streams and hilltops. No dataset and no open map has the valley as a polygon, and the treaty gives no coordinates.
 - *Against (invented):* no official dataset has the Orsa valley, but an open map has it as a polygon. Take that one; no row is needed.
 
+**It must be the line that is stated, and the homes must lie in it.** A river, a shore or a ridge may be taken from an open map of nature where a party states that very line ("up to the river"). A flood mark or a high-water mark is not the bank that a map of rivers shows. If the place is a territory because people live there, the place where they live has to lie inside the outline; if it does not, you have drawn other land: write `drawn` = `no`.
+
+- *For `no` (invented):* Graustark claims the bank of the Orsa up to the mark of the highest flood. The only known homes stand between the water and that mark, and no map has the mark. The river's own area on an open map does not hold them.
+- *Against (invented):* Ruritania claims everything as far as the Orsa itself. The river on an open map is the line, and the villages lie on this side of it.
+
 Take the outline from the first of these that has a polygon of the place:
 
 1. a line that one of the parties published: an official dataset of boundaries, or a list of points in a treaty or law;

@@ -8,8 +8,10 @@
 | kind | line_position | secondary | 2026-10-03 | S0163 | The Namibia–South Africa border dispute centers on the precise demarcation along the Orange River, which forms the southern boundary of Namibia. |
 | origin | The 1890 Heligoland-Zanzibar Treaty between Britain and Germany set the boundary along the northern bank of the river. | secondary | 2026-10-03 | S0163 | Historically, the 1890 Helgoland-Zanzibar Treaty between Britain and Germany set the boundary along the northern bank of the river. |
 | on_the_ground | The river can be crossed by road at Vioolsdrif/Noordoewer and Alexander Bay/Orangemund and by ferry at Sendlingsdrif (spellings as on the page). | secondary | 2026-10-03 | S0174 | The river can be crossed at Vioolsdrif / Noordoewer , Alexander Bay / Orangemund border crossing by road and the Sendlingsdrif border crossing by ferry. |
+| inhabited | yes | secondary | 2026-12-27 | S0404 | The Cloete goats are let out to graze. In the background are the family’s dwellings. |
 
 Sources:
 
 - S0163: https://en.wikipedia.org/w/index.php?title=Namibia%E2%80%93South_Africa_border&oldid=1340134744
 - S0174: https://en.wikipedia.org/w/index.php?title=Orange_River&oldid=1376472224
+- S0404: https://www.environmentandsociety.org/arcadia/flood-levels-and-borderlines-livestock-farming-and-evictions-resistance-gariborange-river

@@ -213,7 +213,7 @@ What it shows (inference): step 2 is less a matter of luck than it looked. Labua
 
 ### The thirteen differences on disputed land, gone through on 2026-12-27
 
-D100 makes this group the condition of the release. Each difference between run 3 and our edition is held against what every other reader said about the same place (run 2, rounds 5 to 9). No new sources were opened for it.
+D100 makes this group the condition of the release. Each difference between run 3 and our edition is held against what every other reader said about the same place (run 2, rounds 5 to 9). No new sources were opened for it, but for the Orange River and Mbanie the old ones were read again.
 
 | Place | Only in | What the others said | Where it stands |
 |---|---|---|---|
@@ -226,9 +226,9 @@ D100 makes this group the condition of the release. Each difference between run 
 | Ivangorod | ours | all: an edge; run 3 alone looked for a polygon and found none | step 5 names an open map of history now, not tried |
 | Kinmen, Matsu and Penghu | run 3 | rule 12 says no | the script of step 8 finds it now; over runs 2 and 3 it finds this place and no other |
 | Mbanie, Conga and Cocoteros | run 3 | run 2 quotes the judgment of 2025: "never been permanently inhabited" | run 3 rested on an encyclopaedia, and so does our register: to be corrected there |
-| Orange River | run 3 | an edge for all readers of rounds 5 to 7; homes there for six of the eight readers so far | **our mistake, probably:** we left it out because nobody publishes the two lines, but rule 24 and step 3 let the parties state an edge by a shore or a river, and run 3 drew it from the open map of the river (84 km²). The other 15 places that we leave out for want of an outline have to be read again by the same words. Isla Santa Rosa, a river island, has a stated edge too, but stays out: in runs 2 and 3 the claim is not kept up |
+| Orange River | run 3 | an edge for all readers of rounds 5 to 7; homes there for six of the eight readers so far | **stays out.** Run 3 drew the river itself from an open map (84 km²; drawn again here: 85 km², 99% the same). But the only known residents live, by the source all readers used, between the river and its flood marks, and no map has the flood mark: the outline does not hold the people for whom the place would be a territory. Step 5 says now that it must |
 
-So nine of the thirteen are answered by what readers or the script have done since, one (Mbanie) by a better source that one run had found, one is probably ours, and two rest on mended words that nobody has tried (Ivangorod, the North Eastern State). This is a judgement after the event by one judge who knows both lists. It shows no agreement; only a new run can.
+So nine of the thirteen are answered by what readers or the script have done since, one (Mbanie) by a better source that one run had found, one (the Orange River) by reading its source again, and two rest on mended words that nobody has tried (Ivangorod, the North Eastern State). This is a judgement after the event by one judge who knows both lists. It shows no agreement; only a new run can.
 
 ## Status
 
