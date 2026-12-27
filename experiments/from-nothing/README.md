@@ -225,13 +225,42 @@ D100 makes this group the condition of the release. Each difference between run 
 | North Eastern State of Somalia | ours | both readers of round 5: an edge | words about a front mended, not tried since |
 | Ivangorod | ours | all: an edge; run 3 alone looked for a polygon and found none | step 5 names an open map of history now, not tried |
 | Kinmen, Matsu and Penghu | run 3 | rule 12 says no | the script of step 8 finds it now; over runs 2 and 3 it finds this place and no other |
-| Mbanie, Conga and Cocoteros | run 3 | run 2 quotes the judgment of 2025: "never been permanently inhabited" | run 3 rested on an encyclopaedia, and so does our register: to be corrected there |
+| Mbanie, Conga and Cocoteros | run 3 | run 2 quotes the judgment of 2025: "never been permanently inhabited" | run 3 rested on an encyclopaedia, and so did our register; corrected there on 2026-12-27 |
 | Orange River | run 3 | an edge for all readers of rounds 5 to 7; homes there for six of the eight readers so far | **stays out.** Run 3 drew the river itself from an open map (84 km²; drawn again here: 85 km², 99% the same). But the only known residents live, by the source all readers used, between the river and its flood marks, and no map has the flood mark: the outline does not hold the people for whom the place would be a territory. Step 5 says now that it must |
 
 So nine of the thirteen are answered by what readers or the script have done since, one (Mbanie) by a better source that one run had found, one (the Orange River) by reading its source again, and two rest on mended words that nobody has tried (Ivangorod, the North Eastern State). This is a judgement after the event by one judge who knows both lists. It shows no agreement; only a new run can.
 
+**Our other fifteen places without an outline** (`experiments/stage1-list/inputs/no_outline.csv`) were read again the same day by the words of step 5, from what the three runs found. None becomes a territory. Three reasons are put more exactly:
+
+- *Rukwanzi*: runs 1 and 2 made it a territory with an islet that OpenStreetMap calls by this name. It is another piece of land: 0.17 km² against 12 km² in the press, and no building on it. Step 5 asks for this comparison before an outline is taken; both runs left it out. So this extra of theirs was not a hole on our side, as the tables above have it.
+- *Isla Santa Rosa*: the island that run 1 drew is its neighbour. It made no difference, as all three runs found that the claim is not kept up.
+- *Armenian land held by Azerbaijan*: Armenia did show a map, in court. Only a picture of it was found.
+
+## Run 4, the disputed part only: what will count as agreement
+
+Written on 2026-12-27, before it starts. The owner allowed it that day; it starts on 2 January 2027 after 16:00 and is to end before 4 January.
+
+**What is made:** steps 1, 2 (questions 1 to 5), 3 (two readers for each place who do not see each other, and a third who settles where they differ), 4, 6, and of step 5 the outlines of the places that step 4 calls territories. A new lead, an empty folder, the pages of `process/` at one commit, at most two helpers at a time. Nobody on our side opens the folder beyond its log before step 4 has ended.
+
+**What it is compared with:** our edition at the commit from which the run starts, the first group only (rules 3 to 12: disputed land and land with a holder of its own; `basis` other than `entry rule`, without an ISO 3166-1 entry). What we learn from the run is not put into our side before the numbers are written down.
+
+**Reproducible** if all of this holds:
+
+1. list: the run has at least 95% of our territories, and we have at least 95% of its; another cut of the same land with the same holder and the same claimants is no difference;
+2. points of view: at least 95% of the answers "whose is it for this state" are equal where both have one;
+3. every difference, also above 95%, has a cause that can be named: words with two readings, a source that one side did not find, a wrong fact, a wrong decision of ours;
+4. no page is the cause of three or more differences.
+
+A mistake of ours that the run brings to light counts as a difference in these numbers like any other; the numbers after its correction are given beside them, not in their place. How often the two readers agreed before the third settled is reported too, but is no condition.
+
+**If it fails:** the words behind the differences are mended and tried on new readers for these places. Another run of the whole part is for the owner to decide.
+
+**Limit of cost:** 7% of the weekly limit, about 120 million weighted tokens. When it is reached the run stops, and what it has shown is written down.
+
 ## Status
 
-Run 3 has ended on 2026-12-27: the points of view are reproducible, the list is not. Next: the pages of steps 2 and 3 are mended by the causes above and tried on a small set of places. Another full run is for the owner to decide.
+Run 4, of the disputed part only, is allowed and starts on 2 January 2027.
+
+Run 3 has ended on 2026-12-27: the points of view are reproducible, the list is not. Next: the pages of steps 2 and 3 are mended by the causes above and tried on a small set of places. Another full run is no longer needed for the release (D100).
 
 Run 1 has ended. The mended step 3 was tried by four new readers on 2026-12-24: the same outcome for 36 of 38 places ([round 4](../rule-agreement/README.md#round-4-2026-12-24-the-page-after-the-run-from-nothing)). The other mended pages were tried by run 2 of the second trial. It has ended too.
