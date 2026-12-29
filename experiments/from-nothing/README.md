@@ -257,7 +257,7 @@ A mistake of ours that the run brings to light counts as a difference in these n
 
 **If it fails:** the words behind the differences are mended and tried on new readers for these places. Another run of the whole part is for the owner to decide.
 
-**Limit of cost:** 7% of the weekly limit, about 120 million weighted tokens. When it is reached the run stops, and what it has shown is written down.
+**Limit of cost:** 7% of the weekly limit, about 120 million weighted tokens. When it is reached the run stops, and what it has shown is written down. *Changed on 2026-12-29, with 52 of the 233 places read:* 11%, by the owner's word. The run costs about 10%: a per cent is nearer to 12.5 than to 17 million weighted tokens, and a reading costs more than was reckoned. No result was known when this was changed.
 
 ## Status
 
