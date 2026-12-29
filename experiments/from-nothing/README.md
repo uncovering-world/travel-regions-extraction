@@ -238,7 +238,9 @@ So nine of the thirteen are answered by what readers or the script have done sin
 
 ## Run 4, the disputed part only: what will count as agreement
 
-Written on 2026-12-27, before it starts. The owner allowed it that day; it starts on 2 January 2027 after 16:00 and is to end before 4 January.
+Written on 2026-12-27, before it starts. The owner allowed it that day for 2 January 2027 and on 29 December for at once; it starts on 29 December, from commit `32a5e07`. The words below were not changed since, but for the next paragraph.
+
+**Added on 2026-12-29, before the start:** at most 50 pages of one site are opened in the whole run. The English Wikipedia is read from its dump of 1 December 2026 instead of the site, so what its articles say about December is missing; news of December comes from the web searches.
 
 **What is made:** steps 1, 2 (questions 1 to 5), 3 (two readers for each place who do not see each other, and a third who settles where they differ), 4, 6, and of step 5 the outlines of the places that step 4 calls territories. A new lead, an empty folder, the pages of `process/` at one commit, at most two helpers at a time. Nobody on our side opens the folder beyond its log before step 4 has ended.
 
@@ -259,7 +261,7 @@ A mistake of ours that the run brings to light counts as a difference in these n
 
 ## Status
 
-Run 4, of the disputed part only, is allowed and starts on 2 January 2027.
+Run 4, of the disputed part only, was started on 2026-12-29.
 
 Run 3 has ended on 2026-12-27: the points of view are reproducible, the list is not. Next: the pages of steps 2 and 3 are mended by the causes above and tried on a small set of places. Another full run is no longer needed for the release (D100).
 
