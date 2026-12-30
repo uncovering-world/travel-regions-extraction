@@ -17,7 +17,9 @@ Whose laws apply there in fact, and whose police and officials work there, recog
 
 A state claims land if its government said officially that the land is its own, in **at least two different years from 2017 to 2026**. Its president, government, foreign ministry, parliament by a law, its constitution and its official map count.
 
-- It must say whose the land is. A call to leave, "colonial", "occupied" or "disputed" alone does not say it.
+- It must say whose the land is. A call to leave, "colonial" or "disputed" alone does not say it.
+- "Occupied" counts only from a state whose own law or official map shows the land as its own; give that address too.
+- A law, a constitution or a map counts for the year in which it was issued, not for every year in which it stands. A statement of a later year that upholds it counts for that year.
 - A bill, a plan to annex and the words of a single deputy do not count.
 - A claim to the whole counts for each part of it.
 - A treaty in force that gives the land to the other side ends the claim.

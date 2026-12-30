@@ -29,7 +29,7 @@ Assumed, and **not adopted**: the draft requirements of Track Your Regions ([tri
 
 **Limits.** The runs were asked with the long page, so this does not show that a short page does as well. A land counts only if both runs had judged it. All readers are the same model: agreement does not show that an answer is right.
 
-## Part 2: the trial. Planned, not started
+## Part 2: the trial. Running
 
 What part 1 leaves open is not agreement on known lands but: is anything **missing**, is the answer **right**, and does a **short page** do what the long one did.
 
@@ -37,7 +37,7 @@ What part 1 leaves open is not agreement on known lands but: is anything **missi
 
 **Changed before the start, 2026-12-30.** The consumer's lists of expected places cover 37 localities of the world, and in these 11 countries four (Delhi, Seoul, Dakar, Higüey). So "no place inside" often means that nobody has looked. A part that differs is therefore written down even if it holds no place, in one line and without quotes; only the search for evidence stops there. (Proposed by the session that works out the requirements.)
 
-**Fixed before the start:** the page for the helpers, [page.md](page.md) (its example lies outside the trial), and the list that the finders are measured against, [inputs/reference.csv](inputs/reference.csv): 29 lands, 22 of them with places. The helpers do not see the list.
+**Fixed before the start:** the page for the helpers, [page.md](page.md) (its example lies outside the trial), and the list that the finders are measured against, [inputs/reference.csv](inputs/reference.csv): 29 lands, 22 of them with places. The helpers do not see the list. The words on "occupied" and on the year of a law follow [the long page](../../process/3-facts.md), so that the answers can be compared with part 1.
 
 **What the consumer said meanwhile** (reported by that session, 2026-12-30): the requirements say what the result has to meet, and the owner still wants the way of collecting to be reproducible. D094 and D100 stand. This trial measures reproducibility on the two questions; whether that may replace the count of territories is for the owner to decide.
 
@@ -77,4 +77,4 @@ Of part 1 only: if the set is asked who holds and who claims, the runs that we h
 
 ## Status
 
-Part 1 concluded. Part 2 planned; it starts when the owner says so.
+Part 1 concluded. Part 2 running since 2026-12-30, with the word of the owner ("Пробу одобряю").
