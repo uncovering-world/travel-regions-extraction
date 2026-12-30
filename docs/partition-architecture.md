@@ -16,7 +16,7 @@ The positive compatibility outcome is `hard_compatible`. It means both units hav
 
 Absence of a CR-W certificate is not compatibility. Production completeness covers all accepted hard decision dimensions at the same versioned traveller scope and time, excluding CR-J/identity. Q001 is narrowed, not all Stage 1 semantics complete. See the [adoption record](../experiments/q001/stage1-core-adoption.md).
 
-### Stage 1 as decided on 2026-10-03 (D038–D101)
+### Stage 1 as decided on 2026-10-03 (D038–D103)
 
 > Since D101 (2026-12-30) an entry rule makes no political territory (R075): item 3 below, CR-W, no longer draws a boundary of this set and is kept for the travel canon. The present candidate was built before that.
 
@@ -26,7 +26,7 @@ Stage 1 boundaries come from three sources, and a release is built from them und
 2. **Disputed and special-status areas** (R047–R054), read from the [register](../data/disputed-areas/README.md). The holder of an area is whoever can in practice admit, refuse and remove a civilian (R048). A forcible change of control is accepted after three quiet calendar years or an explicit act of the losing side; while the line moves nothing is delimited (R049). Border-line disputes are special places; islets and paper claims are political territories where civilians live; disputed land without known civilians and smaller than 2,500 km² is a special place however it was taken, drawn with its holder, or with the claimant if the holder does not claim it (R069, R070); zones with no single holder are political territories where civilians live and the parties state an outline; leases follow the lessor and are political territories only with entry rules of their own. Outlines are never drawn here: they come from lines the parties state (R047). Small pieces of an outline get hand work only where a traveller does something there (R060). Every political territory carries an access mark — ordinary, expedition or closed (R061).
 3. **CR-W** (R044 with the amendments of R056): transit, organised-group, local-border-traffic and fee rules do not separate; a tour-operator-only rule does; an entry rule separates a whole top-level unit or a detached unit with a rule written for it, and an area held by another party through the holder's own rule. Undisputed land where nobody lives does not become a political territory by its entry rule (R071).
 
-A release waits until the territories that exist because of whose land it is, and the points of view, are reproducible; those that exist only by an entry rule are in it, marked, and are worked on afterwards (R074).
+A release waits until the territories that exist because of whose land it is, and the points of view, are reproducible, judged by the answers for the land where the consumer has places (R074, D103).
 
 Inside a registry cell, no recorded witness means no boundary; the result is marked as assumed, not proved, and every boundary states its rule and evidence level (`cited` suffices). Places that are not political territories are **special places** — tickable objects inside their parent political territory, not counted as political territories (R046) — or **markers**. Releases are yearly, for the situation at the end of the year; a boundary from an uncontested entry rule enters after two consecutive releases and leaves three years after its rule ends (R055).
 

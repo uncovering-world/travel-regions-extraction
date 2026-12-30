@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.24-draft. Date: 2026-12-30. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.25-draft. Date: 2026-12-30. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -872,7 +872,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Considered and rejected: "a holder that does not call the land its own makes no boundary". Run over the facts collected by all readers, it would also have removed Azad Kashmir, which Pakistan holds without counting it as a part of Pakistan in its constitution.
 - Counterarguments: the rule has one case today. Israeli rule in Area C differs from that in Areas A and B, which a traveller notices at checkpoints. If Israel annexes a part by law, or the agreement is ended, the part becomes a territory at the next release.
 - Status: accepted.
-- Note, 2026-12-30: an entry rule no longer makes a territory (D101). That Palestine is two territories stands; the rule for it is Q025.
+- Amended by D102: Palestine is one political territory again, since an entry rule makes none (D101). The rule on land that its holders treat as one unit (R072) stands.
 - Basis: owner decision, 2026-12-24: asked whether to divide Palestine into two territories, the West Bank and Gaza, "Да. Но надо чтобы опять же было правило". Not from the owner: the wording of the rule, and which facts show that a part was made one's own (R072, item 2).
 
 ### D093 — A claimant's new maps do not cut the ten years short; Hatay is a political territory while its claim is pressed
@@ -892,6 +892,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rationale: the run from nothing of 2026-12-24 did not give our set: it had 87% of our territories without an ISO 3166-1 entry, and 69% of its own were in ours. The rules were mended after it, but nobody has shown since that they now lead to one result. A set that only its makers can make is an opinion, not a method.
 - Not from the owner, a proposal: how "the same set" is measured. As in [from-nothing](../experiments/from-nothing/README.md), at least 95% of the territories without an ISO entry in common, in both directions, and a named cause for every difference; measured between two new independent runs, and between each of them and the edition.
 - Status: accepted (the condition); the measure is proposed. Amended by D100: the condition is asked of whose land it is and of the points of view; places with an entry rule do not hold the release.
+- Amended by D103: how reproducibility is measured.
 - Basis: owner, 2026-12-24: "я хочу, чтобы критерием выпуска … было то, что она воспроизводима. … только потом, если мы будем знать, что подложка реально воспроизводима, то тогда ее надо выпускать".
 
 ### D095 — Every claim must be kept up, not only a "paper claim"
@@ -963,6 +964,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the travel canon will be built inside these territories (R041), so a missing one can be felt there; most such places are units of the first level, which the canon can tell apart by itself. A set with a surer and a less sure half asks more of its reader; therefore the mark in every row and the words in the rules.
 - Status: accepted.
 - Amended by D101: the second group leaves the set; the condition for the first group stands.
+- Amended by D103: how reproducibility is measured.
 - Basis: owner decision, 2026-12-27: "Да, согласен. Только это всё надо формализовать и тоже чтобы было понятно из опубликованных правил. Спорные земли нам сейчас важнее на первых порах, а второе — мы можем дорабатывать потом." (spelling corrected)
 
 ### D101 — An entry rule makes no political territory; the places go to the travel canon as material
@@ -970,15 +972,37 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Decision: a place is no political territory on the ground of its entry rule alone. The 38 territories of the 2026 candidate that stand on nothing else leave the political territory set. What was collected about them is kept as material for the travel canon.
 - Rationale: the set answers whose land a place is, who runs it and who claims it. Asked of the 40 territories by an entry rule, only two serve that: Sabah, which the Philippines claim, and the Gaza Strip, where the question who runs it has an answer of its own. The other 38 change no point of view. Where people travel and what permit they need is the matter of the travel canon.
 - Rules: R075 added; notes on R044, R056, R071, R073, R074. Q025 added.
-- Consequence: 342 territories become 306. The 38 go back to their countries (Tibet, Hainan, Zanzibar, the Galápagos Islands, Jeju, Puntland, Iraqi Kurdistan and others), and the entries of ISO 3166-1 for Saint Helena and for Micronesia, divided into seven of them until now, have their land again. Until the travel canon exists, a consumer cannot tell these places apart from their countries.
+- Consequence: 342 territories become 306 (305 with D102). The 38 go back to their countries (Tibet, Hainan, Zanzibar, the Galápagos Islands, Jeju, Puntland, Iraqi Kurdistan and others), and the entries of ISO 3166-1 for Saint Helena and for Micronesia, divided into seven of them until now, have their land again. Until the travel canon exists, a consumer cannot tell these places apart from their countries.
 - Checked before: none of the 38 has a claimant of its own (Pyongyang and Rason are claimed with all of North Korea, R045). Whether a part has a government that calls it a state of its own was looked up in the encyclopaedia for the two likeliest: Puntland "is not trying to obtain international recognition as a separate nation" ([1387368854](https://en.wikipedia.org/w/index.php?oldid=1387368854)), and the constitution of Iraq recognises the Kurdistan Region as a federal region ([1389047832](https://en.wikipedia.org/w/index.php?oldid=1389047832)); read 2026-12-30.
 - How it is read (not from the owner):
   - Sabah stays by the rule on claimed land (R051, R069): the Philippines acted in more than two of the last ten years, last in December 2026, and people live there.
-  - The Gaza Strip was made separate by the rule on entry (D092). It stays separate, as the owner decided then; on what general rule is open (Q025).
+  - The Gaza Strip was made separate by the rule on entry (D092). What becomes of it: D102, of the same evening.
   - D004–D007 do not rest on entry rules: they follow from ISO entries and from claims (R045).
   - The certificate of R044 and the evaluator are unchanged. They say where rules for travellers differ; that no longer draws a boundary of this set and is there for the travel canon.
-  - The set, the pages of the process and the script change together in the next build, with the answer to Q025. Until then the candidate still has 342 territories.
+  - The set, the pages of the process and the script change together in the next build. Until then the candidate still has 342 territories.
 - Replaces: D098 and D099 for the political territory set, and what D100 says about the second group; the condition of the release for the first group stands (D094, D100). D097 likewise. Their tests of what counts as an entry rule remain as they were found, for the travel canon to take or leave.
 - Counterarguments: Tibet is no longer sure of a boundary that the travel canon must keep (R041), and a traveller who picks it today will not find it until that canon exists. A permit is a fact about a state's power over the land, too; but it says nothing about whose land it is.
 - Status: accepted.
 - Basis: owner decision, 2026-12-30: "Давай", to the question whether these 38 places leave the political territory set for the materials of the travel canon. The question gave 304 as the new number; it left out the two ISO entries that come back.
+
+### D102 — No rule is made for the Gaza Strip; Palestine is one political territory
+
+- Decision: no general rule is looked for whose purpose is to keep the Gaza Strip apart. It falls where the rules put it. If it is a place of its own for a traveller, the travel canon will separate it.
+- Rationale: a rule made for one place is an exception with other words, and the rules have none.
+- What the rules give (not from the owner): the Gaza Strip was a territory only by its entry rule, which makes none any more (D101). By R072 the Palestinian land stays one: the Interim Agreement of 1995 calls the West Bank and the Gaza Strip "a single territorial unit", and the last reader from nothing, in run 4, read it so too. East Jerusalem stays apart as before, since Israel has made it its own by law. Who holds which part, the land behind the Yellow Line among it, is a fact that the set gives beside the territory (`control.csv`); it is not complete there yet.
+- Rules: Q025 closed; D092 amended; R072 unchanged.
+- Consequence: 305 territories.
+- Counterarguments: the answer to "who runs it" is not the same in all of this territory. A consumer who needs it for a place in Gaza has to read it from the table of control, not from the territory's row.
+- Status: accepted.
+- Basis: owner decision, 2026-12-30: "Подгонять правила под Газу не надо. Вероятно, она потом сама отколется в тревел регионах." (spelling corrected)
+
+### D103 — Reproducibility is measured by the answers for the land where the consumer has places
+
+- Decision: whether the way of collecting is reproducible, which a release waits for (D094, D100), is judged by the answers to "who runs it" and "who claims it" on the land where Track Your Regions has places. Two people collect independently of each other; every difference is traced to its cause, and the instruction is mended. On land without places the lists may differ a little.
+- Rationale: that is what the consumer takes from the set. In runs 2 to 4 the lists of territories agreed on 82 to 91%, while the answers for land with places agreed on all but one ([per-place-questions](../experiments/per-place-questions/README.md)): the lists differ mostly in small land where nobody goes.
+- Replaces: the measure proposed in D094 and repeated in D100, 95% of the territories in both directions. The rest of both stands: a release waits for reproducibility, and the owner reviews the rules before it.
+- How it is read (not from the owner): how many differences are allowed is written down before each check, with the countries and the list that it is measured against. The trial of 2026-12-30 had one allowed and found two, so the condition is not met yet.
+- Rules: R074 amended.
+- Counterarguments: places are not spread evenly, so a mistake on land without places can stay unseen until places are added there. Two people who read the same encyclopaedia can agree and both be wrong; therefore the quotes are opened again and differences from the edition are settled by a source.
+- Status: accepted.
+- Basis: owner decision, 2026-12-30: "Новые критерии ок", to the question whether this measure replaces the 95% of the list of territories as the condition of the release.
