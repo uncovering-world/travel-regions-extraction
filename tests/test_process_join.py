@@ -77,11 +77,3 @@ def test_that_nobody_acted_is_said_by_a_row_none(tmp_path):
     rows, errors = join.settle(agreed, left, join.read(table(tmp_path / "three.csv", [("Orsa", "act", "none")])))
     assert errors == []
     assert not [r for r in rows if r["field"] == "act"]
-
-
-def test_a_changed_rule_takes_its_companions_along(tmp_path):
-    agreed, left = two(tmp_path, [("Orsa", "rule", "none"), ("Orsa", "since", "-")], [("Orsa", "rule", "check"), ("Orsa", "since", "-")])
-    assert [r["field"] for r in left] == ["rule"]
-    rows, errors = join.settle(agreed, left, join.read(table(tmp_path / "three.csv", [("Orsa", "rule", "check"), ("Orsa", "since", "2001")])))
-    assert errors == []
-    assert [(r["field"], r["value"]) for r in rows] == [("rule", "check"), ("since", "2001")]

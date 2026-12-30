@@ -43,13 +43,10 @@ def test_whose(change, expected):
     assert answer(CLAIMED, **change) == expected
 
 
-@pytest.mark.parametrize("change, expected", [
-    ({}, "territory"), ({"unit": "detached"}, "territory"), ({"unit": "other"}, "no"),
-    ({"who": "own"}, "territory"), ({"who": "19"}, "no"), ({"who": "20"}, "territory"), ({"who": "unknown"}, "no"),
-    ({"in_force": "no"}, "no"), ({"in_force": "unknown"}, "no"), ({"since": "2030"}, "no"), ({"since": "unknown"}, "no"), ({"rule": "none"}, "no"),
-    ({"people": "no"}, "no"), ({"people": "unknown"}, "territory")])
-def test_entry(change, expected):
-    assert answer(RULE, **change) == expected
+def test_an_entry_rule_makes_no_territory():
+    assert answer(RULE) == "no"
+    assert answer({**CLAIMED, **RULE}, act=[]) == "no"
+    assert answer({**CLAIMED, **RULE}) == "territory"          # by the claim
 
 
 SPLIT = {**{k: v for k, v in CLAIMED.items() if k != "line"}, "front": "no", "unsettled": "no", "stated": "yes"}
@@ -93,15 +90,6 @@ def test_the_check_takes_the_three_questions_or_the_one_of_old_tables(tmp_path):
     assert table(tmp_path, {**SPLIT, "stated": "maybe"}) == ["P: stated = 'maybe'"]
 
 
-def test_a_place_with_both_may_become_a_territory_by_its_entry_rule():
-    assert answer({**CLAIMED, **RULE}, act=[]) == "territory"
-
-
-def test_a_place_with_both_that_is_none_keeps_both_reasons():
-    f = {k: v if isinstance(v, list) else [v] for k, v in {**CLAIMED, **RULE, "line": "no", "unit": "other"}.items()}
-    assert step.decide(f, 2030) == ("no", "nobody can draw its edge; the land stays with its holder; and the entry rule does not cover a whole unit")
-
-
 @pytest.mark.parametrize("holder,claimants,owner,expected", [
     ("AA", "AA BB", "-", "AA"),                                  # the holder says that it is its own
     ("AA", "AA", "-", "AA"),
@@ -130,20 +118,6 @@ def test_unknown_residents_need_two_searches(tmp_path, answer, made, missing):
     table = tmp_path / "searches.csv"
     table.write_text("place,who,query,made\n" + "".join(f"P,civilians,query {i},yes\n" for i in range(made)))
     assert len(check.unsearched({"P": {"holder": ["XA"], "claimants": ["XA"], "civilians": [answer]}}, str(table))) == missing
-
-
-@pytest.mark.parametrize("change, marked", [({}, True), ({"unit": "other"}, False), ({"who": "3"}, False), ({"people": "no"}, False)])
-def test_little_information_marks_only_what_would_be_a_territory_otherwise(change, marked):
-    f = {k: [v] for k, v in {**RULE, "in_force": "unknown", **change}.items()}
-    decision, because = step.decide(f, 2030)
-    assert decision == "no" and because.startswith("little information") == marked
-
-
-@pytest.mark.parametrize("made, missing", [(2, 1), (3, 0)])
-def test_a_rule_of_unknown_force_needs_three_searches(tmp_path, made, missing):
-    table = tmp_path / "searches.csv"
-    table.write_text("place,who,query,made\n" + "".join(f"P,in_force,query {i},yes\n" for i in range(made)))
-    assert len(check.unsearched({"P": {"in_force": ["unknown"]}}, str(table))) == missing
 
 
 def test_the_check_names_rows_of_one_holder_with_different_answers():

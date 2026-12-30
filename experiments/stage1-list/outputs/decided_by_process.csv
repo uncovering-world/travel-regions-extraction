@@ -162,7 +162,7 @@ area/roc-legacy-claims,no,nobody can draw its edge; the land stays with its hold
 area/rockall,no,nobody can draw its edge; the land stays with its holder,False
 area/rukwanzi-semliki,no,nobody can draw its edge; the land stays with its holder,False
 area/russian-ranges-kazakhstan,no,nobody can draw its edge; the land stays with its holder,False
-area/sabah,inside,land of rule/my-sabah,False
+area/sabah,territory,"claimed by PH, and people live there",False
 area/sabanerwa,no,nobody can draw its edge; the land stays with its holder,False
 area/sadr-free-zone,inside,land of EH,False
 area/saimaa-canal,no,nobody can draw its edge; the land stays with its holder,False
@@ -223,128 +223,127 @@ area/western-sahara-moroccan-controlled,territory,"claimed by EH, and people liv
 area/yalu-tumen-islands,no,nobody can draw its edge; the land stays with its holder,False
 area/yenga,no,nobody can draw its edge; the land stays with its holder,False
 area/zaporizhzhia-occupied,no,nobody can draw its edge; the land stays with its holder,False
-rule/au-aboriginal-land-permits,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/au-ashmore-cartier,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/au-lord-howe-island,no,no entry rule of its own in force,False
-rule/au-macquarie-island,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/au-torres-strait-protected-zone,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/az-karabakh-east-zangezur,territory,entry rule of its own,True
-rule/az-nakhchivan,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/bd-chittagong-hill-tracts,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/bd-saint-martins-island,territory,entry rule of its own,True
-rule/bq-bonaire-saba-sint-eustatius,no,no entry rule of its own in force,False
-rule/br-fernando-de-noronha,no,no entry rule of its own in force,False
-rule/br-indigenous-lands,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/bt-border-towns,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/by-brest-grodno-zone,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/cl-rapa-nui,territory,entry rule of its own,True
-rule/cn-240h-transit-areas,no,no entry rule of its own in force,False
-rule/cn-cruise-coastal-provinces,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/cn-guilin-asean-groups,no,no entry rule of its own in force,False
-rule/cn-hainan,territory,entry rule of its own,True
-rule/cn-hengqin,no,no entry rule of its own in force,False
-rule/cn-prd-144h-groups,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/cn-sez-visa-on-arrival,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/cn-tibet,territory,entry rule of its own,True
-rule/cn-xishuangbanna-asean-groups,no,no entry rule of its own in force,False
-rule/co-leticia,no,no entry rule of its own in force,False
-rule/co-san-andres,territory,entry rule of its own,True
-rule/de-busingen,no,no entry rule of its own in force,False
-rule/de-heligoland,no,no entry rule of its own in force,False
-rule/dz-great-south-voa,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/ec-galapagos,territory,entry rule of its own,True
-rule/eg-south-sinai-resorts,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/eh-polisario-free-zone,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/er-dahlak,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
-rule/er-maekel,territory,entry rule of its own,True
-rule/er-outside-asmara,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/es-canary-islands,no,no entry rule of its own in force,False
-rule/es-ceuta,no,no entry rule of its own in force,False
-rule/es-melilla,no,no entry rule of its own in force,False
-rule/fi-aland,no,no entry rule of its own in force,False
-rule/fm-chuuk,territory,entry rule of its own,True
-rule/fm-kosrae,territory,entry rule of its own,True
-rule/fm-pohnpei,territory,entry rule of its own,True
-rule/fm-yap,territory,entry rule of its own,True
-rule/fr-clipperton,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/gr-aegean-express-visa-islands,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/gr-mount-athos,territory,entry rule of its own,True
-rule/id-batam-bintan-karimun,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/id-papua-surat-jalan,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/in-andaman-nicobar,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/in-ladakh-pap-areas,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/in-lakshadweep,territory,entry rule of its own,True
-rule/in-manipur,territory,entry rule of its own,True
-rule/in-minicoy-maldivians,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/in-mizoram,territory,entry rule of its own,True
-rule/in-nagaland,territory,entry rule of its own,True
-rule/in-pap-partial-states,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/in-punjab-kerala-scheme-exclusion,no,no entry rule of its own in force,False
-rule/in-sikkim,territory,entry rule of its own,True
-rule/iq-kurdistan,territory,entry rule of its own,True
-rule/ir-kharg,territory,entry rule of its own,True
-rule/ir-kish,no,the entry rule is younger than a year or its beginning is unknown,False
-rule/ir-other-free-zones,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/ir-qeshm,no,the entry rule is younger than a year or its beginning is unknown,False
-rule/it-gorgona,territory,entry rule of its own,True
-rule/it-livigno,no,no entry rule of its own in force,False
-rule/it-sicily,no,no entry rule of its own in force,False
-rule/jo-aqaba-aseza,no,no entry rule of its own in force,False
-rule/kp-pyongyang,territory,entry rule of its own,True
-rule/kp-rason,territory,entry rule of its own,True
-rule/kp-sinuiju,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/kr-jeju,territory,entry rule of its own,True
-rule/kr-muan-groups,no,no entry rule of its own in force,False
-rule/kr-yangyang-groups,no,no entry rule of its own in force,False
-rule/la-golden-triangle-sez,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/lb-south-of-litani,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/ly-eastern-libya,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/mm-coco-islands,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
-rule/mm-mergui,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
-rule/mm-wa-state,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/mu-agalega,no,"little information: it has an entry rule of its own, but nothing that holds from the last years says that it is still in force",False
-rule/mx-northern-border-zone,no,no entry rule of its own in force,False
-rule/mx-southern-border-tvr,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/my-labuan,territory,entry rule of its own,True
-rule/my-sabah,territory,entry rule of its own,True
-rule/my-sarawak,territory,entry rule of its own,True
-rule/np-restricted-areas,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/pg-bougainville,no,no entry rule of its own in force,False
-rule/pk-azad-kashmir,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/pk-gilgit-baltistan,no,no entry rule of its own in force,False
-rule/ps-gaza,territory,entry rule of its own,True
-rule/pt-azores,no,no entry rule of its own in force,False
-rule/pt-madeira,no,no entry rule of its own in force,False
-rule/ru-72h-ferry-cruise,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/ru-border-zone,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/ru-chukotka,territory,entry rule of its own,True
-rule/ru-chukotka-alaska-natives,no,no entry rule of its own in force,False
-rule/ru-decree-470-partial-areas,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/ru-former-regional-evisas,no,no entry rule of its own in force,False
-rule/ru-kaliningrad-restricted,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/ru-saatse-boot,no,no entry rule of its own in force,False
-rule/ru-saimaa-canal,no,no entry rule of its own in force,False
-rule/ru-zato-closed-cities,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/sa-mecca,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/sd-red-sea,territory,entry rule of its own,True
-rule/sh-ascension,territory,entry rule of its own,True
-rule/sh-saint-helena,territory,entry rule of its own,True
-rule/sh-tristan-da-cunha,territory,entry rule of its own,True
-rule/sj-jan-mayen,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/so-puntland,territory,entry rule of its own,True
-rule/sy-aanes,no,no entry rule of its own in force,False
-rule/td-ndjamena,territory,entry rule of its own,True
-rule/tg-savanes,territory,entry rule of its own,True
-rule/tj-gbao,territory,entry rule of its own,True
-rule/tm-dashoguz,territory,entry rule of its own,True
-rule/tm-restricted-zones,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/tw-matsu,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/tw-penghu,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/tz-zanzibar,territory,entry rule of its own,True
-rule/um-minor-outlying-islands,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/us-bcc-border-zone,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/us-niihau,no,no entry rule of its own in force,False
-rule/vn-coastal-economic-zones,no,"the entry rule concerns the citizens of a few states only, or whom it concerns is unknown",False
-rule/vn-phu-quoc,territory,entry rule of its own,True
-rule/xx-akrotiri-dhekelia,no,no entry rule of its own in force,False
-rule/ye-socotra,no,no entry rule of its own in force,False
+rule/au-aboriginal-land-permits,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/au-ashmore-cartier,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/au-lord-howe-island,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/au-macquarie-island,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/au-torres-strait-protected-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/az-karabakh-east-zangezur,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/az-nakhchivan,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/bd-chittagong-hill-tracts,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/bd-saint-martins-island,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/bq-bonaire-saba-sint-eustatius,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/br-fernando-de-noronha,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/br-indigenous-lands,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/bt-border-towns,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/by-brest-grodno-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/cl-rapa-nui,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/cn-240h-transit-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/cn-cruise-coastal-provinces,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/cn-guilin-asean-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/cn-hainan,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/cn-hengqin,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/cn-prd-144h-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/cn-sez-visa-on-arrival,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/cn-tibet,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/cn-xishuangbanna-asean-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/co-leticia,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/co-san-andres,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/de-busingen,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/de-heligoland,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/dz-great-south-voa,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ec-galapagos,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/eg-south-sinai-resorts,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/eh-polisario-free-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/er-dahlak,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/er-maekel,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/er-outside-asmara,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/es-canary-islands,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/es-ceuta,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/es-melilla,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/fi-aland,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/fm-chuuk,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/fm-kosrae,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/fm-pohnpei,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/fm-yap,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/fr-clipperton,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/gr-aegean-express-visa-islands,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/gr-mount-athos,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/id-batam-bintan-karimun,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/id-papua-surat-jalan,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-andaman-nicobar,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-ladakh-pap-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-lakshadweep,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/in-manipur,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/in-minicoy-maldivians,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-mizoram,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/in-nagaland,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/in-pap-partial-states,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-punjab-kerala-scheme-exclusion,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-sikkim,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/iq-kurdistan,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/ir-kharg,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/ir-kish,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ir-other-free-zones,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ir-qeshm,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/it-gorgona,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/it-livigno,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/it-sicily,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/jo-aqaba-aseza,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/kp-pyongyang,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/kp-rason,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/kp-sinuiju,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/kr-jeju,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/kr-muan-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/kr-yangyang-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/la-golden-triangle-sez,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/lb-south-of-litani,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ly-eastern-libya,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/mm-coco-islands,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/mm-mergui,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/mm-wa-state,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/mu-agalega,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/mx-northern-border-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/mx-southern-border-tvr,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/my-labuan,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/my-sarawak,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/np-restricted-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/pg-bougainville,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/pk-azad-kashmir,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/pk-gilgit-baltistan,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ps-gaza,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/pt-azores,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/pt-madeira,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-72h-ferry-cruise,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-border-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-chukotka,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/ru-chukotka-alaska-natives,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-decree-470-partial-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-former-regional-evisas,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-kaliningrad-restricted,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-saatse-boot,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-saimaa-canal,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ru-zato-closed-cities,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/sa-mecca,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/sd-red-sea,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/sh-ascension,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/sh-saint-helena,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/sh-tristan-da-cunha,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/sj-jan-mayen,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/so-puntland,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/sy-aanes,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/td-ndjamena,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/tg-savanes,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/tj-gbao,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/tm-dashoguz,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/tm-restricted-zones,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/tw-matsu,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/tw-penghu,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/tz-zanzibar,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/um-minor-outlying-islands,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/us-bcc-border-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/us-niihau,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/vn-coastal-economic-zones,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/vn-phu-quoc,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/xx-akrotiri-dhekelia,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ye-socotra,no,nobody disputes whose land it is; an entry rule makes no territory,False

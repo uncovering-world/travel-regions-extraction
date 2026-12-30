@@ -16,7 +16,7 @@ from collections import defaultdict
 COLUMNS = ["place", "field", "value", "source_url", "quote", "doubt"]
 OPEN = ["place", "field", "first", "second", "first_source", "second_source", "first_quote", "second_quote", "first_doubt", "second_doubt"]
 # if the first is open, the third may have to answer the others anew, although both readers gave them alike
-ALONG = {"rule": {"who", "in_force", "since", "unit"}, "holder": {"act", "owner"}, "claimants": {"act"}}
+ALONG = {"holder": {"act", "owner"}, "claimants": {"act"}}
 YEARS, ACTS = 10, 2       # as in 3-facts.md, `act`
 
 

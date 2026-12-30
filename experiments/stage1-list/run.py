@@ -83,13 +83,11 @@ def main() -> None:
         whose = f"{h['holder']} (accepted {accepted})" if accepted else f"unsettled: held by {h['holder']} since {since.group(1)}"
         return whose + ("; active conflict" if known_until in fighting else "")
 
-    def basis_of(because: str, rule: dict | None) -> str:
+    def basis_of(because: str) -> str:
         for start, basis in (("a zone of its own", "residents; no single holder"), ("no state claims it", "unclaimed land"),
                              ("run by another state", "leased area held by the lessee")):
             if because.startswith(start):
                 return basis
-        if because == "entry rule of its own":
-            return "entry rule: " + rule["regime_kind"]
         return "large uninhabited claim; points of view differ" if because.endswith("large") else "residents; points of view differ"
 
     regions, places, markers, gaps, lead = [], [], [], [], []
@@ -127,10 +125,7 @@ def main() -> None:
             places.append({"id": "place/" + a["area_id"], "name": a["name"], "kind": kind, "why": why, "drawn_with": whose})
 
         whole = link.get("part_of", "")
-        if whole.startswith("rule/"):
-            # the area is exactly a region the canon has for another reason: that region carries its points of view
-            markers.append({"area_id": a["area_id"], "name": a["name"], "marker": f"its outline is the whole of the region {whole}, which carries the claim as a point of view"})
-        elif whole and {k: claims.get(a["area_id"], {}).get(k) for k in ("holder", "claimants")} == \
+        if whole and {k: claims.get(a["area_id"], {}).get(k) for k in ("holder", "claimants")} == \
                 {k: claims.get(whole, {}).get(k) for k in ("holder", "claimants")}:
             # under every point of view it belongs where the area it is part of belongs (R045): no boundary of its own
             markers.append({"area_id": a["area_id"], "name": a["name"], "marker": f"part of the area {whole}, with the same holder and claims; it goes with that area's region"})
@@ -153,7 +148,7 @@ def main() -> None:
             answer, because = decide(disputed[a["area_id"]], RELEASE_YEAR)
             whose = whose_now(a["area_id"], kind)
             if answer == "territory":
-                region(basis_of(because, census.get(rule)), whose or ("none" if disputed[a["area_id"]]["holder"] == ["none"] else "holder"))
+                region(basis_of(because), whose or ("none" if disputed[a["area_id"]]["holder"] == ["none"] else "holder"))
             elif kind == "resolved_recently":
                 markers.append({"area_id": a["area_id"], "name": a["name"], "marker": "dispute resolved; outcome taken over"})
             elif kind in BY_CONTROL and held.get(a["area_id"], {}).get("stated_outline", "").startswith("none"):
@@ -210,13 +205,8 @@ def main() -> None:
             continue
         if rid not in entries:
             continue
-        answer, because = decide(entries[rid], RELEASE_YEAR)
-        if answer == "territory":
-            regions.append({"id": "rule/" + rid, "name": row["name"], "basis": "entry rule: " + row["regime_kind"], "country": row["iso_code"],
-                            "evidence": to_facts.rule_evidence(rid), "open": ""})
-        elif row["regime_kind"] not in ("none",):
-            markers.append({"area_id": rid, "name": row["name"], "marker": "entry rule that does not make a region: " + row["regime_kind"] + ", " + row["unit_kind"]
-                            + ("; nobody lives there (R071)" if "nobody lives there" in because else "; little information (R073)" if "little information" in because else "")})
+        if row["regime_kind"] != "none":                      # R075: material for the travel canon, no territory
+            markers.append({"area_id": rid, "name": row["name"], "marker": "entry rule, no ground for a territory (R075): " + row["regime_kind"] + ", " + row["unit_kind"]})
 
     out = ROOT / "outputs"
     out.mkdir(exist_ok=True)

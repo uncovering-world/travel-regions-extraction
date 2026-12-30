@@ -22,7 +22,7 @@ Read [3-facts.md](3-facts.md) first. Then take the places of `open.csv` one afte
 4. **Both found something, and it says different things:** *Sources*, 1, in 3-facts.md says which one wins.
 5. **Both have the same facts and read the page differently:** take the reading that is nearest to the words of the page, and write the words into `defects.md`: they have to be mended.
 6. **Neither holds:** search yourself, as the page says for this field.
-7. **Look at what hangs on it.** If you change `holder` or `claimants` of a place, the acts of a new claimant are asked for too. If `rule` changes, so do `who`, `in_force`, `since` and `unit`, whether they are open or not.
+7. **Look at what hangs on it.** If you change `holder` or `claimants` of a place, the acts of a new claimant are asked for too.
 
 Settle what is open and leave the rest: an answer that both gave is not asked again. If it is plainly wrong all the same, do not change it; write it into `defects.md`.
 

@@ -37,7 +37,7 @@ def world(d: Path):
     table(d / "facts.csv", "place,field,value,source_url,quote,doubt",
           *fact("Strip", civilians="yes", holder="AA", claimants="AA BB", line="yes", owner="-", zone="no"),
           ["Strip", "act", "BB 2028", "", "", ""], ["Strip", "act", "BB 2029", "", "", ""],
-          *fact("Town", rule="permit", who="all", in_force="yes", since="2001", unit="detached", people="yes"))
+          *fact("Town", civilians="yes", holder="CC", claimants="AA", line="yes", owner="AA", zone="no"))       # leased
     table(d / "names.csv", "territory,name,country,source_url,doubt", ["AA", "A", "AA", "", ""], ["BB", "B", "BB", "", ""],
           ["Strip", "Strip", "none", "", ""], ["Town", "Town", "AA", "", ""])
     table(d / "votes.csv", "place,resolution,date,owner,state,vote,source_url", ["Strip", "1", "2020-01-01", "BB", "CC", "yes", ""],
@@ -64,7 +64,7 @@ def test_small_world(tmp_path):
     assert land["BB"].area == pytest.approx(101)                                             # not cut: it is not in `from`; the islet is added
 
 
-def test_a_claim_to_a_whole_country_is_a_claim_to_its_parts(tmp_path):
+def test_a_claim_to_a_whole_country_leaves_its_leased_land_alone(tmp_path):
     world(tmp_path)
     with (tmp_path / "facts.csv").open("a", newline="") as f:
         csv.writer(f).writerows([["AA", k, v, "", "", ""] for k, v in {
@@ -78,8 +78,8 @@ def test_a_claim_to_a_whole_country_is_a_claim_to_its_parts(tmp_path):
     views = {}
     for v in csv.DictReader((tmp_path / "set" / "views.csv").open()):
         views.setdefault(v["territory"], {})[v["state"]] = v["belongs_to"]
-    assert views["AA"] == views["Town"] == {"AA": "AA", "BB": "BB", "CC": "AA"}
-    assert (rows["Town"]["country"], rows["Town"]["holder"], rows["Town"]["claimants"]) == ("none", "AA", "AA BB")
+    assert views["AA"] == {"AA": "AA", "BB": "BB", "CC": "AA"} and "Town" not in views
+    assert (rows["Town"]["country"], rows["Town"]["holder"]) == ("AA", "CC")
 
 
 def test_a_part_like_the_whole_is_no_place_of_its_own():

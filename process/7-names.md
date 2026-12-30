@@ -17,7 +17,6 @@ An entry whose land is all in other territories needs no row.
 
 - An entry that is a state: its own code.
 - An entry that is a dependent or integral part of a state: that state's code; the standard's own page of the entry says it, else an encyclopaedia's list of dependent territories. A state's crown or realm is written as that state.
-- A territory with an entry rule of its own: its state's code.
 - Land leased or run by treaty (`owner` in `facts.csv`): the owner's code.
 - Disputed, claimed by nobody, or a zone of its own: `none`. An entry whose only claim is not kept up is not disputed. The names of holder and claimants say the rest.
 

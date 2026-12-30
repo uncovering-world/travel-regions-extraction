@@ -13,12 +13,10 @@ from collections import defaultdict
 
 ACTS = 2                  # acts of a claimant in this many different years: no more searches are needed
 SEARCHES = 5              # for the acts of a claimant, before "not found" is an answer
-UNKNOWN = {"civilians": 2, "in_force": 3}     # for people who live there, and for a rule: before `unknown` is an answer
+UNKNOWN = {"civilians": 2}     # for people who live there: before `unknown` is an answer
 EDGE = ("front", "unsettled", "stated")     # tables from before the split have one field `line` in their place
 A = {"civilians": {"yes", "no", "unknown"}, **{k: {"yes", "no", "unknown"} for k in EDGE}, "zone": {"yes", "no", "unknown"},
      "holder": None, "claimants": None, "owner": None}
-B = {"rule": {"visa", "permit", "visa_free", "stay_limit", "check", "closed", "none", "unknown"}, "in_force": {"yes", "no", "unknown", "-"},
-     "since": None, "who": None, "unit": {"top", "detached", "other", "unknown", "-"}, "people": {"yes", "no", "unknown", "-"}}
 
 
 def load(path: str) -> tuple[dict, list[str]]:
@@ -27,27 +25,22 @@ def load(path: str) -> tuple[dict, list[str]]:
         for r in csv.DictReader(handle):
             field, value = r["field"].strip(), r["value"].strip()
             facts[r["place"]][field].append(value)
-            allowed = {**A, **B, "line": A["stated"], "drawn": {"yes", "no"}}.get(field, set() if field not in ("act", "area_km2") else None)
+            allowed = {**A, "line": A["stated"], "drawn": {"yes", "no"}}.get(field, set() if field not in ("act", "area_km2") else None)
             if allowed is not None and value not in allowed:
                 errors.append(f"{r['place']}: {field} = {value!r}")
-            if field == "who" and not re.fullmatch(r"all|own|\d+|unknown|-", value):
-                errors.append(f"{r['place']}: who = {value!r}")
             if field == "act" and not re.fullmatch(r"\S.* \d{4}(-\d\d){0,2}", value):
                 errors.append(f"{r['place']}: act = {value!r}")
     for place, f in facts.items():
         old = "line" in f
         if old and any(k in f for k in EDGE):
             errors.append(f"{place}: line is there beside {', '.join(k for k in EDGE if k in f)}")
-        for part in ([k for k in A if not (old and k in EDGE)], B):
-            have = [k for k in part if k in f] or (old and part is not B)
-            if have:
-                errors += [f"{place}: {k} is missing" for k in part if k not in f]
+        errors += [f"{place}: {k} is missing" for k in A if k not in f and not (old and k in EDGE)]
         errors += [f"{place}: {k} is there {len(v)} times" for k, v in f.items() if k != "act" and len(v) > 1]
     return facts, errors
 
 
 def unsearched(facts: dict, path: str) -> list[str]:
-    """Answers "not found" (acts of a claimant, residents, a rule in force) for which not all searches of 3-facts.md were made: no answers yet."""
+    """Answers "not found" (acts of a claimant, residents) for which not all searches of 3-facts.md were made: no answers yet."""
     made = defaultdict(set)
     with open(path, encoding="utf-8", newline="") as handle:
         for r in csv.DictReader(handle):

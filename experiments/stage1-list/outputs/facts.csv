@@ -1514,7 +1514,7 @@ area/mazraat-deir-al-ashayer,line,no
 area/mazraat-deir-al-ashayer,zone,no
 area/mazraat-deir-al-ashayer,owner,-
 area/mazraat-deir-al-ashayer,area_km2,0
-area/mbanie,civilians,yes
+area/mbanie,civilians,no
 area/mbanie,holder,unknown
 area/mbanie,claimants,GA GQ
 area/mbanie,line,unknown
@@ -1696,7 +1696,7 @@ area/olivenza,act,PT 2008-12-01
 area/olivenza,act,PT 2014-09-26
 area/olivenza,act,PT 2024-09-03
 area/olivenza,area_km2,0
-area/orange-river-boundary,civilians,unknown
+area/orange-river-boundary,civilians,yes
 area/orange-river-boundary,holder,unknown
 area/orange-river-boundary,claimants,NA ZA
 area/orange-river-boundary,line,no
@@ -1857,7 +1857,7 @@ area/russian-ranges-kazakhstan,area_km2,0
 area/sabah,civilians,yes
 area/sabah,holder,MY
 area/sabah,claimants,PH
-area/sabah,line,unknown
+area/sabah,line,yes
 area/sabah,zone,no
 area/sabah,owner,-
 area/sabah,act,PH 2001-03-13
@@ -1876,6 +1876,12 @@ area/sabah,act,PH 2024-11-07
 area/sabah,act,PH 2025-03-19
 area/sabah,act,PH 2026-02
 area/sabah,area_km2,0
+area/sabah,rule,permit
+area/sabah,who,own
+area/sabah,in_force,yes
+area/sabah,since,1963
+area/sabah,unit,top
+area/sabah,people,unknown
 area/sabanerwa,civilians,unknown
 area/sabanerwa,holder,unknown
 area/sabanerwa,claimants,BI RW
@@ -2956,12 +2962,6 @@ rule/my-labuan,in_force,yes
 rule/my-labuan,since,2022
 rule/my-labuan,unit,top
 rule/my-labuan,people,unknown
-rule/my-sabah,rule,permit
-rule/my-sabah,who,own
-rule/my-sabah,in_force,yes
-rule/my-sabah,since,1963
-rule/my-sabah,unit,top
-rule/my-sabah,people,unknown
 rule/my-sarawak,rule,permit
 rule/my-sarawak,who,all
 rule/my-sarawak,in_force,yes

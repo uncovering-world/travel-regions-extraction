@@ -332,19 +332,14 @@ def main() -> int:
         table, views = [], []
         for t in sorted(result):
             place = back.get(t, t)
-            f, part_of = facts.get(place, {}), ""
-            country = names.get(t, {}).get("country", "none")
-            if t not in countries and country in countries and not one_of(f, "owner") \
-                    and not set(one_of(f, "claimants")) - set(one_of(f, "holder")):
-                place, part_of = back.get(country, country), country      # a claim to a whole country is a claim to its parts
-                f = facts.get(place, {})
+            f = facts.get(place, {})
             holder = (f.get("holder") or [""])[0]
             holder = "" if holder in ("none", "split", "unknown") else holder
             claimants = [c for c in (f.get("claimants") or [""])[0].split() if c not in ("none", "unknown")]
             owner = (f.get("owner") or [""])[0]
             leased = owner in countries and owner != holder
-            entry_code = t if t in countries else part_of
-            silent = bool(entry_code) and decided.get(place, ("", ""))[1] .split("; and ")[0] in (step4.SILENT, step4.EMPTY_ZONE)
+            entry_code = t if t in countries else ""
+            silent = bool(entry_code) and decided.get(place, ("", ""))[1] in (step4.SILENT, step4.EMPTY_ZONE)
             disputed = bool(set(claimants) - {holder}) and not leased and not silent
             if disputed and names.get(t, {}).get("country", "none") != "none" and not entry_code:
                 errors.append(f"names.csv, {t}: it is disputed, so its country is none")
