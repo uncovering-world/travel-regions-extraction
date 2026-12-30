@@ -1,0 +1,30 @@
+countries,land,places,known_from
+MA,Ceuta,2,"edition, runs"
+MA,Melilla,1,"edition, runs"
+MA,Western Sahara west of the berm,1,"edition, runs"
+MA,Western Sahara east of the berm,0,edition
+MA,"Spanish islets off Morocco (Perejil, Velez, Alhucemas, Chafarinas)",0,edition (special places)
+BZ,Belize south of the Sibun River,4,"edition, runs"
+BZ,Sapodilla Cayes,1,"edition (special place), runs"
+CY,Northern Cyprus,13,"edition, runs"
+CY,United Nations buffer zone,2,"edition, runs; places by the outline of run 4"
+CY,Akrotiri and Dhekelia,1,"edition, runs"
+IL PS,West Bank without East Jerusalem,35,runs; in the edition without Israel's claim
+IL PS,East Jerusalem,50,"edition, runs"
+IL PS,No-man's-lands of 1949 and Mount Scopus,4,"edition, runs"
+IL PS,Gaza Strip,7,"edition (entry rule), runs"
+IL PS,Golan Heights,6,"edition, runs"
+IL PS,UNDOF zone,0,"edition, runs"
+IL PS,Shebaa Farms and Ghajar,0,"edition (special places), runs"
+UA,Crimea,56,"edition, runs"
+UA,"Donetsk, Kherson and Zaporizhzhia oblasts",11,runs; in the edition only a note on control
+UA,Luhansk oblast,0,runs; in the edition only a note on control
+AZ,Nagorno-Karabakh and the districts around it,15,runs disagree about Armenia's claim
+AZ,Border enclaves and heights between Azerbaijan and Armenia,0,edition
+IN,"Jammu and Kashmir and Ladakh, held by India",31,"edition, runs"
+IN,Arunachal Pradesh,1,"edition, runs"
+IN,Junagadh and Manavadar,4,"edition, runs; the fifth place counted lies in Diu"
+IN,"Kashmir held by Pakistan and by China, claimed by India",5,"edition, runs; places of Azad Kashmir and Gilgit-Baltistan"
+IN,"Kalapani, Demchok and other small places on India's borders",0,"edition, runs"
+KR,Korean Demilitarized Zone,2,"edition, runs"
+KR,"North Korea, claimed by South Korea",46,edition; places counted as KP and Pyongyang

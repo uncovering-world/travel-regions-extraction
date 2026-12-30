@@ -35,9 +35,15 @@ What part 1 leaves open is not agreement on known lands but: is anything **missi
 
 **Countries, not lands.** The helpers get countries and the consumer's places in them, and are not told which lands we expect. 11 countries: Morocco, Belize, Cyprus, Israel, Palestine, Ukraine, Azerbaijan, India, South Korea; and as a control two of those without any dispute in our register, drawn by a program (seed 20261230 over 54 countries with five places or more: Senegal, Dominican Republic). By our tables and runs they hold about 20 lands: Western Sahara on both sides of the berm, Ceuta, Melilla; southern Belize, the Sapodilla Cayes; Northern Cyprus, the buffer zone, the British bases; the West Bank, Gaza, East Jerusalem, the Golan Heights; Crimea, the four oblasts; Karabakh; Indian-held Kashmir, Arunachal Pradesh, Junagadh; the Korean zone.
 
+**Changed before the start, 2026-12-30.** The consumer's lists of expected places cover 37 localities of the world, and in these 11 countries four (Delhi, Seoul, Dakar, Higüey). So "no place inside" often means that nobody has looked. A part that differs is therefore written down even if it holds no place, in one line and without quotes; only the search for evidence stops there. (Proposed by the session that works out the requirements.)
+
+**Fixed before the start:** the page for the helpers, [page.md](page.md) (its example lies outside the trial), and the list that the finders are measured against, [inputs/reference.csv](inputs/reference.csv): 29 lands, 21 of them with places. The helpers do not see the list.
+
+**What the consumer said meanwhile** (reported by that session, 2026-12-30): the requirements say what the result has to meet, and the owner still wants the way of collecting to be reproducible. D094 and D100 stand. This trial measures reproducibility on the two questions; whether that may replace the count of territories is for the owner to decide.
+
 **Steps**
 
-1. Two finders, each alone, go from the country to its parts by a page of at most 600 words, collect quotes for and against with address and day, and then also write their own answers.
+1. Two finders, each alone, go from the country to its parts by [one short page](page.md), collect quotes for and against with address and day, and then also write their own answers.
 2. The two sheets are joined by a script. Two judges, who have found nothing themselves, answer each from the joined sheet alone by the same page.
 3. The ready world lists (Wikipedia, Natural Earth) are looked at only after both finders have ended.
 
