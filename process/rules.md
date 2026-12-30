@@ -26,6 +26,8 @@ The first that applies decides. Somebody lives there (`civilians` = `yes`) if an
 
 ## Who may enter: rules for a place of the question 6
 
+> **Decided on 2026-12-30 (D101, R075): an entry rule makes no territory any more.** The rules 13 to 18, 27 (its first half) and 29, question 6 and the script go together with the next build. They stand here because the present candidate was made by them; do not collect anything for them.
+
 A place that the rules 4 to 12 do not make a territory may still become one here. It must meet all of 13 to 17.
 
 13. **What counts as a rule.** A visa, a permit, entry without a visa, a limit of stay, no entry, or a check of passports between the place and the rest of the country, made by the state or the government of that part for the place as a whole. Payments, transit, organised groups, residents of the other side of a border, and permissions of landowners or reserves do not count. "The rest of the country" is what holds in most of its units of the first level; the unit that differs from it is the place, also if it is the one where nothing is needed. (R056)

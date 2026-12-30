@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.23-draft. Date: 2026-12-27. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.24-draft. Date: 2026-12-30. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -872,6 +872,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Considered and rejected: "a holder that does not call the land its own makes no boundary". Run over the facts collected by all readers, it would also have removed Azad Kashmir, which Pakistan holds without counting it as a part of Pakistan in its constitution.
 - Counterarguments: the rule has one case today. Israeli rule in Area C differs from that in Areas A and B, which a traveller notices at checkpoints. If Israel annexes a part by law, or the agreement is ended, the part becomes a territory at the next release.
 - Status: accepted.
+- Note, 2026-12-30: an entry rule no longer makes a territory (D101). That Palestine is two territories stands; the rule for it is Q025.
 - Basis: owner decision, 2026-12-24: asked whether to divide Palestine into two territories, the West Bank and Gaza, "Да. Но надо чтобы опять же было правило". Not from the owner: the wording of the rule, and which facts show that a part was made one's own (R072, item 2).
 
 ### D093 — A claimant's new maps do not cut the ten years short; Hatay is a political territory while its claim is pressed
@@ -918,6 +919,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R056 amended; Q015 narrowed.
 - Consequence: none in the edition by itself. In Micronesia foreigners are checked on arrival in each state, so the four stay four. For Manipur, Mizoram, Nagaland and Sikkim no source was found that one permit covers several of them (searched on 2026-12-24). Mexico's five southern states would be one territory, but fall under D098.
 - Status: accepted.
+- Amended by D101: since then an entry rule makes no political territory at all.
 - Basis: owner, 2026-12-24: "если действительно правило действует одно, то, наверное, я бы здесь не делил, если это какая-то неестественная граница".
 
 ### D098 — An entry rule for the citizens of a few states makes no political territory
@@ -929,6 +931,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Consequence: Nakhchivan (Iranians), the Andaman and Nicobar Islands (citizens of Afghanistan, China and Pakistan) and Penghu (people of mainland China) go back to their countries, Minicoy (Maldivians) to Lakshadweep. Kinmen and Matsu lose their entry rule for the same reason; the dispute about them has the same holder and the same claimant as the entry for Taiwan, so no point of view tells them apart (R045), and they go with it, as Pratas did already.
 - Counterarguments: a citizen of one of these few states does meet another rule there. The Andaman and Nicobar Islands were entered on the same day and leave again.
 - Status: accepted.
+- Amended by D101: since then an entry rule makes no political territory at all.
 - Basis: owner, 2026-12-24: "Давай", to the proposal with these numbers and the four places.
 
 ### D099 — Too little information about an entry rule: a special place with a mark, no political territory
@@ -942,6 +945,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - On the map and in the points of view: the place is drawn with its country and has no row of its own; every state's view of it is its view of the country. It is listed, with the reason, among the special places.
 - Counterarguments: the rule probably still holds in some of the four, and a traveller there will meet it. The next edition looks again; a fresh source is enough to bring the place back.
 - Status: accepted.
+- Amended by D101: since then an entry rule makes no political territory at all.
 - Basis: owner decision, 2026-12-27: "Надо поставить какую-нибудь особую метку, да, их не выделять. Оставь в списке особых и пометку, что типа мало информации."
 
 ### D100 — The release waits for the disputed land and the points of view, not for the places with an entry rule
@@ -958,4 +962,23 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R074 added.
 - Counterarguments: the travel canon will be built inside these territories (R041), so a missing one can be felt there; most such places are units of the first level, which the canon can tell apart by itself. A set with a surer and a less sure half asks more of its reader; therefore the mark in every row and the words in the rules.
 - Status: accepted.
+- Amended by D101: the second group leaves the set; the condition for the first group stands.
 - Basis: owner decision, 2026-12-27: "Да, согласен. Только это всё надо формализовать и тоже чтобы было понятно из опубликованных правил. Спорные земли нам сейчас важнее на первых порах, а второе — мы можем дорабатывать потом." (spelling corrected)
+
+### D101 — An entry rule makes no political territory; the places go to the travel canon as material
+
+- Decision: a place is no political territory on the ground of its entry rule alone. The 38 territories of the 2026 candidate that stand on nothing else leave the political territory set. What was collected about them is kept as material for the travel canon.
+- Rationale: the set answers whose land a place is, who runs it and who claims it. Asked of the 40 territories by an entry rule, only two serve that: Sabah, which the Philippines claim, and the Gaza Strip, where the question who runs it has an answer of its own. The other 38 change no point of view. Where people travel and what permit they need is the matter of the travel canon.
+- Rules: R075 added; notes on R044, R056, R071, R073, R074. Q025 added.
+- Consequence: 342 territories become 306. The 38 go back to their countries (Tibet, Hainan, Zanzibar, the Galápagos Islands, Jeju, Puntland, Iraqi Kurdistan and others), and the entries of ISO 3166-1 for Saint Helena and for Micronesia, divided into seven of them until now, have their land again. Until the travel canon exists, a consumer cannot tell these places apart from their countries.
+- Checked before: none of the 38 has a claimant of its own (Pyongyang and Rason are claimed with all of North Korea, R045). Whether a part has a government that calls it a state of its own was looked up in the encyclopaedia for the two likeliest: Puntland "is not trying to obtain international recognition as a separate nation" ([1387368854](https://en.wikipedia.org/w/index.php?oldid=1387368854)), and the constitution of Iraq recognises the Kurdistan Region as a federal region ([1389047832](https://en.wikipedia.org/w/index.php?oldid=1389047832)); read 2026-12-30.
+- How it is read (not from the owner):
+  - Sabah stays by the rule on claimed land (R051, R069): the Philippines acted in more than two of the last ten years, last in December 2026, and people live there.
+  - The Gaza Strip was made separate by the rule on entry (D092). It stays separate, as the owner decided then; on what general rule is open (Q025).
+  - D004–D007 do not rest on entry rules: they follow from ISO entries and from claims (R045).
+  - The certificate of R044 and the evaluator are unchanged. They say where rules for travellers differ; that no longer draws a boundary of this set and is there for the travel canon.
+  - The set, the pages of the process and the script change together in the next build, with the answer to Q025. Until then the candidate still has 342 territories.
+- Replaces: D098 and D099 for the political territory set, and what D100 says about the second group; the condition of the release for the first group stands (D094, D100). D097 likewise. Their tests of what counts as an entry rule remain as they were found, for the travel canon to take or leave.
+- Counterarguments: Tibet is no longer sure of a boundary that the travel canon must keep (R041), and a traveller who picks it today will not find it until that canon exists. A permit is a fact about a state's power over the land, too; but it says nothing about whose land it is.
+- Status: accepted.
+- Basis: owner decision, 2026-12-30: "Давай", to the question whether these 38 places leave the political territory set for the materials of the travel canon. The question gave 304 as the new number; it left out the two ISO entries that come back.

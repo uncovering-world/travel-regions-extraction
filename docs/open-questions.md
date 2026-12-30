@@ -1,6 +1,6 @@
 # Canonical Travel Regions — open questions of the model
 
-Version: 0.4.8-draft. Date: 2026-12-24. Changes in 0.4.8-draft: Q015 narrowed by D097. Changes in 0.4.7-draft: Q024 item 7 narrowed by D089. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
+Version: 0.4.9-draft. Date: 2026-12-30. Changes in 0.4.9-draft: Q025 added (D101). Changes in 0.4.8-draft: Q015 narrowed by D097. Changes in 0.4.7-draft: Q024 item 7 narrowed by D089. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
 
 The order reflects the potential scale of change to the world map: from a change in the definition of almost all regions to changes in individual classes and in history. These are model questions. "Which document is required now?" and "Where does the line run on date t?" are data tasks, not separate items of this list.
 
@@ -263,3 +263,17 @@ Until D087 one word named the pieces of both sets. Reading every rule on 2026-12
 7. **Residents test** (R050–R053): it was adopted for what a visitor meets, and its effect is political: claimed land without civilians gets no territory, so some points of view cannot be assembled (Shaksgam). D063 names this cost for line disputes. Not decided whether it stands for the first release. Narrowed on 2026-12-23 by D089 / R069: large uninhabited claimed land (2,500 km² and more) gets a political territory; smaller land does not. How such territories relate to travel regions stays open.
 
 **Closure criterion:** the owner decides each point; the rules concerned then name the set they mean.
+
+## Q025 — By which general rule is the Gaza Strip a political territory of its own?
+
+**Impact: one territory today; every land whose parts are run by different authorities.** R048, R049, R051, R072, R075; D092, D101.
+
+The owner decided that Palestine is two political territories and asked for a rule (D092). The rule was the entry rule, which makes no territory any more (D101). What is known:
+
+1. By R072 the West Bank and the Gaza Strip stay one while their holders have an agreement that the land is one unit. The agreement is between Israel and the Palestinian side; whether Hamas is bound by it has to be shown by a source.
+2. Israel holds the land behind the Yellow Line, a line that has moved since the ceasefire; so the strip itself is not to be cut along it (R049).
+3. The session on requirements reports (2026-12-30) that an armed group that wants to govern the whole country is not to be named as the one who runs a part. If that covers Hamas, "who runs it" gives the strip no answer of its own there.
+
+A candidate, not checked: a part without a land connection that the government of its country does not run. Before it is proposed it is tried on all lands of the register.
+
+**Closure criterion:** a rule without a name in it that keeps the strip apart, tried over all lands, and adopted by the owner.

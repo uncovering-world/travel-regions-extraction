@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.28-draft. Date: 2026-12-27. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.29-draft. Date: 2026-12-30. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.28-draft: R074 added (D100). Changes in 0.4.26-draft: pointer to the register of rules (D096). Changes in 0.4.25-draft: R044, R056 amended (D097, D098). Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.29-draft: R075 added, notes on R044, R056, R071, R073, R074 (D101). Changes in 0.4.28-draft: R074 added (D100). Changes in 0.4.26-draft: pointer to the register of rules (D096). Changes in 0.4.25-draft: R044, R056 amended (D097, D098). Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -349,6 +349,8 @@ This is the accepted sufficient core, not the completion of all Stage 1 semantic
 
 Note, 2026-10-03 (amended by D050): R056 narrows what a producer of gate proofs may attest under G-CONTEXT (transit, organised-group-only and local-border-traffic classes are not witnesses; tour-operator-only access is), G-HARD (fees and purchases on arrival are not hard; whole-unit presence permits are) and G-SCOPE (the scope test for units of one country, and the witness for held areas). The five gates, the hard dimensions `H_v` and the evaluator's input contract are unchanged: gate records remain producer attestations, so the evaluator, its `SPEC_VERSION` and its tests are not changed. With D038 (R045) the registry, not CR-W, is what derives D004–D007; they stay accepted constraints until a release check confirms them (D036). Of the residual questions listed above, Q006 is closed and Q002, Q004, Q005, Q007, Q008, Q009 and Q011 are narrowed (see [open-questions.md](open-questions.md)).
 
+Note, 2026-12-30 (D101): a certificate of CR-W no longer draws a boundary of the political territory set (R075). It stays the definition of a difference between entry rules, for the travel canon to use.
+
 ## Registry, disputed areas and releases
 
 Items R045–R057 record the owner's decisions of 2026-10-03 (D038–D053). They use the [register of disputed and special-status areas](../data/disputed-areas/README.md) as their factual input: its `kind`, `inhabited`, `holder`, `holder_since`, `contest_ended_by` and `stated_outline` fields, each a sourced fact. Rules read those fields; names of places appear only as examples.
@@ -522,6 +524,8 @@ Amended by D098: a rule separates only if it concerns foreigners at large (all, 
 
 Amended by D099: the rule must be shown to be in force by a source that holds and is not too old (R073).
 
+Note, 2026-12-30 (D101): no place becomes a political territory by this item any more (R075), also not a held area by item 8.
+
 ### R057 — Product profile `S1-product-v1` and evidence levels [accepted; D051]
 
 Releases are built under `S1-product-v1`:
@@ -667,6 +671,8 @@ Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not c
    Note, 2026-12-26: this is the meaning of "civilians live there" in R050–R053 and R069 too. The process had two definitions, and by the narrower one Guantánamo Bay hung on nineteen refugees counted in 2021 ([audit](reviews/2026-12-24-rules-audit.md), finding 8). With one definition the islands of Kwajalein Atoll that are leased to the United States, where employees live with their families, are a political territory by R053 like Guantánamo Bay.
 3. Such places are candidates for travel regions (Stage 2). This rule says nothing about whether they become one.
 
+Note, 2026-12-30 (D101): without effect on the political territory set (R075).
+
 ### R072 — Land that its holders treat as one unit [accepted; D092]
 
 1. A line between the holders of parts of a land (R048) makes no boundary when both hold:
@@ -685,9 +691,20 @@ Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not c
 3. Before this answer is given, newer sources are looked for; the searches are recorded. The place is looked up again for every edition.
 4. A source that says that the rule was lifted is another case: R055, item 3.
 
+Note, 2026-12-30 (D101): without effect on the political territory set (R075).
+
 ### R074 — What a release waits for [accepted; D100]
 
 1. A release of the political territory set has two groups of territories beside the countries: those that exist because of whose land it is (R045, R047 to R053, R058, R069, R070, R072), and those that exist only by an entry rule of their own (R056, R071, R073).
 2. A release waits until the first group and the points of view are shown to be reproducible (D094). It does not wait for the second group.
 3. The second group is in the release, marked by its `basis`. How far it is reproducible is published with the release. A consumer must not take the absence of such a territory for a statement that no entry rule exists there.
 4. A territory of the second group that nobody claims by itself is seen by every state as the ISO 3166-1 entry it lies in, also where that whole entry is claimed. So correcting the second group changes no answer to the question whose land a place is.
+
+Note, 2026-12-30 (D101): the second group leaves the set (R075). Items 1 and 2 hold for the first group; items 3 and 4 speak of releases that still have the second.
+
+### R075 — An entry rule makes no political territory [accepted; D101]
+
+1. A place is no political territory on the ground of an entry rule of its own (R044, R056). Its land is drawn with the territory it lies in.
+2. A place that has an entry rule and also another ground (R045, R047 to R053, R058, R069, R070, R072) is a territory by that other ground.
+3. The facts about entry rules are kept in [data/entry-rules](../data/entry-rules/README.md) as material for the travel canon. Whether such a place becomes a travel region is decided there.
+4. The set follows this item from its next build on.
