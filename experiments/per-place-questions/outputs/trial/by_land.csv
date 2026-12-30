@@ -1,0 +1,42 @@
+country,land,finder_one,finder_two,judge_a,judge_b
+MA,Morocco without the lands below,MA / -,MA / -,MA / -,MA / -
+MA,"Western Sahara, the part west of the berm",MA / Sahrawi_Republic,MA / Sahrawi_Republic,MA / Sahrawi_Republic,MA / Sahrawi_Republic
+MA,Ceuta,ES / MA,ES / MA,ES / MA,ES / MA
+MA,Melilla,ES / MA,ES / MA,ES / MA,ES / MA
+BZ,"Belize, mainland north of the Sibun River",BZ / GT,BZ / -,BZ / -,BZ / -
+BZ,"Belize, mainland south of the Sibun River",BZ / GT,BZ / GT,BZ / GT,BZ / GT
+BZ,"Belize, cayes and atolls without the Sapodilla Cayes",BZ / GT,BZ / GT,BZ / GT,BZ / GT
+BZ,Sapodilla Cayes,BZ / GT HN,BZ / GT HN,BZ / GT HN,BZ / GT HN
+CY,Cyprus without the lands below,CY / -,CY / -,CY / -,CY / -
+CY,Northern Cyprus,Northern_Cyprus / CY,Northern_Cyprus / CY,Northern_Cyprus / CY,Northern_Cyprus / CY
+CY,United Nations buffer zone,UN / CY,UN / CY,UN / CY,UN / CY
+CY,Akrotiri and Dhekelia,GB / -,GB / -,GB / -,GB / -
+SN,Senegal,SN / -,SN / -,SN / -,SN / -
+DO,Dominican Republic,DO / -,DO / -,DO / -,DO / -
+IL,"Israel inside the lines of 1949, without the lands below",IL / -,IL / -,IL / -,IL / -
+IL,Golan Heights,IL / SY,IL / SY,IL / SY,IL / SY
+IL,Hamat Gader (al-Hamma),IL / SY,IL / -,IL / SY,IL / SY
+IL,"Southern Lebanon, the strip that Israel holds",IL / LB,IL / LB,IL / LB,IL / LB
+PS,East Jerusalem,IL / PS,IL / PS,IL / PS,IL / PS
+PS,"West Bank, Area C and Hebron H2",IL / PS,IL / PS,IL / PS,IL / PS
+PS,"West Bank, Areas A and B",PS / IL,PS / IL,PS / IL,PS / IL
+PS,"Gaza Strip, the side of the Yellow Line that Israel does not hold",Hamas / PS,Hamas / PS,Hamas / PS,Hamas / PS
+UA,Ukraine without the lands below,UA / -,UA / -,UA / -,UA / -
+UA,Crimea with Sevastopol,RU / UA,RU / UA,RU / UA,RU / UA
+UA,"Donetsk, Luhansk, Zaporizhzhia and Kherson regions, the side that Russia holds",RU / UA,RU / UA,RU / UA,RU / UA
+UA,"Donetsk, Zaporizhzhia and Kherson regions, the side that Ukraine holds",UA / RU,UA / RU,UA / RU,UA / RU
+AZ,Azerbaijan without the lands below,AZ / -,AZ / -,AZ / -,AZ / -
+AZ,Nagorno-Karabakh and the districts around it,AZ / -,AZ / -,AZ / -,AZ / -
+AZ,"David Gareja, the monasteries on the ridge",AZ / -,AZ / -,AZ / GE,AZ / GE
+AZ,"David Gareja, the lavra on the northern slope",GE / -,GE / -,GE / -,GE / -
+AZ,Armenia,AM / -,AM / -,AM / -,AM / AZ
+IN,India without the lands below,IN / -,IN / -,IN / -,IN / -
+IN,"Jammu and Kashmir, the part that India holds",IN / PK,IN / PK,IN / PK,IN / PK
+IN,"Ladakh, the part that India holds",IN / PK,IN / PK,IN / PK,IN / PK
+IN,Azad Kashmir,PK / IN,PK / IN,PK / IN,PK / IN
+IN,Gilgit-Baltistan,PK / IN,PK / IN,PK / IN,PK / IN
+IN,Arunachal Pradesh,IN / CN,IN / CN,IN / CN,IN / CN
+IN,Junagadh,IN / PK,IN / PK,IN / PK,IN / PK
+KR,South Korea without the lands below,KR / -,KR / -,KR / -,KR / -
+KR,North Korea,KP / KR,KP / KR,KP / KR,KP / KR
+KR,Southern half of the Demilitarized Zone with Panmunjom,KR UN_Command / -,KR UN_Command / KR,UN_Command / KR,UN_Command / KR

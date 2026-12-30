@@ -1,0 +1,68 @@
+country,land,runs,claims,has_places,sure
+MA,Morocco (without Western Sahara),MA,-,yes,yes
+MA,Western Sahara west of the wall,MA,Sahrawi_Republic,yes,yes
+MA,Western Sahara east of the wall,Sahrawi_Republic,MA,no,yes
+MA,La Güera,MR,MA Sahrawi_Republic,no,no
+MA,Ceuta,ES,MA,yes,yes
+MA,Melilla,ES,MA,yes,yes
+MA,"Spain's islets and rocks on the Moroccan coast (Vélez de la Gomera, Alhucemas, Chafarinas)",ES,MA,no,yes
+MA,Perejil Island,unknown,ES MA,no,no
+BZ,"Belize (north of the Sibun River, mainland)",BZ,-,yes,yes
+BZ,Mainland south of the Sibun River,BZ,GT,yes,yes
+BZ,Cayes and atolls of Belize (without the Sapodilla Cayes),BZ,GT,yes,yes
+BZ,Sapodilla Cayes,BZ,GT HN,yes,yes
+CY,Cyprus (the part under the government),CY,-,yes,yes
+CY,Northern Cyprus (with Varosha and Kokkina),Northern_Cyprus,CY,yes,yes
+CY,United Nations buffer zone,UN,CY,yes,yes
+CY,Akrotiri and Dhekelia,GB,-,yes,yes
+SN,Senegal,SN,-,yes,yes
+SN,Strip at Bulock on the southern border of The Gambia,GM,SN,no,no
+IL,"Israel as a whole (inside the lines of 1949, with West Jerusalem)",IL,-,yes,yes
+IL,Golan Heights,IL,SY,yes,yes
+IL,East Jerusalem,IL,PS,yes,yes
+IL,"West Bank: Area C, Hebron H2 and Latrun",IL,PS,yes,yes
+IL,"West Bank, Areas A and B (land that Israel claims outside)",PS,IL,yes,no
+IL,Gaza Strip west of the Yellow Line,Hamas,PS,yes,yes
+IL,Gaza Strip east of the Yellow Line,IL,PS,no,yes
+IL,Southern Lebanon: the strip that Israel has held since 2024 and 2026,IL,LB,yes,yes
+IL,Shebaa Farms,IL,LB SY,no,yes
+IL,"Ghajar, northern part",IL,LB,no,no
+IL,"Syrian land taken since December 2024 (buffer zone, Mount Hermon)",IL,SY,no,yes
+PS,"Palestine as a whole: what its government runs (West Bank, Areas A and B)",PS,IL,yes,no
+PS,"West Bank: Area C, Hebron H2 and Latrun",IL,PS,yes,yes
+PS,East Jerusalem,IL,PS,yes,yes
+PS,Gaza Strip west of the Yellow Line,Hamas,PS,yes,yes
+PS,Gaza Strip east of the Yellow Line,IL,PS,no,yes
+UA,Ukraine as a whole (all but the parts below),UA,-,yes,no
+UA,Crimea with Sevastopol,RU,UA,yes,yes
+UA,"Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts: the parts that Russia holds",RU,UA,yes,yes
+UA,"Donetsk, Zaporizhzhia and Kherson oblasts: the parts that Ukraine holds",UA,RU,yes,yes
+UA,"Border strips of Kharkiv, Sumy and Dnipropetrovsk oblasts that Russia holds",RU,UA,no,yes
+UA,Kinburn Spit (Mykolaiv Oblast),unknown,RU UA,no,no
+DO,Dominican Republic as a whole,DO,-,yes,yes
+AZ,Azerbaijan as a whole,AZ,-,yes,yes
+AZ,Karabakh with the districts around it (run by Armenians until 2020 and 2023),AZ,-,yes,yes
+AZ,"David Gareja, the ridge and the caves behind it (Udabno, Chichkhituri)",AZ,-,yes,no
+AZ,"David Gareja, the lavra on the northern slope",GE,-,yes,no
+AZ,"Armenia (""Western Azerbaijan"")",AM,-,yes,no
+AZ,"Yukhari Askipara, Sofulu, Barkhudarli, Karki (enclaves)",AM,AZ,no,yes
+AZ,Artsvashen (enclave),AZ,AM,no,yes
+AZ,Strips of Armenia held by Azerbaijani troops since 2021,AZ,AM,no,no
+IN,India as a whole,IN,-,yes,yes
+IN,"Jammu and Kashmir, the part India runs",IN,PK,yes,no
+IN,"Ladakh, the part India runs",IN,PK,yes,no
+IN,Arunachal Pradesh,IN,CN,yes,yes
+IN,Junagadh and Manavadar,IN,PK,yes,yes
+IN,Azad Jammu and Kashmir,PK,IN,yes,yes
+IN,Gilgit-Baltistan,PK,IN,yes,yes
+IN,Aksai Chin,CN,IN,no,yes
+IN,Trans-Karakoram Tract (Shaksgam),CN,IN,no,yes
+IN,Siachen Glacier,IN,PK,no,yes
+IN,"Strips on the line with China in Ladakh, Himachal Pradesh and Uttarakhand (Demchok, Depsang, Nelang, Barahoti)",IN,CN,no,no
+IN,"Kalapani, Lipulekh, Limpiyadhura",IN,NP,no,yes
+IN,Susta,IN,NP,no,no
+IN,Sir Creek,IN PK,IN PK,no,no
+KR,South Korea as a whole,KR,-,yes,yes
+KR,Southern half of the Demilitarized Zone,KR UN_Command,KR,yes,no
+KR,North Korea,KP,KR,yes,yes
+KR,"Liancourt Rocks (Dokdo, Takeshima)",KR,JP,no,yes

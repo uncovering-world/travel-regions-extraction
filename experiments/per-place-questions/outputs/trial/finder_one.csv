@@ -1,0 +1,68 @@
+country,land,runs,claims,has_places,sure
+MA,Morocco,MA,-,yes,yes
+MA,Western Sahara west of the berm,MA,Sahrawi_Republic,yes,yes
+MA,Ceuta,ES,MA,yes,yes
+MA,Melilla,ES,MA,yes,yes
+MA,Western Sahara east of the berm,Sahrawi_Republic,MA,no,yes
+MA,"Peñón de Vélez de la Gomera, Alhucemas and Chafarinas Islands",ES,MA,no,no
+MA,Perejil Island,unknown,MA,no,no
+BZ,Belize,BZ,GT,yes,yes
+BZ,Belize north of the Sibun River,BZ,GT,yes,no
+BZ,Sapodilla Cayes,BZ,GT HN,yes,yes
+BZ,Sarstoon Island,BZ,GT,no,no
+CY,Cyprus,CY,-,yes,yes
+CY,Northern Cyprus,Northern_Cyprus,CY,yes,yes
+CY,Akrotiri and Dhekelia (British Sovereign Base Areas),GB,-,yes,yes
+CY,United Nations Buffer Zone,UN,CY,no,no
+CY,Strovilia,Northern_Cyprus,CY GB,no,no
+SN,Senegal,SN,-,yes,yes
+SN,"Bulock, strip on the border with The Gambia",GM,SN,no,no
+IL,"Israel (as a whole, within the 1949 lines)",IL,-,yes,yes
+IL,Golan Heights (west of the 1974 line),IL,SY,yes,yes
+IL,Hamat Gader (al-Hamma),IL,SY,yes,no
+IL,Shebaa Farms,IL,LB SY,no,no
+IL,"Ghajar, northern part",IL,LB,no,no
+IL,"Syrian land taken since December 2024 (buffer zone, Mount Hermon)",IL,SY,no,yes
+IL,East Jerusalem,IL,PS,yes,yes
+IL,"West Bank, Area C and H2 of Hebron",IL,PS,yes,yes
+IL,"West Bank, Areas A and B",PS,IL,yes,no
+IL,"Gaza Strip, Israeli side of the Yellow Line",IL,PS,no,yes
+IL,"Gaza Strip, the side that Israel does not hold",Hamas,PS,yes,no
+IL,"Southern Lebanon, the zone held by Israel",IL,LB,yes,no
+PS,Palestine (as a whole; true only of Areas A and B of the West Bank),PS,IL,yes,no
+PS,East Jerusalem,IL,PS,yes,yes
+PS,"West Bank, Area C and H2 of Hebron",IL,PS,yes,yes
+PS,"West Bank, Areas A and B",PS,IL,yes,no
+PS,"Gaza Strip, Israeli side of the Yellow Line",IL,PS,no,yes
+PS,"Gaza Strip, the side that Israel does not hold",Hamas,PS,yes,no
+UA,"Ukraine (as a whole, outside the parts below)",UA,-,yes,no
+UA,Crimea with Sevastopol,RU,UA,yes,yes
+UA,"Donetsk, Luhansk, Zaporizhzhia and Kherson regions, the side held by Russia",RU,UA,yes,yes
+UA,"Donetsk, Zaporizhzhia and Kherson regions, the side held by Ukraine",UA,RU,yes,yes
+UA,"Parts of Kharkiv, Sumy, Dnipropetrovsk and Mykolaiv (Kinburn) regions held by Russia",RU,UA,no,no
+UA,Snake Island,UA,-,no,yes
+DO,Dominican Republic (as a whole),DO,-,yes,yes
+AZ,Azerbaijan as a whole,AZ,-,yes,yes
+AZ,Nagorno-Karabakh and the districts around it,AZ,-,yes,yes
+AZ,"David Gareja: the Udabno, Chichkhituri and Bertubani monasteries on the ridge",AZ,-,yes,no
+AZ,"Armenia (""Western Azerbaijan"")",AM,-,no,no
+AZ,Artsvashen (Bashkend),AZ,AM,no,yes
+AZ,"Karki, Yukhari Askipara, Barkhudarli and Sofulu (exclaves inside Armenia)",AM,AZ,no,yes
+AZ,"Strips of Armenia (Syunik, Gegharkunik) held by Azerbaijan since 2021-2022",AZ,AM,no,yes
+IN,India as a whole,IN,-,yes,yes
+IN,Jammu and Kashmir (the part held by India),IN,PK,yes,no
+IN,Ladakh (the part held by India),IN,PK,yes,no
+IN,Azad Kashmir,PK,IN,yes,yes
+IN,Gilgit-Baltistan,PK,IN,yes,yes
+IN,Arunachal Pradesh,IN,CN,yes,yes
+IN,"Junagadh (the former princely state, in Gujarat)",IN,PK,yes,yes
+IN,Aksai Chin,CN,IN,no,yes
+IN,Trans-Karakoram Tract (Shaksgam),CN,IN,no,yes
+IN,Siachen Glacier,IN,PK,no,yes
+IN,"Pockets along the line with China (Demchok, Chumar, Kaurik, Shipki La, Nelang, Barahoti)",IN,CN,no,yes
+IN,"Kalapani, Lipulekh and Limpiyadhura",IN,NP,no,yes
+IN,Susta,unknown,IN NP,no,no
+KR,South Korea as a whole,KR,-,yes,yes
+KR,North Korea,KP,KR,yes,yes
+KR,Southern half of the Demilitarized Zone with the Joint Security Area,KR UN_Command,-,yes,no
+KR,"Dokdo (Liancourt Rocks, Takeshima)",KR,JP,no,yes

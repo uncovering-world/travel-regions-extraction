@@ -29,7 +29,7 @@ Assumed, and **not adopted**: the draft requirements of Track Your Regions ([tri
 
 **Limits.** The runs were asked with the long page, so this does not show that a short page does as well. A land counts only if both runs had judged it. All readers are the same model: agreement does not show that an answer is right.
 
-## Part 2: the trial. Running
+## Part 2: the trial. Done, 2026-12-30
 
 What part 1 leaves open is not agreement on known lands but: is anything **missing**, is the answer **right**, and does a **short page** do what the long one did.
 
@@ -71,10 +71,54 @@ What part 1 leaves open is not agreement on known lands but: is anything **missi
 
 **Cost, estimated from run 4** (about 0.37 million weighted tokens for each place with two readers): 8 to 12 million, 0.7 to 1.0% of the weekly limit; it stops at 15 million.
 
+### Result of the trial
+
+Answers by land: [outputs/trial/by_land.csv](outputs/trial/by_land.csv); the quotes: [quotes.csv](outputs/trial/quotes.csv); all parts that the finders named, also those without places: [finder_one.csv](outputs/trial/finder_one.csv), [finder_two.csv](outputs/trial/finder_two.csv); [judges.csv](outputs/trial/judges.csv); what the helpers were told besides the page: [finders](outputs/trial/conditions_finders.md), [judges](outputs/trial/conditions_judges.md). The names of the consumer's places are private and left out. The joined sheet has 41 lands.
+
+| Fixed before | Found | Held? |
+|---|---|---|
+| 1. Complete: each misses at most one land with places, together none | Of the 22, finder two named all but the strip of 1949 in Jerusalem (it named Latrun, the other half of that entry); finder one named neither half. The two places there got the same answer as in our edition from both, under the West Bank and East Jerusalem | yes for the places; by name, nobody has the strip in Jerusalem |
+| 2. Agreement: the finders differ on at most one land with places | They differ on **two of 41**: Belize north of the Sibun (does Guatemala claim it?) and Hamat Gader (does Syria?). In both cases the one who saw a claim marked it as not sure. On the southern half of the Korean zone they say the same and wrote it differently (whether the state that also runs the land is repeated under "claims") | **no, by one** |
+| 3. Right: deciding quotes on their pages, differences from the edition settled | All 346 quotes are word for word in the copies of the pages saved that day. 84 quotes of the lands where something was in doubt were looked for once more on the live pages: 83 there, one stands in a PDF and was checked in the copy only. Differences from the edition: below | yes, but for David Gareja and northern Belize |
+| 4. No invention in the control countries | Dominican Republic: nothing. Senegal: both found the same strip near Bulock on the Gambian border, without places, and wrote Senegal as claimant with one year only (2026), marked "not sure" | **not to the letter**: one year is no claim |
+| 5. The judges agree on at least two lands more than the finders | Judges 40 of 41 (they differ on Azerbaijan's words about Armenia), finders 39 of 41: one more, and they had the same sheet before them. If the different way of writing the Korean zone counted as a difference, it would be two | **no: dropped** |
+| 6. Cost | 8.34 million weighted tokens, 0.7% of the weekly limit: finders 2.46 (MA, BZ, CY, SN), 2.53 (IL, PS, UA, DO), 2.85 (AZ, IN, KR), judges 0.50. The finders worked on several countries at once, so the cost of one country cannot be told apart | in part |
+
+**The world.** A rough projection only: if a country without a dispute costs what its share of quotes and searches in the trial says (about 0.2 million for two finders) and one with a dispute 0.83, the world costs 65 to 82 million (24 countries with a disputed territory that holds places, 48 with any), against 98 for run 4. It rests on two control countries.
+
+**The trial against our edition** (the lands where they differ, or where our runs did):
+
+| Land | Edition | Both finders | Settled by |
+|---|---|---|---|
+| West Bank | Palestine's; no claim of Israel | Israel claims it | the government's guidelines of December 2022, the prime minister in July 2024 and September 2025. For Areas A and B all four answers are "not sure": the words of 2025 were said in Area C |
+| Four oblasts of Ukraine | a note on control only | Russia claims both sides of the front | its constitution of 2022, its government in 2025 and 2026 |
+| Gaza | no answer who runs it | Hamas on the side where all the consumer's places lie, Israel behind the Yellow Line | see the sheet; the latest page about the Hamas side is of July 2026 |
+| Akrotiri and Dhekelia | claimed by Cyprus | no claim | Cyprus calls the bases colonial and asks for talks; no words that the land is its own |
+| Karabakh | runs disagreed about Armenia | no claim | one year only (2019); the draft treaty initialled in 2025 gives up claims |
+| David Gareja, the ridge | a disputed line, no territory | no claim of Georgia, not sure; **both judges: a claim** | open: words of ministers in 2020 and a map proposed in 2019 |
+
+The list made before the start had a gap of its own: the strip of southern Lebanon that Israel holds, with two or three places. It stands in our register, and both finders found it.
+
+**What the page left open** (from the reports of the eight helpers and the rows that differ):
+
+1. An official map that is wider than the claim made in court (Guatemala), or that calls the land "disputed" itself (Pakistan's map of 2020).
+2. Whether words without the name of the place reach it (Hamat Gader, Areas A and B).
+3. "Ancestral" or "historical" land whose speaker denies a claim in the same breath (Azerbaijan on Armenia, Russia on the rest of Ukraine).
+4. Who runs land where the law, the police and the control of entry are in different hands (the Korean zone, Area B, the buffer zone in Cyprus).
+5. Whether a claim of one year goes into the column or only into the remark; whether the state that runs the land is repeated under "claims".
+
+**Places are not a helper's work.** Both assigned them from coordinates and general knowledge, and in part by groups: Ledra Street stands with one finder under Cyprus, with the other in three parts. Which place lies on which land has to come from an outline and a script.
+
 ## Conclusion
 
-Of part 1 only: if the set is asked who holds and who claims, the runs that we have already agree on the lands where the consumer has places. A proposal, not a decision about any rule.
+Part 1: if the set is asked who holds and who claims, the runs that we have already agree on the lands where the consumer has places.
+
+Part 2: two people who start from the country and a page of 646 words, without any world list, find the disputed lands that hold the consumer's places and give the same answer on 39 of 41 of them. By the bar set before the start that is **not yet enough**: one land too many differs. Both lie where the page says nothing, and the long page has a rule for some of these points already. Separate judges are not worth a step of their own.
+
+It does not show that the answers are right where both finders read the same encyclopaedia, nor how the page does in countries that nobody would suspect of a dispute; two are too few for that.
+
+**Proposed, not decided:** put the five points above into the short page, take the places from outlines, and try the page again on other countries, half of them without a known dispute. Whether agreement by places may stand for agreement on the list of territories (D094, D100) is for the owner.
 
 ## Status
 
-Part 1 concluded. Part 2 running since 2026-12-30, with the word of the owner ("Пробу одобряю").
+Part 1 and part 2 concluded, 2026-12-30.
