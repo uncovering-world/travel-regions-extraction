@@ -1,0 +1,56 @@
+territory,places,ours_holder,ours_claimants,run2_holder,run2_claimants,run3_holder,run3_claimants,run4_holder,run4_claimants
+area/abkhazia,11,abkhazia,ge,abkhazia,ge,abkhazia,ge,abkhazia,ge
+area/abu-musa,0,ir,ae,ir,ae,ae ir,,ir,ae
+area/abyei,0,,sd ss,ss,sd,,sd ss,,sd ss
+area/akrotiri-dhekelia,1,gb,cy,gb,,gb,,gb,
+area/aksai-chin,0,cn,in,cn,in,cn,in tw,cn,in
+area/al-fashaga,0,sd,et,sd,et,sd,et,sd,et
+area/armistice-no-mans-lands,4,il,ps,not judged,not judged,il,ps,il,ps
+area/arunachal-pradesh,1,in,cn,in,cn,in,cn,in,cn
+area/azad-kashmir,2,pk,in,pk,in,pk,in,pk,in
+area/baikonur,0,ru,,ru,kz,ru,kz,ru,kz
+area/belize-guatemala-claim,4,bz,gt,bz,gt,bz,gt,bz,gt
+area/bir-tawil,0,,,,,,,,
+area/ceuta,2,es,ma,es,ma,es,ma,es,ma
+area/crimea,56,ru,ua,ru,ua,ru,ua,ru,ua
+area/cyprus-buffer-zone,0,,cy,,cy,cy,northern-cyprus,,cy northern-cyprus
+area/demchok,0,in,cn,in,cn,in,cn pk,in,cn
+area/demchok-china,0,cn,in,cn,in,cn,in tw,cn,in
+area/east-jerusalem,50,il,ps,il,ps,il,ps,il,ps
+area/essequibo,0,gy,ve,gy,ve,gy,ve,gy,ve
+area/fourteen-mile-area,0,ss,sd,not judged,not judged,ss,sd,ss,sd
+area/gilgit-baltistan,3,pk,in,pk,in,pk,in,pk,in
+area/golan-heights,6,il,sy,il,sy,il,sy,il,sy
+area/gornja-siga,0,hr,,hr,,hr,,hr,
+area/guantanamo-bay,0,us,,us,cu,us,cu,us,cu
+area/halaib-triangle,0,eg,sd,eg,sd,eg,sd,eg,sd
+area/hatay,9,tr,sy,tr,sy,tr,sy,tr,sy
+area/ilemi-triangle,0,ke,ss,ke,,ke,ss,ke,ss
+area/indian-jammu-kashmir-ladakh,31,in,pk,in,pk,in,pk,in,pk
+area/ivangorod,0,ru,ee,not judged,not judged,ru,ee,ru,ee
+area/junagadh,5,in,pk,in,pk,in,pk,in,pk
+area/kafia-kingi,0,sd,ss,sd,,sd,ss,sd,ss
+area/kalapani,0,in,np,in,np,in,np,in,np
+area/karki,0,am,az,am,az,am,az,am,az
+area/koalou,0,,,,,,,,
+area/korean-dmz,2,,kr,kp kr,,kr,,,kp kr
+area/kosovo,22,xk,rs,xk,rs,xk,rs,xk,rs
+area/kuril-islands,0,ru,jp,ru,jp,ru,jp,ru,jp
+area/kwajalein-leased-islands,0,us,,us,,,,not judged,not judged
+area/melilla,1,es,ma,es,ma,es,ma,es,ma
+area/migingo,0,,ke,ug,,,ke,ug,ke
+area/moldovan-held-left-bank,0,md,transnistria,md,,md,transnistria,md,
+area/northern-cyprus,13,northern-cyprus,cy,northern-cyprus,cy,northern-cyprus,cy,northern-cyprus,cy
+area/paracel-islands,0,cn,tw vn,cn,tw vn,cn,tw vn,cn,tw vn
+area/petserimaa,1,ru,ee,ru,ee,ru,ee,ru,ee
+area/shaksgam,0,cn,in,cn,in,cn,in tw,cn,in
+area/somaliland,3,somaliland,so,somaliland,so,somaliland,so,somaliland,so
+area/sool-sanaag-cayn,0,so,somaliland,not judged,not judged,so,somaliland,so,somaliland
+area/south-ossetia,1,south-ossetia,ge,south-ossetia,ge,south-ossetia,ge,south-ossetia,ge
+area/spratly-philippines,0,ph,cn tw vn,ph,cn tw vn,ph,cn tw vn,ph,cn tw vn
+area/spratly-vietnam,0,vn,cn ph tw,vn,cn ph tw,vn,cn ph tw,vn,cn ph tw
+area/tigri,0,gy,sr,gy,sr,gy,sr,gy,sr
+area/transnistria,3,transnistria,md,transnistria,md,transnistria,md,transnistria,md
+area/tunbs,0,ir,ae,ir,ae,ir,ae,ir,ae
+area/undof-zone,0,il,sy,il,sy,,sy,,sy
+area/western-sahara-moroccan-controlled,1,ma,eh,ma,eh,ma,eh,ma,eh
