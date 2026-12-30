@@ -1,0 +1,82 @@
+ours,theirs,note
+area/abkhazia,Abkhazia,
+area/abu-musa,Abu Musa,
+area/abyei,Abyei,
+area/akrotiri-dhekelia,Akrotiri,
+area/akrotiri-dhekelia,Dhekelia,
+area/aksai-chin,Aksai Chin,
+area/al-fashaga,Al-Fashaga,
+area/armistice-no-mans-lands,Jerusalem No Man's Land,
+area/armistice-no-mans-lands,Latrun No Man's Land,
+area/armistice-no-mans-lands,Mount Scopus,
+area/arunachal-pradesh,Arunachal Pradesh,
+area/azad-kashmir,Azad Kashmir and Gilgit-Baltistan,
+area/gilgit-baltistan,Azad Kashmir and Gilgit-Baltistan,
+area/baikonur,Baikonur,
+area/belize-guatemala-claim,Belize south of the Sibun River,
+area/bir-tawil,Bir Tawil,
+area/ceuta,Ceuta,
+area/crimea,Crimea,
+area/cyprus-buffer-zone,"UN Buffer Zone in Cyprus (main section, Pyla to Kato Pyrgos)",
+area/demchok,Demchok sector (held by India),
+area/demchok-china,Demchok sector (held by China),
+area/east-jerusalem,East Jerusalem,
+area/essequibo,Essequibo,
+area/fourteen-mile-area,14-Mile Area,
+area/golan-heights,Golan Heights,
+area/gornja-siga,Danube west bank pockets (Gornja Siga),
+area/guantanamo-bay,Guantanamo Bay Naval Base,
+area/halaib-triangle,Hala'ib Triangle,
+area/hatay,Hatay Province,
+area/ilemi-triangle,Ilemi Triangle,
+area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (held by India),
+area/indian-jammu-kashmir-ladakh,Siachen Glacier,
+area/ivangorod,Ivangorod,
+area/junagadh,Junagadh and Manavadar,
+area/kafia-kingi,Kafia Kingi,
+area/kalapani,Kalapani–Limpiyadhura,
+area/karki,Karki,
+area/koalou,Koalou,
+area/korean-dmz,Korean Demilitarized Zone,
+area/kosovo,Kosovo,
+area/kuril-islands,Southern Kuril Islands,
+area/kwajalein-leased-islands,,Marshall Islands: the leased islands are not among its places
+area/melilla,Melilla,
+area/migingo,Migingo Island,
+area/moldovan-held-left-bank,"Coșnița, Pohrebea, Doroțcaia and Pîrîta",
+area/moldovan-held-left-bank,Moldovan-held villages north of Dubăsari,
+area/moldovan-held-left-bank,Varnița,
+area/moldovan-held-left-bank,Copanca,
+area/northern-cyprus,Northern Cyprus,
+area/paracel-islands,Paracel Islands,
+area/petserimaa,Pechorsky District,
+area/shaksgam,Shaksgam Valley,
+area/somaliland,Somaliland,
+area/sool-sanaag-cayn,"Eastern Sool, Sanaag and Ayn",
+area/south-ossetia,South Ossetia,
+area/spratly-philippines,Spratly Islands (held by the Philippines),
+area/spratly-vietnam,"Spratly Islands (held by Vietnam, in the Kalayaan area)",
+area/spratly-vietnam,Spratly Island and Ladd Reef,
+area/tigri,New River Triangle,
+area/transnistria,Transnistria,
+area/tunbs,Greater and Lesser Tunbs,
+area/undof-zone,UNDOF Zone,
+area/western-sahara-moroccan-controlled,Western Sahara (held by Morocco),
+rule/my-sabah,Sabah,ours by its entry rule
+rule/az-karabakh-east-zangezur,Nagorno-Karabakh,ours by its entry rule
+IO,British Indian Ocean Territory,ISO entry
+YT,Mayotte,ISO entry
+FK,Falkland Islands,ISO entry
+GS,South Georgia and the South Sandwich Islands,ISO entry
+AQ,Antarctica,ISO entry
+KP,North Korea,ISO entry
+HK,Hong Kong,ISO entry
+MO,Macau,ISO entry
+TW,Taiwan,ISO entry
+GI,Gibraltar,ISO entry
+PS,West Bank,ISO entry
+,Isla Santa Rosa,
+,Kaurik and Gue,
+,Yalu River islands,"rule 12: the script of step 8, which was not run, takes it out"
+,Danube east bank pocket at Kenđija,
+,Ankoko Island,

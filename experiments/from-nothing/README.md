@@ -259,9 +259,33 @@ A mistake of ours that the run brings to light counts as a difference in these n
 
 **Limit of cost:** 7% of the weekly limit, about 120 million weighted tokens. When it is reached the run stops, and what it has shown is written down. *Changed on 2026-12-29, with 52 of the 233 places read:* 11%, by the owner's word. The run costs about 10%: a per cent is nearer to 12.5 than to 17 million weighted tokens, and a reading costs more than was reckoned. No result was known when this was changed.
 
+### Run 4 against our edition, 2026-12-30
+
+Steps 1 to 6 were done between 18:12 and about 02:00: 262 places, 66 territories, 26 helpers, 98 million weighted tokens. The pairs: `inputs/run4/matches.csv`; one cause for each difference: `inputs/run4/causes.csv`; `compare_disputed.py` counts.
+
+| Criterion | Asked for | Run 4 |
+|---|---|---|
+| 1. Territories of ours that the run has | 95% | 45 of 55, 81.8% |
+| 1. Its territories that we have | 95% | 50 of 55, 90.9% |
+| 2. Equal answers to "whose is it for this state" | 95% | 2050 of 2059, 99.6% |
+| 3. Every difference has a cause that can be named | all | 15 of 15 |
+| 4. Differences from one page | fewer than 3 | step 3: 11, step 5: 2, step 2: 1, step 8: 1 |
+
+**Not reproducible: criteria 1 and 4 fail.** The points of view hold for the fourth time. One of the five extras (the Yalu islands) goes by rule 12 in step 8, which was not run; without it we have 50 of 54, 92.6%.
+
+**The causes** (one judge, after the event): words with two readings 5, a source that one side did not find 4, a gap or a doubtful fact or decision on our side 4, a slip 1, step 8 not run 1. On our side: Ankoko and Kendija, where nobody asked whether people live there, and perhaps Akrotiri and Dhekelia and Koalou.
+
+**The two readers** gave the same answer to 81% of what had to be answered (1986 of 2457), by run of rows 66 to 98%. The dates of acts make most of the rest: on the eight questions with one answer for each place they differ in 0 to 13% (`stated` 13%, `civilians` 12%, `holder` 9%, `claimants` 6%, `unsettled` 3%, `front` 1%, `zone` and `owner` none; 228 places that both have under one name).
+
+**Over the runs.** Of our 55, run 1 has 43, run 2 has 42, run 3 has 52 and run 4 has 45; 36 are in each of the runs 2, 3 and 4. The pages were mended between the runs, so this is not a pure measure of chance. But other places fall out each time (run 3 had nine of the ten that run 4 lacks), and mending the words of the last differences has not brought the lists together. Inference: the places near a bar are decided by one answer, and that answer hangs on one source or one reading.
+
+**A defect of step 5 that is not in the numbers:** by its words the Russian-held parts of the Donetsk, Zaporizhzhia and Kherson oblasts, which are no territory because of the front, were drawn into the territory Crimea (about 85,000 km² together; the peninsula alone is 26,000 in the run). Our edition does not do that. The page has to say that land behind a front never goes into another territory.
+
+**Limits.** Votes came from a copy of the UN library's file to the end of 2025, because the library refuses programs; 14 UN documents could not be opened. Areas were not compared.
+
 ## Status
 
-Run 4, of the disputed part only, was started on 2026-12-29.
+Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 
 Run 3 has ended on 2026-12-27: the points of view are reproducible, the list is not. Next: the pages of steps 2 and 3 are mended by the causes above and tried on a small set of places. Another full run is no longer needed for the release (D100).
 

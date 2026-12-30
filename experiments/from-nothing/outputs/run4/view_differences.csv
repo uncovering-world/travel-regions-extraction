@@ -1,0 +1,10 @@
+region_id,state,ours,theirs
+FK,GB,FK,GB
+GI,GB,GI,GB
+GS,GB,GS,GB
+IO,GB,IO,GB
+YT,FR,YT,FR
+area/kosovo,BF,XK,RS
+area/kosovo,GD,RS,XK
+area/kosovo,MM,RS,XK
+area/kosovo,SR,RS,XK
