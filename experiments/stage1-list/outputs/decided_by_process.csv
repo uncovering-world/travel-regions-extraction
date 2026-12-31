@@ -66,6 +66,7 @@ area/gazakh-exclaves,no,"its holder does not claim it, and only one state does",
 area/gazakh-four-villages,no,nobody but the holder claims it,False
 area/ghajar,territory,claimed by LB,True
 area/gibraltar,inside,land of GI,False
+area/gibraltar-isthmus,no,"a territory by whose land it is, but no source on the list has its outline",False
 area/gilgit-baltistan,territory,claimed by IN,True
 area/glorioso-islands,no,the claim is not kept up,False
 area/golan-heights,territory,claimed by SY,True

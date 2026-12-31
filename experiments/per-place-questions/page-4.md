@@ -11,11 +11,13 @@ You get one country, or one land, and the places in it that matter to travellers
 
 ## Who runs it
 
-Whose laws apply there in fact, and whose police and officials work there, recognised or not. A military front does not change the question: ask it on each side. If you cannot say, write `unknown` and what you found. An armed group that wants to govern the whole country is not named: write the state, and the group in `why`. An authority that calls its land a state of its own is named.
+Whose laws apply there in fact, and whose police and officials work there, recognised or not. A military front does not change the question: ask it on each side. If you cannot say, write `unknown` and what you found. An armed group that wants to govern the whole country is not named: write the state, and the group in `why`. An authority that calls its land a state of its own is named, as long as it runs some land. A province or a member state of a federation is not: write the state.
 
 If law, police and the control of entry are in different hands, the answer is whoever's police and officials deal with the people there from day to day. Soldiers of another state who guard the land do not change it. If two do this in the same place, or peacekeepers decide who may enter, write `none` and name them in `why`.
 
-Where nobody lives, it is whoever's soldiers or border guards stand on the ground and decide who may come. If guards of two states stand there, it is the one that, by the newest source, keeps the other or its visitors out; if neither does, write `none` and name both in `why`.
+Where nobody lives, it is whoever's soldiers or border guards stand on the ground and decide who may come. If guards of two states stand there, it is the one that, by the newest source, keeps the other or its visitors out; if neither does, write `none` and name both in `why`. If nobody is there, it is the one that last sent officials, soldiers or ships.
+
+If two states run the land together or in turns by an agreement in force, write `none` and quote the agreement.
 
 ## Who claims it
 
@@ -27,13 +29,14 @@ A state claims land if its government said officially that the land is its own, 
 - "Ancestral" or "historical" land is no claim if the speaker does not say that it is the state's today, nor if he says in the same speech or statement that no claim is made.
 - "Occupied" counts only from a state whose own law or official map shows the land as its own; give that address too.
 - A law, a constitution or a map counts for the year in which it was issued, not for every year in which it stands. A statement of a later year that upholds it counts for that year.
-- A bill, a plan to annex and the words of a single deputy do not count.
+- A bill, a plan to annex and the words of a single deputy do not count. Nor does a remark that the government itself called personal, nor words that a newspaper gives without telling who said them, nor words about the sea beside the land.
+- A statement that the border runs along a line which leaves the land on the speaker's side counts. So do official talks about whose the land is, for both sides, in the year in which they were held.
 - A claim to the whole counts for each part of it.
 - If the state's words say where the land begins but no source says how far it reaches, answer for the land that the words surely cover, and write the words and the open edge in `why`. Do not decide about places near that edge: name them in `why`.
-- A treaty in force that gives the land to the other side ends the claim.
+- A treaty in force that itself says whose the land is, or where the border runs, ends the claim of the side that gave the land up. If it divides the land, each side claims its own part only. To ask for land back that was given up in this way is no claim. A joint statement, or a treaty that is signed and not yet in force, ends nothing.
 - Nothing else ends it but a judgment that the state accepts or a change of its own constitution or law. New maps and school books without the land, or silence, do not; and words of an earlier government count like those of the present one. If they are all from before, say so in `why`.
 - The owner of leased land is its owner, not a claimant. Write the lease.
-- The state that runs the land stands under `claims` too if it says that the land is its own.
+- The state that runs the land stands under `claims` too if it says that the land is its own. If it says that the land is not its own, quote that.
 
 Look first in the footnotes of the encyclopaedia, then one search for the claimant's foreign ministry with the name of the land, one for the United Nations, one in the claimant's language. Stop at two years. If you found only one, the state does not go into the column `claims`: write the year and the state in `why`.
 

@@ -25,13 +25,11 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
-- Gibraltar: does a state claim land that it says it ceded by a treaty in force, if it asks for it back every year? By the letter of the rules no, and both finders of the third trial said no, unsure; the edition says yes (10 places).
-
 ## Next step
 
 **Reproducibility comes first (D094).**
 
-1. The owner's word that reproducibility is shown. The two lands on which both collectors of the second trial differed from the edition were read again on 2026-12-31, and the edition was corrected: Estonia keeps up no claim to Pechory and Ivangorod, the Philippines claim the east of Sabah only. So was the British base areas in Cyprus, on which both collectors of the first trial had differed: Cyprus calls them colonial but does not say that the land is its own (all three made by the agent under the owner's delegation; the owner was told on 2026-12-31).
+1. The owner's word that reproducibility is shown. The two lands on which both collectors of the second trial differed from the edition were read again on 2026-12-31, and the edition was corrected: Estonia keeps up no claim to Pechory and Ivangorod, the Philippines claim the east of Sabah only. So was the British base areas in Cyprus, on which both collectors of the first trial had differed: Cyprus calls them colonial but does not say that the land is its own (all three made by the agent under the owner's delegation; the owner was told on 2026-12-31). The third trial added Gibraltar: Spain itself says that it gave the Rock up by a treaty in force, so only the isthmus is claimed (D068, D104; not looked at yet: whether such a treaty stands against another claim in the set).
 2. The owner reviews the rules ([process/rules.md](../process/rules.md)); a person from outside reads five to ten places by them; release.
 3. The rest of the unchecked claims, those with an outline first; lower than the above, since nobody goes there.
 

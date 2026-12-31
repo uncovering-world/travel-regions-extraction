@@ -843,7 +843,7 @@ area/ghajar,act,LB 2019-03
 area/ghajar,act,LB 2023-07-11
 area/gibraltar,civilians,yes
 area/gibraltar,holder,GB
-area/gibraltar,claimants,ES GB
+area/gibraltar,claimants,unknown
 area/gibraltar,drawn,no
 area/gibraltar,places,no
 area/gibraltar,zone,no
@@ -876,6 +876,15 @@ area/gibraltar,act,ES 2024-10-15
 area/gibraltar,act,ES 2025-06-17
 area/gibraltar,act,ES 2026-06-15
 area/gibraltar,act,ES 2026-07-14
+area/gibraltar-isthmus,civilians,unknown
+area/gibraltar-isthmus,holder,GI
+area/gibraltar-isthmus,claimants,ES GI
+area/gibraltar-isthmus,drawn,no
+area/gibraltar-isthmus,places,no
+area/gibraltar-isthmus,zone,no
+area/gibraltar-isthmus,owner,-
+area/gibraltar-isthmus,act,ES 2017-10-04
+area/gibraltar-isthmus,act,ES 2022-06-13
 area/gilgit-baltistan,civilians,yes
 area/gilgit-baltistan,holder,PK
 area/gilgit-baltistan,claimants,IN PK

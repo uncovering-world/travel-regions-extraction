@@ -4,7 +4,7 @@
 
 | Field | Value | Evidence | Read | Sources | Passage |
 |---|---|---|---|---|---|
-| parties | United Kingdom; Spain (asserts a claim to the territory) | secondary | 2026-10-03 | S0086 | The sovereignty of Gibraltar is a point of contention in Anglo-Spanish relations as Spain asserts a claim to the territory . |
+| parties | United Kingdom; Spain (asks for its restitution; says itself that it was ceded by the Treaty of Utrecht; for the isthmus see gibraltar-isthmus) | primary | 2026-12-31 | S0412 | Gibraltar fue cedida a Reino Unido por el Tratado de Utrecht. |
 | kind | paper_claim | secondary | 2026-10-03 | S0086 | The sovereignty of Gibraltar is a point of contention in Anglo-Spanish relations as Spain asserts a claim to the territory . |
 | origin | Captured from Spain in 1704 and ceded to Great Britain in perpetuity under the Treaty of Utrecht in 1713. | secondary | 2026-10-03 | S0086 | In 1704, Anglo-Dutch forces captured Gibraltar from Spain during the War of the Spanish Succession , and it was ceded to Great Britain in perpetuity under the Treaty of Utrecht in 1713. |
 | on_the_ground | A treaty signed on 14 July 2026 removes routine border controls at the Gibraltar-Spain frontier and brings Gibraltar into the Schengen Area and the EU Customs Union. | secondary | 2026-10-03 | S0086 | The agreement was later formalised on 14 July 2026, when the UK, Spain, Gibraltar and the European Union signed a treaty in Brussels removing routine border controls at the Gibraltar–Spain frontier and enabling Gibraltar's participation in the Schengen Area and the European Union Customs Union. |
@@ -21,3 +21,4 @@ Sources:
 
 - NE: https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2
 - S0086: https://en.wikipedia.org/w/index.php?title=Gibraltar&oldid=1374725178
+- S0412: https://www.exteriores.gob.es/es/PoliticaExterior/Paginas/Gibraltar.aspx
