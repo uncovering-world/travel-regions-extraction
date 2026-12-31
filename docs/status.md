@@ -23,6 +23,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 - The word to start the next trial, once the page for collectors is mended and the allowed number of differences is written down.
 - After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
+- May a roll call count by the text of the resolution when its title is neutral (R066 looks at the title)? The case: the part of Belize that Guatemala claims, [A/RES/35/20](https://digitallibrary.un.org/record/629380) of 1980-11-11, 139 for, none against; the text reaffirms Belize's territorial integrity. The vote is 46 years old, so its date would have to stand beside it. Holds up nothing.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
