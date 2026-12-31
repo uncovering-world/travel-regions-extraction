@@ -4,7 +4,7 @@
 
 A territory is disputed if `facts.csv` names a claimant other than its holder, and `decided.csv` calls it a territory. What the parties say is already in `facts.csv`: for each claimant the land is its own. This step is about all other states.
 
-What a state "really thinks" is not to be found out for every state and every place. Two kinds of lists answer for all states at once; use them completely, and nothing else. A single statement that you happen to meet does not go in: somebody else would meet another.
+What a state "really thinks" is not to be found out for every state and every place. Three kinds of lists answer for all states at once; use them completely, and nothing else. A single statement that you happen to meet does not go in: somebody else would meet another.
 
 ## 1. Who recognises whom
 
@@ -26,18 +26,30 @@ If the newest vote cannot be opened, take the newest that can, and write into `d
 
 `votes.csv`: `place,resolution,date,owner,state,vote,source_url,doubt`. `owner` is the state that the title names, as a code; `vote` is `yes`, `no`, `abstained` or `absent`. If there is no such resolution, no rows: write the place into `no_vote.csv` (`place,searched`).
 
+## 3. What states say, where two complete lists tell it
+
+For a disputed territory about which somebody has collected the words of **every** member of the United Nations (Taiwan: the Lowy Institute's "Five One-Chinas" and Wikipedia's "International recognition of Taiwan"): take two such lists, made by different people. A state counts as saying whose the land is only if both lists have it so. "Takes note of", "acknowledges" and "respects" another state's claim do not say it; "is a part of" does.
+
+Where the two differ, open the state's own latest text (a joint statement of two governments is the text of both). If its words say whose the land is, it counts; if they only name a policy ("one China"), it does not. An account of the talks that only a party to the dispute published does not count.
+
+If there is only one such list, or none (Kashmir, on 2026-12-31), no rows: write the place into `no_list.csv` (`place,searched`).
+
+`stated.csv`: `place,state,country,source_url,quote,second_source,doubt`. `country` is the code of the state that the land is said to belong to.
+
 ## What becomes of it
 
 The script of step 8 decides, the first that applies:
 
 1. a party: the land is its own;
-2. a state that recognises the entity which holds the territory and is no member of the United Nations, or whose own entry in `countries.csv` the territory is: the entity's;
-3. a state that does not recognise that entity, if the entity has no code in `countries.csv` and exactly one other state claims the territory: that state's;
-4. a state that does not recognise the only claimant beside the holder, if this claimant has no code in `countries.csv`: the holder's;
-5. a state that voted yes: the owner that the title names;
-6. otherwise unknown. Unknown stays unknown: it does not mean the holder's.
+2. a state with a row in `stated.csv`: the country it names;
+3. a state that recognises the entity which holds the territory and is no member of the United Nations, or whose own entry in `countries.csv` the territory is: the entity's;
+4. a state that does not recognise that entity, if the entity has no code in `countries.csv` and exactly one other state claims the territory: that state's;
+5. a state that does not recognise the only claimant beside the holder, if this claimant has no code in `countries.csv`: the holder's;
+6. a state that voted yes: the owner that the title names;
+7. otherwise unknown. Unknown stays unknown: it does not mean the holder's.
 
 ## Check
 
 - `recognition.csv` has the same number of rows for each entity, and no state twice.
+- No state stands in `stated.csv` twice for one place, and none that recognises an entity gives the entity's land to another there.
 - For each vote, the numbers of yes, no and abstained are those that the United Nations gives.

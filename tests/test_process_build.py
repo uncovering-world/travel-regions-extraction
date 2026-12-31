@@ -143,6 +143,16 @@ def test_recognising_a_member_of_the_united_nations_says_nothing_about_its_borde
     assert view("CC", "DD", args[0], "DD", *args[1:]) == ("DD", "recognises")          # the whole entry is claimed
 
 
+def test_a_statement_counts_before_recognition_and_votes(tmp_path):
+    view = build_module().view
+    assert view("CC", "AA", ["AA", "BB"], "", {}, {"CC": "BB"}, ["AA", "BB"], set(), {"CC": "AA"}) == ("AA", "statement")
+    assert view("BB", "AA", ["AA", "BB"], "", {}, {}, ["AA", "BB"], set(), {"BB": "AA"}) == ("BB", "party")
+    world(tmp_path)
+    table(tmp_path / "stated.csv", "place,state,country,source_url,quote,second_source,doubt", ["Strip", "CC", "AA", "", "", "", ""])
+    assert run(tmp_path, "build", "--day", "2030-01-01").returncode == 0
+    assert ["Strip", "CC", "AA", "statement"] in list(csv.reader((tmp_path / "set" / "views.csv").open()))
+
+
 def test_an_entry_whose_claim_is_not_kept_up_is_not_disputed(tmp_path):
     world(tmp_path)
     with (tmp_path / "land.csv").open("a", newline="") as f:

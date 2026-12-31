@@ -39,12 +39,19 @@
      "sentence": ["not_recognised", ["JP"], "is not recognised by two UN members, South Korea [ 50 ] [ 51 ] and Japan"], "party": ["KR"],
      "rest": ["recognises", "is not recognised by two UN members, South Korea [ 50 ] [ 51 ] and Japan"]}
   ],
+  "stated": [
+    {"region": "TW", "country": "CN", "article": "International recognition of Taiwan", "table": "Countries that recognize Taiwan as a part of China",
+     "compared_with": {"name": "Lowy Institute, Five One-Chinas (as of 1 January 2025)", "url": "https://interactives.lowyinstitute.org/features/one-china-contest-to-define-taiwan/",
+       "cache_file": "lowy-five-one-chinas.html",
+       "groups": {"Category 1: Team Taipei": 11, "Category 2: Status Quo-ists": 40, "Category 3: Mixed Signallers": 23, "Category 4: Beijing Leaners": 30, "Category 5: Beijing Backers": 89},
+       "say_so": ["Category 3: Mixed Signallers", "Category 4: Beijing Leaners", "Category 5: Beijing Backers"]}}
+  ],
   "votes": [
     {"resolution": "A/RES/81/152", "url": "https://digitallibrary.un.org/record/4136253", "regions": ["area/crimea", "area/donetsk-oblast", "area/kherson-oblast", "area/luhansk-oblast", "area/zaporizhzhia-oblast"], "owner": "UA",
      "title": "Situation of human rights in the temporarily occupied territories of Ukraine, including the Autonomous Republic of Crimea and the city of Sevastopol"},
-    {"resolution": "A/RES/81/xxx", "url": "https://digitallibrary.un.org/record/4136614", "regions": ["area/golan-heights"], "owner": "SY",
+    {"resolution": "A/RES/81/219", "url": "https://digitallibrary.un.org/record/4136614", "regions": ["area/golan-heights"], "owner": "SY",
      "title": "Permanent sovereignty of the Palestinian people in the Occupied Palestinian Territory, including East Jerusalem, and of the Arab population in the occupied Syrian Golan over their natural resources"},
-    {"resolution": "A/RES/81/xxx", "url": "https://digitallibrary.un.org/record/4136614", "regions": ["area/east-jerusalem", "area/west-bank"], "owner": "PS",
+    {"resolution": "A/RES/81/219", "url": "https://digitallibrary.un.org/record/4136614", "regions": ["area/east-jerusalem", "area/west-bank"], "owner": "PS",
      "title": "Permanent sovereignty of the Palestinian people in the Occupied Palestinian Territory, including East Jerusalem, and of the Arab population in the occupied Syrian Golan over their natural resources"},
     {"resolution": "A/RES/73/295", "url": "https://digitallibrary.un.org/record/3807805", "regions": ["IO"], "owner": "MU",
      "title": "Advisory opinion of the International Court of Justice on the legal consequences of the separation of the Chagos Archipelago from Mauritius in 1965"},

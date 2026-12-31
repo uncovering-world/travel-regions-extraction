@@ -56,6 +56,7 @@ INPUTS = [
     "data/state-positions/recognition.csv",
     "data/state-positions/votes.csv",
     "data/state-positions/positions.csv",
+    "data/state-positions/stated.csv",
     "data/custom-geometries/sources.csv",
     "experiments/stage1-list/inputs/claims.csv",
     "experiments/stage1-list/inputs/parts.csv",

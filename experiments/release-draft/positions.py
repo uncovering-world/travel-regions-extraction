@@ -3,6 +3,7 @@
 In this order, the first that applies:
 1. statement      — its latest statement (positions.csv) that the region belongs to a country; a later statement that it
                     takes no side makes the view unknown. Words of a fallen regime, or known only through a party, do not count.
+                    Where nobody opened its statement: what two complete lists both report it to say (stated.csv).
 2. recognises     — it recognises the entity that holds the region, or whose own ISO entry the region is: the entity's.
 3. not_recognised — it does not recognise the breakaway entity: the country that claims the region (R065); and where an
                     unrecognised entity is the only claimant, the holder.
@@ -29,6 +30,7 @@ class Positions:
         for r in rows("positions.csv"):
             if r["position"] in ("belongs_to", "no_position") and r["regime"] == "same" and r["voice"] != "relayed":
                 self.statements.setdefault((r["region_id"], r["state"]), []).append(r)
+        self.listed = {(r["region_id"], r["state"]): r for r in rows("stated.csv")}
         self.viewers = {s for _, s in self.recognition} | {r["state"] for r in rows("votes.csv")}
 
     def name(self, party: str) -> str:
@@ -41,6 +43,9 @@ class Positions:
             if said["position"] == "no_position":
                 return "unknown", "", "", ""
             return self.name(said["country"]), "statement", said["evidence"], said["source_url"]
+        listed = self.listed.get((region, state))
+        if listed:
+            return self.name(listed["country"]), "statement", "secondary", listed["source_url"]
         own_entry = region if region.isupper() else ""
         for entity in dict.fromkeys(e for e in (own_entry, holder) if e):
             known = self.recognition.get((entity, state))

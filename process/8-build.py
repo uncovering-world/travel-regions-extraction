@@ -246,10 +246,12 @@ def like_the_whole(facts: dict, decided: dict, entry: dict[str, str]) -> dict[st
 
 
 def view(state: str, holder: str, claimants: list[str], entry: str, recognition: dict, votes: dict, countries: list[str],
-         members: set[str] = frozenset()) -> tuple[str, str]:
+         members: set[str] = frozenset(), stated: dict = {}) -> tuple[str, str]:
     """(whose it is for this state, how that is known); ("", "") if unknown. The rules are in 6-views.md."""
     if state in claimants:
         return state, "party"
+    if stated.get(state):
+        return stated[state], "statement"
     others = [c for c in claimants if c != holder]
     for entity in dict.fromkeys(e for e in (entry, "" if holder in members else holder) if e):
         if recognition.get((entity, state)) == "recognises":
@@ -323,6 +325,15 @@ def main() -> int:
         for r in rows(here / "votes.csv"):
             if r["vote"] == "yes" and r["date"] == latest[r["place"]]:
                 votes[r["place"]][r["state"]] = r["owner"]
+        stated = defaultdict(dict)
+        for r in rows(here / "stated.csv") if (here / "stated.csv").exists() else []:
+            if r["state"] in stated[r["place"]]:
+                errors.append(f"stated.csv, {r['place']}: {r['state']} stands there twice")
+            if r["country"] not in countries:
+                errors.append(f"stated.csv, {r['place']}: country {r['country']!r}")
+            if r["country"] != r["place"] and recognition.get((r["place"], r["state"])) == "recognises":
+                errors.append(f"stated.csv, {r['place']}: {r['state']} recognises it and gives it to {r['country']}")
+            stated[r["place"]][r["state"]] = r["country"]
         states = sorted(set(countries) | {s for _, s in recognition})
         back = {c: p for p, c in entry.items()}
         table, views = [], []
@@ -345,7 +356,7 @@ def main() -> int:
             table.append([t, names.get(t, {}).get("name", ""), "none" if disputed else names.get(t, {}).get("country", ""), holder,
                           " ".join(claimants) if disputed else "", why, f"{km2(result[t]):.2f}"])
             for s in states if disputed else []:
-                whose, how = view(s, holder, claimants, entry_code, recognition, votes[place], countries, members)
+                whose, how = view(s, holder, claimants, entry_code, recognition, votes[place], countries, members, stated[place])
                 if whose:
                     views.append([t, s, whose, how])
         if not errors:

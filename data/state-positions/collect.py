@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Who recognises whom, from Wikipedia's lists at pinned revisions, and how states voted on resolutions about disputed
-regions, from the UN Digital Library's voting records.
-Writes recognition.csv, votes.csv and LISTS.md.
+regions, from the UN Digital Library's voting records; and what every state says about whose a region is, where two complete
+lists of it exist. Writes recognition.csv, votes.csv, stated.csv and LISTS.md.
 
     python3 data/state-positions/collect.py --latest --date YYYY-MM-DD   # move the pins to the current revisions, then build
     python3 data/state-positions/collect.py [--check]                    # rebuild from the pins; --check only compares
@@ -14,6 +14,9 @@ country name it expects is missing; where a list's own total differs from the ro
 A vote is not a statement of whose a region is. `owner_in_title` is the country the resolution's own title gives it to
 ("The occupied Syrian Golan"); what a yes to such a text means for a view is the owner's rule. The Assembly
 votes on these texts every year: for a new edition put the newest resolution and its record into lists.json.
+
+A row of stated.csv says that a state calls the region part of a country, and it is there only if both lists say so. Where they
+differ, LISTS.md names the state: somebody opens its own statement and enters it in positions.csv, or its view stays unknown.
 """
 from __future__ import annotations
 
@@ -269,6 +272,62 @@ def roll_calls(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
     return rows, notes
 
 
+def grouped(markup: str, spec: dict) -> dict[str, str]:
+    """The table whose heading rows are the groups of a list and whose other cells are its members: name -> group."""
+    for table in re.findall(r"<table.*?</table>", markup, re.S):
+        heads = [bare(h) for h in re.findall(r"<th.*?</th>", table, re.S)]
+        if heads[::2] == list(spec["groups"]) and heads[1::2] == [f"{n} UN member states" for n in spec["groups"].values()]:
+            break
+    else:
+        raise SystemExit(f"{spec['name']}: no table with the groups {spec['groups']}")
+    group, found = "", {}
+    for kind, cell in re.findall(r"<t([hd])(?=[ >])(.*?</t[hd]>)", table, re.S):
+        name = bare("<x" + cell)
+        if kind == "h":
+            group = name if name in spec["groups"] else group
+        elif name:
+            found[name] = group
+    counts = {g: sum(x == g for x in found.values()) for g in spec["groups"]}
+    if counts != spec["groups"]:
+        raise SystemExit(f"{spec['name']}: {counts} counted, {spec['groups']} stated")
+    return found
+
+
+def what_states_say(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
+    """The states that both of two complete lists report as calling a region part of a country."""
+    codes, rows, notes = Codes(config), [], []
+
+    def coded(names, where: str) -> dict[str, str]:
+        lost = [n for n in names if not codes(n) and n not in config["not_a_state"]]
+        if lost:
+            raise SystemExit(f"{where}: names without a code; add them to names in lists.json: {lost}")
+        return {codes(n): n for n in names if codes(n)}
+
+    for spec in config["stated"]:
+        other = spec["compared_with"]
+        kept = CACHE / other["cache_file"]
+        if fresh or not kept.exists():
+            CACHE.mkdir(parents=True, exist_ok=True)
+            with urllib.request.urlopen(urllib.request.Request(other["url"], headers={"User-Agent": AGENT}), timeout=60) as response:
+                kept.write_bytes(response.read())
+        groups = grouped(kept.read_text(encoding="utf-8"), other)
+        second = {s: groups[n] for s, n in coded(groups, other["name"]).items()}
+        table = [body for heading, _, body in tables(page(config["revisions"][spec["article"]])) if heading == spec["table"]]
+        if len(table) != 1:
+            raise SystemExit(f"{spec['article']}: {len(table)} tables under {spec['table']!r}")
+        cells = {re.sub(r" \d+$", "", bare(c[0])): bare(c[1]) for _, c in table[0]}       # "Afghanistan 3": a note's number
+        first = {s: cells[n] for s, n in coded(cells, spec["article"]).items()}
+        yes = {s for s, g in second.items() if g in other["say_so"]}
+        rows += [{"region_id": spec["region"], "state": s, "country": spec["country"], "source_url": link(spec["article"], config),
+                  "quote": first[s][:600].strip(), "compared_with": other["url"], "group": second[s], "read_on": config["read_on"]}
+                 for s in sorted(yes & set(first))]
+        names = lambda states: ", ".join(sorted(states)) or "none"  # noqa: E731
+        notes += [f"- `{spec['region']}`, part of {spec['country']}: {len(yes & set(first))} states by both lists, "
+                  f"“{spec['article']}” and {other['name']}.",
+                  f"  - Only the first: {names(set(first) - yes)}.", f"  - Only the second: {names(yes - set(first) - {spec['country']})}."]
+    return rows, notes
+
+
 def rendered(rows: list[dict]) -> str:
     out = io.StringIO()
     writer = csv.DictWriter(out, fieldnames=list(rows[0]), lineterminator="\n")
@@ -291,16 +350,19 @@ def main() -> int:
         if not re.fullmatch(r"\d{4}-\d\d-\d\d", args.date or ""):
             parser.error("--latest needs --date YYYY-MM-DD")
         titles = {config["un_members"]["article"]} | {s[k] for s in config["lists"] for k in ("article", "stated_in") if k in s}
+        titles |= {s["article"] for s in config["stated"]}
         titles |= {s["rest"][2] for s in config["lists"] if len(s.get("rest", [])) > 2}
         config["revisions"] = {p["title"]: p["revisions"][0]["revid"] for p in api(
             action="query", prop="revisions", rvprop="ids", titles="|".join(sorted(titles)))["query"]["pages"]}
         config["read_on"] = args.date
     rows, notes = build(config)
     votes, vote_notes = roll_calls(config, args.latest)
+    stated, stated_notes = what_states_say(config, args.latest)
     report = "\n".join(["# Recognition lists and votes", "", "Generated by `collect.py`; do not edit.", "",
                         f"Read {config['read_on']}, at the revisions in `pins.json`. {len(rows)} rows.", "", *notes, "",
-                        "## Votes", "", *vote_notes]) + "\n"
-    made = {"recognition.csv": rendered(rows), "votes.csv": rendered(votes), "LISTS.md": report}
+                        "## Votes", "", *vote_notes, "",
+                        "## What states say, by two complete lists", "", *stated_notes]) + "\n"
+    made = {"recognition.csv": rendered(rows), "votes.csv": rendered(votes), "stated.csv": rendered(stated), "LISTS.md": report}
     if args.check:
         stale = [n for n, body in made.items() if not (ROOT / n).exists() or (ROOT / n).read_text(encoding="utf-8") != body]
         print(f"out of date: {', '.join(stale)}" if stale else "up to date")
@@ -310,7 +372,7 @@ def main() -> int:
     if args.latest:
         body = json.dumps({k: config[k] for k in ("read_on", "revisions")}, ensure_ascii=False, indent=2, sort_keys=True)
         pins.write_text(body + "\n", encoding="utf-8")
-    print("\n".join(notes + vote_notes))
+    print("\n".join(notes + vote_notes + stated_notes))
     return 0
 
 

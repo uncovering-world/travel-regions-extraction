@@ -12,13 +12,14 @@ HEADS = {
     "recognition.csv": "entity,state,status,source_url",
     "votes.csv": "region_id,state,vote,owner_in_title,source_url",
     "positions.csv": "region_id,state,position,country,voice,regime,stated_on,evidence,source_url",
+    "stated.csv": "region_id,state,country,source_url",
 }
 
 
-def rule(tmp_path, recognition=(), votes=(), statements=()):
+def rule(tmp_path, recognition=(), votes=(), statements=(), listed=()):
     folder = tmp_path / "data" / "state-positions"
     folder.mkdir(parents=True)
-    for (name, head), rows in zip(HEADS.items(), (recognition, votes, statements)):
+    for (name, head), rows in zip(HEADS.items(), (recognition, votes, statements, listed)):
         (folder / name).write_text("\n".join([head, *rows]) + "\n", encoding="utf-8")
     return positions.Positions(tmp_path, {"area/e": "e"})
 
@@ -51,6 +52,15 @@ def test_votes_and_statements(tmp_path):
     got = {s: country(p, "area/z", s, sides, "XX") for s in ("AA", "BB", "CC", "DD", "EE", "FF", "GG")}
     assert got == {"AA": ("YY", "vote"), "BB": ("unknown", ""), "CC": ("unknown", ""), "DD": ("unknown", ""),
                    "EE": ("XX", "statement"), "FF": ("unknown", ""), "GG": ("YY", "vote")}
+
+
+def test_what_two_lists_report_counts_unless_the_statement_was_opened(tmp_path):
+    p = rule(tmp_path, ["YY,AA,not_recognised,u", "YY,BB,recognises,u"], listed=["YY,AA,XX,u", "YY,CC,XX,u", "YY,DD,XX,u"],
+             statements=["YY,CC,no_position,,own,same,2024-01-01,primary,u", "YY,DD,belongs_to,YY,own,fallen,2020-01-01,primary,u"])
+    sides = {"XX": "XX", "YY": "YY"}
+    got = {s: country(p, "YY", s, sides, "YY") for s in ("AA", "BB", "CC", "DD", "EE")}
+    assert got == {"AA": ("XX", "statement"), "BB": ("YY", "recognises"), "CC": ("unknown", ""), "DD": ("XX", "statement"),
+                   "EE": ("unknown", "")}
 
 
 def rows(name):

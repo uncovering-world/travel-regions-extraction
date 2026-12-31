@@ -2,6 +2,8 @@ import csv
 import importlib.util
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent / "data" / "state-positions"
 spec = importlib.util.spec_from_file_location("state_positions_check", ROOT / "check.py")
 check = importlib.util.module_from_spec(spec)
@@ -147,3 +149,21 @@ def test_the_collected_files_are_whole():
         fewer = {"A/RES/62/243": 192, "A/RES/49/18": 183}     # the members of that day that are states today
         assert len(rows) == len({v["state"] for v in rows}) == fewer.get(rows[0]["resolution"], 193)
     assert all(r["quote"] and (r["listed_under"] or len(r["quote"]) >= check.MIN_QUOTE) for r in recognition)
+
+
+HEADING = "<tr><th>{}</th><th>{} UN member states</th></tr>"
+
+
+def test_a_list_in_groups_is_read_whole_or_not_at_all():
+    page = "<table>" + HEADING.format("One", 2) + "<tr><td>A</td><td>B</td></tr>" + HEADING.format("Two", 1) + "<tr><td>C</td><td></td></tr></table>"
+    assert collect.grouped(page, {"name": "x", "groups": {"One": 2, "Two": 1}}) == {"A": "One", "B": "One", "C": "Two"}
+    with pytest.raises(SystemExit):
+        collect.grouped(page.replace("<td>B</td>", ""), {"name": "x", "groups": {"One": 2, "Two": 1}})
+
+
+def test_no_state_both_recognises_an_entity_and_gives_its_land_to_another():
+    stated = check.read(ROOT / "stated.csv")
+    assert len(stated) == len({(r["region_id"], r["state"]) for r in stated}) and all(r["quote"] and r["group"] for r in stated)
+    assert {r["region_id"] for r in stated} <= check.REGIONS and {r["state"] for r in stated} <= check.STATES
+    recognises = {(r["entity"], r["state"]) for r in check.read(ROOT / "recognition.csv") if r["status"] == "recognises"}
+    assert not recognises & {(r["region_id"], r["state"]) for r in stated}

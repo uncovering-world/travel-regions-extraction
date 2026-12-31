@@ -29,7 +29,7 @@ Do them in this order. Each step starts from the files of the steps before, ends
 | 3 | Find the facts about each place | two, each alone; a third settles what differs | `facts.csv`, `searches.csv` | [3-facts.md](3-facts.md), then [3-settle.md](3-settle.md) |
 | 4 | Decide which places are territories | a script | `decided.csv` | `python3 process/4-decide.py facts.csv --day <the day> > decided.csv` |
 | 5 | Find the land of each territory | you, then a script | `base.geojson`, `base.csv`, `land.csv`, `outlines/`, `areas.csv` | [5-land.md](5-land.md) |
-| 6 | Find what each state says about each disputed territory | you | `recognition.csv`, `votes.csv`, `no_vote.csv` | [6-views.md](6-views.md) |
+| 6 | Find what each state says about each disputed territory | you | `recognition.csv`, `votes.csv`, `no_vote.csv`, `stated.csv`, `no_list.csv` | [6-views.md](6-views.md) |
 | 7 | Give each territory a readable name | you | `names.csv` | [7-names.md](7-names.md) |
 | 8 | Build the set and check it | a script | `set/`, `report.md` | [8-build.md](8-build.md) |
 
