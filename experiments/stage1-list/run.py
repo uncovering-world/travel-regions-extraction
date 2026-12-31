@@ -99,6 +99,7 @@ def main() -> None:
     disputed, entries, _ = to_facts.places()
     decide = to_facts.step.decide
     used_cells, used_census = set(), set()
+    looked_at = {r["area_id"] for f in ("steps", "searched") for r in read(REPO / "experiments" / "claim-activity" / "inputs" / f"{f}.csv")}
     for a in areas:
         link = links.get(a["area_id"], {})
         kind, lives = a["kind"], a["inhabited"]
@@ -157,7 +158,9 @@ def main() -> None:
             elif kind in ("paper_claim", *BY_CONTROL) and not differ:
                 markers.append({"area_id": a["area_id"], "name": a["name"], "marker": "claimed on paper, but no claim of a party with a point of view is recorded (D065)"})
             else:
-                place(because if because != to_facts.step.SILENT else "the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)")
+                place(because if because != to_facts.step.SILENT
+                      else "the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)" if a["area_id"] in looked_at
+                      else "not checked: nobody has looked yet for official steps of its claimant (D071)")
                 if lives not in ("yes", "no", "garrison_only"):
                     gap("whether civilians live there", "region or special place")
 

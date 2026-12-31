@@ -301,6 +301,26 @@
    "version": "OpenStreetMap as of 2026-12-26T00:00:00Z",
    "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
    "retrieved": "2026-12-31"
+  },
+  "osm-2026-12-26-dangrek": {
+   "kind": "osm-overpass",
+   "endpoints": [
+    "https://overpass-api.de/api/interpreter"
+   ],
+   "date": "2026-12-26T00:00:00Z",
+   "elements": {
+    "way": [
+     552231501,
+     1413622318
+    ]
+   },
+   "cache_file": "osm_dangrek_2026-12-26T000000Z.json",
+   "sha256": "54f37d81abf66fb1ce544772f555cb53c368abfad108ebfbf065bce22d049a56",
+   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header and each element's last contributor are dropped)",
+   "publisher": "OpenStreetMap contributors (Overpass API attic query)",
+   "version": "OpenStreetMap as of 2026-12-26T00:00:00Z",
+   "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+   "retrieved": "2026-12-31"
   }
  },
  "places": [
@@ -747,8 +767,8 @@
   },
   {
    "place": "dokdo",
-   "region": "KR",
-   "donors": "",
+   "region": "area/dokdo",
+   "donors": "KR",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -1892,8 +1912,8 @@
   },
   {
    "place": "sapodilla-cayes",
-   "region": "BZ",
-   "donors": "",
+   "region": "area/sapodilla-cayes",
+   "donors": "BZ",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -1923,7 +1943,7 @@
   },
   {
    "place": "scarborough-shoal",
-   "region": "CN",
+   "region": "area/scarborough-shoal",
    "donors": "",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
@@ -1954,8 +1974,8 @@
   },
   {
    "place": "senkaku",
-   "region": "JP",
-   "donors": "",
+   "region": "area/senkaku",
+   "donors": "JP",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -2037,8 +2057,8 @@
   },
   {
    "place": "shebaa-farms",
-   "region": "area/golan-heights",
-   "donors": "LB",
+   "region": "area/shebaa-farms",
+   "donors": "LB;area/golan-heights",
    "rank": 4,
    "whose_line": "Natural Earth editors",
    "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas)",
@@ -5568,6 +5588,41 @@
    },
    "file": "sool-boocame.geojson",
    "notes": "The corner of Sool around Boocame that GADM files in Garoowe, a district of Puntland. The EUAA's report puts it under forces that stand with Somalia, some of them with the North Eastern State, some with Puntland (https://www.euaa.europa.eu/somalia-security-situation/271-sool, map of 31 March 2026, read 2026-12-27). The rest of the territory is districts of GADM.",
+   "remnants_to": ""
+  },
+  {
+   "place": "dangrek-temples",
+   "region": "area/ta-muen-thom-emerald-triangle",
+   "donors": "KH;TH",
+   "rank": 3,
+   "whose_line": "OSM mappers (the two temples themselves; neither party's line of the disputed land around them is in a source)",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/way/1413622318",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); way 1413622318 v8, way 552231501 v8",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-26-dangrek",
+   "feature_id": "way 1413622318; way 552231501",
+   "select": {
+    "elements": [
+     [
+      "way",
+      1413622318,
+      8
+     ],
+     [
+      "way",
+      552231501,
+      8
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "historic"
+    ]
+   },
+   "file": "dangrek-temples.geojson",
+   "notes": "Ta Muen Thom and Ta Krabey (Ta Khwai). Thailand holds both and says they are Thai, Cambodia says they are Cambodian; GADM and the State Department put Ta Muen Thom in Cambodia. Only the temples are drawn: no known source has the outline of the disputed land around them.",
    "remnants_to": ""
   }
  ]

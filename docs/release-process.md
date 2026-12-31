@@ -60,14 +60,14 @@ Work through the steps in this order; later steps use the results of earlier one
 | 9 | **Names, countries, leases, points** | names of places without an ISO code | [below](#9-names-countries-leases-points) |
 | 10 | **Build** | | `make package` |
 | 11 | **Look at the findings of the checks, and at the map** | whether each finding is an error or a fact | [below](#11-findings-and-the-map) |
-| 12 | **Compare with the previous edition** | whether every change has a reason you can name | `git diff <tag of the previous edition> -- experiments/release-draft/release` |
+| 12 | **Compare with the previous edition** | whether every change has a reason you can name | `experiments/release-draft/changes.py <tag of the previous edition>`, then `git diff <tag> -- experiments/release-draft/release` |
 | 13 | **Release** | the owner's word | [below](#13-release) |
 
 ### 5. Is a claim still pressed?
 
-A claim on inhabited land that only stands on paper gives a territory while the claimant raises it: official steps in at least two different years of the last ten (R055). The steps are in `experiments/claim-activity/inputs/steps.csv`.
+A claim gives a territory while the claimant raises it, whether anybody lives on the land or not: official steps in at least two different years of the last ten (R055, R076). The steps are in `experiments/claim-activity/inputs/steps.csv`.
 
-For every area of kind `paper_claim` in the register: search the claimant's own publications (foreign ministry, parliament, government gazette, official maps), its letters and speeches at the United Nations, and court pleadings, for the years since the last row. One row per step: date, `kind`, `actor` (the office), `what`, `source_url`, `quote`, `evidence`. A step counts when an organ of the state names this land and claims it. Set `use` to the reason when a step is on record but does not count: a personal remark, a party statement, a remark the government disowned, talks that do not name the area. Stop searching a claim when two different years are found; for a claim with fewer, search once more in the claimant's language before leaving it.
+For every claimed area in the register, those with places of the consumer first: search the claimant's own publications (foreign ministry, parliament, government gazette, official maps), its letters and speeches at the United Nations, and court pleadings, for the years since the last row. One row per step: date, `kind`, `actor` (the office), `what`, `source_url`, `quote`, `evidence`. A step counts when an organ of the state names this land and claims it. Set `use` to the reason when a step is on record but does not count: a personal remark, a party statement, a remark the government disowned, talks that do not name the area. Stop searching a claim when two different years are found; for a claim with fewer, search once more in the claimant's language before leaving it, and write the search into `inputs/searched.csv`: an area that is in neither table is listed as "not checked", not as "not pressed".
 
 `python3 experiments/claim-activity/run.py`
 
@@ -80,8 +80,7 @@ For every area of kind `paper_claim` in the register: search the claimant's own 
 | `links.csv` | a register area is the same place as an ISO entry, a Natural Earth cell or an entry rule | the names and notes of both records; `basis` says which |
 | `claims.csv` | who holds the area, who claims it, who gave its claim up | read from the register's `parties`, `holder` and `contest_ended_by`; `basis_text` is that text. A new or changed register row needs its row here |
 | `no_outline.csv` | the parties state no line, so there is nothing to draw (R047, R058) | the source named in `basis` |
-| `lease_holders.csv` | who runs a leased area | the register |
-| `large_uninhabited.csv` | an uninhabited disputed place of 2,500 km² or more with a known outline (R069) | its area, measured on the outline |
+| `lease_holders.csv` | who runs a leased area and who owns it; it is drawn with the owner (D105) | the register |
 | `holder_does_not_claim.csv` | a holder that says it does not claim the land it holds, and whose land a special place is then drawn with (R070). If the area is a territory, the statement goes into `data/state-positions/positions.csv` too: it is the holder's view | what the holder says, quoted; the claimants |
 | `not_a_witness.csv` | an entry rule that does not count | the rule named in `basis` |
 
@@ -113,7 +112,6 @@ A territory without an ISO code also needs its Wikidata item: `experiments/outli
 | `data/names/common_names.csv` | a readable name when the register's is a description: the title of the English Wikipedia article on the place |
 | `experiments/release-draft/inputs/attribution.csv` | its country, or `none`, with the rule behind it |
 | `experiments/release-draft/inputs/custom_assignments.csv` | the ties of an own outline to its territory, where the file name does not say it |
-| `experiments/release-draft/inputs/leases.csv` | lessee and end of the lease, with source and quote |
 | `experiments/release-draft/inputs/place_points.csv` | a point inside it, from the Wikidata item |
 
 The build stops and names the row when one of them is missing.

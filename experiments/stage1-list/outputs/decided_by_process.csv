@@ -48,7 +48,7 @@ area/demchok,territory,claimed by CN,True
 area/demchok-china,territory,claimed by IN,True
 area/diego-garcia,inside,land of IO,False
 area/doi-lang,no,the claim is not kept up,False
-area/dokdo,no,the claim is not kept up,False
+area/dokdo,territory,claimed by JP,True
 area/donetsk-oblast,territory,claimed by RU UA,True
 area/doumeira,no,the claim is not kept up,False
 area/dragonja,no,nobody but the holder claims it,False
@@ -64,7 +64,7 @@ area/fasht-ad-dibal-qitat-jaradah,no,nobody but the holder claims it,False
 area/gaza-strip,inside,land of PS,False
 area/gazakh-exclaves,no,"its holder does not claim it, and only one state does",False
 area/gazakh-four-villages,no,nobody but the holder claims it,False
-area/ghajar,territory,claimed by LB,False
+area/ghajar,territory,claimed by LB,True
 area/gibraltar,inside,land of GI,False
 area/gilgit-baltistan,territory,claimed by IN,True
 area/glorioso-islands,no,the claim is not kept up,False
@@ -167,16 +167,16 @@ area/sabanerwa,no,the claim is not kept up,False
 area/sadr-free-zone,inside,land of EH,False
 area/saimaa-canal,no,nobody but the holder claims it,False
 area/sakteng,no,the claim is not kept up,False
-area/sapodilla-cayes,no,the claim is not kept up,False
+area/sapodilla-cayes,territory,claimed by HN,True
 area/sarengrad-vukovar-islands,no,the claim is not kept up,False
 area/saudi-kuwait-neutral-zone,no,nobody but the holder claims it,False
 area/saudi-uae-border,no,"a territory by whose land it is, but no source on the list has its outline",False
-area/scarborough-shoal,no,the claim is not kept up,False
+area/scarborough-shoal,territory,claimed by PH,True
 area/scattered-islands-mozambique-channel,no,the claim is not kept up,False
-area/senkaku,no,the claim is not kept up,False
+area/senkaku,territory,claimed by CN TW,True
 area/serranilla,no,the claim is not kept up,False
 area/shaksgam,territory,claimed by IN,True
-area/shebaa-farms,no,the claim is not kept up,False
+area/shebaa-farms,territory,claimed by LB,True
 area/siachen,no,the claim is not kept up,False
 area/sindabezi,no,the claim is not kept up,False
 area/sir-creek,no,the claim is not kept up,False
@@ -201,7 +201,7 @@ area/sutorina,no,nobody but the holder claims it,False
 area/svalbard,inside,land of SJ,False
 area/sveta-gera,no,the claim is not kept up,False
 area/swains-island,no,the claim is not kept up,False
-area/ta-muen-thom-emerald-triangle,no,the claim is not kept up,False
+area/ta-muen-thom-emerald-triangle,territory,claimed by KH,True
 area/taiwan,inside,land of TW,False
 area/thai-lao-land-border-villages,no,the claim is not kept up,False
 area/three-pagodas-pass,no,the claim is not kept up,False

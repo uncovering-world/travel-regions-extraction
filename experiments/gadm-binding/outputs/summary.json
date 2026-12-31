@@ -5,11 +5,11 @@
     "sha256": "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2",
     "countries": 263
   },
-  "regions": 311,
+  "regions": 317,
   "matched_by": {
     "ISO alpha-3": 246,
+    "unbound": 33,
     "reviewed": 27,
-    "unbound": 27,
     "GADM pseudo-country": 7,
     "exact name": 4
   },
@@ -19,8 +19,8 @@
       "reviewed": 3
     },
     "points of view differ": {
+      "unbound": 27,
       "reviewed": 23,
-      "unbound": 21,
       "GADM pseudo-country": 7,
       "exact name": 4
     },
@@ -41,6 +41,7 @@
     "area/cyprus-buffer-zone: no GADM unit named ['un buffer zone in cyprus']",
     "area/demchok: no GADM unit named ['demchok']",
     "area/demchok-china: no GADM unit named ['demchok']",
+    "area/dokdo: no GADM unit named ['liancourt rocks']",
     "area/east-jerusalem: GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry",
     "area/essequibo: no GADM unit named ['guayana esequiba']",
     "area/ivangorod: no unit of GADM: custom geometry",
@@ -58,7 +59,11 @@
     "area/migingo: no GADM unit named ['migingo and nearby lake victoria islets']",
     "area/moldovan-held-left-bank: no GADM unit named ['moldovan controlled dubasari villages']",
     "area/northern-cyprus: no GADM unit named ['turkish republic northern cyprus']",
+    "area/sapodilla-cayes: no GADM unit named ['sapodilla cayes']",
+    "area/scarborough-shoal: no GADM unit named ['scarborough shoal']",
+    "area/senkaku: no GADM unit named ['senkaku']",
     "area/shaksgam: no GADM unit named ['trans karakoram tract']",
+    "area/shebaa-farms: no GADM unit named ['shebaa farms and kfarchouba hills']",
     "area/somaliland: no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions",
     "area/south-ossetia: no GADM unit: custom geometry",
     "area/spratly-vietnam: no GADM unit named ['spratly held by vietnam']",
@@ -66,6 +71,7 @@
     "area/spratly-malaysia: no GADM unit named ['spratly held by malaysia']",
     "area/spratly-taiwan: no GADM unit named ['spratly held by taiwan']",
     "area/fourteen-mile-area: no unit of GADM: custom geometry",
+    "area/ta-muen-thom-emerald-triangle: no GADM unit named ['other contested thai cambodian border areas']",
     "area/tigri: no GADM unit named ['new river triangle']",
     "area/undof-zone: no GADM unit named ['undof area separation']",
     "area/western-sahara-moroccan-controlled: GADM's units of Western Sahara are not cut at the berm: custom geometry"

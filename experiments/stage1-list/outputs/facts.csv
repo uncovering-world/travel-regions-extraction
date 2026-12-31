@@ -572,6 +572,7 @@ area/david-gareja,drawn,no
 area/david-gareja,places,yes
 area/david-gareja,zone,no
 area/david-gareja,owner,-
+area/david-gareja,act,AZ 2019-07-16
 area/demchok,civilians,yes
 area/demchok,holder,IN
 area/demchok,claimants,CN IN
@@ -615,6 +616,8 @@ area/dokdo,drawn,yes
 area/dokdo,places,no
 area/dokdo,zone,no
 area/dokdo,owner,-
+area/dokdo,act,JP 2025-04-08
+area/dokdo,act,JP 2026-04
 area/donetsk-oblast,civilians,yes
 area/donetsk-oblast,holder,split
 area/donetsk-oblast,claimants,RU UA
@@ -1932,6 +1935,8 @@ area/sapodilla-cayes,drawn,yes
 area/sapodilla-cayes,places,no
 area/sapodilla-cayes,zone,no
 area/sapodilla-cayes,owner,-
+area/sapodilla-cayes,act,HN 2024-08-12
+area/sapodilla-cayes,act,HN 2026-03
 area/sarengrad-vukovar-islands,civilians,unknown
 area/sarengrad-vukovar-islands,holder,RS
 area/sarengrad-vukovar-islands,claimants,HR RS
@@ -1968,6 +1973,9 @@ area/scarborough-shoal,drawn,yes
 area/scarborough-shoal,places,no
 area/scarborough-shoal,zone,no
 area/scarborough-shoal,owner,-
+area/scarborough-shoal,act,PH 2025-09-11
+area/scarborough-shoal,act,CN 2026-07-31
+area/scarborough-shoal,act,PH 2023-12-11
 area/scattered-islands-mozambique-channel,civilians,no
 area/scattered-islands-mozambique-channel,holder,FR
 area/scattered-islands-mozambique-channel,claimants,FR MG
@@ -1982,6 +1990,10 @@ area/senkaku,drawn,yes
 area/senkaku,places,no
 area/senkaku,zone,no
 area/senkaku,owner,-
+area/senkaku,act,CN 2025-11-18
+area/senkaku,act,CN 2026-08-05
+area/senkaku,act,TW 2020-06-06
+area/senkaku,act,TW 2022-07-05
 area/serranilla,civilians,no
 area/serranilla,holder,CO
 area/serranilla,claimants,CO JM US
@@ -2005,6 +2017,8 @@ area/shebaa-farms,drawn,yes
 area/shebaa-farms,places,no
 area/shebaa-farms,zone,no
 area/shebaa-farms,owner,-
+area/shebaa-farms,act,LB 2019-09-25
+area/shebaa-farms,act,LB 2024-01-09
 area/siachen,civilians,no
 area/siachen,holder,IN
 area/siachen,claimants,IN PK
@@ -2280,12 +2294,15 @@ area/swains-island,places,no
 area/swains-island,zone,no
 area/swains-island,owner,-
 area/ta-muen-thom-emerald-triangle,civilians,unknown
-area/ta-muen-thom-emerald-triangle,holder,unknown
+area/ta-muen-thom-emerald-triangle,holder,TH
 area/ta-muen-thom-emerald-triangle,claimants,KH TH
-area/ta-muen-thom-emerald-triangle,drawn,no
+area/ta-muen-thom-emerald-triangle,drawn,yes
 area/ta-muen-thom-emerald-triangle,places,yes
 area/ta-muen-thom-emerald-triangle,zone,no
 area/ta-muen-thom-emerald-triangle,owner,-
+area/ta-muen-thom-emerald-triangle,act,KH 2025-06-23
+area/ta-muen-thom-emerald-triangle,act,KH 2026-01
+area/ta-muen-thom-emerald-triangle,act,TH 2026-02-13
 area/taiwan,civilians,yes
 area/taiwan,holder,TW
 area/taiwan,claimants,CN TW

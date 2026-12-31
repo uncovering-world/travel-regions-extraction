@@ -1,120 +1,114 @@
 id,name,kind,why,drawn_with
-place/ankoko-island,Ankoko Island,occupied_or_annexed,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",VE
+place/ankoko-island,Ankoko Island,occupied_or_annexed,not checked: nobody has looked yet for official steps of its claimant (D071),VE
 place/aves-island,Aves Island (Bird Island),islets_for_maritime_zone,nobody but the holder claims it,VE
-place/azerbaijani-held-armenian-border-areas,Border heights inside Armenia held by Azerbaijan since 2021-2022,occupied_or_annexed,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",AZ
+place/azerbaijani-held-armenian-border-areas,Border heights inside Armenia held by Azerbaijan since 2021-2022,occupied_or_annexed,not checked: nobody has looked yet for official steps of its claimant (D071),AZ
 place/baikonur,Baikonur Cosmodrome and city,lease_or_base,run by another state than its owner; nobody disputes whose land it is,KZ
 place/baikonur-dalny-water-intake,Baikonur lease: the 'Dalny' water intake (plot No. 2),lease_or_base,nobody but the holder claims it,
 place/baikonur-kostanay-rescue-complex,Baikonur lease: the search and rescue complex at Kostanay (plots No. 7 and 7a),lease_or_base,nobody but the holder claims it,
 place/baikonur-saran-ip9,Baikonur lease: tracking station IP-9 at Saran (plot No. 5),lease_or_base,nobody but the holder claims it,
 place/baikonur-ust-kamenogorsk-fall-base,Baikonur lease: the rocket-stage base at Ust-Kamenogorsk (plot No. 6),lease_or_base,nobody but the holder claims it,
 place/baikonur-zhezkazgan-fall-base,Baikonur lease: the rocket-stage base at Zhezkazgan (plot No. 3),lease_or_base,nobody but the holder claims it,
-place/bajo-nuevo,Bajo Nuevo Bank,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",CO
-place/banc-du-geyser,Banc du Geyser,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",FR
-place/bhutan-china-north,"Jakarlung, Pasamlung and Beyul Khenpajong",no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/bhutan-china-west,"Doklam, Dramana, Shakhatoe, Sinchulung and western Haa",no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/bosnia-serbia-drina,Sections along the Drina,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/bukit-jeli,Bukit Jeli (Kolok River headwaters),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/caspian-islets-ukatny,"Ukatny, Zhestky and Maly Zhemchuzhny islands",islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/chile-peru-land-triangle,Land triangle at Punto Concordia,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/citrana-naktuka,Citrana Triangle (Naktuka) and other unresolved Oecusse segments,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",TL
-place/conejo-island,Conejo Island,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",HN
-place/congo-river-islands,Islands in the Congo River,no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/croatia-serbia-danube-pockets,Danube east-bank pockets (Bačka) claimed by Croatia,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",RS
+place/bajo-nuevo,Bajo Nuevo Bank,islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),CO
+place/banc-du-geyser,Banc du Geyser,islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),FR
+place/bhutan-china-north,"Jakarlung, Pasamlung and Beyul Khenpajong",no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/bhutan-china-west,"Doklam, Dramana, Shakhatoe, Sinchulung and western Haa",no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/bosnia-serbia-drina,Sections along the Drina,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/bukit-jeli,Bukit Jeli (Kolok River headwaters),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/caspian-islets-ukatny,"Ukatny, Zhestky and Maly Zhemchuzhny islands",islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/chile-peru-land-triangle,Land triangle at Punto Concordia,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/citrana-naktuka,Citrana Triangle (Naktuka) and other unresolved Oecusse segments,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),TL
+place/conejo-island,Conejo Island,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),HN
+place/congo-river-islands,Islands in the Congo River,no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/croatia-serbia-danube-pockets,Danube east-bank pockets (Bačka) claimed by Croatia,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),RS
 place/david-gareja,David Gareja monastery complex (Keshikchidag),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/doi-lang,Doi Lang,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",TH
-place/dokdo,Liancourt Rocks (Dokdo / Takeshima),islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",KR
-place/doumeira,Ras Doumeira and Doumeira Island,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",ER
+place/doi-lang,Doi Lang,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),TH
+place/doumeira,Ras Doumeira and Doumeira Island,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),ER
 place/durand-line,Durand Line,paper_claim,"its holder does not claim it, and only one state does",
 place/eastern-ossetia-claim,"Truso Gorge, Ghuda Gorge and Kobi Plateau",paper_claim,"a territory by whose land it is, but no source on the list has its outline",GE
-place/ethiopia-somalia-provisional-line,Ethiopia-Somalia provisional administrative line,no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/ethiopia-somalia-provisional-line,Ethiopia-Somalia provisional administrative line,no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/fasht-ad-dibal-qitat-jaradah,Fasht ad Dibal and Qit'at Jaradah,islets_for_maritime_zone,nobody but the holder claims it,
 place/gazakh-exclaves,"Barkhudarli, Sofulu and Yukhari Askipara",occupied_or_annexed,"its holder does not claim it, and only one state does",AZ
-place/glorioso-islands,Glorioso Islands,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",FR
+place/glorioso-islands,Glorioso Islands,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),FR
 place/guantanamo-bay,Guantanamo Bay Naval Base,lease_or_base,run by another state than its owner; nobody disputes whose land it is,CU
-place/guinea-liberia-makona,"Guinea-Liberia border at the Makona River (Sorlumba, Foya District)",line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/guinea-liberia-makona,"Guinea-Liberia border at the Makona River (Sorlumba, Foya District)",line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/heglig,Heglig (Panthou) oil field area,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",SD
-place/imia-kardak,Imia / Kardak,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/india-china-middle-sector,"Middle sector pockets (Chumar, Kaurik, Shipki La, Nelang-Jadhang, Barahoti, Lapthal, Pulam Sumda, Sang)",line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",IN
-place/isla-brasilera,Brazilian Island (Ilha Brasileira),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",BR
-place/isla-santa-rosa,Santa Rosa Island (Amazon River),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",PE
-place/isla-suarez,Isla Suárez (Ilha de Guajará-Mirim),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",BO
-place/islas-chafarinas,Chafarinas Islands,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",ES
+place/imia-kardak,Imia / Kardak,islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/india-china-middle-sector,"Middle sector pockets (Chumar, Kaurik, Shipki La, Nelang-Jadhang, Barahoti, Lapthal, Pulam Sumda, Sang)",line_position,not checked: nobody has looked yet for official steps of its claimant (D071),IN
+place/isla-brasilera,Brazilian Island (Ilha Brasileira),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),BR
+place/isla-santa-rosa,Santa Rosa Island (Amazon River),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),PE
+place/isla-suarez,Isla Suárez (Ilha de Guajará-Mirim),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),BO
+place/islas-chafarinas,Chafarinas Islands,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),ES
 place/kangwane-ingwavuma,KaNgwane and Ingwavuma,paper_claim,"a territory by whose land it is, but no source on the list has its outline",ZA
 place/karki,Karki (Tigranashen),occupied_or_annexed,"its holder does not claim it, and only one state does",AZ
-place/klek-skolj,"Mali Školj, Veliki Školj and the tip of Klek",line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",HR
-place/kostajnica-island,River island at Kostajnica (Zrinski castle),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",HR
-place/kpeaba,Kpéaba village area,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",CI
+place/klek-skolj,"Mali Školj, Veliki Školj and the tip of Klek",line_position,not checked: nobody has looked yet for official steps of its claimant (D071),HR
+place/kostajnica-island,River island at Kostajnica (Zrinski castle),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),HR
+place/kpeaba,Kpéaba village area,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),CI
 place/kula-kangri,Kula Kangri area,no_agreed_boundary,nobody but the holder claims it,
 place/kwajalein-leased-islands,Kwajalein Atoll: islands leased to the United States,lease_or_base,run by another state than its owner; nobody disputes whose land it is,MH
 place/la-guera,La Güera and the western side of Ras Nouadhibou,occupied_or_annexed,"its holder does not claim it, and only one state does",EH
 place/ladakh-lac-buffer-zones,"Eastern Ladakh LAC friction areas (Depsang, Galwan, Pangong north bank, Gogra-Hot Springs)",own_regime,a zone where nobody is known to live,
 place/lake-constance,Lake Constance (Obersee),no_agreed_boundary,nobody but the holder claims it,
-place/lake-nyasa-islands,Islands in Mbamba Bay and eastern Lake Nyasa/Malawi,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",MW
-place/lawa-headwaters,Marouini-Litani area (Lawa headwaters),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",FR
-place/lebanon-syria-undelimited,Other unclear sections of the Lebanon-Syria boundary,no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/lake-nyasa-islands,Islands in Mbamba Bay and eastern Lake Nyasa/Malawi,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),MW
+place/lawa-headwaters,Marouini-Litani area (Lawa headwaters),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),FR
+place/lebanon-syria-undelimited,Other unclear sections of the Lebanon-Syria boundary,no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/libya-algeria-claim,South-eastern Algeria claimed on Libyan maps,paper_claim,"its holder does not claim it, and only one state does",
 place/libya-niger-tummo,Tummo region,paper_claim,"its holder does not claim it, and only one state does",
-place/logoba-moyo,Logoba / Moyo-Kajo Keji border area,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/lunkinda-pweto,Lunkinda (Lunchinda) - Pweto triangle near Chiengi,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",CD
-place/machias-seal-island,Machias Seal Island and North Rock,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",CA
-place/margherita-peak,Margherita Peak (Rwenzori),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/matthew-hunter,Matthew and Hunter Islands,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/mazraat-deir-al-ashayer,Mazraat Deir al-Ashayer,no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",LB
-place/mekong-islands,Islands in the Mekong,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/minerva-reefs,Minerva Reefs,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/logoba-moyo,Logoba / Moyo-Kajo Keji border area,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/lunkinda-pweto,Lunkinda (Lunchinda) - Pweto triangle near Chiengi,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),CD
+place/machias-seal-island,Machias Seal Island and North Rock,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),CA
+place/margherita-peak,Margherita Peak (Rwenzori),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/matthew-hunter,Matthew and Hunter Islands,islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/mazraat-deir-al-ashayer,Mazraat Deir al-Ashayer,no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),LB
+place/mekong-islands,Islands in the Mekong,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/minerva-reefs,Minerva Reefs,islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/moldauhafen,Moldauhafen and Saalehafen (Hamburg),lease_or_base,nobody but the holder claims it,DE
-place/mont-blanc-summit,"Mont Blanc summit area (Dôme du Goûter, Col du Géant)",line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/mont-blanc-summit,"Mont Blanc summit area (Dôme du Goûter, Col du Géant)",line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/moselle-condominium,"Germany-Luxembourg river condominium (Moselle, Sauer, Our)",own_regime,a zone where nobody is known to live,
-place/navassa,Navassa Island,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",US
-place/nepal-china-humla,Humla border area (Limi/Lapcha),line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/navassa,Navassa Island,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),US
+place/nepal-china-humla,Humla border area (Limi/Lapcha),line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/noktundo,Noktundo,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",RU
-place/ntem-island,Island at the mouth of the Ntem River,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/okpara-villages,Villages near the Okpara River,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/ntem-island,Island at the mouth of the Ntem River,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/okpara-villages,Villages near the Okpara River,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/olivenza,Olivenza and Táliga,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",ES
-place/orange-river-boundary,Orange River boundary,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/otangav,O'Tangav area,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/orange-river-boundary,Orange River boundary,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/otangav,O'Tangav area,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/palanca-road,Odesa-Reni road section at Palanca,lease_or_base,run by another state than its owner; nobody disputes whose land it is,MD
-place/penon-de-alhucemas,Peñón de Alhucemas and islets,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",ES
-place/penon-de-velez-de-la-gomera,Peñón de Vélez de la Gomera,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",ES
+place/penon-de-alhucemas,Peñón de Alhucemas and islets,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),ES
+place/penon-de-velez-de-la-gomera,Peñón de Vélez de la Gomera,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),ES
 place/perejil,Perejil (Leila) Island,own_regime,a zone where nobody is known to live,
 place/pheasant-island,Pheasant Island,own_regime,a zone where nobody is known to live,
-place/point-20,'Point 20' reclaimed land at Tuas,no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",SG
-place/preah-vihear,Preah Vihear temple surroundings,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/point-20,'Point 20' reclaimed land at Tuas,no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),SG
+place/preah-vihear,Preah Vihear temple surroundings,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/prevlaka,Prevlaka peninsula,own_regime,a zone where nobody is known to live,HR
 place/rincon-de-artigas,Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",BR
 place/roc-legacy-claims,"Legacy claims of the Republic of China (mainland China, Mongolia, Tuva, Pamirs, northern Myanmar, parts of Bhutan, India, Russia and others)",paper_claim,"its holder does not claim it, and only one state does",
 place/rockall,Rockall,islets_for_maritime_zone,"its holder does not claim it, and only one state does",
 place/rukwanzi-semliki,Rukwanzi Island (Lake Albert) and Semliki River valley,own_regime,"a territory by whose land it is, but no source on the list has its outline",
 place/russian-ranges-kazakhstan,Russian-leased military test ranges in Kazakhstan (Sary-Shagan and others),lease_or_base,nobody but the holder claims it,
-place/sabanerwa,Sabanerwa and the Rufunzo Valley,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/sabanerwa,Sabanerwa and the Rufunzo Valley,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/saimaa-canal,Saimaa Canal (Russian section),lease_or_base,nobody but the holder claims it,RU
 place/sakteng,Sakteng Wildlife Sanctuary,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",BT
-place/sapodilla-cayes,Sapodilla Cayes,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",BZ
 place/sarengrad-vukovar-islands,Islands of Šarengrad and Vukovar,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",RS
 place/saudi-uae-border,"Saudi Arabia-UAE border (Khor al-Udaid corridor, Shaybah/Zararah area)",paper_claim,"a territory by whose land it is, but no source on the list has its outline",SA
-place/scarborough-shoal,Scarborough Shoal,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",CN
-place/scattered-islands-mozambique-channel,"Bassas da India, Europa Island, Juan de Nova Island",islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",FR
-place/senkaku,Senkaku Islands (Diaoyu),islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",JP
-place/serranilla,Serranilla Bank,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",CO
-place/shebaa-farms,Shebaa Farms and Kfarchouba hills,occupied_or_annexed,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",IL
-place/siachen,Siachen Glacier and Saltoro Ridge,no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",IN
-place/sindabezi,Sindabezi Island,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/sir-creek,Sir Creek,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/southern-patagonian-ice-field,Southern Patagonian Ice Field (Fitz Roy - Cerro Murallón section),no_agreed_boundary,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/scattered-islands-mozambique-channel,"Bassas da India, Europa Island, Juan de Nova Island",islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),FR
+place/serranilla,Serranilla Bank,islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),CO
+place/siachen,Siachen Glacier and Saltoro Ridge,no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),IN
+place/sindabezi,Sindabezi Island,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/sir-creek,Sir Creek,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/southern-patagonian-ice-field,Southern Patagonian Ice Field (Fitz Roy - Cerro Murallón section),no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/sudan-south-sudan-other-places,"Jodha, Kaka, Jebel Megeinis, Bebnis",line_position,"a territory by whose land it is, but no source on the list has its outline",
 place/suleyman-shah-tomb,Tomb of Suleyman Shah,lease_or_base,run by another state than its owner; nobody disputes whose land it is,SY
-place/susta,Susta,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",NP
-place/sveta-gera,Sveta Gera (Trdinov vrh) barracks,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",SI
-place/swains-island,Swains Island (Olohega),paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",US
-place/ta-muen-thom-emerald-triangle,"Other contested Thai-Cambodian border areas (Ta Muen Thom, Ta Krabey, Emerald Triangle/Chong Bok)",line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/thai-lao-land-border-villages,"Ban Romklao and the three villages (Ban Mai, Ban Klang, Ban Sawang)",line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/three-pagodas-pass,Three Pagodas Pass,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
+place/susta,Susta,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),NP
+place/sveta-gera,Sveta Gera (Trdinov vrh) barracks,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),SI
+place/swains-island,Swains Island (Olohega),paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),US
+place/thai-lao-land-border-villages,"Ban Romklao and the three villages (Ban Mai, Ban Klang, Ban Sawang)",line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/three-pagodas-pass,Three Pagodas Pass,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/tin-bigha,Tin Bigha Corridor (Dahagram-Angarpota access),lease_or_base,nobody but the holder claims it,IN
 place/tiwinza,Tiwinza,lease_or_base,nobody but the holder claims it,
 place/tort-kocho-road,Tort-Kocho road (Vorukh access),own_regime,a zone where nobody is known to live,
 place/transnistria-security-zone,Dniester Security Zone,own_regime,"a territory by whose land it is, but no source on the list has its outline",
-place/tromelin,Tromelin Island,islets_for_maritime_zone,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",FR
-place/wadi-halfa-salient,Wadi Halfa Salient,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",EG
-place/wake-island,Wake Island,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",US
-place/yalu-tumen-islands,Islands in the Yalu and Tumen rivers,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",
-place/yenga,Yenga,line_position,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",GN
+place/tromelin,Tromelin Island,islets_for_maritime_zone,not checked: nobody has looked yet for official steps of its claimant (D071),FR
+place/wadi-halfa-salient,Wadi Halfa Salient,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),EG
+place/wake-island,Wake Island,paper_claim,not checked: nobody has looked yet for official steps of its claimant (D071),US
+place/yalu-tumen-islands,Islands in the Yalu and Tumen rivers,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),
+place/yenga,Yenga,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),GN

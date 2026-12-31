@@ -265,6 +265,7 @@ area/crimea,Crimea and Sevastopol,points of view differ,UKR.4_1 UKR.20_1,GID_1,r
 area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,zone of its own,,,,no GADM unit named ['un buffer zone in cyprus']
 area/demchok,Demchok (held by India),points of view differ,,,,no GADM unit named ['demchok']
 area/demchok-china,Demchok (held by China),points of view differ,,,,no GADM unit named ['demchok']
+area/dokdo,Liancourt Rocks (Dokdo / Takeshima),points of view differ,,,,no GADM unit named ['liancourt rocks']
 area/donetsk-oblast,Donetsk Oblast,points of view differ,UKR.6_1,GID_1,reviewed,GADM's unit Donets'k: the whole oblast
 area/east-jerusalem,East Jerusalem,points of view differ,,,reviewed,"GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry"
 area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),points of view differ,,,,no GADM unit named ['guayana esequiba']
@@ -293,7 +294,11 @@ area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița a
 area/northern-cyprus,Turkish Republic of Northern Cyprus,points of view differ,,,,no GADM unit named ['turkish republic northern cyprus']
 area/paracel-islands,Paracel Islands,points of view differ,XPI,GID_0,GADM pseudo-country,GADM NAME_0 Paracel Islands
 area/sabah,Eastern Sabah (North Borneo),points of view differ,MYS.13_1,GID_1,reviewed,GADM's unit Sabah
+area/sapodilla-cayes,Sapodilla Cayes,points of view differ,,,,no GADM unit named ['sapodilla cayes']
+area/scarborough-shoal,Scarborough Shoal,points of view differ,,,,no GADM unit named ['scarborough shoal']
+area/senkaku,Senkaku Islands (Diaoyu),points of view differ,,,,no GADM unit named ['senkaku']
 area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),points of view differ,,,,no GADM unit named ['trans karakoram tract']
+area/shebaa-farms,Shebaa Farms and Kfarchouba hills,points of view differ,,,,no GADM unit named ['shebaa farms and kfarchouba hills']
 area/somaliland,Somaliland,points of view differ,,,reviewed,"no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions"
 area/sool-sanaag-cayn,"Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",points of view differ,SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1,GID_2,reviewed,"GADM's districts Las Anod, Taleh, Hudun, Buhodle and Badhan: the districts whose main towns the EUAA's report on territorial control of 31 March 2026 puts under forces that stand with Somalia, not with Somaliland (https://www.euaa.europa.eu/somalia-security-situation/271-sool and 272-sanaag, read 2026-12-27). The line of control crosses some of them: Qorilugud in the district of Buhodle is held by Somaliland, the south-east of Erigavo district is mixed"
 area/south-ossetia,South Ossetia,points of view differ,,,reviewed,no GADM unit: custom geometry
@@ -303,6 +308,7 @@ area/spratly-china,Spratly Islands held by China,points of view differ,,,,no GAD
 area/spratly-malaysia,Spratly Islands held by Malaysia,points of view differ,,,,no GADM unit named ['spratly held by malaysia']
 area/spratly-taiwan,Spratly Islands held by Taiwan (Taiping),points of view differ,,,,no GADM unit named ['spratly held by taiwan']
 area/fourteen-mile-area,14-Mile Area,points of view differ,,,reviewed,no unit of GADM: custom geometry
+area/ta-muen-thom-emerald-triangle,"Other contested Thai-Cambodian border areas (Ta Muen Thom, Ta Krabey, Emerald Triangle/Chong Bok)",points of view differ,,,,no GADM unit named ['other contested thai cambodian border areas']
 area/tigri,New River Triangle (Tigri),points of view differ,,,,no GADM unit named ['new river triangle']
 area/transnistria,Transnistria (including Bender),points of view differ,MDA.36_1 MDA.4_1,GID_1,reviewed,"GADM's Transnistria plus Bender (MDA.4_1), which GADM keeps as a separate unit of Moldova; Bender's holder: Wikipedia, Bender, Moldova, oldid 1377486422 (read 2026-10-04): 'a city within the internationally recognized borders of Moldova under de facto control of the unrecognized Pridnestrovian Moldavian Republic (Transnistria) (PMR) since 1992'. The left-bank villages Moldova holds lie inside MDA.36_1 and are not cut out (no unit, no outline found)"
 area/tunbs,Greater and Lesser Tunb,points of view differ,IRN.11.7_1 IRN.11.12_1,GID_2,reviewed,GADM keeps the islands Greater Tonb and Lesser Tonb as units of Hormozgan; both contain the islands' points of World Polygons 11.4 feature 1

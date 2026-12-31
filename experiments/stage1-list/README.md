@@ -161,6 +161,8 @@ Small uninhabited disputed land under D090, 2026-12-23: the residents test holds
 
 Steps that do not name the area (D071), applied evenly the same day: Sakteng keeps one year (2020) and becomes a special place. Ilemi loses 2021 and gains November 2023, when South Sudan's First Vice President called it South Sudan; it stays. Result: 331 regions in the list, 116 special places.
 
+D104 and D105, 2026-12-31: claimed land is a territory however small and whether anybody lives there, if the claim is kept up and a source on the list has its outline; a lease and an entry rule make none. The claims at places of Track Your Regions and the best-known ones were searched first (`experiments/claim-activity/inputs/steps.csv`, `searched.csv`). Result: 317 territories; what came and went is in [2026-changes.md](../../docs/releases/2026-changes.md). In `outputs/special_places.csv` 67 areas are "not checked": nobody has looked yet whether their claims are kept up, and they are drawn with their holder.
+
 ## Status
 
-Running again under D064-D069 (2026-10-04): points of view from claims; outlines of the new regions pending.
+The list of the 2026 edition. Open: the 67 areas that are not checked.
