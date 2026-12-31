@@ -1,0 +1,23 @@
+key,land,group,finder_one,sure_one,finder_two,sure_two,same,edition
+matsu,Matsu,hard,TW / CN TW,yes,TW / CN TW,yes,yes,the same
+gaza,Gaza Strip west of the Yellow Line,hard,PS / PS,yes,PS / PS,no,yes,the same
+hamat-gader,Hamat Gader (al-Hamma),hard,IL / IL SY,yes,IL / IL SY,yes,yes,the same
+west-bank-c,"West Bank, Area C and the part H2 of Hebron",claimed,IL / IL PS,yes,IL / IL PS,no,yes,the same
+east-jerusalem,"East Jerusalem, inside the municipal boundary drawn after 1967",claimed,IL / IL PS,yes,IL / IL PS,yes,yes,the same
+cyprus-buffer,The United Nations buffer zone in Cyprus,hard,none / CY,yes,none / CY,yes,yes,the same
+oblasts-west,"Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts, north and west of the front",claimed,UA / RU UA,yes,UA / RU UA,yes,yes,the same
+pechory,Pechory district (Petserimaa),hard,RU / RU,no,RU / RU,yes,yes,the same
+gareja-ridge,"David Gareja, the ridge with the monastery Udabno",hard,AZ / AZ GE,no,AZ / AZ GE,no,yes,"differs: the claim of Georgia is not kept up; no territory, no place on the ridge"
+armenia,"Armenia, the land inside its borders of 1991",hard,AM / AM,yes,AM / AM,yes,yes,the same
+south-ossetia,South Ossetia,claimed,South_Ossetia / GE South_Ossetia,yes,South_Ossetia / GE South_Ossetia,yes,yes,the same
+korean-zone,"Korean Demilitarized Zone, the southern half with Panmunjom",hard,none / KR,yes,none / KR,no,yes,"differs: the zone is one territory, claimed by both Koreas as a whole"
+north-korea,North Korea,claimed,KP / KP KR,no,KP / KP KR,no,yes,the same
+jammu-kashmir,"Jammu and Kashmir, the union territory",hard,IN / IN,no,IN / IN,no,yes,differs: Pakistan claims it
+arunachal,Arunachal Pradesh,claimed,IN / CN IN,yes,IN / CN IN,yes,yes,the same
+junagadh,Junagadh and Manavadar,claimed,IN / IN PK,yes,IN / IN PK,yes,yes,the same
+sabah-west,Sabah west of the Pandasan River,hard,MY / MY,no,MY / MY,no,yes,the same
+belize-south,"Belize, the mainland south of the Sibun River",claimed,BZ / BZ GT,yes,BZ / BZ GT,yes,yes,the same
+falklands,Falkland Islands,claimed,GB / AR GB,yes,GB / AR GB,yes,yes,the same
+south-georgia,South Georgia and the South Sandwich Islands,claimed,GB / AR GB,yes,GB / AR GB,yes,yes,the same
+gibraltar,Gibraltar,not counted,GB / ES GB,yes,GB / ES GB,yes,yes,the same
+hatay,Hatay,not counted,TR / SY TR,yes,TR / SY TR,no,yes,the same; the three northern districts differ: the edition has them as claimed

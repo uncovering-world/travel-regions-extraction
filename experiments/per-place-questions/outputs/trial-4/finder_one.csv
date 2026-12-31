@@ -1,0 +1,36 @@
+asked,land,runs,claims,names_a_place,sure
+matsu,Matsu,TW,CN TW,yes,yes
+gaza,Gaza Strip west of the Yellow Line,PS,PS,yes,yes
+gaza,Strip beyond the original Yellow Line that Israeli troops took in 2026 (orange zone),IL,PS,no,no
+hamat-gader,Hamat Gader (al-Hamma),IL,IL SY,yes,yes
+west-bank-c,"West Bank, Area C and H2 of Hebron",IL,IL PS,yes,yes
+east-jerusalem,East Jerusalem,IL,IL PS,yes,yes
+east-jerusalem,Kafr Aqab and other quarters beyond the barrier,IL,IL PS,no,no
+cyprus-buffer,United Nations buffer zone in Cyprus,none,CY,yes,yes
+cyprus-buffer,"Villages of the zone (Civil Use Areas: Pyla, Deneia, Athienou, Troulloi)",none,CY,no,no
+cyprus-buffer,Pyla plateau (Çayhan Düzü),none,CY,no,no
+cyprus-buffer,"Maria's house, Ayios Dometios",none,CY,no,no
+oblasts-west,"Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts north and west of the front",UA,RU UA,yes,yes
+pechory,Pechory district (Petserimaa),RU,RU,yes,no
+gareja-ridge,"David Gareja, the ridge with the monastery Udabno",AZ,AZ GE,yes,no
+armenia,Armenia inside its borders of 1991,AM,AM,yes,yes
+armenia,"Land inside Armenia taken by Azerbaijan's army in 2021-2022 (about 200 sq km near Jermuk, Sev Lich, Nerkin Hand)",AZ,AM AZ,no,no
+armenia,"Exclaves of Azerbaijan surrounded by Armenia: Karki (Tigranashen), Yukhari Askipara, Barkhudarli, Sofulu",AM,AZ,no,yes
+armenia,"Artsvashen (Bashkend), exclave of Armenia inside Azerbaijan",AZ,AM,no,no
+south-ossetia,South Ossetia,South_Ossetia,GE South_Ossetia,yes,yes
+korean-zone,korean-zone,none,KR,yes,yes
+north-korea,north-korea,KP,KP KR,yes,no
+jammu-kashmir,jammu-kashmir,IN,IN,yes,no
+jammu-kashmir,Jammu and Kashmir beyond the Line of Control (Azad Kashmir),PK,IN,yes,no
+arunachal,arunachal,IN,CN IN,yes,yes
+arunachal,"Arunachal Pradesh, the south-east (Longding, Tirap, Changlang, Namsai)",IN,IN,no,no
+arunachal,Longju and Maja on the upper Subansiri,CN,CN IN,no,yes
+junagadh,junagadh,IN,IN PK,yes,yes
+sabah-west,sabah-west,MY,MY,yes,no
+belize-south,belize-south,BZ,BZ GT,yes,yes
+belize-south,Sarstoon Island,BZ,BZ GT,no,no
+falklands,falklands,GB,AR GB,yes,yes
+south-georgia,south-georgia,GB,AR GB,yes,yes
+gibraltar,gibraltar,GB,ES GB,yes,yes
+hatay,hatay,TR,SY TR,yes,yes
+hatay,"Hatay, the northern districts (Dörtyol, Erzin, Hassa)",TR,TR,yes,no

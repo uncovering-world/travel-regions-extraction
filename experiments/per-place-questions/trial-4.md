@@ -36,3 +36,29 @@ Nothing is mended before the result is reported to the owner, and there is no fu
 - The page was mended after the first three trials with the answers for some of these lands known (David Gareja, the west of Sabah, Hamat Gader, the Korean zone). Agreement there shows that the page is clear, not that it would do as well on a land that nobody has thought of.
 - With 20 lands and one difference allowed, a way of collecting that agrees on 80% of such lands passes in 7 of 100 cases, one that agrees on 90% in 39, one that agrees on 95% in 74.
 - The finders are told the names of the lands. Whether they would find them is not tested.
+
+## Result, 2027-01-01
+
+By land: [by_land.csv](outputs/trial-4/by_land.csv); quotes: [quotes.csv](outputs/trial-4/quotes.csv); all parts named: [finder_one.csv](outputs/trial-4/finder_one.csv), [finder_two.csv](outputs/trial-4/finder_two.csv). Names of the consumer's places are left out.
+
+| Fixed before | Found | Held? |
+|---|---|---|
+| 1. Agreement: at most one of 20 lands differs | **20 of 20 the same**; on 12 both finders are sure, on 8 at least one is not | **yes** |
+| 2. Right, told beside | All 313 quotes are in the saved copies, by the script. The common answer differs from the edition on **3 of 20**: below | open for Kashmir |
+| 3. Cost | 10.97 million weighted tokens (Opus 4.70, Sonnet 6.26) | below the stop of 15 |
+
+**How surely.** 20 of 20 is what a way of collecting would show in half of all cases if it agreed on 97% of such lands, and in 1 of 20 if it agreed on 86%. The limits written down before the start stay: one maker of both models, one encyclopaedia, and a page that was mended with some of these lands in mind.
+
+**Small parts without places** differ now and then: who runs the villages in the buffer zone of Cyprus, whether the north claims a stretch near Pyla, whether Pakistan's claim to Manavadar has a second year, the south-east of Arunachal Pradesh. By the rule of comparison they do not count.
+
+**One departure from the plan.** The second half of finder two was stopped after about a minute, before it had written anything, and went on when another helper had ended, so that no more than three worked at a time.
+
+### Where both agree and the edition says otherwise
+
+1. **Jammu and Kashmir (with Ladakh 31 places). Both, not sure: no claim of Pakistan. Not settled; for the owner.** Pakistan does not say that the land is its own today. Its map of 2020 calls it disputed, "final status is to be decided in line with relevant UNSC resolutions"; the adviser who presented it said that it "asserted Pakistan's claim on the territory, but had in no way suggested that the region was part of Pakistan" ([Dawn](https://www.dawn.com/news/1572694)); its ministry spoke in September 2026 of "the disputed territory" and asks for a plebiscite; its prime minister said in February 2026 that Kashmir "will become a part of Pakistan". The short page says that land which a map marks as disputed is not claimed by it. That sentence is the agent's reading after the first trial, in which both finders had seen a claim; the long page does not have it. So the page led both to an answer that no traveller expects, as with Gibraltar. The question is whether a state claims land if it is a party to the dispute, disputes the other's right and wants the land, but leaves the decision to a vote.
+2. **The southern half of the Korean zone (2 places). Both: North Korea does not claim it. The edition is too coarse.** It has the zone as one territory that both Koreas claim, so North Korea's view shows the southern half as North Korea's. The constitution of 2026 puts the Republic of Korea to the south of the North's land ([Yonhap](http://yna.co.kr/view/AKR20260506104300504)), and our own register says that the North gave up its claim to the South. To be mended.
+3. **The ridge of David Gareja (no place by our outlines). Both, not sure: Georgia claims it.** They count the talks of 2019 on the border and its government's words of 2020 and 2021. The edition says that the claim is not kept up. Without an outline and without a place it is no territory either way; the reason and the claimants are to be mended.
+
+**Beside the count.** Gibraltar: both see Spain's claim to the whole, as the page now says. Hatay: both see Syria's claim, and none to the three northern districts (one place), as in the third trial; the edition draws the whole province.
+
+Nothing of this is mended yet: neither the page nor the edition.

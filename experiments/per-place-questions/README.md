@@ -181,6 +181,8 @@ It does not show that the answers are right where both finders read the same enc
 
 **The third trial, 2026-12-31:** [trial-3.md](trial-3.md), six lands that nobody had been asked about; 8 of 9 parts with places the same, the bar passed with nothing to spare.
 
+**The fourth trial, 2027-01-01:** [trial-4.md](trial-4.md), 20 hard lands drawn by a program, the page frozen, the second finder another model; 20 of 20 the same. Three of the common answers differ from the edition.
+
 ## Status
 
 Part 1 and part 2 concluded, 2026-12-30. Part 3 concluded 2026-12-31; its bar is passed. Third trial concluded the same day.

@@ -1,0 +1,36 @@
+asked,land,runs,claims,names_a_place,sure
+matsu,Matsu,TW,CN TW,yes,yes
+gaza,Gaza Strip west of the Yellow Line,PS,PS,yes,no
+hamat-gader,Hamat Gader (al-Hamma),IL,IL SY,yes,yes
+west-bank-c,West Bank Area C and Hebron H2,IL,IL PS,yes,no
+east-jerusalem,East Jerusalem,IL,IL PS,yes,yes
+east-jerusalem,"Neighbourhoods inside the municipal boundary beyond the separation barrier (Kafr Aqab, Shuafat camp)",IL,IL PS,no,no
+cyprus-buffer,United Nations buffer zone in Cyprus,none,CY,no,yes
+cyprus-buffer,"Civil-use villages inside the zone (Athienou, Troulloi, Deneia; Pyla policed by the UN)",CY,CY,no,no
+cyprus-buffer,Stretch near Pyla that the north says lies in its territory,none,CY Northern_Cyprus,no,no
+oblasts-west,"Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts north and west of the front",UA,RU UA,yes,yes
+pechory,Pechory district (Petserimaa),RU,RU,yes,yes
+pechory,"Setomaa parish, the part of old Petseri County that stayed in Estonia (outside the district)",EE,EE,no,yes
+gareja-ridge,David Gareja ridge (Udabno),AZ,AZ GE,yes,no
+gareja-ridge,"Georgian slope with the Lavra monastery, below the ridge",GE,GE,yes,yes
+armenia,Armenia,AM,AM,no,yes
+armenia,"Land held by Azerbaijani troops since 2021-2022 (border heights in Syunik, Gegharkunik, Vayots Dzor)",AZ,AM AZ,no,no
+armenia,Artsvashen (Armenian exclave inside Azerbaijan),AZ,AM AZ,no,no
+armenia,"Former Azerbaijani exclaves in Armenia (Karki/Tigranashen, Yukhari Askipara, Barxudarli, Sofulu)",AM,AZ,no,no
+south-ossetia,South Ossetia,South_Ossetia,GE South_Ossetia,yes,yes
+south-ossetia,Perevi and other land of the former autonomous oblast now held by Georgia,GE,GE South_Ossetia,no,no
+korean-zone,Southern half of the Korean Demilitarized Zone with Panmunjom,none,KR,yes,no
+north-korea,North Korea,KP,KP KR,yes,no
+jammu-kashmir,Jammu and Kashmir (union territory),IN,IN,yes,no
+arunachal,Arunachal Pradesh,IN,CN IN,yes,yes
+arunachal,Longju and other China-held border pockets,CN,CN IN,no,no
+junagadh,Junagadh and Manavadar,IN,IN PK,yes,yes
+junagadh,Manavadar,IN,IN,no,no
+sabah-west,Sabah west of the Pandasan River,MY,MY,yes,no
+belize-south,Belize mainland south of the Sibun River,BZ,BZ GT,yes,yes
+falklands,Falkland Islands,GB,AR GB,yes,yes
+south-georgia,South Georgia and the South Sandwich Islands,GB,AR GB,yes,yes
+gibraltar,Gibraltar,GB,ES GB,yes,yes
+gibraltar,Entry checkpoints at Gibraltar airport and port,none,ES GB,no,no
+hatay,Hatay,TR,SY TR,yes,no
+hatay,"Dörtyol, Erzin and Hassa districts (added to Hatay in 1939 from Adana and Gaziantep)",TR,TR,yes,no
