@@ -1,24 +1,24 @@
 {
  "bbox": null,
  "wp_parts": 352608,
- "pieces": 554613,
+ "pieces": 554607,
  "below_floor": {
   "floor_km2": 0.01,
-  "pieces": 1774423,
-  "km2": 3040.642
+  "pieces": 1774430,
+  "km2": 3040.655
  },
  "by_basis": {
   "country_code": 79820,
   "hand_decided": 4,
-  "longest_border": 474785,
+  "longest_border": 474779,
   "undecided": 4
  },
  "regions_gaining_land": 223,
- "added_km2": 527348.647,
+ "added_km2": 527348.208,
  "undecided_km2": 48.04,
  "pieces_by_km2": {
-  "<0.1": 429873,
-  "<1": 107933,
+  "<0.1": 429868,
+  "<1": 107932,
   "<10": 15319,
   ">=10": 1488
  },
@@ -33,8 +33,10 @@
  },
  "changed_since_full_run": [
   "dan-israeli-side",
+  "diu",
   "golan-heights-north",
   "guantanamo-bay",
+  "junagadh",
   "near-places-ae",
   "near-places-af",
   "near-places-al",

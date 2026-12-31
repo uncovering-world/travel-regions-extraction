@@ -181,10 +181,25 @@ def unite_detail(zones, inc, exc):
     return {rid: shapely.make_valid(shapely.union_all(items, grid_size=1e-7)) for rid, items in parts.items()}
 
 
-def without_specks(geom, min_deg2=1e-6):
-    """Drops holes smaller than about 0.01 km² (specks of water or gaps the substrate leaves, drawn as a ring)."""
+SPECK_DEG2 = 1e-6                # about 0.01 km²
+
+
+def tiny_land(geoms):
+    """A point in every piece of land smaller than a speck, to tell a hole that somebody holds from a gap (the temple of Ta
+    Muen Thom, 0.003 km² inside Cambodia)."""
+    parts = shapely.get_parts(np.array(list(geoms), dtype=object))
+    return shapely.STRtree(shapely.point_on_surface(parts[shapely.area(parts) < SPECK_DEG2]))
+
+
+def without_specks(geom, tiny=None):
+    """Drops holes smaller than about 0.01 km² (specks of water or gaps the substrate leaves, drawn as a ring); a hole with
+    land of another territory in it stays."""
+    def stays(ring):
+        hole = shapely.Polygon(ring)
+        return hole.area >= SPECK_DEG2 or (tiny is not None and len(tiny.query(hole, predicate="contains")) > 0)
+
     def clean(p):
-        return shapely.Polygon(p.exterior, [r for r in p.interiors if shapely.Polygon(r).area >= min_deg2])
+        return shapely.Polygon(p.exterior, [r for r in p.interiors if stays(r)])
     parts = [clean(p) for p in getattr(geom, "geoms", [geom]) if p.geom_type == "Polygon"]
     return shapely.MultiPolygon(parts) if len(parts) > 1 else parts[0] if parts else geom
 
@@ -516,6 +531,7 @@ def write(geoms, regions, membership, tolerance, zones=None, detail=None):
     party_views = release_views.by_party(ROOT / "release")
     with (OUT / "regions.js").open("w", encoding="utf-8") as out:
         out.write('window.REGIONS = {"type": "FeatureCollection", "features": [\n')
+        tiny = tiny_land([*geoms.values(), *(detail or {}).values()])
         for rid in sorted(geoms):
             geom = geoms.pop(rid)
             r = regions.get(rid, {"name": rid})
@@ -524,7 +540,7 @@ def write(geoms, regions, membership, tolerance, zones=None, detail=None):
             differing = {k: v for k, v in povs.items() if v != majority}
             simple = displayed(geom, shapely.make_valid(geom.simplify(tolerance, preserve_topology=False)), zones,
                                (detail or {}).get(rid))
-            feature = {"type": "Feature", "geometry": mapping(rounded(without_specks(simple))), "properties": {
+            feature = {"type": "Feature", "geometry": mapping(rounded(without_specks(simple, tiny))), "properties": {
                 "id": rid, "name": r.get("name", rid), "country": r.get("country", ""), "basis": r.get("basis", ""),
                 "evidence": r.get("evidence", ""), "open": r.get("open", ""), "pov_majority": majority,
                 "pov_differing": differing, "units": units[rid][:12]}}

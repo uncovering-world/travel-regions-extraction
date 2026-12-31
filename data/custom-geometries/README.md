@@ -71,6 +71,7 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 3 | `ankoko-island` → its area | OSM's island outline intersected with the State Department's Guyana polygon | ODbL 1.0; US government work |
 | 3 | `golan-heights-north` → area/golan-heights | OSM: Israel's Golan Subdistrict cut by the State Department's Israel–Lebanon line: Israeli-held land GADM files in Lebanon | ODbL 1.0; US government work |
 | 4 | `junagadh` → area/junagadh | Natural Earth editors: the princely state of Junagadh with Manavadar, as Pakistan claims it, without Diu (OSM) | public domain; ODbL 1.0 |
+| 3 | `diu` → IN | the district of Diu, which `junagadh` leaves out; without an outline of its own the island, cut off from India, would go to Junagadh as a cut-off part (D073) | ODbL 1.0 |
 | 4 | `shebaa-farms`, `western-sahara-moroccan-controlled` | Natural Earth editors | public domain |
 
 An outline of a place that is no territory goes with the country that holds the place: `lawa-headwaters` → GF; `rincon-de-artigas` lies in Brazil anyway and is not used (`experiments/release-draft/own_outlines.py`).

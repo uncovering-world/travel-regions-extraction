@@ -59,3 +59,10 @@ def test_a_hand_decision_holds_for_a_wide_part():
         return [to for _, to, *_ in render_map.cut_off(geoms, start, outlines, None, hand)[0]]
     assert run([]) == []
     assert run([(shapely.Point(1.5, 2.05), "SS")]) == ["SS"]
+
+
+def test_a_small_hole_is_closed_unless_somebody_holds_it():
+    temple, pond = box(1, 1, 1.0005, 1.0005), box(2, 2, 2.0005, 2.0005)
+    land = shapely.difference(box(0, 0, 3, 3), shapely.union(temple, pond))
+    drawn = render_map.without_specks(land, render_map.tiny_land([land, temple]))
+    assert not drawn.contains(temple.centroid) and drawn.contains(pond.centroid)

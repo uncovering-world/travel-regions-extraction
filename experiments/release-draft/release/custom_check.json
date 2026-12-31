@@ -824,6 +824,17 @@
   {
    "region": "IN",
    "source": "custom geometry",
+   "unit": "diu.geojson",
+   "polygon_km2": 33.32,
+   "on_gadm_land_km2": 32.75,
+   "donors": [],
+   "taken_from": {
+    "already its own": 32.75
+   }
+  },
+  {
+   "region": "IN",
+   "source": "custom geometry",
    "unit": "near-places-in.geojson",
    "polygon_km2": 6.84,
    "on_gadm_land_km2": 6.84,
@@ -2645,6 +2656,12 @@
    "b": "area/east-jerusalem (east-jerusalem.geojson)",
    "km2": 0.0,
    "resolved": "area/east-jerusalem takes it (the other is its donor)"
+  },
+  {
+   "a": "IN (diu.geojson)",
+   "b": "area/junagadh (junagadh.geojson)",
+   "km2": 0.0,
+   "resolved": "area/junagadh takes it (the other is its donor)"
   },
   {
    "a": "area/cyprus-buffer-zone (cyprus-buffer-zone.geojson)",

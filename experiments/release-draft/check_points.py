@@ -12,7 +12,8 @@ from TYR's development database, read only:
 Writes release/points_check.csv. Run from the repository root (about 10 seconds; needs shapely, pyproj):
     python experiments/release-draft/check_points.py <points.tsv> [placed.csv]
 With a second file it also writes there which territory every place stands in, at full precision: GADM's units, the own
-outlines and the added land, not the simplified map. That list is the consumer's and stays outside the repository. "how" is
+outlines and the added land, not the simplified map; what D073 moved is read off the drawn map (run render_map.py and
+export_viewer_data.py first). That list is the consumer's and stays outside the repository. "how" is
 "nearest" for a point on no land at all (a bridge, a wreck, an islet below the floor of D083): the nearest territory within
 5 km; empty: none is that near.
 """
@@ -34,6 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "data" / "names"))
 import lists  # noqa: E402
 from added_land_D081 import GADM, ROOT, WP, gpkg_geometry, own_geometries, regions_of_rows  # noqa: E402
 
+MAP = ROOT.parents[1] / "tools" / "map-viewer" / "public" / "data" / "regions.geojson"
 TREE = None                # the points; the workers get them by fork
 
 
@@ -66,6 +68,18 @@ def added_land(held: dict, how: dict, points) -> None:
                     region = json.loads(line)["properties"]["region_id"]
                     for k in hits:
                         held[free[k]], how[free[k]] = region, "land"
+
+
+def moved_with_a_rim(held: dict, how: dict, points) -> None:
+    """The points on a strip that an outline cut off and D073 gave to a neighbour: only the drawn map knows its shape."""
+    pairs = {(r["donor"], r["receiver"]) for r in csv.DictReader((ROOT / "release" / "cut_off_D073.csv").open(encoding="utf-8"))
+             if r["outcome"] == "moved"}
+    drawn = {f["properties"]["id"]: f["geometry"] for f in json.loads(MAP.read_text(encoding="utf-8"))["features"]}
+    for receiver in sorted({to for _, to in pairs} & set(drawn)):
+        for part in shapely.get_parts(shapely.from_geojson(json.dumps(drawn[receiver]))):
+            for i in map(int, TREE.query(part, predicate="contains")):
+                if (held.get(i), receiver) in pairs:
+                    held[i], how[i] = receiver, "land"
 
 
 def nearest(held: dict, how: dict, points) -> None:
@@ -111,6 +125,7 @@ def main() -> int:
                 held[int(i)] = region
     how = {i: "land" for i in held}
     if len(sys.argv) > 2:
+        moved_with_a_rim(held, how, points)
         added_land(held, how, points)
         nearest(held, how, points)
         with open(sys.argv[2], "w", encoding="utf-8", newline="") as handle:

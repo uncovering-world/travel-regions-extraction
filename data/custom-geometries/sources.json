@@ -1317,6 +1317,37 @@
    "remnants_to": ""
   },
   {
+   "place": "diu",
+   "region": "IN",
+   "donors": "",
+   "rank": 3,
+   "whose_line": "OpenStreetMap mappers (the district of Diu)",
+   "publisher": "OpenStreetMap contributors",
+   "source_url": "https://www.openstreetmap.org/relation/9576276",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); relation 9576276 v19 (2025-12-16T18:41:25Z)",
+   "licence": "ODbL 1.0",
+   "input": "osm-2026-12-26-diu",
+   "feature_id": "relation 9576276",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      9576276,
+      19
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level"
+    ]
+   },
+   "file": "diu.geojson",
+   "notes": "The district of Diu, which the outline of Junagadh leaves out (see junagadh; catalogue point: St. Paul's Church). That outline runs through the channel and along the coast, so the island is cut off from the rest of India and, as a cut-off part (D073), would go to Junagadh; this outline says whose it is.",
+   "remnants_to": ""
+  },
+  {
    "place": "kafia-kingi",
    "region": "area/kafia-kingi",
    "donors": "SD SS",
