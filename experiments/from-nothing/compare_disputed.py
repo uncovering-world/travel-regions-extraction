@@ -28,7 +28,7 @@ def load(path: Path, name: str):
 
 def main(run: Path) -> None:
     mine, theirs, pairs = ours(), decided(run), read(matches(run))
-    first = [i for i, r in mine.items() if "/" in i and r["basis"] != "entry rule"]
+    first = [i for i, r in mine.items() if "/" in i]
     territory = {n for n, d in theirs.items() if d["decision"] == "territory"}
     iso = {r["theirs"] for r in pairs if r["note"] == "ISO entry"}
     a, b = defaultdict(set), defaultdict(set)

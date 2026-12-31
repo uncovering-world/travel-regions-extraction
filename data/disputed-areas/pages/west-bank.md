@@ -11,6 +11,7 @@
 | inhabited | yes | secondary | 2026-10-03 | S0251 | It has an estimated population of 2,747,943 Palestinians and over 670,000 Israeli settlers, of which approximately 220,000 live in East Jerusalem. |
 | traveller_access | open | primary | 2026-10-03 | S0311 | The cities of Bethlehem, Ramallah and Jericho see large numbers of tourists including on organised tours, although tourist numbers have reduced since 7 October 2023. |
 | area_km2 | 5640 | secondary | 2026-10-03 | S0251 | The West Bank has a land area of about 5,640 square kilometres (2,180 square miles). |
+| holder | Israel (Area C, about 61% of the land, and with Palestine Area B; Palestine holds Area A) | secondary | 2026-12-31 | S0406 | Area C, approximately 61%, is under full Israeli control. |
 | ne_name | West Bank | machine | 2026-10-03 | NE |  |
 | ne_type | Disputed | machine | 2026-10-03 | NE |  |
 | ne_area_km2 | 4752 | machine | 2026-10-03 | NE |  |
@@ -21,3 +22,4 @@ Sources:
 - NE: https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2
 - S0251: https://en.wikipedia.org/w/index.php?title=West_Bank&oldid=1377934540
 - S0311: https://www.gov.uk/foreign-travel-advice/palestine/regional-risks
+- S0406: https://en.wikipedia.org/w/index.php?oldid=1387163851

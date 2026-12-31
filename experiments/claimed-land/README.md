@@ -16,10 +16,10 @@
 
 | | lands |
 |---|---|
-| an outline in one of the sources | 57 |
+| an outline in one of the sources | 55 |
 | no outline, but a place in or at it: David Gareja, Preah Vihear, Ta Muen Thom and its neighbours | 3 |
 | no outline, and too large or too vague for a point to say whether it holds a place: the Durand Line, KaNgwane and Ingwavuma, the Libyan claims in Algeria and Niger, the other stretches between Sudan and South Sudan | 5 |
-| neither outline nor place: stays with its holder, marked with its claimants "not checked" | 36 |
+| neither outline nor place: stays with its holder, marked with its claimants "not checked" | 38 |
 
 Inside an outline lie two places: a bridge at Olivenza and the reserve of the Sapodilla Cayes.
 
@@ -28,6 +28,6 @@ Inside an outline lie two places: a bridge at Olivenza and the reserve of the Sa
 - Eleven lands have no point (`places.csv` is empty there). Five of them have an outline, two are among the large ones above; for Kpéaba, the island in the mouth of the Ntem, Sabanerwa and Sindabezi nobody has looked for a place.
 - The expected places come from 37 surveyed regions, nearly all far from this land. That none was found near it says little.
 - An outline "in a source" may be rough or cover a part only; the column `note` says where. For reefs that the sea covers it is open whether there is land at all.
-- Whether the claim is kept up is not asked here. It is the next step, for 65 lands.
+- Whether the claim is kept up is not asked here. It is the next step, for 63 lands.
 
 **Status:** concluded for this question, 2026-12-31.

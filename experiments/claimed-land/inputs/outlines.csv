@@ -29,7 +29,7 @@ heglig,Heglig (Panthou) oil field area,SD,SS,none,,
 imia-kardak,Imia / Kardak,unknown,GR TR,OpenStreetMap,relation 13353703,
 india-china-middle-sector,"Middle sector pockets (Chumar, Kaurik, Shipki La, Nelang-Jadhang, Barahoti, Lapthal, Pulam Sumda, Sang)",IN,CN,World Polygons,Chumar; Chumar East; Kauirik; Shipki Pass; Jadh-Nelang; Lapthal-Bara Hoti,
 isla-brasilera,Brazilian Island (Ilha Brasileira),BR,UY,Natural Earth,1729632181,
-isla-santa-rosa,Santa Rosa Island (Amazon River),PE,CO,OpenStreetMap,the island in the river,cut out in run 4 as santa_rosa
+isla-santa-rosa,Santa Rosa Island (Amazon River),PE,CO,none,,the island cut out in run 4 does not hold the town (experiments/stage1-list/inputs/no_outline.csv)
 isla-suarez,Isla Suárez (Ilha de Guajará-Mirim),BO,BR,OpenStreetMap,way 35582743,
 islas-chafarinas,Chafarinas Islands,ES,MA,Natural Earth,1159320607,
 kangwane-ingwavuma,KaNgwane and Ingwavuma,ZA,SZ,none,,
@@ -69,7 +69,7 @@ prevlaka,Prevlaka peninsula,HR,ME,OpenStreetMap,relation 9306872,
 rincon-de-artigas,Rincón de Artigas (Arroyo de la Invernada) and Vila Albornoz,BR,UY,own,rincon-de-artigas,
 roc-legacy-claims,"Legacy claims of the Republic of China (mainland China, Mongolia, Tuva, Pamirs, northern Myanmar, parts of Bhutan, India, Russia and others)",unknown,TW,World Polygons,China,mainland China as a whole; for the other lands no outline
 rockall,Rockall,unknown,GB,own,rockall,
-rukwanzi-semliki,Rukwanzi Island (Lake Albert) and Semliki River valley,unknown,CD UG,OpenStreetMap,way 337766386,the island; no outline in the valley
+rukwanzi-semliki,Rukwanzi Island (Lake Albert) and Semliki River valley,unknown,CD UG,none,,OpenStreetMap's Rukwanzi Island (way 337766386) is another piece of land (experiments/stage1-list/inputs/no_outline.csv)
 sabanerwa,Sabanerwa and the Rufunzo Valley,unknown,BI RW,none,,
 sakteng,Sakteng Wildlife Sanctuary,BT,CN,OpenStreetMap,relation 7094760,
 sapodilla-cayes,Sapodilla Cayes,BZ,GT HN,own,sapodilla-cayes,

@@ -40,11 +40,11 @@
      "rest": ["recognises", "is not recognised by two UN members, South Korea [ 50 ] [ 51 ] and Japan"]}
   ],
   "votes": [
-    {"resolution": "A/RES/81/152", "url": "https://digitallibrary.un.org/record/4136253", "regions": ["area/crimea"], "owner": "UA",
+    {"resolution": "A/RES/81/152", "url": "https://digitallibrary.un.org/record/4136253", "regions": ["area/crimea", "area/donetsk-oblast", "area/kherson-oblast", "area/luhansk-oblast", "area/zaporizhzhia-oblast"], "owner": "UA",
      "title": "Situation of human rights in the temporarily occupied territories of Ukraine, including the Autonomous Republic of Crimea and the city of Sevastopol"},
     {"resolution": "A/RES/81/xxx", "url": "https://digitallibrary.un.org/record/4136614", "regions": ["area/golan-heights"], "owner": "SY",
      "title": "Permanent sovereignty of the Palestinian people in the Occupied Palestinian Territory, including East Jerusalem, and of the Arab population in the occupied Syrian Golan over their natural resources"},
-    {"resolution": "A/RES/81/xxx", "url": "https://digitallibrary.un.org/record/4136614", "regions": ["area/east-jerusalem"], "owner": "PS",
+    {"resolution": "A/RES/81/xxx", "url": "https://digitallibrary.un.org/record/4136614", "regions": ["area/east-jerusalem", "area/west-bank"], "owner": "PS",
      "title": "Permanent sovereignty of the Palestinian people in the Occupied Palestinian Territory, including East Jerusalem, and of the Arab population in the occupied Syrian Golan over their natural resources"},
     {"resolution": "A/RES/73/295", "url": "https://digitallibrary.un.org/record/3807805", "regions": ["IO"], "owner": "MU",
      "title": "Advisory opinion of the International Court of Justice on the legal consequences of the separation of the Chagos Archipelago from Mauritius in 1965"},

@@ -53,6 +53,7 @@ def main() -> None:
         if r["field"] in ("holder", "holder_since", "stated_outline"):
             held.setdefault(r["area_id"], {})[r["field"]] = r["value"]
     known = {a["area_id"] for a in areas}
+    register = areas
     areas = to_facts.in_parts(areas, claims)
     links = {**links, **{a["area_id"]: links[a["part_of"]] for a in areas if a.get("part_of") in links}}
     registry = {c["cell"]: c for c in cells if c["kind"] == "registry_extra"}
@@ -84,11 +85,10 @@ def main() -> None:
         return whose + ("; active conflict" if known_until in fighting else "")
 
     def basis_of(because: str) -> str:
-        for start, basis in (("a zone of its own", "residents; no single holder"), ("no state claims it", "unclaimed land"),
-                             ("run by another state", "leased area held by the lessee")):
+        for start, basis in (("a zone of its own", "zone of its own"), ("no state claims it", "unclaimed land")):
             if because.startswith(start):
                 return basis
-        return "large uninhabited claim; points of view differ" if because.endswith("large") else "residents; points of view differ"
+        return "points of view differ"
 
     regions, places, markers, gaps, lead = [], [], [], [], []
     for c in cells:
@@ -121,7 +121,8 @@ def main() -> None:
 
         def place(why: str) -> None:
             holder = claims.get(a["area_id"], {}).get("holder", "")
-            whose = disclaimed.get(a["area_id"]) or ("" if holder in ("none", "unclear") or holder.startswith("split") else holder)
+            owner = disputed[a["area_id"]]["owner"][0]        # leased land is drawn with its owner
+            whose = disclaimed.get(a["area_id"]) or (owner if owner != "-" else "" if holder in ("none", "unclear") or holder.startswith("split") else holder)
             places.append({"id": "place/" + a["area_id"], "name": a["name"], "kind": kind, "why": why, "drawn_with": whose})
 
         whole = link.get("part_of", "")
@@ -140,10 +141,10 @@ def main() -> None:
             # attribution, R045); Antarctica stays one cell (D040)
             holder = claims.get(a["area_id"], {}).get("holder", "")
             part = not link["basis"].startswith("own ISO entry") and link["iso"] != "AQ"
-            if part and holder not in ("", "none", "unclear") and not holder.startswith("split") and holder != link.get("entry_holder", ""):
+            if part and holder not in ("", "none", "unclear") and holder != link.get("entry_holder", ""):
                 h = held.get(a["area_id"], {})
                 if decide(disputed[a["area_id"]], RELEASE_YEAR)[0] == "territory":
-                    region("residents; points of view differ", f"held by {h.get('holder', '?')} since {h.get('holder_since', '?')}", "" if h else "who holds it")
+                    region("points of view differ", f"held by {h.get('holder', '?')} since {h.get('holder_since', '?')}", "" if h else "who holds it")
         else:
             answer, because = decide(disputed[a["area_id"]], RELEASE_YEAR)
             whose = whose_now(a["area_id"], kind)
@@ -164,8 +165,9 @@ def main() -> None:
     # and whether the conflict is active. One row per such area that is a region, and per part of a region that is
     # unsettled or fought over.
     made = {r["id"] for r in regions}
+    wider = {a["part_of"]: "area/" + a["area_id"] for a in areas if a.get("part_of") and claims[a["area_id"]]["holder"].startswith("split")}
     control = []
-    for a in areas:
+    for a in [*areas, *(a for a in register if a["area_id"] in wider)]:
         aid = a["area_id"]
         h, c = held.get(aid, {}), claims.get(aid, {})
         if a["kind"] not in BY_CONTROL or "holder" not in h:
@@ -181,15 +183,20 @@ def main() -> None:
         whole = "area/" + aid in made
         if not whole and accepted and active != "yes":
             continue                                          # a settled part of a region says nothing new
-        if not whole and (links.get(aid, {}).get("iso") or links.get(aid, {}).get("part_of")):
+        divided = c.get("holder", "").startswith("split")
+        if not whole and not divided and (links.get(aid, {}).get("iso") or links.get(aid, {}).get("part_of")):
             continue                                          # it goes with the ISO entry or the area it is part of
         losers = [x for x in c.get("claimants", "").split() if x not in c.get("renounced", "").split()]
+        if aid in wider:                                      # the part of a claimed land that one side holds (D104)
+            losers = [wider[aid]]
         if not whole and len(losers) != 1:
             raise SystemExit(f"{aid}: part of which region? claimants: {losers}")
+        # divided land: the row is about the part that is held against the entry it belongs to (Israel's part of the West Bank)
+        held_by = " ".join(x for x in c.get("holder", "").removeprefix("split:").split() if not divided or x != links.get(aid, {}).get("iso"))
         control.append({"region_id": "area/" + aid if whole else losers[0], "area_id": aid, "name": a["name"],
-                        "extent": "whole" if whole else "part", "state": "settled" if accepted else "unsettled",
+                        "extent": "whole" if whole and not divided else "part", "state": "settled" if accepted else "unsettled",
                         # an actor without a point of view (D069) has no code: the text names it
-                        "holder": "" if c.get("other_actors") and h["holder"].startswith(c["other_actors"]) else c.get("holder", ""),
+                        "holder": "" if c.get("other_actors") and h["holder"].startswith(c["other_actors"]) else held_by,
                         "holder_text": h["holder"],
                         "held_since": since.group(1) if since else "", "settled_in": accepted or "",
                         "quiet_years": quiet, "active_conflict": active, "conflict_data_until": known_until})

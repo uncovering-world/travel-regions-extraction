@@ -31,6 +31,7 @@ ivangorod,Ivangorod and the land east of the Narva,paper_claim,,EE RU,a claim is
 petserimaa,Pechory district (Petserimaa),paper_claim,,EE RU,a claim is recorded but Natural Earth does not separate it
 ethiopia-somalia-provisional-line,Ethiopia-Somalia provisional administrative line,no_agreed_boundary,,ET SO,a claim is recorded but Natural Earth does not separate it
 falkland-islands,Falkland Islands (Malvinas),paper_claim,,AR,a claim is recorded but Natural Earth does not separate it
+gaza-strip,Gaza Strip,occupied_or_annexed,,PS,a claim is recorded but Natural Earth does not separate it
 gazakh-exclaves,"Barkhudarli, Sofulu and Yukhari Askipara",occupied_or_annexed,,AZ,a claim is recorded but Natural Earth does not separate it
 ghajar,Ghajar (northern part),occupied_or_annexed,,LB,a claim is recorded but Natural Earth does not separate it
 gibraltar,Gibraltar,paper_claim,,ES,a claim is recorded but Natural Earth does not separate it
@@ -52,7 +53,7 @@ junagadh,Junagadh and Manavadar,paper_claim,,PK,a claim is recorded but Natural 
 kafia-kingi,Kafia Kingi enclave,occupied_or_annexed,,SS,a claim is recorded but Natural Earth does not separate it
 kangwane-ingwavuma,KaNgwane and Ingwavuma,paper_claim,,SZ,a claim is recorded but Natural Earth does not separate it
 karki,Karki (Tigranashen),occupied_or_annexed,,AZ,a claim is recorded but Natural Earth does not separate it
-kherson-occupied,Russian-occupied Kherson Oblast (left bank) and Kinburn Spit,occupied_or_annexed,,UA,a claim is recorded but Natural Earth does not separate it
+kherson-oblast,Kherson Oblast,occupied_or_annexed,,RU UA,a claim is recorded but Natural Earth does not separate it
 kinmen-matsu,"Kinmen, Matsu and Wuqiu",de_facto_state,,CN,a claim is recorded but Natural Earth does not separate it
 klek-skolj,"Mali Školj, Veliki Školj and the tip of Klek",line_position,,BA,a claim is recorded but Natural Earth does not separate it
 koalou,Koalou (Kourou) neutral zone,own_regime,,BJ BF,a claim is recorded but Natural Earth does not separate it
@@ -132,6 +133,7 @@ undof-zone,UNDOF area of separation,own_regime,,SY,a claim is recorded but Natur
 varosha,Varosha (Maraş),occupied_or_annexed,,CY,a claim is recorded but Natural Earth does not separate it
 wadi-halfa-salient,Wadi Halfa Salient,paper_claim,,SD,a claim is recorded but Natural Earth does not separate it
 wake-island,Wake Island,paper_claim,,MH,a claim is recorded but Natural Earth does not separate it
+west-bank,West Bank,occupied_or_annexed,,IL PS,a claim is recorded but Natural Earth does not separate it
 yalu-tumen-islands,Islands in the Yalu and Tumen rivers,line_position,,CN KP,a claim is recorded but Natural Earth does not separate it
 yenga,Yenga,line_position,,SL,a claim is recorded but Natural Earth does not separate it
-zaporizhzhia-occupied,Russian-occupied Zaporizhzhia Oblast,occupied_or_annexed,,UA,a claim is recorded but Natural Earth does not separate it
+zaporizhzhia-oblast,Zaporizhzhia Oblast,occupied_or_annexed,,RU UA,a claim is recorded but Natural Earth does not separate it

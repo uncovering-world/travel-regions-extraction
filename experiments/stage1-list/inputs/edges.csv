@@ -62,3 +62,8 @@ petserimaa,data/custom-geometries: petserimaa
 fourteen-mile-area,data/custom-geometries: fourteen-mile-area
 sool-sanaag-cayn,GADM SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1
 sabah,GADM MYS.13_1
+donetsk-oblast,GADM UKR.6_1
+luhansk-oblast,GADM UKR.15_1
+zaporizhzhia-oblast,GADM UKR.26_1
+kherson-oblast,GADM UKR.9_1
+west-bank,GADM PSE.2_1

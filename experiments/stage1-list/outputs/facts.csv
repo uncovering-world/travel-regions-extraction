@@ -1,15 +1,15 @@
 place,field,value
 area/abkhazia,civilians,yes
 area/abkhazia,holder,abkhazia
-area/abkhazia,claimants,GE
-area/abkhazia,line,yes
+area/abkhazia,claimants,GE abkhazia
+area/abkhazia,drawn,yes
+area/abkhazia,places,no
 area/abkhazia,zone,no
 area/abkhazia,owner,-
 area/abkhazia,act,GE 2026-09-18
 area/abkhazia,act,GE 2025-02-15
 area/abkhazia,act,GE 2022-03-15
 area/abkhazia,act,GE 2021-01-26
-area/abkhazia,area_km2,0
 area/abkhazia,rule,permit
 area/abkhazia,who,unknown
 area/abkhazia,in_force,unknown
@@ -18,8 +18,9 @@ area/abkhazia,unit,unknown
 area/abkhazia,people,unknown
 area/abu-musa,civilians,yes
 area/abu-musa,holder,IR
-area/abu-musa,claimants,AE
-area/abu-musa,line,yes
+area/abu-musa,claimants,AE IR
+area/abu-musa,drawn,yes
+area/abu-musa,places,no
 area/abu-musa,zone,no
 area/abu-musa,owner,-
 area/abu-musa,act,AE 2000-12-20
@@ -44,31 +45,31 @@ area/abu-musa,act,AE 2024-09-30
 area/abu-musa,act,AE 2025-09-27
 area/abu-musa,act,AE 2026-01-03
 area/abu-musa,act,AE 2026-09-28
-area/abu-musa,area_km2,0
 area/abyei,civilians,yes
 area/abyei,holder,unknown
 area/abyei,claimants,SD SS
-area/abyei,line,yes
+area/abyei,drawn,yes
+area/abyei,places,no
 area/abyei,zone,yes
 area/abyei,owner,-
 area/abyei,act,SD 2021-10-19
 area/abyei,act,SD 2026-07-13
 area/abyei,act,SS 2025-11
 area/abyei,act,SS 2026-07-17
-area/abyei,area_km2,0
 area/akrotiri-dhekelia,civilians,yes
 area/akrotiri-dhekelia,holder,GB
-area/akrotiri-dhekelia,claimants,CY
-area/akrotiri-dhekelia,line,yes
+area/akrotiri-dhekelia,claimants,CY GB
+area/akrotiri-dhekelia,drawn,yes
+area/akrotiri-dhekelia,places,no
 area/akrotiri-dhekelia,zone,no
 area/akrotiri-dhekelia,owner,-
 area/akrotiri-dhekelia,act,CY 2018
 area/akrotiri-dhekelia,act,CY 2026-12-01
-area/akrotiri-dhekelia,area_km2,0
 area/aksai-chin,civilians,yes
 area/aksai-chin,holder,CN
-area/aksai-chin,claimants,IN
-area/aksai-chin,line,yes
+area/aksai-chin,claimants,CN IN
+area/aksai-chin,drawn,yes
+area/aksai-chin,places,no
 area/aksai-chin,zone,no
 area/aksai-chin,owner,-
 area/aksai-chin,act,IN 2000-03-08
@@ -100,11 +101,11 @@ area/aksai-chin,act,IN 2024-12-03
 area/aksai-chin,act,IN 2025-01-03
 area/aksai-chin,act,IN 2025-08-08
 area/aksai-chin,act,IN 2026-07-24
-area/aksai-chin,area_km2,0
 area/al-fashaga,civilians,yes
 area/al-fashaga,holder,SD
 area/al-fashaga,claimants,ET SD
-area/al-fashaga,line,yes
+area/al-fashaga,drawn,yes
+area/al-fashaga,places,no
 area/al-fashaga,zone,no
 area/al-fashaga,owner,-
 area/al-fashaga,act,ET 2002
@@ -138,32 +139,32 @@ area/al-fashaga,act,SD 2022-06-27
 area/al-fashaga,act,ET 2022-06-27
 area/al-fashaga,act,ET 2023-04-21
 area/al-fashaga,act,ET 2024-07-04
-area/al-fashaga,area_km2,0
 area/ankoko-island,civilians,unknown
 area/ankoko-island,holder,VE
-area/ankoko-island,claimants,GY
-area/ankoko-island,line,unknown
+area/ankoko-island,claimants,GY VE
+area/ankoko-island,drawn,yes
+area/ankoko-island,places,no
 area/ankoko-island,zone,no
 area/ankoko-island,owner,-
-area/ankoko-island,area_km2,0
 area/antarctic-peninsula-overlap,civilians,yes
 area/antarctic-peninsula-overlap,holder,none
 area/antarctic-peninsula-overlap,claimants,AR CL GB
-area/antarctic-peninsula-overlap,line,unknown
+area/antarctic-peninsula-overlap,drawn,no
+area/antarctic-peninsula-overlap,places,no
 area/antarctic-peninsula-overlap,zone,yes
 area/antarctic-peninsula-overlap,owner,-
-area/antarctic-peninsula-overlap,area_km2,0
 area/antarctica,civilians,unknown
 area/antarctica,holder,none
 area/antarctica,claimants,AR AU CL FR GB NO NZ
-area/antarctica,line,unknown
+area/antarctica,drawn,no
+area/antarctica,places,no
 area/antarctica,zone,yes
 area/antarctica,owner,-
-area/antarctica,area_km2,0
 area/armistice-no-mans-lands,civilians,yes
 area/armistice-no-mans-lands,holder,IL
-area/armistice-no-mans-lands,claimants,PS
-area/armistice-no-mans-lands,line,yes
+area/armistice-no-mans-lands,claimants,IL PS
+area/armistice-no-mans-lands,drawn,yes
+area/armistice-no-mans-lands,places,no
 area/armistice-no-mans-lands,zone,no
 area/armistice-no-mans-lands,owner,-
 area/armistice-no-mans-lands,act,PS 2003
@@ -176,20 +177,20 @@ area/armistice-no-mans-lands,act,PS 2015-09-20
 area/armistice-no-mans-lands,act,PS 2020-07-02
 area/armistice-no-mans-lands,act,PS 2025-09
 area/armistice-no-mans-lands,act,PS 2026-02
-area/armistice-no-mans-lands,area_km2,0
 area/artsvashen,civilians,no
 area/artsvashen,holder,AZ
-area/artsvashen,claimants,AM
-area/artsvashen,line,yes
+area/artsvashen,claimants,AM AZ
+area/artsvashen,drawn,yes
+area/artsvashen,places,no
 area/artsvashen,zone,no
 area/artsvashen,owner,-
 area/artsvashen,act,AM 2025-11-08
 area/artsvashen,act,AM 2026-07-09
-area/artsvashen,area_km2,0
 area/arunachal-pradesh,civilians,yes
 area/arunachal-pradesh,holder,IN
-area/arunachal-pradesh,claimants,CN
-area/arunachal-pradesh,line,yes
+area/arunachal-pradesh,claimants,CN IN
+area/arunachal-pradesh,drawn,yes
+area/arunachal-pradesh,places,no
 area/arunachal-pradesh,zone,no
 area/arunachal-pradesh,owner,-
 area/arunachal-pradesh,act,CN 2006-11-13
@@ -221,7 +222,6 @@ area/arunachal-pradesh,act,CN 2025-05-14
 area/arunachal-pradesh,act,CN 2025-11-25
 area/arunachal-pradesh,act,CN 2026-04-10
 area/arunachal-pradesh,act,CN 2026-08-10
-area/arunachal-pradesh,area_km2,0
 area/arunachal-pradesh,rule,permit
 area/arunachal-pradesh,who,unknown
 area/arunachal-pradesh,in_force,unknown
@@ -231,14 +231,15 @@ area/arunachal-pradesh,people,unknown
 area/aves-island,civilians,no
 area/aves-island,holder,VE
 area/aves-island,claimants,unknown
-area/aves-island,line,unknown
+area/aves-island,drawn,no
+area/aves-island,places,no
 area/aves-island,zone,no
 area/aves-island,owner,-
-area/aves-island,area_km2,0
 area/azad-kashmir,civilians,yes
 area/azad-kashmir,holder,PK
-area/azad-kashmir,claimants,IN
-area/azad-kashmir,line,yes
+area/azad-kashmir,claimants,IN PK
+area/azad-kashmir,drawn,yes
+area/azad-kashmir,places,no
 area/azad-kashmir,zone,no
 area/azad-kashmir,owner,-
 area/azad-kashmir,act,IN 2000-03-09
@@ -281,29 +282,28 @@ area/azad-kashmir,act,IN 2025-08-01
 area/azad-kashmir,act,IN 2025-10-03
 area/azad-kashmir,act,IN 2026-05-26
 area/azad-kashmir,act,IN 2026-10-01
-area/azad-kashmir,area_km2,0
 area/azerbaijani-held-armenian-border-areas,civilians,unknown
 area/azerbaijani-held-armenian-border-areas,holder,AZ
-area/azerbaijani-held-armenian-border-areas,claimants,AM
-area/azerbaijani-held-armenian-border-areas,line,no
+area/azerbaijani-held-armenian-border-areas,claimants,AM AZ
+area/azerbaijani-held-armenian-border-areas,drawn,no
+area/azerbaijani-held-armenian-border-areas,places,no
 area/azerbaijani-held-armenian-border-areas,zone,no
 area/azerbaijani-held-armenian-border-areas,owner,-
-area/azerbaijani-held-armenian-border-areas,area_km2,0
 area/badme,civilians,yes
 area/badme,holder,unknown
 area/badme,claimants,ER
-area/badme,line,unknown
+area/badme,drawn,no
+area/badme,places,no
 area/badme,zone,no
 area/badme,owner,-
-area/badme,area_km2,0
 area/baikonur,civilians,yes
 area/baikonur,holder,RU
 area/baikonur,claimants,unknown
-area/baikonur,line,yes
+area/baikonur,drawn,yes
+area/baikonur,places,no
 area/baikonur,zone,no
-area/baikonur,owner,another_state
+area/baikonur,owner,KZ
 area/baikonur,act,KZ 2021-06-10
-area/baikonur,area_km2,0
 area/baikonur,rule,permit
 area/baikonur,who,unknown
 area/baikonur,in_force,yes
@@ -313,63 +313,64 @@ area/baikonur,people,unknown
 area/baikonur-dalny-water-intake,civilians,unknown
 area/baikonur-dalny-water-intake,holder,unknown
 area/baikonur-dalny-water-intake,claimants,unknown
-area/baikonur-dalny-water-intake,line,unknown
+area/baikonur-dalny-water-intake,drawn,no
+area/baikonur-dalny-water-intake,places,no
 area/baikonur-dalny-water-intake,zone,no
 area/baikonur-dalny-water-intake,owner,-
-area/baikonur-dalny-water-intake,area_km2,0
 area/baikonur-kostanay-rescue-complex,civilians,unknown
 area/baikonur-kostanay-rescue-complex,holder,unknown
 area/baikonur-kostanay-rescue-complex,claimants,unknown
-area/baikonur-kostanay-rescue-complex,line,unknown
+area/baikonur-kostanay-rescue-complex,drawn,no
+area/baikonur-kostanay-rescue-complex,places,no
 area/baikonur-kostanay-rescue-complex,zone,no
 area/baikonur-kostanay-rescue-complex,owner,-
-area/baikonur-kostanay-rescue-complex,area_km2,0
 area/baikonur-saran-ip9,civilians,unknown
 area/baikonur-saran-ip9,holder,unknown
 area/baikonur-saran-ip9,claimants,unknown
-area/baikonur-saran-ip9,line,unknown
+area/baikonur-saran-ip9,drawn,no
+area/baikonur-saran-ip9,places,no
 area/baikonur-saran-ip9,zone,no
 area/baikonur-saran-ip9,owner,-
-area/baikonur-saran-ip9,area_km2,0
 area/baikonur-ust-kamenogorsk-fall-base,civilians,unknown
 area/baikonur-ust-kamenogorsk-fall-base,holder,unknown
 area/baikonur-ust-kamenogorsk-fall-base,claimants,unknown
-area/baikonur-ust-kamenogorsk-fall-base,line,unknown
+area/baikonur-ust-kamenogorsk-fall-base,drawn,no
+area/baikonur-ust-kamenogorsk-fall-base,places,no
 area/baikonur-ust-kamenogorsk-fall-base,zone,no
 area/baikonur-ust-kamenogorsk-fall-base,owner,-
-area/baikonur-ust-kamenogorsk-fall-base,area_km2,0
 area/baikonur-zhezkazgan-fall-base,civilians,unknown
 area/baikonur-zhezkazgan-fall-base,holder,unknown
 area/baikonur-zhezkazgan-fall-base,claimants,unknown
-area/baikonur-zhezkazgan-fall-base,line,unknown
+area/baikonur-zhezkazgan-fall-base,drawn,no
+area/baikonur-zhezkazgan-fall-base,places,no
 area/baikonur-zhezkazgan-fall-base,zone,no
 area/baikonur-zhezkazgan-fall-base,owner,-
-area/baikonur-zhezkazgan-fall-base,area_km2,0
 area/bajo-nuevo,civilians,no
 area/bajo-nuevo,holder,CO
-area/bajo-nuevo,claimants,US
-area/bajo-nuevo,line,unknown
+area/bajo-nuevo,claimants,CO US
+area/bajo-nuevo,drawn,yes
+area/bajo-nuevo,places,no
 area/bajo-nuevo,zone,no
 area/bajo-nuevo,owner,-
-area/bajo-nuevo,area_km2,0
 area/banc-du-geyser,civilians,no
 area/banc-du-geyser,holder,FR
-area/banc-du-geyser,claimants,KM MG
-area/banc-du-geyser,line,unknown
+area/banc-du-geyser,claimants,FR KM MG
+area/banc-du-geyser,drawn,yes
+area/banc-du-geyser,places,no
 area/banc-du-geyser,zone,no
 area/banc-du-geyser,owner,-
-area/banc-du-geyser,area_km2,0
 area/baqoura-ghamr,civilians,unknown
 area/baqoura-ghamr,holder,JO
 area/baqoura-ghamr,claimants,unknown
-area/baqoura-ghamr,line,unknown
+area/baqoura-ghamr,drawn,no
+area/baqoura-ghamr,places,no
 area/baqoura-ghamr,zone,no
 area/baqoura-ghamr,owner,-
-area/baqoura-ghamr,area_km2,0
 area/belize-guatemala-claim,civilians,yes
 area/belize-guatemala-claim,holder,BZ
-area/belize-guatemala-claim,claimants,GT
-area/belize-guatemala-claim,line,yes
+area/belize-guatemala-claim,claimants,BZ GT
+area/belize-guatemala-claim,drawn,yes
+area/belize-guatemala-claim,places,no
 area/belize-guatemala-claim,zone,no
 area/belize-guatemala-claim,owner,-
 area/belize-guatemala-claim,act,GT 2000-09-12
@@ -413,74 +414,74 @@ area/belize-guatemala-claim,act,GT 2025-09-24
 area/belize-guatemala-claim,act,GT 2025-11-24
 area/belize-guatemala-claim,act,GT 2026-09-17
 area/belize-guatemala-claim,act,GT 2026-09-25
-area/belize-guatemala-claim,area_km2,0
 area/bender,civilians,unknown
 area/bender,holder,transnistria
-area/bender,claimants,MD
-area/bender,line,unknown
+area/bender,claimants,MD transnistria
+area/bender,drawn,no
+area/bender,places,no
 area/bender,zone,no
 area/bender,owner,-
-area/bender,area_km2,0
 area/bhutan-china-north,civilians,unknown
 area/bhutan-china-north,holder,unknown
 area/bhutan-china-north,claimants,BT CN
-area/bhutan-china-north,line,no
+area/bhutan-china-north,drawn,yes
+area/bhutan-china-north,places,no
 area/bhutan-china-north,zone,no
 area/bhutan-china-north,owner,-
-area/bhutan-china-north,area_km2,0
 area/bhutan-china-west,civilians,unknown
 area/bhutan-china-west,holder,unknown
 area/bhutan-china-west,claimants,BT CN
-area/bhutan-china-west,line,no
+area/bhutan-china-west,drawn,yes
+area/bhutan-china-west,places,no
 area/bhutan-china-west,zone,no
 area/bhutan-china-west,owner,-
-area/bhutan-china-west,area_km2,0
 area/bhutanese-enclaves-tibet,civilians,unknown
 area/bhutanese-enclaves-tibet,holder,CN
 area/bhutanese-enclaves-tibet,claimants,unknown
-area/bhutanese-enclaves-tibet,line,unknown
+area/bhutanese-enclaves-tibet,drawn,no
+area/bhutanese-enclaves-tibet,places,no
 area/bhutanese-enclaves-tibet,zone,no
 area/bhutanese-enclaves-tibet,owner,-
-area/bhutanese-enclaves-tibet,area_km2,0
 area/bir-tawil,civilians,no
 area/bir-tawil,holder,unknown
 area/bir-tawil,claimants,none
-area/bir-tawil,line,yes
+area/bir-tawil,drawn,yes
+area/bir-tawil,places,no
 area/bir-tawil,zone,no
 area/bir-tawil,owner,-
-area/bir-tawil,area_km2,0
 area/bosnia-serbia-drina,civilians,unknown
 area/bosnia-serbia-drina,holder,unknown
 area/bosnia-serbia-drina,claimants,BA RS
-area/bosnia-serbia-drina,line,unknown
+area/bosnia-serbia-drina,drawn,no
+area/bosnia-serbia-drina,places,no
 area/bosnia-serbia-drina,zone,no
 area/bosnia-serbia-drina,owner,-
-area/bosnia-serbia-drina,area_km2,0
 area/bukit-jeli,civilians,unknown
 area/bukit-jeli,holder,unknown
 area/bukit-jeli,claimants,MY TH
-area/bukit-jeli,line,unknown
+area/bukit-jeli,drawn,no
+area/bukit-jeli,places,no
 area/bukit-jeli,zone,no
 area/bukit-jeli,owner,-
-area/bukit-jeli,area_km2,0
 area/burkina-niger-border,civilians,unknown
 area/burkina-niger-border,holder,unknown
 area/burkina-niger-border,claimants,unknown
-area/burkina-niger-border,line,unknown
+area/burkina-niger-border,drawn,no
+area/burkina-niger-border,places,no
 area/burkina-niger-border,zone,no
 area/burkina-niger-border,owner,-
-area/burkina-niger-border,area_km2,0
 area/caspian-islets-ukatny,civilians,no
 area/caspian-islets-ukatny,holder,unknown
 area/caspian-islets-ukatny,claimants,KZ RU
-area/caspian-islets-ukatny,line,unknown
+area/caspian-islets-ukatny,drawn,yes
+area/caspian-islets-ukatny,places,no
 area/caspian-islets-ukatny,zone,no
 area/caspian-islets-ukatny,owner,-
-area/caspian-islets-ukatny,area_km2,0
 area/ceuta,civilians,yes
 area/ceuta,holder,ES
-area/ceuta,claimants,MA
-area/ceuta,line,yes
+area/ceuta,claimants,ES MA
+area/ceuta,drawn,yes
+area/ceuta,places,no
 area/ceuta,zone,no
 area/ceuta,owner,-
 area/ceuta,act,MA 2006-01
@@ -494,53 +495,52 @@ area/ceuta,act,MA 2012-06-20
 area/ceuta,act,MA 2020-12
 area/ceuta,act,MA 2021-06-10
 area/ceuta,act,MA 2022-09-09
-area/ceuta,area_km2,0
 area/chagos,civilians,no
 area/chagos,holder,GB
-area/chagos,claimants,MU
-area/chagos,line,unknown
+area/chagos,claimants,GB MU
+area/chagos,drawn,no
+area/chagos,places,no
 area/chagos,zone,no
 area/chagos,owner,-
-area/chagos,area_km2,0
 area/chile-peru-land-triangle,civilians,unknown
 area/chile-peru-land-triangle,holder,unknown
 area/chile-peru-land-triangle,claimants,CL PE
-area/chile-peru-land-triangle,line,unknown
+area/chile-peru-land-triangle,drawn,no
+area/chile-peru-land-triangle,places,no
 area/chile-peru-land-triangle,zone,no
 area/chile-peru-land-triangle,owner,-
-area/chile-peru-land-triangle,area_km2,0
 area/citrana-naktuka,civilians,yes
 area/citrana-naktuka,holder,TL
 area/citrana-naktuka,claimants,ID TL
-area/citrana-naktuka,line,no
+area/citrana-naktuka,drawn,no
+area/citrana-naktuka,places,no
 area/citrana-naktuka,zone,no
 area/citrana-naktuka,owner,-
-area/citrana-naktuka,area_km2,0
 area/conejo-island,civilians,no
 area/conejo-island,holder,HN
-area/conejo-island,claimants,SV
-area/conejo-island,line,unknown
+area/conejo-island,claimants,HN SV
+area/conejo-island,drawn,yes
+area/conejo-island,places,no
 area/conejo-island,zone,no
 area/conejo-island,owner,-
-area/conejo-island,area_km2,0
 area/congo-river-islands,civilians,unknown
 area/congo-river-islands,holder,unknown
 area/congo-river-islands,claimants,CD CG
-area/congo-river-islands,line,no
+area/congo-river-islands,drawn,no
+area/congo-river-islands,places,no
 area/congo-river-islands,zone,no
 area/congo-river-islands,owner,-
-area/congo-river-islands,area_km2,0
 area/crimea,civilians,yes
 area/crimea,holder,RU
-area/crimea,claimants,UA
-area/crimea,line,yes
+area/crimea,claimants,RU UA
+area/crimea,drawn,yes
+area/crimea,places,no
 area/crimea,zone,no
 area/crimea,owner,-
 area/crimea,act,UA 2026-03-16
 area/crimea,act,UA 2025-03-26
 area/crimea,act,UA 2024-06-26
 area/crimea,act,UA 2021-08-25
-area/crimea,area_km2,0
 area/crimea,rule,permit
 area/crimea,who,unknown
 area/crimea,in_force,unknown
@@ -549,97 +549,102 @@ area/crimea,unit,unknown
 area/crimea,people,unknown
 area/croatia-serbia-danube-pockets,civilians,unknown
 area/croatia-serbia-danube-pockets,holder,RS
-area/croatia-serbia-danube-pockets,claimants,HR
-area/croatia-serbia-danube-pockets,line,unknown
+area/croatia-serbia-danube-pockets,claimants,HR RS
+area/croatia-serbia-danube-pockets,drawn,yes
+area/croatia-serbia-danube-pockets,places,no
 area/croatia-serbia-danube-pockets,zone,no
 area/croatia-serbia-danube-pockets,owner,-
-area/croatia-serbia-danube-pockets,area_km2,0
 area/cyprus-buffer-zone,civilians,yes
 area/cyprus-buffer-zone,holder,unknown
 area/cyprus-buffer-zone,claimants,CY
-area/cyprus-buffer-zone,line,yes
+area/cyprus-buffer-zone,drawn,yes
+area/cyprus-buffer-zone,places,no
 area/cyprus-buffer-zone,zone,yes
 area/cyprus-buffer-zone,owner,-
 area/cyprus-buffer-zone,act,CY 2025-01-31
 area/cyprus-buffer-zone,act,CY 2026-07-15
 area/cyprus-buffer-zone,act,Northern_Cyprus 2025-12-30
 area/cyprus-buffer-zone,act,Northern_Cyprus 2026-04
-area/cyprus-buffer-zone,area_km2,0
 area/david-gareja,civilians,unknown
 area/david-gareja,holder,unknown
 area/david-gareja,claimants,AZ GE
-area/david-gareja,line,unknown
+area/david-gareja,drawn,no
+area/david-gareja,places,yes
 area/david-gareja,zone,no
 area/david-gareja,owner,-
-area/david-gareja,area_km2,0
 area/demchok,civilians,yes
 area/demchok,holder,IN
 area/demchok,claimants,CN IN
-area/demchok,line,yes
+area/demchok,drawn,yes
+area/demchok,places,no
 area/demchok,zone,no
 area/demchok,owner,-
 area/demchok,act,CN 2023-12-13
 area/demchok,act,CN 2026-10-13
 area/demchok,act,IN 2025-01-03
 area/demchok,act,IN 2026-10-13
-area/demchok,area_km2,0
 area/demchok-china,civilians,yes
 area/demchok-china,holder,CN
 area/demchok-china,claimants,CN IN
-area/demchok-china,line,yes
+area/demchok-china,drawn,yes
+area/demchok-china,places,no
 area/demchok-china,zone,no
 area/demchok-china,owner,-
 area/demchok-china,act,CN 2023-12-13
 area/demchok-china,act,CN 2026-10-13
 area/demchok-china,act,IN 2025-01-03
 area/demchok-china,act,IN 2026-10-13
-area/demchok-china,area_km2,0
 area/diego-garcia,civilians,no
 area/diego-garcia,holder,GB
-area/diego-garcia,claimants,MU
-area/diego-garcia,line,unknown
+area/diego-garcia,claimants,GB MU
+area/diego-garcia,drawn,no
+area/diego-garcia,places,no
 area/diego-garcia,zone,no
 area/diego-garcia,owner,-
-area/diego-garcia,area_km2,0
 area/doi-lang,civilians,unknown
 area/doi-lang,holder,TH
-area/doi-lang,claimants,MM
-area/doi-lang,line,unknown
+area/doi-lang,claimants,MM TH
+area/doi-lang,drawn,no
+area/doi-lang,places,no
 area/doi-lang,zone,no
 area/doi-lang,owner,-
-area/doi-lang,area_km2,0
 area/dokdo,civilians,no
 area/dokdo,holder,KR
-area/dokdo,claimants,JP
-area/dokdo,line,unknown
+area/dokdo,claimants,JP KR
+area/dokdo,drawn,yes
+area/dokdo,places,no
 area/dokdo,zone,no
 area/dokdo,owner,-
-area/dokdo,area_km2,0
-area/donetsk-occupied,civilians,unknown
-area/donetsk-occupied,holder,RU
-area/donetsk-occupied,claimants,UA
-area/donetsk-occupied,line,no
-area/donetsk-occupied,zone,no
-area/donetsk-occupied,owner,-
-area/donetsk-occupied,area_km2,0
+area/donetsk-oblast,civilians,yes
+area/donetsk-oblast,holder,split
+area/donetsk-oblast,claimants,RU UA
+area/donetsk-oblast,drawn,yes
+area/donetsk-oblast,places,no
+area/donetsk-oblast,zone,no
+area/donetsk-oblast,owner,-
+area/donetsk-oblast,act,RU 2022-09-30
+area/donetsk-oblast,act,RU 2025-02-27
+area/donetsk-oblast,act,UA 2025-10-01
+area/donetsk-oblast,act,UA 2026-08-15
 area/doumeira,civilians,unknown
 area/doumeira,holder,ER
-area/doumeira,claimants,DJ
-area/doumeira,line,unknown
+area/doumeira,claimants,DJ ER
+area/doumeira,drawn,yes
+area/doumeira,places,no
 area/doumeira,zone,no
 area/doumeira,owner,-
-area/doumeira,area_km2,0
 area/dragonja,civilians,yes
 area/dragonja,holder,unknown
 area/dragonja,claimants,unknown
-area/dragonja,line,unknown
+area/dragonja,drawn,no
+area/dragonja,places,no
 area/dragonja,zone,no
 area/dragonja,owner,-
-area/dragonja,area_km2,0
 area/durand-line,civilians,unknown
 area/durand-line,holder,unknown
 area/durand-line,claimants,AF
-area/durand-line,line,no
+area/durand-line,drawn,no
+area/durand-line,places,no
 area/durand-line,zone,no
 area/durand-line,owner,-
 area/durand-line,act,AF 2006-07-06
@@ -659,20 +664,20 @@ area/durand-line,act,AF 2024-02-16
 area/durand-line,act,AF 2024-12-28
 area/durand-line,act,AF 2025-10-19
 area/durand-line,act,AF 2026-03
-area/durand-line,area_km2,0
 area/east-jerusalem,civilians,yes
 area/east-jerusalem,holder,IL
-area/east-jerusalem,claimants,PS
-area/east-jerusalem,line,yes
+area/east-jerusalem,claimants,IL PS
+area/east-jerusalem,drawn,yes
+area/east-jerusalem,places,no
 area/east-jerusalem,zone,no
 area/east-jerusalem,owner,-
 area/east-jerusalem,act,PS 2025-11-18
 area/east-jerusalem,act,PS 2026-02-10
-area/east-jerusalem,area_km2,0
 area/eastern-ossetia-claim,civilians,yes
 area/eastern-ossetia-claim,holder,GE
-area/eastern-ossetia-claim,claimants,south-ossetia
-area/eastern-ossetia-claim,line,no
+area/eastern-ossetia-claim,claimants,GE south-ossetia
+area/eastern-ossetia-claim,drawn,no
+area/eastern-ossetia-claim,places,no
 area/eastern-ossetia-claim,zone,no
 area/eastern-ossetia-claim,owner,-
 area/eastern-ossetia-claim,act,south-ossetia 2009-07
@@ -693,11 +698,11 @@ area/eastern-ossetia-claim,act,south-ossetia 2023-12-06
 area/eastern-ossetia-claim,act,south-ossetia 2024-06-26
 area/eastern-ossetia-claim,act,south-ossetia 2025-11-12
 area/eastern-ossetia-claim,act,south-ossetia 2026-03-19
-area/eastern-ossetia-claim,area_km2,0
 area/essequibo,civilians,yes
 area/essequibo,holder,GY
-area/essequibo,claimants,VE
-area/essequibo,line,yes
+area/essequibo,claimants,GY VE
+area/essequibo,drawn,yes
+area/essequibo,places,no
 area/essequibo,zone,no
 area/essequibo,owner,-
 area/essequibo,act,VE 2000-05-23
@@ -737,38 +742,38 @@ area/essequibo,act,VE 2026-05-11
 area/essequibo,act,VE 2026-09
 area/essequibo,act,VE 2026-09-25
 area/essequibo,act,VE 2026-10-03
-area/essequibo,area_km2,0
 area/ivangorod,civilians,yes
 area/ivangorod,holder,RU
 area/ivangorod,claimants,EE RU
-area/ivangorod,line,yes
+area/ivangorod,drawn,yes
+area/ivangorod,places,no
 area/ivangorod,zone,no
 area/ivangorod,owner,-
 area/ivangorod,act,EE 2019-05-09
 area/ivangorod,act,EE 2019-11-19
 area/ivangorod,act,EE 2020-02-02
-area/ivangorod,area_km2,0
 area/petserimaa,civilians,yes
 area/petserimaa,holder,RU
 area/petserimaa,claimants,EE RU
-area/petserimaa,line,yes
+area/petserimaa,drawn,yes
+area/petserimaa,places,no
 area/petserimaa,zone,no
 area/petserimaa,owner,-
 area/petserimaa,act,EE 2019-05-09
 area/petserimaa,act,EE 2019-11-19
 area/petserimaa,act,EE 2020-02-02
-area/petserimaa,area_km2,0
 area/ethiopia-somalia-provisional-line,civilians,unknown
 area/ethiopia-somalia-provisional-line,holder,unknown
 area/ethiopia-somalia-provisional-line,claimants,ET SO
-area/ethiopia-somalia-provisional-line,line,no
+area/ethiopia-somalia-provisional-line,drawn,no
+area/ethiopia-somalia-provisional-line,places,no
 area/ethiopia-somalia-provisional-line,zone,no
 area/ethiopia-somalia-provisional-line,owner,-
-area/ethiopia-somalia-provisional-line,area_km2,0
 area/falkland-islands,civilians,yes
 area/falkland-islands,holder,GB
-area/falkland-islands,claimants,AR
-area/falkland-islands,line,unknown
+area/falkland-islands,claimants,AR GB
+area/falkland-islands,drawn,no
+area/falkland-islands,places,no
 area/falkland-islands,zone,no
 area/falkland-islands,owner,-
 area/falkland-islands,act,AR 2000-09-07
@@ -802,48 +807,48 @@ area/falkland-islands,act,AR 2024-01-03
 area/falkland-islands,act,AR 2025-01-03
 area/falkland-islands,act,AR 2025-09-24
 area/falkland-islands,act,AR 2026-01-03
-area/falkland-islands,area_km2,0
 area/fasht-ad-dibal-qitat-jaradah,civilians,no
 area/fasht-ad-dibal-qitat-jaradah,holder,unknown
 area/fasht-ad-dibal-qitat-jaradah,claimants,unknown
-area/fasht-ad-dibal-qitat-jaradah,line,unknown
+area/fasht-ad-dibal-qitat-jaradah,drawn,no
+area/fasht-ad-dibal-qitat-jaradah,places,no
 area/fasht-ad-dibal-qitat-jaradah,zone,no
 area/fasht-ad-dibal-qitat-jaradah,owner,-
-area/fasht-ad-dibal-qitat-jaradah,area_km2,0
 area/gaza-strip,civilians,yes
-area/gaza-strip,holder,unknown
-area/gaza-strip,claimants,unknown
-area/gaza-strip,line,unknown
+area/gaza-strip,holder,split
+area/gaza-strip,claimants,PS
+area/gaza-strip,drawn,no
+area/gaza-strip,places,no
 area/gaza-strip,zone,no
 area/gaza-strip,owner,-
-area/gaza-strip,area_km2,0
 area/gazakh-exclaves,civilians,no
 area/gazakh-exclaves,holder,AM
 area/gazakh-exclaves,claimants,AZ
-area/gazakh-exclaves,line,unknown
+area/gazakh-exclaves,drawn,yes
+area/gazakh-exclaves,places,no
 area/gazakh-exclaves,zone,no
 area/gazakh-exclaves,owner,-
-area/gazakh-exclaves,area_km2,0
 area/gazakh-four-villages,civilians,no
 area/gazakh-four-villages,holder,AZ
 area/gazakh-four-villages,claimants,unknown
-area/gazakh-four-villages,line,unknown
+area/gazakh-four-villages,drawn,no
+area/gazakh-four-villages,places,no
 area/gazakh-four-villages,zone,no
 area/gazakh-four-villages,owner,-
-area/gazakh-four-villages,area_km2,0
 area/ghajar,civilians,yes
 area/ghajar,holder,IL
-area/ghajar,claimants,LB
-area/ghajar,line,no
+area/ghajar,claimants,IL LB
+area/ghajar,drawn,yes
+area/ghajar,places,no
 area/ghajar,zone,no
 area/ghajar,owner,-
 area/ghajar,act,LB 2019-03
 area/ghajar,act,LB 2023-07-11
-area/ghajar,area_km2,0
 area/gibraltar,civilians,yes
 area/gibraltar,holder,GB
-area/gibraltar,claimants,ES
-area/gibraltar,line,unknown
+area/gibraltar,claimants,ES GB
+area/gibraltar,drawn,no
+area/gibraltar,places,no
 area/gibraltar,zone,no
 area/gibraltar,owner,-
 area/gibraltar,act,ES 2000-09-29
@@ -874,11 +879,11 @@ area/gibraltar,act,ES 2024-10-15
 area/gibraltar,act,ES 2025-06-17
 area/gibraltar,act,ES 2026-06-15
 area/gibraltar,act,ES 2026-07-14
-area/gibraltar,area_km2,0
 area/gilgit-baltistan,civilians,yes
 area/gilgit-baltistan,holder,PK
-area/gilgit-baltistan,claimants,IN
-area/gilgit-baltistan,line,yes
+area/gilgit-baltistan,claimants,IN PK
+area/gilgit-baltistan,drawn,yes
+area/gilgit-baltistan,places,no
 area/gilgit-baltistan,zone,no
 area/gilgit-baltistan,owner,-
 area/gilgit-baltistan,act,IN 2000-03-09
@@ -928,18 +933,18 @@ area/gilgit-baltistan,act,IN 2025-08-01
 area/gilgit-baltistan,act,IN 2026-05-26
 area/gilgit-baltistan,act,IN 2026-06-05
 area/gilgit-baltistan,act,IN 2026-10-01
-area/gilgit-baltistan,area_km2,0
 area/glorioso-islands,civilians,no
 area/glorioso-islands,holder,FR
-area/glorioso-islands,claimants,KM MG
-area/glorioso-islands,line,unknown
+area/glorioso-islands,claimants,FR KM MG
+area/glorioso-islands,drawn,yes
+area/glorioso-islands,places,no
 area/glorioso-islands,zone,no
 area/glorioso-islands,owner,-
-area/glorioso-islands,area_km2,0
 area/golan-heights,civilians,yes
 area/golan-heights,holder,IL
-area/golan-heights,claimants,SY
-area/golan-heights,line,yes
+area/golan-heights,claimants,IL SY
+area/golan-heights,drawn,yes
+area/golan-heights,places,no
 area/golan-heights,zone,no
 area/golan-heights,owner,-
 area/golan-heights,act,SY 2026-08-11
@@ -947,34 +952,34 @@ area/golan-heights,act,SY 2026-08-11
 area/golan-heights,act,SY 2025-05-26
 area/golan-heights,act,SY 2020
 area/golan-heights,act,SY 2019-03-22
-area/golan-heights,area_km2,0
 area/gornja-siga,civilians,no
 area/gornja-siga,holder,HR
 area/gornja-siga,claimants,none
-area/gornja-siga,line,yes
+area/gornja-siga,drawn,yes
+area/gornja-siga,places,no
 area/gornja-siga,zone,no
 area/gornja-siga,owner,-
-area/gornja-siga,area_km2,0
 area/guantanamo-bay,civilians,yes
 area/guantanamo-bay,holder,US
 area/guantanamo-bay,claimants,unknown
-area/guantanamo-bay,line,yes
+area/guantanamo-bay,drawn,yes
+area/guantanamo-bay,places,no
 area/guantanamo-bay,zone,no
-area/guantanamo-bay,owner,another_state
+area/guantanamo-bay,owner,CU
 area/guantanamo-bay,act,CU 2024-01-13
 area/guantanamo-bay,act,CU 2025-01-29
-area/guantanamo-bay,area_km2,0
 area/guinea-liberia-makona,civilians,unknown
 area/guinea-liberia-makona,holder,unknown
 area/guinea-liberia-makona,claimants,GN LR
-area/guinea-liberia-makona,line,unknown
+area/guinea-liberia-makona,drawn,no
+area/guinea-liberia-makona,places,no
 area/guinea-liberia-makona,zone,no
 area/guinea-liberia-makona,owner,-
-area/guinea-liberia-makona,area_km2,0
 area/halaib-triangle,civilians,yes
 area/halaib-triangle,holder,EG
-area/halaib-triangle,claimants,SD
-area/halaib-triangle,line,yes
+area/halaib-triangle,claimants,EG SD
+area/halaib-triangle,drawn,yes
+area/halaib-triangle,places,no
 area/halaib-triangle,zone,no
 area/halaib-triangle,owner,-
 area/halaib-triangle,act,SD 2000-03-07
@@ -1009,27 +1014,27 @@ area/halaib-triangle,act,SD 2023-01-04
 area/halaib-triangle,act,SD 2024-01-03
 area/halaib-triangle,act,SD 2025-01-06
 area/halaib-triangle,act,SD 2026-01-05
-area/halaib-triangle,area_km2,0
 area/hans-island,civilians,no
 area/hans-island,holder,split
 area/hans-island,claimants,unknown
-area/hans-island,line,unknown
+area/hans-island,drawn,no
+area/hans-island,places,no
 area/hans-island,zone,no
 area/hans-island,owner,-
-area/hans-island,area_km2,0
 area/hatay,civilians,yes
 area/hatay,holder,TR
-area/hatay,claimants,SY
-area/hatay,line,yes
+area/hatay,claimants,SY TR
+area/hatay,drawn,yes
+area/hatay,places,no
 area/hatay,zone,no
 area/hatay,owner,-
 area/hatay,act,SY 2018-08-27
 area/hatay,act,SY 2021-11-29
-area/hatay,area_km2,0
 area/heglig,civilians,yes
 area/heglig,holder,SD
 area/heglig,claimants,SD SS
-area/heglig,line,no
+area/heglig,drawn,no
+area/heglig,places,no
 area/heglig,zone,no
 area/heglig,owner,-
 area/heglig,act,SS 2012-04-14
@@ -1042,43 +1047,43 @@ area/heglig,act,SS 2012-05-11
 area/heglig,act,SD 2012-05-15
 area/heglig,act,SS 2012-06-27
 area/heglig,act,SS 2012-10-24
-area/heglig,area_km2,0
 area/ilemi-triangle,civilians,yes
 area/ilemi-triangle,holder,KE
-area/ilemi-triangle,claimants,SS
-area/ilemi-triangle,line,yes
+area/ilemi-triangle,claimants,KE SS
+area/ilemi-triangle,drawn,yes
+area/ilemi-triangle,places,no
 area/ilemi-triangle,zone,no
 area/ilemi-triangle,owner,-
 area/ilemi-triangle,act,SS 2011
 area/ilemi-triangle,act,SS 2011-07-09
 area/ilemi-triangle,act,SS 2023-11
 area/ilemi-triangle,act,SS 2026-08-27
-area/ilemi-triangle,area_km2,0
 area/imia-kardak,civilians,no
 area/imia-kardak,holder,unknown
 area/imia-kardak,claimants,GR TR
-area/imia-kardak,line,unknown
+area/imia-kardak,drawn,yes
+area/imia-kardak,places,no
 area/imia-kardak,zone,no
 area/imia-kardak,owner,-
-area/imia-kardak,area_km2,0
 area/india-bangladesh-enclaves,civilians,yes
 area/india-bangladesh-enclaves,holder,split
 area/india-bangladesh-enclaves,claimants,unknown
-area/india-bangladesh-enclaves,line,unknown
+area/india-bangladesh-enclaves,drawn,no
+area/india-bangladesh-enclaves,places,no
 area/india-bangladesh-enclaves,zone,no
 area/india-bangladesh-enclaves,owner,-
-area/india-bangladesh-enclaves,area_km2,0
 area/india-china-middle-sector,civilians,unknown
 area/india-china-middle-sector,holder,IN
-area/india-china-middle-sector,claimants,CN
-area/india-china-middle-sector,line,unknown
+area/india-china-middle-sector,claimants,CN IN
+area/india-china-middle-sector,drawn,yes
+area/india-china-middle-sector,places,no
 area/india-china-middle-sector,zone,no
 area/india-china-middle-sector,owner,-
-area/india-china-middle-sector,area_km2,0
 area/indian-jammu-kashmir-ladakh,civilians,yes
 area/indian-jammu-kashmir-ladakh,holder,IN
-area/indian-jammu-kashmir-ladakh,claimants,PK
-area/indian-jammu-kashmir-ladakh,line,yes
+area/indian-jammu-kashmir-ladakh,claimants,IN PK
+area/indian-jammu-kashmir-ladakh,drawn,yes
+area/indian-jammu-kashmir-ladakh,places,no
 area/indian-jammu-kashmir-ladakh,zone,no
 area/indian-jammu-kashmir-ladakh,owner,-
 area/indian-jammu-kashmir-ladakh,act,PK 2000-12-04
@@ -1111,91 +1116,91 @@ area/indian-jammu-kashmir-ladakh,act,PK 2024-02-05
 area/indian-jammu-kashmir-ladakh,act,PK 2025-08-05
 area/indian-jammu-kashmir-ladakh,act,PK 2026-02-05
 area/indian-jammu-kashmir-ladakh,act,PK 2026-09-25
-area/indian-jammu-kashmir-ladakh,area_km2,0
 area/isla-brasilera,civilians,no
 area/isla-brasilera,holder,BR
-area/isla-brasilera,claimants,UY
-area/isla-brasilera,line,unknown
+area/isla-brasilera,claimants,BR UY
+area/isla-brasilera,drawn,yes
+area/isla-brasilera,places,no
 area/isla-brasilera,zone,no
 area/isla-brasilera,owner,-
-area/isla-brasilera,area_km2,0
 area/isla-portillos,civilians,unknown
 area/isla-portillos,holder,unknown
 area/isla-portillos,claimants,unknown
-area/isla-portillos,line,unknown
+area/isla-portillos,drawn,no
+area/isla-portillos,places,no
 area/isla-portillos,zone,no
 area/isla-portillos,owner,-
-area/isla-portillos,area_km2,0
 area/isla-santa-rosa,civilians,yes
 area/isla-santa-rosa,holder,PE
-area/isla-santa-rosa,claimants,CO
-area/isla-santa-rosa,line,no
+area/isla-santa-rosa,claimants,CO PE
+area/isla-santa-rosa,drawn,no
+area/isla-santa-rosa,places,no
 area/isla-santa-rosa,zone,no
 area/isla-santa-rosa,owner,-
-area/isla-santa-rosa,area_km2,0
 area/isla-suarez,civilians,unknown
 area/isla-suarez,holder,BO
-area/isla-suarez,claimants,BR
-area/isla-suarez,line,unknown
+area/isla-suarez,claimants,BO BR
+area/isla-suarez,drawn,yes
+area/isla-suarez,places,no
 area/isla-suarez,zone,no
 area/isla-suarez,owner,-
-area/isla-suarez,area_km2,0
 area/islas-chafarinas,civilians,no
 area/islas-chafarinas,holder,ES
-area/islas-chafarinas,claimants,MA
-area/islas-chafarinas,line,unknown
+area/islas-chafarinas,claimants,ES MA
+area/islas-chafarinas,drawn,yes
+area/islas-chafarinas,places,no
 area/islas-chafarinas,zone,no
 area/islas-chafarinas,owner,-
-area/islas-chafarinas,area_km2,0
 area/israeli-held-southern-syria,civilians,unknown
 area/israeli-held-southern-syria,holder,IL
-area/israeli-held-southern-syria,claimants,SY
-area/israeli-held-southern-syria,line,no
+area/israeli-held-southern-syria,claimants,IL SY
+area/israeli-held-southern-syria,drawn,no
+area/israeli-held-southern-syria,places,no
 area/israeli-held-southern-syria,zone,no
 area/israeli-held-southern-syria,owner,-
-area/israeli-held-southern-syria,area_km2,0
 area/israeli-posts-south-lebanon,civilians,yes
 area/israeli-posts-south-lebanon,holder,IL
-area/israeli-posts-south-lebanon,claimants,LB
-area/israeli-posts-south-lebanon,line,no
+area/israeli-posts-south-lebanon,claimants,IL LB
+area/israeli-posts-south-lebanon,drawn,no
+area/israeli-posts-south-lebanon,places,no
 area/israeli-posts-south-lebanon,zone,no
 area/israeli-posts-south-lebanon,owner,-
-area/israeli-posts-south-lebanon,area_km2,0
 area/junagadh,civilians,yes
 area/junagadh,holder,IN
-area/junagadh,claimants,PK
-area/junagadh,line,yes
+area/junagadh,claimants,IN PK
+area/junagadh,drawn,yes
+area/junagadh,places,no
 area/junagadh,zone,no
 area/junagadh,owner,-
 area/junagadh,act,PK 2015-11-26
 area/junagadh,act,PK 2020-08-04
 area/junagadh,act,PK 2020-08-20
 area/junagadh,act,PK 2024-09-05
-area/junagadh,area_km2,0
 area/kafia-kingi,civilians,yes
 area/kafia-kingi,holder,SD
-area/kafia-kingi,claimants,SS
-area/kafia-kingi,line,yes
+area/kafia-kingi,claimants,SD SS
+area/kafia-kingi,drawn,yes
+area/kafia-kingi,places,no
 area/kafia-kingi,zone,no
 area/kafia-kingi,owner,-
 area/kafia-kingi,act,SD 2020-11-03
 area/kafia-kingi,act,SD 2021-10-19
 area/kafia-kingi,act,SS 2020-11-03
 area/kafia-kingi,act,SS 2021-10-19
-area/kafia-kingi,area_km2,0
 area/kalapani,civilians,yes
 area/kalapani,holder,IN
-area/kalapani,claimants,NP
-area/kalapani,line,yes
+area/kalapani,claimants,IN NP
+area/kalapani,drawn,yes
+area/kalapani,places,no
 area/kalapani,zone,no
 area/kalapani,owner,-
 area/kalapani,act,NP 2025-08-20
 area/kalapani,act,NP 2026-05-03
-area/kalapani,area_km2,0
 area/kangwane-ingwavuma,civilians,yes
 area/kangwane-ingwavuma,holder,ZA
-area/kangwane-ingwavuma,claimants,SZ
-area/kangwane-ingwavuma,line,no
+area/kangwane-ingwavuma,claimants,SZ ZA
+area/kangwane-ingwavuma,drawn,no
+area/kangwane-ingwavuma,places,no
 area/kangwane-ingwavuma,zone,no
 area/kangwane-ingwavuma,owner,-
 area/kangwane-ingwavuma,act,SZ 2003
@@ -1203,71 +1208,74 @@ area/kangwane-ingwavuma,act,SZ 2003-06-16
 area/kangwane-ingwavuma,act,SZ 2013
 area/kangwane-ingwavuma,act,SZ 2017-03
 area/kangwane-ingwavuma,act,SZ 2025-05-19
-area/kangwane-ingwavuma,area_km2,0
 area/karki,civilians,yes
 area/karki,holder,AM
 area/karki,claimants,AZ
-area/karki,line,yes
+area/karki,drawn,yes
+area/karki,places,no
 area/karki,zone,no
 area/karki,owner,-
 area/karki,act,AZ 2022-05-10
 area/karki,act,AZ 2025-11-07
-area/karki,area_km2,0
-area/kherson-occupied,civilians,yes
-area/kherson-occupied,holder,RU
-area/kherson-occupied,claimants,UA
-area/kherson-occupied,line,no
-area/kherson-occupied,zone,no
-area/kherson-occupied,owner,-
-area/kherson-occupied,area_km2,0
+area/kherson-oblast,civilians,yes
+area/kherson-oblast,holder,split
+area/kherson-oblast,claimants,RU UA
+area/kherson-oblast,drawn,yes
+area/kherson-oblast,places,no
+area/kherson-oblast,zone,no
+area/kherson-oblast,owner,-
+area/kherson-oblast,act,RU 2022-09-30
+area/kherson-oblast,act,RU 2025-02-27
+area/kherson-oblast,act,UA 2025-10-01
+area/kherson-oblast,act,UA 2026-08-15
 area/kinmen-matsu,civilians,yes
 area/kinmen-matsu,holder,TW
-area/kinmen-matsu,claimants,CN
-area/kinmen-matsu,line,yes
+area/kinmen-matsu,claimants,CN TW
+area/kinmen-matsu,drawn,yes
+area/kinmen-matsu,places,no
 area/kinmen-matsu,zone,no
 area/kinmen-matsu,owner,-
 area/kinmen-matsu,act,CN 2025-09-24
 area/kinmen-matsu,act,CN 2026-08-05
-area/kinmen-matsu,area_km2,0
 area/klek-skolj,civilians,no
 area/klek-skolj,holder,HR
-area/klek-skolj,claimants,BA
-area/klek-skolj,line,unknown
+area/klek-skolj,claimants,BA HR
+area/klek-skolj,drawn,yes
+area/klek-skolj,places,no
 area/klek-skolj,zone,no
 area/klek-skolj,owner,-
-area/klek-skolj,area_km2,0
 area/koalou,civilians,yes
 area/koalou,holder,none
 area/koalou,claimants,BF BJ
-area/koalou,line,yes
+area/koalou,drawn,yes
+area/koalou,places,no
 area/koalou,zone,yes
 area/koalou,owner,-
-area/koalou,area_km2,0
 area/kokkina,civilians,no
 area/kokkina,holder,northern-cyprus
-area/kokkina,claimants,CY
-area/kokkina,line,unknown
+area/kokkina,claimants,CY northern-cyprus
+area/kokkina,drawn,no
+area/kokkina,places,no
 area/kokkina,zone,no
 area/kokkina,owner,-
-area/kokkina,area_km2,0
 area/korean-dmz,civilians,yes
 area/korean-dmz,holder,unknown
 area/korean-dmz,claimants,KP KR
-area/korean-dmz,line,yes
+area/korean-dmz,drawn,yes
+area/korean-dmz,places,no
 area/korean-dmz,zone,yes
 area/korean-dmz,owner,-
 area/korean-dmz,act,KR 2024-08-02
 area/korean-dmz,act,KR 2026-03-02
-area/korean-dmz,area_km2,0
 area/kosovo,civilians,yes
 area/kosovo,holder,XK
-area/kosovo,claimants,RS
-area/kosovo,line,yes
+area/kosovo,claimants,RS XK
+area/kosovo,drawn,yes
+area/kosovo,places,no
 area/kosovo,zone,no
 area/kosovo,owner,-
 area/kosovo,act,RS 2024-06-28
 area/kosovo,act,RS 2026-10-21
-area/kosovo,area_km2,0
 area/kosovo,rule,permit
 area/kosovo,who,unknown
 area/kosovo,in_force,unknown
@@ -1277,35 +1285,36 @@ area/kosovo,people,unknown
 area/kosovo-montenegro-border,civilians,unknown
 area/kosovo-montenegro-border,holder,unknown
 area/kosovo-montenegro-border,claimants,unknown
-area/kosovo-montenegro-border,line,unknown
+area/kosovo-montenegro-border,drawn,no
+area/kosovo-montenegro-border,places,no
 area/kosovo-montenegro-border,zone,no
 area/kosovo-montenegro-border,owner,-
-area/kosovo-montenegro-border,area_km2,0
 area/kostajnica-island,civilians,unknown
 area/kostajnica-island,holder,HR
-area/kostajnica-island,claimants,BA
-area/kostajnica-island,line,unknown
+area/kostajnica-island,claimants,BA HR
+area/kostajnica-island,drawn,no
+area/kostajnica-island,places,no
 area/kostajnica-island,zone,no
 area/kostajnica-island,owner,-
-area/kostajnica-island,area_km2,0
 area/kpeaba,civilians,yes
 area/kpeaba,holder,CI
-area/kpeaba,claimants,GN
-area/kpeaba,line,no
+area/kpeaba,claimants,CI GN
+area/kpeaba,drawn,no
+area/kpeaba,places,no
 area/kpeaba,zone,no
 area/kpeaba,owner,-
-area/kpeaba,area_km2,0
 area/kula-kangri,civilians,unknown
 area/kula-kangri,holder,unknown
 area/kula-kangri,claimants,unknown
-area/kula-kangri,line,no
+area/kula-kangri,drawn,no
+area/kula-kangri,places,no
 area/kula-kangri,zone,no
 area/kula-kangri,owner,-
-area/kula-kangri,area_km2,0
 area/kuril-islands,civilians,yes
 area/kuril-islands,holder,RU
-area/kuril-islands,claimants,JP
-area/kuril-islands,line,yes
+area/kuril-islands,claimants,JP RU
+area/kuril-islands,drawn,yes
+area/kuril-islands,places,no
 area/kuril-islands,zone,no
 area/kuril-islands,owner,-
 area/kuril-islands,act,JP 2000-04-11
@@ -1340,14 +1349,13 @@ area/kuril-islands,act,JP 2026-02-07
 area/kuril-islands,act,JP 2026-03-04
 area/kuril-islands,act,JP 2026-07-01
 area/kuril-islands,act,JP 2026-08-14
-area/kuril-islands,area_km2,0
 area/kwajalein-leased-islands,civilians,yes
 area/kwajalein-leased-islands,holder,US
 area/kwajalein-leased-islands,claimants,unknown
-area/kwajalein-leased-islands,line,yes
+area/kwajalein-leased-islands,drawn,yes
+area/kwajalein-leased-islands,places,no
 area/kwajalein-leased-islands,zone,no
-area/kwajalein-leased-islands,owner,another_state
-area/kwajalein-leased-islands,area_km2,0
+area/kwajalein-leased-islands,owner,MH
 area/kwajalein-leased-islands,rule,permit
 area/kwajalein-leased-islands,who,unknown
 area/kwajalein-leased-islands,in_force,yes
@@ -1357,126 +1365,131 @@ area/kwajalein-leased-islands,people,unknown
 area/kyrgyz-tajik-border,civilians,yes
 area/kyrgyz-tajik-border,holder,unknown
 area/kyrgyz-tajik-border,claimants,unknown
-area/kyrgyz-tajik-border,line,unknown
+area/kyrgyz-tajik-border,drawn,no
+area/kyrgyz-tajik-border,places,no
 area/kyrgyz-tajik-border,zone,no
 area/kyrgyz-tajik-border,owner,-
-area/kyrgyz-tajik-border,area_km2,0
 area/kyrgyz-uzbek-border,civilians,unknown
 area/kyrgyz-uzbek-border,holder,unknown
 area/kyrgyz-uzbek-border,claimants,unknown
-area/kyrgyz-uzbek-border,line,unknown
+area/kyrgyz-uzbek-border,drawn,no
+area/kyrgyz-uzbek-border,places,no
 area/kyrgyz-uzbek-border,zone,no
 area/kyrgyz-uzbek-border,owner,-
-area/kyrgyz-uzbek-border,area_km2,0
 area/la-guera,civilians,unknown
 area/la-guera,holder,MR
 area/la-guera,claimants,MA
-area/la-guera,line,unknown
+area/la-guera,drawn,yes
+area/la-guera,places,no
 area/la-guera,zone,no
 area/la-guera,owner,-
-area/la-guera,area_km2,0
 area/ladakh-lac-buffer-zones,civilians,no
 area/ladakh-lac-buffer-zones,holder,unknown
 area/ladakh-lac-buffer-zones,claimants,CN IN
-area/ladakh-lac-buffer-zones,line,unknown
+area/ladakh-lac-buffer-zones,drawn,no
+area/ladakh-lac-buffer-zones,places,no
 area/ladakh-lac-buffer-zones,zone,yes
 area/ladakh-lac-buffer-zones,owner,-
-area/ladakh-lac-buffer-zones,area_km2,0
 area/lake-constance,civilians,unknown
 area/lake-constance,holder,unknown
 area/lake-constance,claimants,unknown
-area/lake-constance,line,no
+area/lake-constance,drawn,no
+area/lake-constance,places,no
 area/lake-constance,zone,no
 area/lake-constance,owner,-
-area/lake-constance,area_km2,0
 area/lake-nyasa-islands,civilians,unknown
 area/lake-nyasa-islands,holder,MW
-area/lake-nyasa-islands,claimants,TZ
-area/lake-nyasa-islands,line,unknown
+area/lake-nyasa-islands,claimants,MW TZ
+area/lake-nyasa-islands,drawn,yes
+area/lake-nyasa-islands,places,no
 area/lake-nyasa-islands,zone,no
 area/lake-nyasa-islands,owner,-
-area/lake-nyasa-islands,area_km2,0
 area/lawa-headwaters,civilians,yes
 area/lawa-headwaters,holder,FR
 area/lawa-headwaters,claimants,FR SR
-area/lawa-headwaters,line,yes
+area/lawa-headwaters,drawn,yes
+area/lawa-headwaters,places,no
 area/lawa-headwaters,zone,no
 area/lawa-headwaters,owner,-
-area/lawa-headwaters,area_km2,0
 area/lebanon-syria-undelimited,civilians,unknown
 area/lebanon-syria-undelimited,holder,unknown
 area/lebanon-syria-undelimited,claimants,LB SY
-area/lebanon-syria-undelimited,line,no
+area/lebanon-syria-undelimited,drawn,no
+area/lebanon-syria-undelimited,places,no
 area/lebanon-syria-undelimited,zone,no
 area/lebanon-syria-undelimited,owner,-
-area/lebanon-syria-undelimited,area_km2,0
 area/libya-algeria-claim,civilians,unknown
 area/libya-algeria-claim,holder,unknown
 area/libya-algeria-claim,claimants,LY
-area/libya-algeria-claim,line,unknown
+area/libya-algeria-claim,drawn,no
+area/libya-algeria-claim,places,no
 area/libya-algeria-claim,zone,no
 area/libya-algeria-claim,owner,-
-area/libya-algeria-claim,area_km2,0
 area/libya-niger-tummo,civilians,unknown
 area/libya-niger-tummo,holder,unknown
 area/libya-niger-tummo,claimants,LY
-area/libya-niger-tummo,line,unknown
+area/libya-niger-tummo,drawn,no
+area/libya-niger-tummo,places,no
 area/libya-niger-tummo,zone,no
 area/libya-niger-tummo,owner,-
-area/libya-niger-tummo,area_km2,0
 area/logoba-moyo,civilians,unknown
 area/logoba-moyo,holder,unknown
 area/logoba-moyo,claimants,SS UG
-area/logoba-moyo,line,unknown
+area/logoba-moyo,drawn,no
+area/logoba-moyo,places,no
 area/logoba-moyo,zone,no
 area/logoba-moyo,owner,-
-area/logoba-moyo,area_km2,0
-area/luhansk-occupied,civilians,yes
-area/luhansk-occupied,holder,RU
-area/luhansk-occupied,claimants,UA
-area/luhansk-occupied,line,no
-area/luhansk-occupied,zone,no
-area/luhansk-occupied,owner,-
-area/luhansk-occupied,area_km2,0
+area/luhansk-oblast,civilians,yes
+area/luhansk-oblast,holder,split
+area/luhansk-oblast,claimants,RU UA
+area/luhansk-oblast,drawn,yes
+area/luhansk-oblast,places,no
+area/luhansk-oblast,zone,no
+area/luhansk-oblast,owner,-
+area/luhansk-oblast,act,RU 2022-09-30
+area/luhansk-oblast,act,RU 2025-02-27
+area/luhansk-oblast,act,UA 2025-10-01
+area/luhansk-oblast,act,UA 2026-08-15
 area/lunkinda-pweto,civilians,unknown
 area/lunkinda-pweto,holder,CD
-area/lunkinda-pweto,claimants,ZM
-area/lunkinda-pweto,line,unknown
+area/lunkinda-pweto,claimants,CD ZM
+area/lunkinda-pweto,drawn,no
+area/lunkinda-pweto,places,no
 area/lunkinda-pweto,zone,no
 area/lunkinda-pweto,owner,-
-area/lunkinda-pweto,area_km2,0
 area/machias-seal-island,civilians,no
 area/machias-seal-island,holder,CA
-area/machias-seal-island,claimants,US
-area/machias-seal-island,line,unknown
+area/machias-seal-island,claimants,CA US
+area/machias-seal-island,drawn,yes
+area/machias-seal-island,places,no
 area/machias-seal-island,zone,no
 area/machias-seal-island,owner,-
-area/machias-seal-island,area_km2,0
 area/margherita-peak,civilians,unknown
 area/margherita-peak,holder,unknown
 area/margherita-peak,claimants,CD UG
-area/margherita-peak,line,unknown
+area/margherita-peak,drawn,no
+area/margherita-peak,places,no
 area/margherita-peak,zone,no
 area/margherita-peak,owner,-
-area/margherita-peak,area_km2,0
 area/marie-byrd-land,civilians,unknown
 area/marie-byrd-land,holder,none
 area/marie-byrd-land,claimants,none
-area/marie-byrd-land,line,unknown
+area/marie-byrd-land,drawn,no
+area/marie-byrd-land,places,no
 area/marie-byrd-land,zone,no
 area/marie-byrd-land,owner,-
-area/marie-byrd-land,area_km2,0
 area/matthew-hunter,civilians,no
 area/matthew-hunter,holder,unknown
 area/matthew-hunter,claimants,FR VU
-area/matthew-hunter,line,unknown
+area/matthew-hunter,drawn,yes
+area/matthew-hunter,places,no
 area/matthew-hunter,zone,no
 area/matthew-hunter,owner,-
-area/matthew-hunter,area_km2,0
 area/mayotte,civilians,yes
 area/mayotte,holder,FR
-area/mayotte,claimants,KM
-area/mayotte,line,unknown
+area/mayotte,claimants,FR KM
+area/mayotte,drawn,no
+area/mayotte,places,no
 area/mayotte,zone,no
 area/mayotte,owner,-
 area/mayotte,act,KM 2000-09-21
@@ -1506,32 +1519,32 @@ area/mayotte,act,KM 2023-09-20
 area/mayotte,act,KM 2024-09-26
 area/mayotte,act,KM 2025-09-24
 area/mayotte,act,KM 2026-09-24
-area/mayotte,area_km2,0
 area/mazraat-deir-al-ashayer,civilians,yes
 area/mazraat-deir-al-ashayer,holder,LB
-area/mazraat-deir-al-ashayer,claimants,SY
-area/mazraat-deir-al-ashayer,line,no
+area/mazraat-deir-al-ashayer,claimants,LB SY
+area/mazraat-deir-al-ashayer,drawn,no
+area/mazraat-deir-al-ashayer,places,no
 area/mazraat-deir-al-ashayer,zone,no
 area/mazraat-deir-al-ashayer,owner,-
-area/mazraat-deir-al-ashayer,area_km2,0
 area/mbanie,civilians,no
 area/mbanie,holder,unknown
 area/mbanie,claimants,GA GQ
-area/mbanie,line,unknown
+area/mbanie,drawn,no
+area/mbanie,places,no
 area/mbanie,zone,no
 area/mbanie,owner,-
-area/mbanie,area_km2,0
 area/mekong-islands,civilians,unknown
 area/mekong-islands,holder,unknown
 area/mekong-islands,claimants,LA TH
-area/mekong-islands,line,unknown
+area/mekong-islands,drawn,no
+area/mekong-islands,places,no
 area/mekong-islands,zone,no
 area/mekong-islands,owner,-
-area/mekong-islands,area_km2,0
 area/melilla,civilians,yes
 area/melilla,holder,ES
-area/melilla,claimants,MA
-area/melilla,line,yes
+area/melilla,claimants,ES MA
+area/melilla,drawn,yes
+area/melilla,places,no
 area/melilla,zone,no
 area/melilla,owner,-
 area/melilla,act,MA 2006-01
@@ -1545,35 +1558,35 @@ area/melilla,act,MA 2010-08-07
 area/melilla,act,MA 2012-06-20
 area/melilla,act,MA 2020-12
 area/melilla,act,MA 2022-09-09
-area/melilla,area_km2,0
 area/migingo,civilians,yes
 area/migingo,holder,none
 area/migingo,claimants,KE UG
-area/migingo,line,yes
+area/migingo,drawn,yes
+area/migingo,places,no
 area/migingo,zone,no
 area/migingo,owner,-
 area/migingo,act,KE 2025-12-17
 area/migingo,act,KE 2025-12
 area/migingo,act,KE 2017-07-12
-area/migingo,area_km2,0
 area/minerva-reefs,civilians,no
 area/minerva-reefs,holder,unknown
 area/minerva-reefs,claimants,FJ TO
-area/minerva-reefs,line,unknown
+area/minerva-reefs,drawn,yes
+area/minerva-reefs,places,no
 area/minerva-reefs,zone,no
 area/minerva-reefs,owner,-
-area/minerva-reefs,area_km2,0
 area/moldauhafen,civilians,unknown
 area/moldauhafen,holder,DE
 area/moldauhafen,claimants,unknown
-area/moldauhafen,line,unknown
+area/moldauhafen,drawn,no
+area/moldauhafen,places,no
 area/moldauhafen,zone,no
 area/moldauhafen,owner,-
-area/moldauhafen,area_km2,0
 area/moldovan-held-left-bank,civilians,yes
 area/moldovan-held-left-bank,holder,MD
-area/moldovan-held-left-bank,claimants,transnistria
-area/moldovan-held-left-bank,line,yes
+area/moldovan-held-left-bank,claimants,MD transnistria
+area/moldovan-held-left-bank,drawn,yes
+area/moldovan-held-left-bank,places,no
 area/moldovan-held-left-bank,zone,no
 area/moldovan-held-left-bank,owner,-
 area/moldovan-held-left-bank,act,transnistria 2002-07-17
@@ -1592,54 +1605,54 @@ area/moldovan-held-left-bank,act,transnistria 2023-04-26
 area/moldovan-held-left-bank,act,transnistria 2024-12-28
 area/moldovan-held-left-bank,act,transnistria 2025-06-26
 area/moldovan-held-left-bank,act,transnistria 2025-12-30
-area/moldovan-held-left-bank,area_km2,0
 area/mont-blanc-summit,civilians,unknown
 area/mont-blanc-summit,holder,unknown
 area/mont-blanc-summit,claimants,FR IT
-area/mont-blanc-summit,line,unknown
+area/mont-blanc-summit,drawn,yes
+area/mont-blanc-summit,places,no
 area/mont-blanc-summit,zone,no
 area/mont-blanc-summit,owner,-
-area/mont-blanc-summit,area_km2,0
 area/moselle-condominium,civilians,no
 area/moselle-condominium,holder,unknown
 area/moselle-condominium,claimants,unknown
-area/moselle-condominium,line,unknown
+area/moselle-condominium,drawn,no
+area/moselle-condominium,places,no
 area/moselle-condominium,zone,yes
 area/moselle-condominium,owner,-
-area/moselle-condominium,area_km2,0
 area/nagorno-karabakh,civilians,unknown
 area/nagorno-karabakh,holder,AZ
 area/nagorno-karabakh,claimants,unknown
-area/nagorno-karabakh,line,unknown
+area/nagorno-karabakh,drawn,no
+area/nagorno-karabakh,places,no
 area/nagorno-karabakh,zone,no
 area/nagorno-karabakh,owner,-
-area/nagorno-karabakh,area_km2,0
 area/navassa,civilians,no
 area/navassa,holder,US
-area/navassa,claimants,HT
-area/navassa,line,unknown
+area/navassa,claimants,HT US
+area/navassa,drawn,yes
+area/navassa,places,no
 area/navassa,zone,no
 area/navassa,owner,-
-area/navassa,area_km2,0
 area/nepal-china-humla,civilians,unknown
 area/nepal-china-humla,holder,unknown
 area/nepal-china-humla,claimants,CN NP
-area/nepal-china-humla,line,unknown
+area/nepal-china-humla,drawn,no
+area/nepal-china-humla,places,no
 area/nepal-china-humla,zone,no
 area/nepal-china-humla,owner,-
-area/nepal-china-humla,area_km2,0
 area/noktundo,civilians,unknown
 area/noktundo,holder,RU
-area/noktundo,claimants,KR
-area/noktundo,line,unknown
+area/noktundo,claimants,KR RU
+area/noktundo,drawn,no
+area/noktundo,places,no
 area/noktundo,zone,no
 area/noktundo,owner,-
 area/noktundo,act,KR 1990
-area/noktundo,area_km2,0
 area/north-korea-claimed-by-rok,civilians,yes
 area/north-korea-claimed-by-rok,holder,KP
-area/north-korea-claimed-by-rok,claimants,KR
-area/north-korea-claimed-by-rok,line,unknown
+area/north-korea-claimed-by-rok,claimants,KP KR
+area/north-korea-claimed-by-rok,drawn,no
+area/north-korea-claimed-by-rok,places,no
 area/north-korea-claimed-by-rok,zone,no
 area/north-korea-claimed-by-rok,owner,-
 area/north-korea-claimed-by-rok,act,KR 2005-03-10
@@ -1651,18 +1664,17 @@ area/north-korea-claimed-by-rok,act,KR 2015-05-18
 area/north-korea-claimed-by-rok,act,KR 2015-08-19
 area/north-korea-claimed-by-rok,act,KR 2023-06-07
 area/north-korea-claimed-by-rok,act,KR 2026-03-02
-area/north-korea-claimed-by-rok,area_km2,0
 area/northern-cyprus,civilians,yes
 area/northern-cyprus,holder,northern-cyprus
-area/northern-cyprus,claimants,CY
-area/northern-cyprus,line,yes
+area/northern-cyprus,claimants,CY northern-cyprus
+area/northern-cyprus,drawn,yes
+area/northern-cyprus,places,no
 area/northern-cyprus,zone,no
 area/northern-cyprus,owner,-
 area/northern-cyprus,act,CY 2025-01-31
 area/northern-cyprus,act,CY 2025-07-22
 area/northern-cyprus,act,CY 2026-07-15
 area/northern-cyprus,act,CY 2026-09-29
-area/northern-cyprus,area_km2,0
 area/northern-cyprus,rule,permit
 area/northern-cyprus,who,unknown
 area/northern-cyprus,in_force,unknown
@@ -1672,21 +1684,22 @@ area/northern-cyprus,people,unknown
 area/ntem-island,civilians,unknown
 area/ntem-island,holder,unknown
 area/ntem-island,claimants,CM GQ
-area/ntem-island,line,unknown
+area/ntem-island,drawn,no
+area/ntem-island,places,no
 area/ntem-island,zone,no
 area/ntem-island,owner,-
-area/ntem-island,area_km2,0
 area/okpara-villages,civilians,yes
 area/okpara-villages,holder,unknown
 area/okpara-villages,claimants,BJ NG
-area/okpara-villages,line,no
+area/okpara-villages,drawn,no
+area/okpara-villages,places,no
 area/okpara-villages,zone,no
 area/okpara-villages,owner,-
-area/okpara-villages,area_km2,0
 area/olivenza,civilians,yes
 area/olivenza,holder,ES
-area/olivenza,claimants,PT
-area/olivenza,line,unknown
+area/olivenza,claimants,ES PT
+area/olivenza,drawn,yes
+area/olivenza,places,no
 area/olivenza,zone,no
 area/olivenza,owner,-
 area/olivenza,act,PT 2001-08-10
@@ -1695,122 +1708,122 @@ area/olivenza,act,PT 2003-09-04
 area/olivenza,act,PT 2008-12-01
 area/olivenza,act,PT 2014-09-26
 area/olivenza,act,PT 2024-09-03
-area/olivenza,area_km2,0
 area/orange-river-boundary,civilians,yes
 area/orange-river-boundary,holder,unknown
 area/orange-river-boundary,claimants,NA ZA
-area/orange-river-boundary,line,no
+area/orange-river-boundary,drawn,no
+area/orange-river-boundary,places,no
 area/orange-river-boundary,zone,no
 area/orange-river-boundary,owner,-
-area/orange-river-boundary,area_km2,0
 area/otangav,civilians,unknown
 area/otangav,holder,unknown
 area/otangav,claimants,KH LA
-area/otangav,line,unknown
+area/otangav,drawn,no
+area/otangav,places,no
 area/otangav,zone,no
 area/otangav,owner,-
-area/otangav,area_km2,0
 area/oyster-pond,civilians,unknown
 area/oyster-pond,holder,unknown
 area/oyster-pond,claimants,FR NL
-area/oyster-pond,line,unknown
+area/oyster-pond,drawn,no
+area/oyster-pond,places,no
 area/oyster-pond,zone,no
 area/oyster-pond,owner,-
-area/oyster-pond,area_km2,0
 area/palanca-road,civilians,unknown
 area/palanca-road,holder,UA
 area/palanca-road,claimants,unknown
-area/palanca-road,line,unknown
+area/palanca-road,drawn,no
+area/palanca-road,places,no
 area/palanca-road,zone,no
-area/palanca-road,owner,another_state
-area/palanca-road,area_km2,0
+area/palanca-road,owner,MD
 area/paracel-islands,civilians,yes
 area/paracel-islands,holder,CN
-area/paracel-islands,claimants,TW VN
-area/paracel-islands,line,yes
+area/paracel-islands,claimants,CN TW VN
+area/paracel-islands,drawn,yes
+area/paracel-islands,places,no
 area/paracel-islands,zone,no
 area/paracel-islands,owner,-
 area/paracel-islands,act,TW 2022-04-28
 area/paracel-islands,act,TW 2026-07-21
 area/paracel-islands,act,VN 2020-03-30
 area/paracel-islands,act,VN 2026-08-28
-area/paracel-islands,area_km2,0
 area/pedra-branca,civilians,no
 area/pedra-branca,holder,split
 area/pedra-branca,claimants,unknown
-area/pedra-branca,line,unknown
+area/pedra-branca,drawn,no
+area/pedra-branca,places,no
 area/pedra-branca,zone,no
 area/pedra-branca,owner,-
-area/pedra-branca,area_km2,0
 area/penon-de-alhucemas,civilians,no
 area/penon-de-alhucemas,holder,ES
-area/penon-de-alhucemas,claimants,MA
-area/penon-de-alhucemas,line,unknown
+area/penon-de-alhucemas,claimants,ES MA
+area/penon-de-alhucemas,drawn,yes
+area/penon-de-alhucemas,places,no
 area/penon-de-alhucemas,zone,no
 area/penon-de-alhucemas,owner,-
-area/penon-de-alhucemas,area_km2,0
 area/penon-de-velez-de-la-gomera,civilians,no
 area/penon-de-velez-de-la-gomera,holder,ES
-area/penon-de-velez-de-la-gomera,claimants,MA
-area/penon-de-velez-de-la-gomera,line,unknown
+area/penon-de-velez-de-la-gomera,claimants,ES MA
+area/penon-de-velez-de-la-gomera,drawn,yes
+area/penon-de-velez-de-la-gomera,places,no
 area/penon-de-velez-de-la-gomera,zone,no
 area/penon-de-velez-de-la-gomera,owner,-
-area/penon-de-velez-de-la-gomera,area_km2,0
 area/perejil,civilians,no
 area/perejil,holder,none
 area/perejil,claimants,ES MA
-area/perejil,line,unknown
+area/perejil,drawn,yes
+area/perejil,places,no
 area/perejil,zone,yes
 area/perejil,owner,-
-area/perejil,area_km2,0
 area/pheasant-island,civilians,no
 area/pheasant-island,holder,unknown
 area/pheasant-island,claimants,unknown
-area/pheasant-island,line,unknown
+area/pheasant-island,drawn,no
+area/pheasant-island,places,no
 area/pheasant-island,zone,yes
 area/pheasant-island,owner,-
-area/pheasant-island,area_km2,0
 area/point-20,civilians,unknown
 area/point-20,holder,SG
-area/point-20,claimants,MY
-area/point-20,line,no
+area/point-20,claimants,MY SG
+area/point-20,drawn,no
+area/point-20,places,no
 area/point-20,zone,no
 area/point-20,owner,-
-area/point-20,area_km2,0
 area/pratas,civilians,no
 area/pratas,holder,TW
-area/pratas,claimants,CN
-area/pratas,line,unknown
+area/pratas,claimants,CN TW
+area/pratas,drawn,no
+area/pratas,places,no
 area/pratas,zone,no
 area/pratas,owner,-
-area/pratas,area_km2,0
 area/preah-vihear,civilians,unknown
 area/preah-vihear,holder,unknown
 area/preah-vihear,claimants,KH TH
-area/preah-vihear,line,unknown
+area/preah-vihear,drawn,no
+area/preah-vihear,places,yes
 area/preah-vihear,zone,no
 area/preah-vihear,owner,-
-area/preah-vihear,area_km2,0
 area/prevlaka,civilians,no
 area/prevlaka,holder,HR
-area/prevlaka,claimants,ME
-area/prevlaka,line,unknown
+area/prevlaka,claimants,HR ME
+area/prevlaka,drawn,yes
+area/prevlaka,places,no
 area/prevlaka,zone,yes
 area/prevlaka,owner,-
-area/prevlaka,area_km2,0
 area/rincon-de-artigas,civilians,yes
 area/rincon-de-artigas,holder,BR
-area/rincon-de-artigas,claimants,UY
-area/rincon-de-artigas,line,yes
+area/rincon-de-artigas,claimants,BR UY
+area/rincon-de-artigas,drawn,yes
+area/rincon-de-artigas,places,no
 area/rincon-de-artigas,zone,no
 area/rincon-de-artigas,owner,-
 area/rincon-de-artigas,act,UY 2025-06
 area/rincon-de-artigas,act,UY 2025-06-11
-area/rincon-de-artigas,area_km2,0
 area/roc-legacy-claims,civilians,unknown
 area/roc-legacy-claims,holder,unknown
 area/roc-legacy-claims,claimants,TW
-area/roc-legacy-claims,line,unknown
+area/roc-legacy-claims,drawn,yes
+area/roc-legacy-claims,places,no
 area/roc-legacy-claims,zone,no
 area/roc-legacy-claims,owner,-
 area/roc-legacy-claims,act,TW 1993-11-26
@@ -1832,32 +1845,32 @@ area/roc-legacy-claims,act,TW 2013-10-22
 area/roc-legacy-claims,act,TW 2017-12-13
 area/roc-legacy-claims,act,TW 2019-02-27
 area/roc-legacy-claims,act,TW 2022-06-08
-area/roc-legacy-claims,area_km2,0
 area/rockall,civilians,no
 area/rockall,holder,unknown
 area/rockall,claimants,GB
-area/rockall,line,unknown
+area/rockall,drawn,yes
+area/rockall,places,no
 area/rockall,zone,no
 area/rockall,owner,-
-area/rockall,area_km2,0
 area/rukwanzi-semliki,civilians,yes
 area/rukwanzi-semliki,holder,unknown
 area/rukwanzi-semliki,claimants,CD UG
-area/rukwanzi-semliki,line,no
+area/rukwanzi-semliki,drawn,no
+area/rukwanzi-semliki,places,no
 area/rukwanzi-semliki,zone,yes
 area/rukwanzi-semliki,owner,-
-area/rukwanzi-semliki,area_km2,0
 area/russian-ranges-kazakhstan,civilians,unknown
 area/russian-ranges-kazakhstan,holder,split
 area/russian-ranges-kazakhstan,claimants,unknown
-area/russian-ranges-kazakhstan,line,unknown
+area/russian-ranges-kazakhstan,drawn,no
+area/russian-ranges-kazakhstan,places,no
 area/russian-ranges-kazakhstan,zone,no
 area/russian-ranges-kazakhstan,owner,-
-area/russian-ranges-kazakhstan,area_km2,0
 area/sabah,civilians,yes
 area/sabah,holder,MY
-area/sabah,claimants,PH
-area/sabah,line,yes
+area/sabah,claimants,MY PH
+area/sabah,drawn,yes
+area/sabah,places,no
 area/sabah,zone,no
 area/sabah,owner,-
 area/sabah,act,PH 2001-03-13
@@ -1875,7 +1888,6 @@ area/sabah,act,PH 2023-03-04
 area/sabah,act,PH 2024-11-07
 area/sabah,act,PH 2025-03-19
 area/sabah,act,PH 2026-02
-area/sabah,area_km2,0
 area/sabah,rule,permit
 area/sabah,who,own
 area/sabah,in_force,yes
@@ -1885,59 +1897,60 @@ area/sabah,people,unknown
 area/sabanerwa,civilians,unknown
 area/sabanerwa,holder,unknown
 area/sabanerwa,claimants,BI RW
-area/sabanerwa,line,unknown
+area/sabanerwa,drawn,no
+area/sabanerwa,places,no
 area/sabanerwa,zone,no
 area/sabanerwa,owner,-
-area/sabanerwa,area_km2,0
 area/sadr-free-zone,civilians,yes
 area/sadr-free-zone,holder,unknown
 area/sadr-free-zone,claimants,MA
-area/sadr-free-zone,line,unknown
+area/sadr-free-zone,drawn,no
+area/sadr-free-zone,places,no
 area/sadr-free-zone,zone,no
 area/sadr-free-zone,owner,-
-area/sadr-free-zone,area_km2,0
 area/saimaa-canal,civilians,unknown
 area/saimaa-canal,holder,RU
 area/saimaa-canal,claimants,unknown
-area/saimaa-canal,line,unknown
+area/saimaa-canal,drawn,no
+area/saimaa-canal,places,no
 area/saimaa-canal,zone,no
 area/saimaa-canal,owner,-
-area/saimaa-canal,area_km2,0
 area/sakteng,civilians,yes
 area/sakteng,holder,BT
-area/sakteng,claimants,CN
-area/sakteng,line,unknown
+area/sakteng,claimants,BT CN
+area/sakteng,drawn,yes
+area/sakteng,places,no
 area/sakteng,zone,no
 area/sakteng,owner,-
 area/sakteng,act,CN 2020-06-02
 area/sakteng,act,CN 2020-07-04
 area/sakteng,act,CN 2020-07-21
-area/sakteng,area_km2,0
 area/sapodilla-cayes,civilians,no
 area/sapodilla-cayes,holder,BZ
-area/sapodilla-cayes,claimants,GT HN
-area/sapodilla-cayes,line,unknown
+area/sapodilla-cayes,claimants,BZ GT HN
+area/sapodilla-cayes,drawn,yes
+area/sapodilla-cayes,places,no
 area/sapodilla-cayes,zone,no
 area/sapodilla-cayes,owner,-
-area/sapodilla-cayes,area_km2,0
 area/sarengrad-vukovar-islands,civilians,unknown
 area/sarengrad-vukovar-islands,holder,RS
-area/sarengrad-vukovar-islands,claimants,HR
-area/sarengrad-vukovar-islands,line,unknown
+area/sarengrad-vukovar-islands,claimants,HR RS
+area/sarengrad-vukovar-islands,drawn,yes
+area/sarengrad-vukovar-islands,places,yes
 area/sarengrad-vukovar-islands,zone,no
 area/sarengrad-vukovar-islands,owner,-
-area/sarengrad-vukovar-islands,area_km2,0
 area/saudi-kuwait-neutral-zone,civilians,unknown
 area/saudi-kuwait-neutral-zone,holder,split
 area/saudi-kuwait-neutral-zone,claimants,unknown
-area/saudi-kuwait-neutral-zone,line,unknown
+area/saudi-kuwait-neutral-zone,drawn,no
+area/saudi-kuwait-neutral-zone,places,no
 area/saudi-kuwait-neutral-zone,zone,no
 area/saudi-kuwait-neutral-zone,owner,-
-area/saudi-kuwait-neutral-zone,area_km2,0
 area/saudi-uae-border,civilians,unknown
 area/saudi-uae-border,holder,SA
-area/saudi-uae-border,claimants,AE
-area/saudi-uae-border,line,no
+area/saudi-uae-border,claimants,AE SA
+area/saudi-uae-border,drawn,no
+area/saudi-uae-border,places,no
 area/saudi-uae-border,zone,no
 area/saudi-uae-border,owner,-
 area/saudi-uae-border,act,AE 2004-12
@@ -1948,88 +1961,87 @@ area/saudi-uae-border,act,AE 2010-03-21
 area/saudi-uae-border,act,AE 2011-07-24
 area/saudi-uae-border,act,AE 2022
 area/saudi-uae-border,act,AE 2024-05-16
-area/saudi-uae-border,area_km2,0
 area/scarborough-shoal,civilians,no
 area/scarborough-shoal,holder,CN
-area/scarborough-shoal,claimants,PH TW
-area/scarborough-shoal,line,unknown
+area/scarborough-shoal,claimants,CN PH TW
+area/scarborough-shoal,drawn,yes
+area/scarborough-shoal,places,no
 area/scarborough-shoal,zone,no
 area/scarborough-shoal,owner,-
-area/scarborough-shoal,area_km2,0
 area/scattered-islands-mozambique-channel,civilians,no
 area/scattered-islands-mozambique-channel,holder,FR
-area/scattered-islands-mozambique-channel,claimants,MG
-area/scattered-islands-mozambique-channel,line,unknown
+area/scattered-islands-mozambique-channel,claimants,FR MG
+area/scattered-islands-mozambique-channel,drawn,yes
+area/scattered-islands-mozambique-channel,places,no
 area/scattered-islands-mozambique-channel,zone,no
 area/scattered-islands-mozambique-channel,owner,-
-area/scattered-islands-mozambique-channel,area_km2,0
 area/senkaku,civilians,no
 area/senkaku,holder,JP
-area/senkaku,claimants,CN TW
-area/senkaku,line,unknown
+area/senkaku,claimants,CN JP TW
+area/senkaku,drawn,yes
+area/senkaku,places,no
 area/senkaku,zone,no
 area/senkaku,owner,-
-area/senkaku,area_km2,0
 area/serranilla,civilians,no
 area/serranilla,holder,CO
-area/serranilla,claimants,JM US
-area/serranilla,line,unknown
+area/serranilla,claimants,CO JM US
+area/serranilla,drawn,yes
+area/serranilla,places,no
 area/serranilla,zone,no
 area/serranilla,owner,-
-area/serranilla,area_km2,0
 area/shaksgam,civilians,no
 area/shaksgam,holder,CN
-area/shaksgam,claimants,IN
-area/shaksgam,line,yes
+area/shaksgam,claimants,CN IN
+area/shaksgam,drawn,yes
+area/shaksgam,places,no
 area/shaksgam,zone,no
 area/shaksgam,owner,-
 area/shaksgam,act,IN 2024-05
 area/shaksgam,act,IN 2026-01-09
-area/shaksgam,area_km2,4577
 area/shebaa-farms,civilians,unknown
 area/shebaa-farms,holder,IL
-area/shebaa-farms,claimants,LB
-area/shebaa-farms,line,unknown
+area/shebaa-farms,claimants,IL LB
+area/shebaa-farms,drawn,yes
+area/shebaa-farms,places,no
 area/shebaa-farms,zone,no
 area/shebaa-farms,owner,-
-area/shebaa-farms,area_km2,0
 area/siachen,civilians,no
 area/siachen,holder,IN
-area/siachen,claimants,PK
-area/siachen,line,no
+area/siachen,claimants,IN PK
+area/siachen,drawn,yes
+area/siachen,places,no
 area/siachen,zone,no
 area/siachen,owner,-
-area/siachen,area_km2,0
 area/sindabezi,civilians,unknown
 area/sindabezi,holder,unknown
 area/sindabezi,claimants,ZM ZW
-area/sindabezi,line,unknown
+area/sindabezi,drawn,no
+area/sindabezi,places,no
 area/sindabezi,zone,no
 area/sindabezi,owner,-
-area/sindabezi,area_km2,0
 area/sir-creek,civilians,no
 area/sir-creek,holder,unknown
 area/sir-creek,claimants,IN PK
-area/sir-creek,line,unknown
+area/sir-creek,drawn,no
+area/sir-creek,places,no
 area/sir-creek,zone,no
 area/sir-creek,owner,-
-area/sir-creek,area_km2,0
 area/situngu,civilians,no
 area/situngu,holder,BW
 area/situngu,claimants,unknown
-area/situngu,line,unknown
+area/situngu,drawn,no
+area/situngu,places,no
 area/situngu,zone,no
 area/situngu,owner,-
-area/situngu,area_km2,0
 area/somaliland,civilians,yes
 area/somaliland,holder,somaliland
-area/somaliland,claimants,SO
-area/somaliland,line,yes
+area/somaliland,claimants,SO somaliland
+area/somaliland,drawn,yes
+area/somaliland,places,no
 area/somaliland,zone,no
 area/somaliland,owner,-
 area/somaliland,act,SO 2025-12-26
 area/somaliland,act,SO 2026-04-16
-area/somaliland,area_km2,0
 area/somaliland,rule,permit
 area/somaliland,who,unknown
 area/somaliland,in_force,unknown
@@ -2038,8 +2050,9 @@ area/somaliland,unit,unknown
 area/somaliland,people,unknown
 area/sool-sanaag-cayn,civilians,yes
 area/sool-sanaag-cayn,holder,SO
-area/sool-sanaag-cayn,claimants,somaliland
-area/sool-sanaag-cayn,line,yes
+area/sool-sanaag-cayn,claimants,SO somaliland
+area/sool-sanaag-cayn,drawn,yes
+area/sool-sanaag-cayn,places,no
 area/sool-sanaag-cayn,zone,no
 area/sool-sanaag-cayn,owner,-
 area/sool-sanaag-cayn,act,somaliland 2001-05-31
@@ -2056,32 +2069,31 @@ area/sool-sanaag-cayn,act,somaliland 2025-04-07
 area/sool-sanaag-cayn,act,somaliland 2025-04-11
 area/sool-sanaag-cayn,act,somaliland 2025-08-02
 area/sool-sanaag-cayn,act,somaliland 2026-08-16
-area/sool-sanaag-cayn,area_km2,0
 area/south-georgia-south-sandwich,civilians,no
 area/south-georgia-south-sandwich,holder,GB
-area/south-georgia-south-sandwich,claimants,AR
-area/south-georgia-south-sandwich,line,unknown
+area/south-georgia-south-sandwich,claimants,AR GB
+area/south-georgia-south-sandwich,drawn,no
+area/south-georgia-south-sandwich,places,no
 area/south-georgia-south-sandwich,zone,no
 area/south-georgia-south-sandwich,owner,-
-area/south-georgia-south-sandwich,area_km2,0
 area/south-korea-claimed-by-dprk,civilians,yes
 area/south-korea-claimed-by-dprk,holder,KR
 area/south-korea-claimed-by-dprk,claimants,unknown
-area/south-korea-claimed-by-dprk,line,unknown
+area/south-korea-claimed-by-dprk,drawn,no
+area/south-korea-claimed-by-dprk,places,no
 area/south-korea-claimed-by-dprk,zone,no
 area/south-korea-claimed-by-dprk,owner,-
-area/south-korea-claimed-by-dprk,area_km2,0
 area/south-ossetia,civilians,yes
 area/south-ossetia,holder,south-ossetia
-area/south-ossetia,claimants,GE
-area/south-ossetia,line,yes
+area/south-ossetia,claimants,GE south-ossetia
+area/south-ossetia,drawn,yes
+area/south-ossetia,places,no
 area/south-ossetia,zone,no
 area/south-ossetia,owner,-
 area/south-ossetia,act,GE 2026-09-18
 area/south-ossetia,act,GE 2022-04-11
 area/south-ossetia,act,GE 2021-01-26
 area/south-ossetia,act,GE 2018-09-08
-area/south-ossetia,area_km2,0
 area/south-ossetia,rule,permit
 area/south-ossetia,who,unknown
 area/south-ossetia,in_force,unknown
@@ -2091,14 +2103,15 @@ area/south-ossetia,people,unknown
 area/southern-patagonian-ice-field,civilians,unknown
 area/southern-patagonian-ice-field,holder,unknown
 area/southern-patagonian-ice-field,claimants,AR CL
-area/southern-patagonian-ice-field,line,no
+area/southern-patagonian-ice-field,drawn,yes
+area/southern-patagonian-ice-field,places,no
 area/southern-patagonian-ice-field,zone,no
 area/southern-patagonian-ice-field,owner,-
-area/southern-patagonian-ice-field,area_km2,0
 area/spratly-vietnam,civilians,yes
 area/spratly-vietnam,holder,VN
 area/spratly-vietnam,claimants,CN MY PH TW VN
-area/spratly-vietnam,line,yes
+area/spratly-vietnam,drawn,yes
+area/spratly-vietnam,places,no
 area/spratly-vietnam,zone,no
 area/spratly-vietnam,owner,-
 area/spratly-vietnam,act,CN 2022-04-27
@@ -2115,11 +2128,11 @@ area/spratly-vietnam,act,VN 2020-03-30
 area/spratly-vietnam,act,VN 2023-06
 area/spratly-vietnam,act,VN 2023-08-31
 area/spratly-vietnam,act,VN 2026-05-14
-area/spratly-vietnam,area_km2,0
 area/spratly-philippines,civilians,yes
 area/spratly-philippines,holder,PH
 area/spratly-philippines,claimants,CN MY PH TW VN
-area/spratly-philippines,line,yes
+area/spratly-philippines,drawn,yes
+area/spratly-philippines,places,no
 area/spratly-philippines,zone,no
 area/spratly-philippines,owner,-
 area/spratly-philippines,act,CN 2022-04-27
@@ -2136,11 +2149,11 @@ area/spratly-philippines,act,VN 2020-03-30
 area/spratly-philippines,act,VN 2023-06
 area/spratly-philippines,act,VN 2023-08-31
 area/spratly-philippines,act,VN 2026-05-14
-area/spratly-philippines,area_km2,0
 area/spratly-china,civilians,unknown
 area/spratly-china,holder,CN
 area/spratly-china,claimants,CN PH TW VN
-area/spratly-china,line,yes
+area/spratly-china,drawn,yes
+area/spratly-china,places,no
 area/spratly-china,zone,no
 area/spratly-china,owner,-
 area/spratly-china,act,CN 2022-04-27
@@ -2157,11 +2170,11 @@ area/spratly-china,act,VN 2020-03-30
 area/spratly-china,act,VN 2023-06
 area/spratly-china,act,VN 2023-08-31
 area/spratly-china,act,VN 2026-05-14
-area/spratly-china,area_km2,0
 area/spratly-malaysia,civilians,unknown
 area/spratly-malaysia,holder,MY
 area/spratly-malaysia,claimants,CN MY PH TW VN
-area/spratly-malaysia,line,yes
+area/spratly-malaysia,drawn,yes
+area/spratly-malaysia,places,no
 area/spratly-malaysia,zone,no
 area/spratly-malaysia,owner,-
 area/spratly-malaysia,act,CN 2022-04-27
@@ -2178,11 +2191,11 @@ area/spratly-malaysia,act,VN 2020-03-30
 area/spratly-malaysia,act,VN 2023-06
 area/spratly-malaysia,act,VN 2023-08-31
 area/spratly-malaysia,act,VN 2026-05-14
-area/spratly-malaysia,area_km2,0
 area/spratly-taiwan,civilians,unknown
 area/spratly-taiwan,holder,TW
 area/spratly-taiwan,claimants,CN PH TW VN
-area/spratly-taiwan,line,yes
+area/spratly-taiwan,drawn,yes
+area/spratly-taiwan,places,no
 area/spratly-taiwan,zone,no
 area/spratly-taiwan,owner,-
 area/spratly-taiwan,act,CN 2022-04-27
@@ -2199,148 +2212,147 @@ area/spratly-taiwan,act,VN 2020-03-30
 area/spratly-taiwan,act,VN 2023-06
 area/spratly-taiwan,act,VN 2023-08-31
 area/spratly-taiwan,act,VN 2026-05-14
-area/spratly-taiwan,area_km2,0
 area/strovilia,civilians,yes
 area/strovilia,holder,northern-cyprus
-area/strovilia,claimants,CY
-area/strovilia,line,unknown
+area/strovilia,claimants,CY northern-cyprus
+area/strovilia,drawn,no
+area/strovilia,places,no
 area/strovilia,zone,no
 area/strovilia,owner,-
-area/strovilia,area_km2,0
 area/fourteen-mile-area,civilians,yes
 area/fourteen-mile-area,holder,SS
 area/fourteen-mile-area,claimants,SD SS
-area/fourteen-mile-area,line,yes
+area/fourteen-mile-area,drawn,yes
+area/fourteen-mile-area,places,no
 area/fourteen-mile-area,zone,no
 area/fourteen-mile-area,owner,-
 area/fourteen-mile-area,act,SD 2019-10-22
 area/fourteen-mile-area,act,SD 2020-11-03
-area/fourteen-mile-area,area_km2,0
 area/sudan-south-sudan-other-places,civilians,unknown
 area/sudan-south-sudan-other-places,holder,unknown
 area/sudan-south-sudan-other-places,claimants,SD SS
-area/sudan-south-sudan-other-places,line,unknown
+area/sudan-south-sudan-other-places,drawn,no
+area/sudan-south-sudan-other-places,places,no
 area/sudan-south-sudan-other-places,zone,no
 area/sudan-south-sudan-other-places,owner,-
 area/sudan-south-sudan-other-places,act,SD 2019-10-22
 area/sudan-south-sudan-other-places,act,SD 2020-11-03
-area/sudan-south-sudan-other-places,area_km2,0
 area/suleyman-shah-tomb,civilians,unknown
 area/suleyman-shah-tomb,holder,TR
-area/suleyman-shah-tomb,claimants,SY
-area/suleyman-shah-tomb,line,unknown
+area/suleyman-shah-tomb,claimants,SY TR
+area/suleyman-shah-tomb,drawn,yes
+area/suleyman-shah-tomb,places,no
 area/suleyman-shah-tomb,zone,no
-area/suleyman-shah-tomb,owner,another_state
-area/suleyman-shah-tomb,area_km2,0
+area/suleyman-shah-tomb,owner,SY
 area/susta,civilians,unknown
 area/susta,holder,NP
-area/susta,claimants,IN
-area/susta,line,unknown
+area/susta,claimants,IN NP
+area/susta,drawn,no
+area/susta,places,no
 area/susta,zone,no
 area/susta,owner,-
-area/susta,area_km2,0
 area/sutorina,civilians,yes
 area/sutorina,holder,ME
 area/sutorina,claimants,unknown
-area/sutorina,line,unknown
+area/sutorina,drawn,no
+area/sutorina,places,no
 area/sutorina,zone,no
 area/sutorina,owner,-
-area/sutorina,area_km2,0
 area/svalbard,civilians,yes
 area/svalbard,holder,NO
 area/svalbard,claimants,unknown
-area/svalbard,line,unknown
+area/svalbard,drawn,no
+area/svalbard,places,no
 area/svalbard,zone,yes
 area/svalbard,owner,-
-area/svalbard,area_km2,0
 area/sveta-gera,civilians,unknown
 area/sveta-gera,holder,SI
-area/sveta-gera,claimants,HR
-area/sveta-gera,line,unknown
+area/sveta-gera,claimants,HR SI
+area/sveta-gera,drawn,no
+area/sveta-gera,places,no
 area/sveta-gera,zone,no
 area/sveta-gera,owner,-
-area/sveta-gera,area_km2,0
 area/swains-island,civilians,no
 area/swains-island,holder,US
-area/swains-island,claimants,TK
-area/swains-island,line,unknown
+area/swains-island,claimants,TK US
+area/swains-island,drawn,yes
+area/swains-island,places,no
 area/swains-island,zone,no
 area/swains-island,owner,-
-area/swains-island,area_km2,0
 area/ta-muen-thom-emerald-triangle,civilians,unknown
 area/ta-muen-thom-emerald-triangle,holder,unknown
 area/ta-muen-thom-emerald-triangle,claimants,KH TH
-area/ta-muen-thom-emerald-triangle,line,unknown
+area/ta-muen-thom-emerald-triangle,drawn,no
+area/ta-muen-thom-emerald-triangle,places,yes
 area/ta-muen-thom-emerald-triangle,zone,no
 area/ta-muen-thom-emerald-triangle,owner,-
-area/ta-muen-thom-emerald-triangle,area_km2,0
 area/taiwan,civilians,yes
 area/taiwan,holder,TW
-area/taiwan,claimants,CN
-area/taiwan,line,unknown
+area/taiwan,claimants,CN TW
+area/taiwan,drawn,no
+area/taiwan,places,no
 area/taiwan,zone,no
 area/taiwan,owner,-
-area/taiwan,area_km2,0
 area/thai-lao-land-border-villages,civilians,unknown
 area/thai-lao-land-border-villages,holder,unknown
 area/thai-lao-land-border-villages,claimants,LA TH
-area/thai-lao-land-border-villages,line,unknown
+area/thai-lao-land-border-villages,drawn,no
+area/thai-lao-land-border-villages,places,no
 area/thai-lao-land-border-villages,zone,no
 area/thai-lao-land-border-villages,owner,-
-area/thai-lao-land-border-villages,area_km2,0
 area/three-pagodas-pass,civilians,yes
 area/three-pagodas-pass,holder,unknown
 area/three-pagodas-pass,claimants,MM TH
-area/three-pagodas-pass,line,no
+area/three-pagodas-pass,drawn,no
+area/three-pagodas-pass,places,no
 area/three-pagodas-pass,zone,no
 area/three-pagodas-pass,owner,-
-area/three-pagodas-pass,area_km2,0
 area/tigri,civilians,yes
 area/tigri,holder,GY
-area/tigri,claimants,SR
-area/tigri,line,yes
+area/tigri,claimants,GY SR
+area/tigri,drawn,yes
+area/tigri,places,no
 area/tigri,zone,no
 area/tigri,owner,-
 area/tigri,act,SR 2024-11-29
 area/tigri,act,SR 2026-12-14
-area/tigri,area_km2,0
 area/tin-bigha,civilians,unknown
 area/tin-bigha,holder,IN
 area/tin-bigha,claimants,unknown
-area/tin-bigha,line,unknown
+area/tin-bigha,drawn,no
+area/tin-bigha,places,no
 area/tin-bigha,zone,no
 area/tin-bigha,owner,-
-area/tin-bigha,area_km2,0
 area/tiran-sanafir,civilians,no
 area/tiran-sanafir,holder,unknown
 area/tiran-sanafir,claimants,unknown
-area/tiran-sanafir,line,unknown
+area/tiran-sanafir,drawn,no
+area/tiran-sanafir,places,no
 area/tiran-sanafir,zone,no
 area/tiran-sanafir,owner,-
-area/tiran-sanafir,area_km2,0
 area/tiwinza,civilians,unknown
 area/tiwinza,holder,unknown
 area/tiwinza,claimants,unknown
-area/tiwinza,line,unknown
+area/tiwinza,drawn,no
+area/tiwinza,places,no
 area/tiwinza,zone,no
 area/tiwinza,owner,-
-area/tiwinza,area_km2,0
 area/tort-kocho-road,civilians,no
 area/tort-kocho-road,holder,unknown
 area/tort-kocho-road,claimants,unknown
-area/tort-kocho-road,line,unknown
+area/tort-kocho-road,drawn,no
+area/tort-kocho-road,places,no
 area/tort-kocho-road,zone,yes
 area/tort-kocho-road,owner,-
-area/tort-kocho-road,area_km2,0
 area/transnistria,civilians,yes
 area/transnistria,holder,transnistria
-area/transnistria,claimants,MD
-area/transnistria,line,yes
+area/transnistria,claimants,MD transnistria
+area/transnistria,drawn,yes
+area/transnistria,places,no
 area/transnistria,zone,no
 area/transnistria,owner,-
 area/transnistria,act,MD 2018-06-22
 area/transnistria,act,MD 2026-04-16
-area/transnistria,area_km2,0
 area/transnistria,rule,permit
 area/transnistria,who,unknown
 area/transnistria,in_force,yes
@@ -2350,21 +2362,22 @@ area/transnistria,people,unknown
 area/transnistria-security-zone,civilians,yes
 area/transnistria-security-zone,holder,unknown
 area/transnistria-security-zone,claimants,unknown
-area/transnistria-security-zone,line,no
+area/transnistria-security-zone,drawn,no
+area/transnistria-security-zone,places,no
 area/transnistria-security-zone,zone,yes
 area/transnistria-security-zone,owner,-
-area/transnistria-security-zone,area_km2,0
 area/tromelin,civilians,no
 area/tromelin,holder,FR
-area/tromelin,claimants,MU
-area/tromelin,line,unknown
+area/tromelin,claimants,FR MU
+area/tromelin,drawn,yes
+area/tromelin,places,no
 area/tromelin,zone,no
 area/tromelin,owner,-
-area/tromelin,area_km2,0
 area/tunbs,civilians,yes
 area/tunbs,holder,IR
-area/tunbs,claimants,AE
-area/tunbs,line,yes
+area/tunbs,claimants,AE IR
+area/tunbs,drawn,yes
+area/tunbs,places,no
 area/tunbs,zone,no
 area/tunbs,owner,-
 area/tunbs,act,AE 2000-09-07
@@ -2396,74 +2409,81 @@ area/tunbs,act,AE 2023-09-23
 area/tunbs,act,AE 2024-09-30
 area/tunbs,act,AE 2025-09-27
 area/tunbs,act,AE 2026-09-28
-area/tunbs,area_km2,0
 area/undof-zone,civilians,yes
 area/undof-zone,holder,IL
-area/undof-zone,claimants,SY
-area/undof-zone,line,yes
+area/undof-zone,claimants,IL SY
+area/undof-zone,drawn,yes
+area/undof-zone,places,no
 area/undof-zone,zone,yes
 area/undof-zone,owner,-
 area/undof-zone,act,SY 2025-11-19
 area/undof-zone,act,SY 2026-12-11
-area/undof-zone,area_km2,0
 area/varosha,civilians,yes
 area/varosha,holder,northern-cyprus
-area/varosha,claimants,CY
-area/varosha,line,unknown
+area/varosha,claimants,CY northern-cyprus
+area/varosha,drawn,no
+area/varosha,places,no
 area/varosha,zone,no
 area/varosha,owner,-
-area/varosha,area_km2,0
 area/wadi-halfa-salient,civilians,no
 area/wadi-halfa-salient,holder,EG
-area/wadi-halfa-salient,claimants,SD
-area/wadi-halfa-salient,line,unknown
+area/wadi-halfa-salient,claimants,EG SD
+area/wadi-halfa-salient,drawn,yes
+area/wadi-halfa-salient,places,no
 area/wadi-halfa-salient,zone,no
 area/wadi-halfa-salient,owner,-
-area/wadi-halfa-salient,area_km2,0
 area/wake-island,civilians,no
 area/wake-island,holder,US
-area/wake-island,claimants,MH
-area/wake-island,line,unknown
+area/wake-island,claimants,MH US
+area/wake-island,drawn,yes
+area/wake-island,places,no
 area/wake-island,zone,no
 area/wake-island,owner,-
-area/wake-island,area_km2,0
 area/west-bank,civilians,yes
 area/west-bank,holder,split
-area/west-bank,claimants,unknown
-area/west-bank,line,unknown
+area/west-bank,claimants,IL PS
+area/west-bank,drawn,yes
+area/west-bank,places,no
 area/west-bank,zone,no
 area/west-bank,owner,-
-area/west-bank,area_km2,0
+area/west-bank,act,IL 2024-07-19
+area/west-bank,act,IL 2025-09-11
+area/west-bank,act,PS 2024-09-26
+area/west-bank,act,PS 2025-09-25
 area/western-sahara-moroccan-controlled,civilians,yes
 area/western-sahara-moroccan-controlled,holder,MA
-area/western-sahara-moroccan-controlled,claimants,EH
-area/western-sahara-moroccan-controlled,line,yes
+area/western-sahara-moroccan-controlled,claimants,EH MA
+area/western-sahara-moroccan-controlled,drawn,yes
+area/western-sahara-moroccan-controlled,places,no
 area/western-sahara-moroccan-controlled,zone,no
 area/western-sahara-moroccan-controlled,owner,-
 area/western-sahara-moroccan-controlled,act,EH 2025-08-20
 area/western-sahara-moroccan-controlled,act,EH 2026-02-26
-area/western-sahara-moroccan-controlled,area_km2,0
 area/yalu-tumen-islands,civilians,unknown
 area/yalu-tumen-islands,holder,unknown
 area/yalu-tumen-islands,claimants,CN KP
-area/yalu-tumen-islands,line,unknown
+area/yalu-tumen-islands,drawn,yes
+area/yalu-tumen-islands,places,no
 area/yalu-tumen-islands,zone,no
 area/yalu-tumen-islands,owner,-
-area/yalu-tumen-islands,area_km2,0
 area/yenga,civilians,yes
 area/yenga,holder,GN
-area/yenga,claimants,SL
-area/yenga,line,no
+area/yenga,claimants,GN SL
+area/yenga,drawn,no
+area/yenga,places,no
 area/yenga,zone,no
 area/yenga,owner,-
-area/yenga,area_km2,0
-area/zaporizhzhia-occupied,civilians,yes
-area/zaporizhzhia-occupied,holder,RU
-area/zaporizhzhia-occupied,claimants,UA
-area/zaporizhzhia-occupied,line,no
-area/zaporizhzhia-occupied,zone,no
-area/zaporizhzhia-occupied,owner,-
-area/zaporizhzhia-occupied,area_km2,0
+area/zaporizhzhia-oblast,civilians,yes
+area/zaporizhzhia-oblast,holder,split
+area/zaporizhzhia-oblast,claimants,RU UA
+area/zaporizhzhia-oblast,drawn,yes
+area/zaporizhzhia-oblast,places,no
+area/zaporizhzhia-oblast,zone,no
+area/zaporizhzhia-oblast,owner,-
+area/zaporizhzhia-oblast,act,RU 2022-09-30
+area/zaporizhzhia-oblast,act,RU 2025-02-27
+area/zaporizhzhia-oblast,act,UA 2025-10-01
+area/zaporizhzhia-oblast,act,UA 2026-08-15
 rule/au-aboriginal-land-permits,rule,permit
 rule/au-aboriginal-land-permits,who,unknown
 rule/au-aboriginal-land-permits,in_force,unknown

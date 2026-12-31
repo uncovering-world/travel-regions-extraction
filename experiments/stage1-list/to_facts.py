@@ -49,11 +49,13 @@ def register() -> tuple[dict, dict]:
     """The disputed places; the second table is those that are land of an ISO entry or of a wider place."""
     inputs = "experiments/stage1-list/inputs/"
     claims, links = ({r["area_id"]: r for r in read(inputs + f)} for f in ("claims.csv", "links.csv"))
-    lease = {r["area_id"]: r["holder_role"] for r in read(inputs + "lease_holders.csv")}
-    size = {r["area_id"]: r["outline_area_km2"] for r in read(inputs + "large_uninhabited.csv")}
-    no_line = {r["area_id"] for r in read(inputs + "no_outline.csv")}
-    no_line |= {r["area_id"] for r in read("data/disputed-areas/facts.csv") if r["field"] == "stated_outline" and r["value"].startswith("none")}
+    lease = {r["area_id"]: r["owner"] for r in read(inputs + "lease_holders.csv")}
+    disclaimed = {r["area_id"] for r in read(inputs + "holder_does_not_claim.csv")}
+    # D104: an outline in a source on the list, and a place of the consumer in or at the land (experiments/claimed-land)
     drawn = {r["area_id"] for r in read(inputs + "edges.csv")}
+    drawn |= {r["land"] for r in read("experiments/claimed-land/inputs/outlines.csv") if r["source"] != "none"}
+    drawn -= {r["area_id"] for r in read(inputs + "no_outline.csv")}
+    at_places = {r["land"] for r in read("experiments/claimed-land/outputs/places.csv") if any(r[k] not in ("", "0") for k in ("places_2_km", "expected_2_km"))}
     acts = defaultdict(list)
     for r in read("experiments/claim-activity/inputs/steps.csv"):
         if r["use"] == "yes":
@@ -63,17 +65,19 @@ def register() -> tuple[dict, dict]:
         i, c, link = a["area_id"], claims.get(a["area_id"], {}), links.get(a["area_id"], {})
         holder = c.get("holder", "").removeprefix("area/") or "unknown"
         holder = "split" if holder.startswith("split") else "unknown" if holder == "unclear" else holder
-        claimants = sorted(set(codes(c.get("claimants", ""))) - set(codes(c.get("renounced", ""))))
+        claimants = set(codes(c.get("claimants", ""))) - set(codes(c.get("renounced", "")))
+        if claimants and holder not in ("none", "split", "unknown") and i not in disclaimed:
+            claimants.add(holder)                             # claims.csv names the others only; a holder that does not claim is listed
+        claimants = sorted(claimants)
         out[i] = {
             "civilians": [{"yes": "yes", "no": "no", "garrison_only": "no"}.get(a["inhabited"], "unknown")],
             "holder": [holder],
             "claimants": [" ".join(claimants) or ("none" if a["kind"] == "unclaimed" else "unknown")],
-            "line": ["no" if i in no_line or a["kind"] == "no_agreed_boundary" else "yes" if i in drawn else "unknown"],
+            "drawn": ["yes" if i in drawn else "no"], "places": ["yes" if i in at_places else "no"],
             "zone": ["yes" if a["kind"] == "own_regime" else "no"],
-            # the lessor's code is not in our tables, only that there is one
-            "owner": ["another_state" if lease.get(i) == "lessee" else "-"],
-            "act": acts[a.get("part_of", i)], "area_km2": [size.get(i, "0")]}
-        if link.get("iso") or link.get("part_of"):
+            "owner": [lease.get(i) or "-"],                       # of land that another state runs under a lease
+            "act": acts[a.get("part_of", i)]}
+        if (link.get("iso") or link.get("part_of")) and not (holder == "split" and len(claimants) > 1):
             inside[i] = link.get("iso") or link["part_of"]
     # rule 12: a part with another holder or other claimants than the whole is a place of its own, whatever links.csv says
     entry = {inside[i]: i for i in inside if links[i]["basis"].startswith("own ISO entry")}
@@ -148,9 +152,7 @@ def main() -> None:
     print("by the rules of process/, but not in the edition:", len(enter))
     for d in enter:
         print("  +", d[0], "|", d[2])
-    edge = [(i, step.decide({**f, "line": ["yes"]}, YEAR)) for i, f in disputed.items()
-            if i not in inside and "area/" + i not in now and f["line"] == ["unknown"]]
-    print("edge unknown, and it decides:", *[f"{i} ({why})" for i, (answer, why) in edge if answer == "territory"], sep="\n  ? ")
+    print("a territory but for its outline:", *[f"{d[0]} ({d[2]})" for d in decided if d[2] in (step.NO_OUTLINE, step.TO_FIND)], sep="\n  ? ")
     print("separate although land of an ISO entry or a wider place:", *[d[0] for d in decided if d[1] == "inside" and d[3]])
     print("unknown values:", dict(Counter(k for t in (disputed, entries) for i, f in t.items() if i not in inside for k, v in f.items() if v == ["unknown"])))
 

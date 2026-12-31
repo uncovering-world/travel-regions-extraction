@@ -1,299 +1,299 @@
 place,decision,because,in_the_edition
-area/abkhazia,territory,"claimed by GE, and people live there",True
-area/abu-musa,territory,"claimed by AE, and people live there",True
+area/abkhazia,territory,claimed by GE,True
+area/abu-musa,territory,claimed by AE,True
 area/abyei,territory,"a zone of its own, and people live there",True
-area/akrotiri-dhekelia,territory,"claimed by CY, and people live there",True
-area/aksai-chin,territory,"claimed by IN, and people live there",True
-area/al-fashaga,territory,"claimed by ET, and people live there",True
-area/ankoko-island,no,nobody can draw its edge; the land stays with its holder,False
+area/akrotiri-dhekelia,territory,claimed by CY,True
+area/aksai-chin,territory,claimed by IN,True
+area/al-fashaga,territory,claimed by ET,True
+area/ankoko-island,no,the claim is not kept up,False
 area/antarctic-peninsula-overlap,inside,land of AQ,False
 area/antarctica,inside,land of AQ,False
-area/armistice-no-mans-lands,territory,"claimed by PS, and people live there",True
-area/artsvashen,no,"claimed, but nobody is known to live there and it is small",False
-area/arunachal-pradesh,territory,"claimed by CN, and people live there",True
-area/aves-island,no,nobody can draw its edge; the land stays with its holder,False
-area/azad-kashmir,territory,"claimed by IN, and people live there",True
-area/azerbaijani-held-armenian-border-areas,no,nobody can draw its edge; the land stays with its holder,False
-area/badme,no,nobody can draw its edge; the land stays with its holder,False
-area/baikonur,territory,"run by another state than its owner, and people live there",True
-area/baikonur-dalny-water-intake,no,nobody can draw its edge; the land stays with its holder,False
-area/baikonur-kostanay-rescue-complex,no,nobody can draw its edge; the land stays with its holder,False
-area/baikonur-saran-ip9,no,nobody can draw its edge; the land stays with its holder,False
-area/baikonur-ust-kamenogorsk-fall-base,no,nobody can draw its edge; the land stays with its holder,False
-area/baikonur-zhezkazgan-fall-base,no,nobody can draw its edge; the land stays with its holder,False
-area/bajo-nuevo,no,nobody can draw its edge; the land stays with its holder,False
-area/banc-du-geyser,no,nobody can draw its edge; the land stays with its holder,False
-area/baqoura-ghamr,no,nobody can draw its edge; the land stays with its holder,False
-area/belize-guatemala-claim,territory,"claimed by GT, and people live there",True
+area/armistice-no-mans-lands,territory,claimed by PS,True
+area/artsvashen,territory,claimed by AM,True
+area/arunachal-pradesh,territory,claimed by CN,True
+area/aves-island,no,nobody but the holder claims it,False
+area/azad-kashmir,territory,claimed by IN,True
+area/azerbaijani-held-armenian-border-areas,no,the claim is not kept up,False
+area/badme,no,"its holder does not claim it, and only one state does",False
+area/baikonur,no,run by another state than its owner; nobody disputes whose land it is,False
+area/baikonur-dalny-water-intake,no,nobody but the holder claims it,False
+area/baikonur-kostanay-rescue-complex,no,nobody but the holder claims it,False
+area/baikonur-saran-ip9,no,nobody but the holder claims it,False
+area/baikonur-ust-kamenogorsk-fall-base,no,nobody but the holder claims it,False
+area/baikonur-zhezkazgan-fall-base,no,nobody but the holder claims it,False
+area/bajo-nuevo,no,the claim is not kept up,False
+area/banc-du-geyser,no,the claim is not kept up,False
+area/baqoura-ghamr,no,nobody but the holder claims it,False
+area/belize-guatemala-claim,territory,claimed by GT,True
 area/bender,inside,land of transnistria,False
-area/bhutan-china-north,no,nobody can draw its edge; the land stays with its holder,False
-area/bhutan-china-west,no,nobody can draw its edge; the land stays with its holder,False
-area/bhutanese-enclaves-tibet,no,nobody can draw its edge; the land stays with its holder,False
+area/bhutan-china-north,no,the claim is not kept up,False
+area/bhutan-china-west,no,the claim is not kept up,False
+area/bhutanese-enclaves-tibet,no,nobody but the holder claims it,False
 area/bir-tawil,territory,no state claims it,True
-area/bosnia-serbia-drina,no,nobody can draw its edge; the land stays with its holder,False
-area/bukit-jeli,no,nobody can draw its edge; the land stays with its holder,False
-area/burkina-niger-border,no,nobody can draw its edge; the land stays with its holder,False
-area/caspian-islets-ukatny,no,nobody can draw its edge; the land stays with its holder,False
-area/ceuta,territory,"claimed by MA, and people live there",True
+area/bosnia-serbia-drina,no,the claim is not kept up,False
+area/bukit-jeli,no,the claim is not kept up,False
+area/burkina-niger-border,no,nobody but the holder claims it,False
+area/caspian-islets-ukatny,no,the claim is not kept up,False
+area/ceuta,territory,claimed by MA,True
 area/chagos,inside,land of IO,False
-area/chile-peru-land-triangle,no,nobody can draw its edge; the land stays with its holder,False
-area/citrana-naktuka,no,nobody can draw its edge; the land stays with its holder,False
-area/conejo-island,no,nobody can draw its edge; the land stays with its holder,False
-area/congo-river-islands,no,nobody can draw its edge; the land stays with its holder,False
-area/crimea,territory,"claimed by UA, and people live there",True
-area/croatia-serbia-danube-pockets,no,nobody can draw its edge; the land stays with its holder,False
+area/chile-peru-land-triangle,no,the claim is not kept up,False
+area/citrana-naktuka,no,the claim is not kept up,False
+area/conejo-island,no,the claim is not kept up,False
+area/congo-river-islands,no,the claim is not kept up,False
+area/crimea,territory,claimed by UA,True
+area/croatia-serbia-danube-pockets,no,the claim is not kept up,False
 area/cyprus-buffer-zone,territory,"a zone of its own, and people live there",True
-area/david-gareja,no,nobody can draw its edge; the land stays with its holder,False
-area/demchok,territory,"claimed by CN, and people live there",True
-area/demchok-china,territory,"claimed by IN, and people live there",True
+area/david-gareja,no,the claim is not kept up,False
+area/demchok,territory,claimed by CN,True
+area/demchok-china,territory,claimed by IN,True
 area/diego-garcia,inside,land of IO,False
-area/doi-lang,no,nobody can draw its edge; the land stays with its holder,False
-area/dokdo,no,nobody can draw its edge; the land stays with its holder,False
-area/donetsk-occupied,no,nobody can draw its edge; the land stays with its holder,False
-area/doumeira,no,nobody can draw its edge; the land stays with its holder,False
-area/dragonja,no,nobody can draw its edge; the land stays with its holder,False
-area/durand-line,no,nobody can draw its edge; the land stays with its holder,False
-area/east-jerusalem,territory,"claimed by PS, and people live there",True
-area/eastern-ossetia-claim,no,nobody can draw its edge; the land stays with its holder,False
-area/essequibo,territory,"claimed by VE, and people live there",True
-area/ivangorod,territory,"claimed by EE, and people live there",True
-area/petserimaa,territory,"claimed by EE, and people live there",True
-area/ethiopia-somalia-provisional-line,no,nobody can draw its edge; the land stays with its holder,False
+area/doi-lang,no,the claim is not kept up,False
+area/dokdo,no,the claim is not kept up,False
+area/donetsk-oblast,territory,claimed by RU UA,True
+area/doumeira,no,the claim is not kept up,False
+area/dragonja,no,nobody but the holder claims it,False
+area/durand-line,no,"its holder does not claim it, and only one state does",False
+area/east-jerusalem,territory,claimed by PS,True
+area/eastern-ossetia-claim,no,"a territory by whose land it is, but no source on the list has its outline",False
+area/essequibo,territory,claimed by VE,True
+area/ivangorod,territory,claimed by EE,True
+area/petserimaa,territory,claimed by EE,True
+area/ethiopia-somalia-provisional-line,no,the claim is not kept up,False
 area/falkland-islands,inside,land of FK,False
-area/fasht-ad-dibal-qitat-jaradah,no,nobody can draw its edge; the land stays with its holder,False
+area/fasht-ad-dibal-qitat-jaradah,no,nobody but the holder claims it,False
 area/gaza-strip,inside,land of PS,False
-area/gazakh-exclaves,no,nobody can draw its edge; the land stays with its holder,False
-area/gazakh-four-villages,no,nobody can draw its edge; the land stays with its holder,False
-area/ghajar,no,nobody can draw its edge; the land stays with its holder,False
+area/gazakh-exclaves,no,"its holder does not claim it, and only one state does",False
+area/gazakh-four-villages,no,nobody but the holder claims it,False
+area/ghajar,territory,claimed by LB,False
 area/gibraltar,inside,land of GI,False
-area/gilgit-baltistan,territory,"claimed by IN, and people live there",True
-area/glorioso-islands,no,nobody can draw its edge; the land stays with its holder,False
-area/golan-heights,territory,"claimed by SY, and people live there",True
+area/gilgit-baltistan,territory,claimed by IN,True
+area/glorioso-islands,no,the claim is not kept up,False
+area/golan-heights,territory,claimed by SY,True
 area/gornja-siga,territory,no state claims it,True
-area/guantanamo-bay,territory,"run by another state than its owner, and people live there",True
-area/guinea-liberia-makona,no,nobody can draw its edge; the land stays with its holder,False
-area/halaib-triangle,territory,"claimed by SD, and people live there",True
-area/hans-island,no,nobody can draw its edge; the land stays with its holder,False
-area/hatay,territory,"claimed by SY, and people live there",True
-area/heglig,no,nobody can draw its edge; the land stays with its holder,False
-area/ilemi-triangle,territory,"claimed by SS, and people live there",True
-area/imia-kardak,no,nobody can draw its edge; the land stays with its holder,False
-area/india-bangladesh-enclaves,no,nobody can draw its edge; the land stays with its holder,False
-area/india-china-middle-sector,no,nobody can draw its edge; the land stays with its holder,False
-area/indian-jammu-kashmir-ladakh,territory,"claimed by PK, and people live there",True
-area/isla-brasilera,no,nobody can draw its edge; the land stays with its holder,False
-area/isla-portillos,no,nobody can draw its edge; the land stays with its holder,False
-area/isla-santa-rosa,no,nobody can draw its edge; the land stays with its holder,False
-area/isla-suarez,no,nobody can draw its edge; the land stays with its holder,False
-area/islas-chafarinas,no,nobody can draw its edge; the land stays with its holder,False
-area/israeli-held-southern-syria,no,nobody can draw its edge; the land stays with its holder,False
-area/israeli-posts-south-lebanon,no,nobody can draw its edge; the land stays with its holder,False
-area/junagadh,territory,"claimed by PK, and people live there",True
-area/kafia-kingi,territory,"claimed by SS, and people live there",True
-area/kalapani,territory,"claimed by NP, and people live there",True
-area/kangwane-ingwavuma,no,nobody can draw its edge; the land stays with its holder,False
-area/karki,territory,"claimed by AZ, and people live there",True
-area/kherson-occupied,no,nobody can draw its edge; the land stays with its holder,False
+area/guantanamo-bay,no,run by another state than its owner; nobody disputes whose land it is,False
+area/guinea-liberia-makona,no,the claim is not kept up,False
+area/halaib-triangle,territory,claimed by SD,True
+area/hans-island,no,nobody but the holder claims it,False
+area/hatay,territory,claimed by SY,True
+area/heglig,no,the claim is not kept up,False
+area/ilemi-triangle,territory,claimed by SS,True
+area/imia-kardak,no,the claim is not kept up,False
+area/india-bangladesh-enclaves,no,nobody but the holder claims it,False
+area/india-china-middle-sector,no,the claim is not kept up,False
+area/indian-jammu-kashmir-ladakh,territory,claimed by PK,True
+area/isla-brasilera,no,the claim is not kept up,False
+area/isla-portillos,no,nobody but the holder claims it,False
+area/isla-santa-rosa,no,the claim is not kept up,False
+area/isla-suarez,no,the claim is not kept up,False
+area/islas-chafarinas,no,the claim is not kept up,False
+area/israeli-held-southern-syria,no,the claim is not kept up,False
+area/israeli-posts-south-lebanon,no,the claim is not kept up,False
+area/junagadh,territory,claimed by PK,True
+area/kafia-kingi,territory,claimed by SS,True
+area/kalapani,territory,claimed by NP,True
+area/kangwane-ingwavuma,no,"a territory by whose land it is, but no source on the list has its outline",False
+area/karki,no,"its holder does not claim it, and only one state does",False
+area/kherson-oblast,territory,claimed by RU UA,True
 area/kinmen-matsu,inside,land of TW,False
-area/klek-skolj,no,nobody can draw its edge; the land stays with its holder,False
+area/klek-skolj,no,the claim is not kept up,False
 area/koalou,territory,"a zone of its own, and people live there",True
 area/kokkina,inside,land of northern-cyprus,False
 area/korean-dmz,territory,"a zone of its own, and people live there",True
-area/kosovo,territory,"claimed by RS, and people live there",True
-area/kosovo-montenegro-border,no,nobody can draw its edge; the land stays with its holder,False
-area/kostajnica-island,no,nobody can draw its edge; the land stays with its holder,False
-area/kpeaba,no,nobody can draw its edge; the land stays with its holder,False
-area/kula-kangri,no,nobody can draw its edge; the land stays with its holder,False
-area/kuril-islands,territory,"claimed by JP, and people live there",True
-area/kwajalein-leased-islands,territory,"run by another state than its owner, and people live there",True
-area/kyrgyz-tajik-border,no,nobody can draw its edge; the land stays with its holder,False
-area/kyrgyz-uzbek-border,no,nobody can draw its edge; the land stays with its holder,False
-area/la-guera,no,nobody can draw its edge; the land stays with its holder,False
-area/ladakh-lac-buffer-zones,no,nobody can draw its edge; the land stays with its holder,False
-area/lake-constance,no,nobody can draw its edge; the land stays with its holder,False
-area/lake-nyasa-islands,no,nobody can draw its edge; the land stays with its holder,False
+area/kosovo,territory,claimed by RS,True
+area/kosovo-montenegro-border,no,nobody but the holder claims it,False
+area/kostajnica-island,no,the claim is not kept up,False
+area/kpeaba,no,the claim is not kept up,False
+area/kula-kangri,no,nobody but the holder claims it,False
+area/kuril-islands,territory,claimed by JP,True
+area/kwajalein-leased-islands,no,run by another state than its owner; nobody disputes whose land it is,False
+area/kyrgyz-tajik-border,no,nobody but the holder claims it,False
+area/kyrgyz-uzbek-border,no,nobody but the holder claims it,False
+area/la-guera,no,"its holder does not claim it, and only one state does",False
+area/ladakh-lac-buffer-zones,no,a zone where nobody is known to live,False
+area/lake-constance,no,nobody but the holder claims it,False
+area/lake-nyasa-islands,no,the claim is not kept up,False
 area/lawa-headwaters,no,the claim is not kept up,False
-area/lebanon-syria-undelimited,no,nobody can draw its edge; the land stays with its holder,False
-area/libya-algeria-claim,no,nobody can draw its edge; the land stays with its holder,False
-area/libya-niger-tummo,no,nobody can draw its edge; the land stays with its holder,False
-area/logoba-moyo,no,nobody can draw its edge; the land stays with its holder,False
-area/luhansk-occupied,no,nobody can draw its edge; the land stays with its holder,False
-area/lunkinda-pweto,no,nobody can draw its edge; the land stays with its holder,False
-area/machias-seal-island,no,nobody can draw its edge; the land stays with its holder,False
-area/margherita-peak,no,nobody can draw its edge; the land stays with its holder,False
+area/lebanon-syria-undelimited,no,the claim is not kept up,False
+area/libya-algeria-claim,no,"its holder does not claim it, and only one state does",False
+area/libya-niger-tummo,no,"its holder does not claim it, and only one state does",False
+area/logoba-moyo,no,the claim is not kept up,False
+area/luhansk-oblast,territory,claimed by RU UA,True
+area/lunkinda-pweto,no,the claim is not kept up,False
+area/machias-seal-island,no,the claim is not kept up,False
+area/margherita-peak,no,the claim is not kept up,False
 area/marie-byrd-land,inside,land of AQ,False
-area/matthew-hunter,no,nobody can draw its edge; the land stays with its holder,False
+area/matthew-hunter,no,the claim is not kept up,False
 area/mayotte,inside,land of YT,False
-area/mazraat-deir-al-ashayer,no,nobody can draw its edge; the land stays with its holder,False
-area/mbanie,no,nobody can draw its edge; the land stays with its holder,False
-area/mekong-islands,no,nobody can draw its edge; the land stays with its holder,False
-area/melilla,territory,"claimed by MA, and people live there",True
-area/migingo,territory,"claimed by KE, and people live there",True
-area/minerva-reefs,no,nobody can draw its edge; the land stays with its holder,False
-area/moldauhafen,no,nobody can draw its edge; the land stays with its holder,False
-area/moldovan-held-left-bank,territory,"claimed by transnistria, and people live there",True
-area/mont-blanc-summit,no,nobody can draw its edge; the land stays with its holder,False
-area/moselle-condominium,no,nobody can draw its edge; the land stays with its holder,False
-area/nagorno-karabakh,no,nobody can draw its edge; the land stays with its holder,False
-area/navassa,no,nobody can draw its edge; the land stays with its holder,False
-area/nepal-china-humla,no,nobody can draw its edge; the land stays with its holder,False
-area/noktundo,no,nobody can draw its edge; the land stays with its holder,False
+area/mazraat-deir-al-ashayer,no,the claim is not kept up,False
+area/mbanie,no,the claim is not kept up,False
+area/mekong-islands,no,the claim is not kept up,False
+area/melilla,territory,claimed by MA,True
+area/migingo,territory,claimed by KE,True
+area/minerva-reefs,no,the claim is not kept up,False
+area/moldauhafen,no,nobody but the holder claims it,False
+area/moldovan-held-left-bank,territory,claimed by transnistria,True
+area/mont-blanc-summit,no,the claim is not kept up,False
+area/moselle-condominium,no,a zone where nobody is known to live,False
+area/nagorno-karabakh,no,nobody but the holder claims it,False
+area/navassa,no,the claim is not kept up,False
+area/nepal-china-humla,no,the claim is not kept up,False
+area/noktundo,no,the claim is not kept up,False
 area/north-korea-claimed-by-rok,inside,land of KP,False
-area/northern-cyprus,territory,"claimed by CY, and people live there",True
-area/ntem-island,no,nobody can draw its edge; the land stays with its holder,False
-area/okpara-villages,no,nobody can draw its edge; the land stays with its holder,False
-area/olivenza,no,nobody can draw its edge; the land stays with its holder,False
-area/orange-river-boundary,no,nobody can draw its edge; the land stays with its holder,False
-area/otangav,no,nobody can draw its edge; the land stays with its holder,False
-area/oyster-pond,no,nobody can draw its edge; the land stays with its holder,False
-area/palanca-road,no,nobody can draw its edge; the land stays with its holder,False
-area/paracel-islands,territory,"claimed by TW VN, and people live there",True
-area/pedra-branca,no,nobody can draw its edge; the land stays with its holder,False
-area/penon-de-alhucemas,no,nobody can draw its edge; the land stays with its holder,False
-area/penon-de-velez-de-la-gomera,no,nobody can draw its edge; the land stays with its holder,False
-area/perejil,no,nobody can draw its edge; the land stays with its holder,False
-area/pheasant-island,no,nobody can draw its edge; the land stays with its holder,False
-area/point-20,no,nobody can draw its edge; the land stays with its holder,False
+area/northern-cyprus,territory,claimed by CY,True
+area/ntem-island,no,the claim is not kept up,False
+area/okpara-villages,no,the claim is not kept up,False
+area/olivenza,no,the claim is not kept up,False
+area/orange-river-boundary,no,the claim is not kept up,False
+area/otangav,no,the claim is not kept up,False
+area/oyster-pond,no,the claim is not kept up,False
+area/palanca-road,no,run by another state than its owner; nobody disputes whose land it is,False
+area/paracel-islands,territory,claimed by TW VN,True
+area/pedra-branca,no,nobody but the holder claims it,False
+area/penon-de-alhucemas,no,the claim is not kept up,False
+area/penon-de-velez-de-la-gomera,no,the claim is not kept up,False
+area/perejil,no,a zone where nobody is known to live,False
+area/pheasant-island,no,a zone where nobody is known to live,False
+area/point-20,no,the claim is not kept up,False
 area/pratas,inside,land of TW,False
-area/preah-vihear,no,nobody can draw its edge; the land stays with its holder,False
-area/prevlaka,no,nobody can draw its edge; the land stays with its holder,False
+area/preah-vihear,no,the claim is not kept up,False
+area/prevlaka,no,a zone where nobody is known to live,False
 area/rincon-de-artigas,no,the claim is not kept up,False
-area/roc-legacy-claims,no,nobody can draw its edge; the land stays with its holder,False
-area/rockall,no,nobody can draw its edge; the land stays with its holder,False
-area/rukwanzi-semliki,no,nobody can draw its edge; the land stays with its holder,False
-area/russian-ranges-kazakhstan,no,nobody can draw its edge; the land stays with its holder,False
-area/sabah,territory,"claimed by PH, and people live there",False
-area/sabanerwa,no,nobody can draw its edge; the land stays with its holder,False
+area/roc-legacy-claims,no,"its holder does not claim it, and only one state does",False
+area/rockall,no,"its holder does not claim it, and only one state does",False
+area/rukwanzi-semliki,no,"a territory by whose land it is, but no source on the list has its outline",False
+area/russian-ranges-kazakhstan,no,nobody but the holder claims it,False
+area/sabah,territory,claimed by PH,True
+area/sabanerwa,no,the claim is not kept up,False
 area/sadr-free-zone,inside,land of EH,False
-area/saimaa-canal,no,nobody can draw its edge; the land stays with its holder,False
-area/sakteng,no,nobody can draw its edge; the land stays with its holder,False
-area/sapodilla-cayes,no,nobody can draw its edge; the land stays with its holder,False
-area/sarengrad-vukovar-islands,no,nobody can draw its edge; the land stays with its holder,False
-area/saudi-kuwait-neutral-zone,no,nobody can draw its edge; the land stays with its holder,False
-area/saudi-uae-border,no,nobody can draw its edge; the land stays with its holder,False
-area/scarborough-shoal,no,nobody can draw its edge; the land stays with its holder,False
-area/scattered-islands-mozambique-channel,no,nobody can draw its edge; the land stays with its holder,False
-area/senkaku,no,nobody can draw its edge; the land stays with its holder,False
-area/serranilla,no,nobody can draw its edge; the land stays with its holder,False
-area/shaksgam,territory,"claimed by IN, uninhabited but large",True
-area/shebaa-farms,no,nobody can draw its edge; the land stays with its holder,False
-area/siachen,no,nobody can draw its edge; the land stays with its holder,False
-area/sindabezi,no,nobody can draw its edge; the land stays with its holder,False
-area/sir-creek,no,nobody can draw its edge; the land stays with its holder,False
-area/situngu,no,nobody can draw its edge; the land stays with its holder,False
-area/somaliland,territory,"claimed by SO, and people live there",True
-area/sool-sanaag-cayn,territory,"claimed by somaliland, and people live there",True
+area/saimaa-canal,no,nobody but the holder claims it,False
+area/sakteng,no,the claim is not kept up,False
+area/sapodilla-cayes,no,the claim is not kept up,False
+area/sarengrad-vukovar-islands,no,the claim is not kept up,False
+area/saudi-kuwait-neutral-zone,no,nobody but the holder claims it,False
+area/saudi-uae-border,no,"a territory by whose land it is, but no source on the list has its outline",False
+area/scarborough-shoal,no,the claim is not kept up,False
+area/scattered-islands-mozambique-channel,no,the claim is not kept up,False
+area/senkaku,no,the claim is not kept up,False
+area/serranilla,no,the claim is not kept up,False
+area/shaksgam,territory,claimed by IN,True
+area/shebaa-farms,no,the claim is not kept up,False
+area/siachen,no,the claim is not kept up,False
+area/sindabezi,no,the claim is not kept up,False
+area/sir-creek,no,the claim is not kept up,False
+area/situngu,no,nobody but the holder claims it,False
+area/somaliland,territory,claimed by SO,True
+area/sool-sanaag-cayn,territory,claimed by somaliland,True
 area/south-georgia-south-sandwich,inside,land of GS,False
-area/south-korea-claimed-by-dprk,no,nobody can draw its edge; the land stays with its holder,False
-area/south-ossetia,territory,"claimed by GE, and people live there",True
-area/southern-patagonian-ice-field,no,nobody can draw its edge; the land stays with its holder,False
-area/spratly-vietnam,territory,"claimed by CN PH TW, and people live there",True
-area/spratly-philippines,territory,"claimed by CN TW VN, and people live there",True
-area/spratly-china,no,"claimed, but nobody is known to live there and it is small",False
-area/spratly-malaysia,no,"claimed, but nobody is known to live there and it is small",False
-area/spratly-taiwan,no,"claimed, but nobody is known to live there and it is small",False
+area/south-korea-claimed-by-dprk,no,nobody but the holder claims it,False
+area/south-ossetia,territory,claimed by GE,True
+area/southern-patagonian-ice-field,no,the claim is not kept up,False
+area/spratly-vietnam,territory,claimed by CN PH TW,True
+area/spratly-philippines,territory,claimed by CN TW VN,True
+area/spratly-china,territory,claimed by PH TW VN,True
+area/spratly-malaysia,territory,claimed by CN PH TW VN,True
+area/spratly-taiwan,territory,claimed by CN PH VN,True
 area/strovilia,inside,land of northern-cyprus,False
-area/fourteen-mile-area,territory,"claimed by SD, and people live there",True
-area/sudan-south-sudan-other-places,no,nobody can draw its edge; the land stays with its holder,False
-area/suleyman-shah-tomb,no,nobody can draw its edge; the land stays with its holder,False
-area/susta,no,nobody can draw its edge; the land stays with its holder,False
-area/sutorina,no,nobody can draw its edge; the land stays with its holder,False
+area/fourteen-mile-area,territory,claimed by SD,True
+area/sudan-south-sudan-other-places,no,"a territory by whose land it is, but no source on the list has its outline",False
+area/suleyman-shah-tomb,no,run by another state than its owner; nobody disputes whose land it is,False
+area/susta,no,the claim is not kept up,False
+area/sutorina,no,nobody but the holder claims it,False
 area/svalbard,inside,land of SJ,False
-area/sveta-gera,no,nobody can draw its edge; the land stays with its holder,False
-area/swains-island,no,nobody can draw its edge; the land stays with its holder,False
-area/ta-muen-thom-emerald-triangle,no,nobody can draw its edge; the land stays with its holder,False
+area/sveta-gera,no,the claim is not kept up,False
+area/swains-island,no,the claim is not kept up,False
+area/ta-muen-thom-emerald-triangle,no,the claim is not kept up,False
 area/taiwan,inside,land of TW,False
-area/thai-lao-land-border-villages,no,nobody can draw its edge; the land stays with its holder,False
-area/three-pagodas-pass,no,nobody can draw its edge; the land stays with its holder,False
-area/tigri,territory,"claimed by SR, and people live there",True
-area/tin-bigha,no,nobody can draw its edge; the land stays with its holder,False
-area/tiran-sanafir,no,nobody can draw its edge; the land stays with its holder,False
-area/tiwinza,no,nobody can draw its edge; the land stays with its holder,False
-area/tort-kocho-road,no,nobody can draw its edge; the land stays with its holder,False
-area/transnistria,territory,"claimed by MD, and people live there",True
-area/transnistria-security-zone,no,nobody can draw its edge; the land stays with its holder,False
-area/tromelin,no,nobody can draw its edge; the land stays with its holder,False
-area/tunbs,territory,"claimed by AE, and people live there",True
+area/thai-lao-land-border-villages,no,the claim is not kept up,False
+area/three-pagodas-pass,no,the claim is not kept up,False
+area/tigri,territory,claimed by SR,True
+area/tin-bigha,no,nobody but the holder claims it,False
+area/tiran-sanafir,no,nobody but the holder claims it,False
+area/tiwinza,no,nobody but the holder claims it,False
+area/tort-kocho-road,no,a zone where nobody is known to live,False
+area/transnistria,territory,claimed by MD,True
+area/transnistria-security-zone,no,"a territory by whose land it is, but no source on the list has its outline",False
+area/tromelin,no,the claim is not kept up,False
+area/tunbs,territory,claimed by AE,True
 area/undof-zone,territory,"a zone of its own, and people live there",True
 area/varosha,inside,land of northern-cyprus,False
-area/wadi-halfa-salient,no,nobody can draw its edge; the land stays with its holder,False
-area/wake-island,no,nobody can draw its edge; the land stays with its holder,False
-area/west-bank,inside,land of PS,False
-area/western-sahara-moroccan-controlled,territory,"claimed by EH, and people live there",True
-area/yalu-tumen-islands,no,nobody can draw its edge; the land stays with its holder,False
-area/yenga,no,nobody can draw its edge; the land stays with its holder,False
-area/zaporizhzhia-occupied,no,nobody can draw its edge; the land stays with its holder,False
+area/wadi-halfa-salient,no,the claim is not kept up,False
+area/wake-island,no,the claim is not kept up,False
+area/west-bank,territory,claimed by IL PS,True
+area/western-sahara-moroccan-controlled,territory,claimed by EH,True
+area/yalu-tumen-islands,no,the claim is not kept up,False
+area/yenga,no,the claim is not kept up,False
+area/zaporizhzhia-oblast,territory,claimed by RU UA,True
 rule/au-aboriginal-land-permits,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/au-ashmore-cartier,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/au-lord-howe-island,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/au-macquarie-island,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/au-torres-strait-protected-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/az-karabakh-east-zangezur,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/az-karabakh-east-zangezur,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/az-nakhchivan,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/bd-chittagong-hill-tracts,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/bd-saint-martins-island,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/bd-saint-martins-island,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/bq-bonaire-saba-sint-eustatius,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/br-fernando-de-noronha,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/br-indigenous-lands,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/bt-border-towns,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/by-brest-grodno-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/cl-rapa-nui,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/cl-rapa-nui,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/cn-240h-transit-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/cn-cruise-coastal-provinces,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/cn-guilin-asean-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/cn-hainan,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/cn-hainan,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/cn-hengqin,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/cn-prd-144h-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/cn-sez-visa-on-arrival,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/cn-tibet,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/cn-tibet,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/cn-xishuangbanna-asean-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/co-leticia,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/co-san-andres,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/co-san-andres,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/de-busingen,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/de-heligoland,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/dz-great-south-voa,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/ec-galapagos,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/ec-galapagos,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/eg-south-sinai-resorts,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/eh-polisario-free-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/er-dahlak,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/er-maekel,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/er-maekel,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/er-outside-asmara,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/es-canary-islands,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/es-ceuta,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/es-melilla,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/fi-aland,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/fm-chuuk,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/fm-kosrae,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/fm-pohnpei,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/fm-yap,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/fm-chuuk,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/fm-kosrae,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/fm-pohnpei,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/fm-yap,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/fr-clipperton,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/gr-aegean-express-visa-islands,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/gr-mount-athos,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/gr-mount-athos,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/id-batam-bintan-karimun,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/id-papua-surat-jalan,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/in-andaman-nicobar,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/in-ladakh-pap-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/in-lakshadweep,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/in-manipur,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/in-lakshadweep,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-manipur,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/in-minicoy-maldivians,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/in-mizoram,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/in-nagaland,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/in-mizoram,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/in-nagaland,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/in-pap-partial-states,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/in-punjab-kerala-scheme-exclusion,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/in-sikkim,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/iq-kurdistan,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/ir-kharg,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/in-sikkim,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/iq-kurdistan,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/ir-kharg,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ir-kish,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ir-other-free-zones,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ir-qeshm,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/it-gorgona,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/it-gorgona,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/it-livigno,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/it-sicily,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/jo-aqaba-aseza,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/kp-pyongyang,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/kp-rason,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/kp-pyongyang,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/kp-rason,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/kp-sinuiju,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/kr-jeju,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/kr-jeju,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/kr-muan-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/kr-yangyang-groups,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/la-golden-triangle-sez,no,nobody disputes whose land it is; an entry rule makes no territory,False
@@ -305,18 +305,18 @@ rule/mm-wa-state,no,nobody disputes whose land it is; an entry rule makes no ter
 rule/mu-agalega,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/mx-northern-border-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/mx-southern-border-tvr,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/my-labuan,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/my-sarawak,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/my-labuan,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/my-sarawak,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/np-restricted-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/pg-bougainville,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/pk-azad-kashmir,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/pk-gilgit-baltistan,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/ps-gaza,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/ps-gaza,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/pt-azores,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/pt-madeira,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ru-72h-ferry-cruise,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ru-border-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/ru-chukotka,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/ru-chukotka,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ru-chukotka-alaska-natives,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ru-decree-470-partial-areas,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ru-former-regional-evisas,no,nobody disputes whose land it is; an entry rule makes no territory,False
@@ -325,25 +325,25 @@ rule/ru-saatse-boot,no,nobody disputes whose land it is; an entry rule makes no 
 rule/ru-saimaa-canal,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ru-zato-closed-cities,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/sa-mecca,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/sd-red-sea,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/sh-ascension,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/sh-saint-helena,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/sh-tristan-da-cunha,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/sd-red-sea,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/sh-ascension,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/sh-saint-helena,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/sh-tristan-da-cunha,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/sj-jan-mayen,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/so-puntland,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/so-puntland,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/sy-aanes,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/td-ndjamena,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/tg-savanes,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/tj-gbao,no,nobody disputes whose land it is; an entry rule makes no territory,True
-rule/tm-dashoguz,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/td-ndjamena,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/tg-savanes,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/tj-gbao,no,nobody disputes whose land it is; an entry rule makes no territory,False
+rule/tm-dashoguz,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/tm-restricted-zones,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/tw-matsu,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/tw-penghu,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/tz-zanzibar,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/tz-zanzibar,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/um-minor-outlying-islands,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/us-bcc-border-zone,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/us-niihau,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/vn-coastal-economic-zones,no,nobody disputes whose land it is; an entry rule makes no territory,False
-rule/vn-phu-quoc,no,nobody disputes whose land it is; an entry rule makes no territory,True
+rule/vn-phu-quoc,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/xx-akrotiri-dhekelia,no,nobody disputes whose land it is; an entry rule makes no territory,False
 rule/ye-socotra,no,nobody disputes whose land it is; an entry rule makes no territory,False

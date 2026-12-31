@@ -11,8 +11,10 @@
 | inhabited | yes | secondary | 2026-10-03 | S0084 | As of 2010, it has a population of just over 2 million, mostly of Palestinian refugees and their descendants. |
 | traveller_access | closed | primary | 2026-10-03 | S0317 | Border crossings out of Gaza have been closed to civilians and general traffic since the Israeli military took control of the Rafah crossing on 6 May 2024. |
 | area_km2 | 365 | secondary | 2026-10-03 | S0084 | The Gaza Strip is 41 kilometres (25 miles) long, from 6 to 12 km (3.7 to 7.5 mi) wide, and has a total area of 365 km 2 (141 sq mi). |
+| holder | Israel (the part east of the Yellow Line, 53% of the strip; west of it Palestine, where Hamas is in control) | secondary | 2026-12-31 | S0405 | The area east of the line, covering 53% of the Gaza Strip's territory, is under Israeli military control, while the area west of the line, covering 47% of the Gaza Strip, is controlled by Hamas. |
 
 Sources:
 
 - S0084: https://en.wikipedia.org/w/index.php?title=Gaza_Strip&oldid=1377248183
 - S0317: https://www.gov.uk/foreign-travel-advice/the-occupied-palestinian-territories
+- S0405: https://en.wikipedia.org/w/index.php?oldid=1384300048

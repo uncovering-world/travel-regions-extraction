@@ -33,6 +33,8 @@ MIN_QUOTE = 15
 with (REPO / "experiments/stage1-list/outputs/regions.csv").open(encoding="utf-8", newline="") as handle:
     REGIONS = {r["id"] for r in csv.DictReader(handle)}
 STATES = {r for r in REGIONS if re.fullmatch(r"[A-Z]{2}", r)} | {"XK"} | {r for r in REGIONS if r.startswith("area/")}
+with (REPO / "experiments/stage1-list/outputs/special_places.csv").open(encoding="utf-8", newline="") as handle:
+    REGIONS |= {r["id"].replace("place/", "area/", 1) for r in csv.DictReader(handle)}      # land that is no territory (Karki)
 
 
 def order(row: dict) -> tuple:
