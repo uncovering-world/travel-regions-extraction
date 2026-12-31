@@ -16,8 +16,10 @@ The positive compatibility outcome is `hard_compatible`. It means both units hav
 
 Absence of a CR-W certificate is not compatibility. Production completeness covers all accepted hard decision dimensions at the same versioned traveller scope and time, excluding CR-J/identity. Q001 is narrowed, not all Stage 1 semantics complete. See the [adoption record](../experiments/q001/stage1-core-adoption.md).
 
-### Stage 1 as decided on 2026-10-03 (D038–D103)
+### Stage 1 as decided on 2026-10-03 (D038–D104)
 
+> The set has to meet the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104): land with a claim that is kept up is a territory, however small and also where nobody lives (R076, from the next build on).
+>
 > Since D101 (2026-12-30) an entry rule makes no political territory (R075): item 3 below, CR-W, no longer draws a boundary of this set and is kept for the travel canon. The present candidate was built before that.
 
 Stage 1 boundaries come from three sources, and a release is built from them under the product profile `S1-product-v1` (R057):
