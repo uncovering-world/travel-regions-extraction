@@ -30,29 +30,13 @@ GITHUB = "https://github.com/uncovering-world/travel-regions-extraction/blob/mai
 # Why a region exists, in plain words, by the basis the Stage 1 list gives it (experiments/stage1-list/run.py).
 WHY = {
     "ISO 3166-1 entry": ("It has its own ISO 3166-1 code. Every ISO entry is a region.", ["R045"]),
-    "registry: points of view differ": (
-        "Countries' points of view disagree about whose land this is. A region never crosses a country boundary "
-        "under any supported point of view, so the area is cut out and each user can choose a side.", ["R045", "D064"]),
-    "residents; points of view differ (line dispute)": (
-        "The parties draw the border in different places and civilians live between the lines, so the strip is a "
-        "region of its own, cut along both lines.", ["R050", "D063"]),
-    "residents; points of view differ": (
-        "Another country claims it, a supported point of view shows the claim, and civilians live there.", ["R051"]),
-    "residents; islet group": ("A disputed group of islets where civilians live.", ["R051"]),
-    "residents; no single holder": (
+    "points of view differ": (
+        "States disagree whose land it is, and at least two of them have kept up their claim in the last ten years.",
+        ["R076", "R051"]),
+    "zone of its own": (
         "A buffer, separation or demilitarised zone that no single party controls; civilians live there and the "
         "parties state its outline.", ["R052"]),
     "unclaimed land": ("Land that no country claims.", ["R058"]),
-    "leased area held by the lessee": (
-        "Leased to another state, which decides who may enter, and civilians live there. The land still counts to "
-        "the lessor's country.", ["R053", "D057", "D058"]),
-    "entry rule of the holder": (
-        "Held by a party other than the country that claims it, and the holder runs its own entry rules for it "
-        "along a line the parties state.", ["R048", "R056"]),
-    "entry rule": (
-        "An ordinary visitor needs a separate visa or permit to enter or stay, the rule covers the whole unit (a "
-        "top-level unit, or a detached island or exclave with a rule written for it), and it has been in force at "
-        "two yearly releases.", ["R044", "R056", "R055"]),
 }
 REGIME = {
     "permit_whole_territory": "a permit to enter the whole unit",
@@ -101,23 +85,12 @@ UNIT_NOTE = {
 
 def note(text: str) -> str:
     """A Stage 1 marker in plain words."""
-    m = re.match(r"entry rule that does not make a region: (\w+), (\w+)", text)
+    m = re.match(r"entry rule, no ground for a territory \(R075\): (\w+), (\w+)", text)
     if not m:
         return text
     regime, unit = m.groups()
-    if text.endswith("(R071)"):
-        why = "nobody lives there; it may become a travel region later (R071)"
-    elif text.endswith("(R073)"):
-        why = "little information: no source of the last years says that the rule is still in force (R073)"
-    elif regime in ("customs_or_tax_only", "transit_only"):
-        why = "it does not change who may enter or stay (R056)"
-    elif unit in ("zone_or_band", "site_list", "class_of_parcels"):
-        why = "it covers a zone, a list of places or a class of land, not a whole unit (R056, item 6)"
-    elif unit == "de_facto_territory":
-        why = "the territory is treated by the register of disputed areas"
-    else:
-        why = "it fails a test of R056 or R055 (scope, a witness for independent visitors, or two yearly releases in force)"
-    return f"Entry rule ({REGIME_NOTE.get(regime, regime)}, for {UNIT_NOTE.get(unit, unit)}); not a region because {why}."
+    return f"Entry rule ({REGIME_NOTE.get(regime, regime)}, for {UNIT_NOTE.get(unit, unit)}); an entry rule makes no territory (R075)."
+
 
 PEOPLE = {"yes": "Civilians live there.", "no": "Nobody lives there.",
           "garrison_only": "Nobody lives there except soldiers or officials posted there."}
@@ -130,15 +103,14 @@ def why_not_region(text: str) -> str:
     if text.startswith("Entry rule ("):
         return text
     rules = [
-        ("no resident civilians", "It is not a separate region because no civilians live there; its land counts to "
-                                  "the region of whoever holds it (R051, R052)."),
-        ("a dispute about a line", "It is not a separate region: the dispute is about where the border runs, and the "
-                                   "land counts to the region of whoever holds it (R050)."),
-        ("no stated outline", "It is not a separate region because no outline that the parties themselves state was "
-                              "found, and the canon never draws one of its own (R047)."),
-        ("leased; held by", "It is not a separate region: the land of a lease stays with the lessor's country unless "
-                            "another state controls who enters and civilians live there (R053)."),
-        ("residents unknown", "It is kept as a special place until a source says whether civilians live there (R051)."),
+        ("a zone where nobody is known to live", "It is not a separate region: nobody is known to live in the zone (R052)."),
+        ("its outline is in none of the sources", "It is not a separate region: no source on the list draws it, and no place "
+                                                  "of the catalogue lies there (R076)."),
+        ("run by another state than its owner", "It is not a separate region: the land is leased, both sides agree whose it "
+                                                "is, and it stays with its owner (R053)."),
+        ("its holder does not claim it", "It is not a separate region: its holder says that it belongs to the only state that "
+                                         "claims it, and it goes with that state (R070, R076)."),
+        ("nobody but the holder claims it", "It is not a separate region: nobody disputes whose land it is."),
         ("not pressed", "It is not a separate region: the claimant has not pressed its claim lately (official steps in fewer "
                         "than two of the last ten years), so it is a curiosity and the land stays with the holder (R051, D071)."),
         ("claimed on paper", "It is only a note: the claim exists on paper, and none of the points of view the canon "
@@ -147,8 +119,6 @@ def why_not_region(text: str) -> str:
         ("dispute resolved", "It is only a note: the dispute has been settled, and the canon follows the agreed outcome (R054)."),
         ("the line is moving", "It is only a note: control is changing along a line that nobody has stated, so no area "
                                "can be cut out; the regions it touches carry a flag (R049)."),
-        ("no witness, no boundary", "It is only a note: no supported point of view separates it and no entry rule of "
-                                    "its holder is recorded, so it stays inside its region (R057)."),
         ("covered by the ISO entry", "It is only a note: it lies inside a country or territory that is a region of its "
                                      "own anyway (R045)."),
     ]
@@ -321,13 +291,9 @@ def main() -> None:
         povs = dict(party_views.get(rid, {}))   # each party's point of view (D064-D069)
         povs["__canon"] = r.get("controller") or r.get("country_code", "")   # a disputed region: its controller
         basis = s.get("basis", r.get("basis", ""))
-        key = "entry rule" if basis.startswith("entry rule:") else basis
-        text, refs = WHY.get(key, ("", []))
-        if basis.startswith("entry rule:"):
-            kind = basis.split(":", 1)[1].strip()
-            text += f" Here: {REGIME.get(kind, kind.replace('_', ' '))}."
+        text, refs = WHY[basis]
         area_id = rid.split("/", 1)[1] if rid.startswith("area/") else ""
-        rule_id = rid.split("/", 1)[1] if rid.startswith("rule/") else links.get(area_id, {}).get("census_id", "")
+        rule_id = links.get(area_id, {}).get("census_id", "")
         units = [f"{m['role']} {m['source']} {m['unit']}" + (f" (clip to {m['clip_to']})" if m.get("clip_to") else "")
                  for m in membership if m["region_id"] == rid]
         features.append({"type": "Feature", "geometry": geom, "properties": {

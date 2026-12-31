@@ -255,9 +255,9 @@ area/akrotiri-dhekelia,Q9206745,Natural Earth disputed-area feature
 area/aksai-chin,Q230830,reviewed override
 area/al-fashaga,Q60488966,"name search, reviewed"
 area/armistice-no-mans-lands,,reviewed override: no item
+area/artsvashen,Q514729,"name search, reviewed"
 area/arunachal-pradesh,Q1162,Natural Earth disputed-area feature
 area/azad-kashmir,Q200130,reviewed override
-area/baikonur,Q165413,"name search, reviewed"
 area/belize-guatemala-claim,,"name search, reviewed"
 area/bir-tawil,Q620634,register wikidata_id
 area/ceuta,Q5823,register wikidata_id
@@ -265,14 +265,15 @@ area/crimea,Q7835,Natural Earth disputed-area feature
 area/cyprus-buffer-zone,Q116970,register wikidata_id
 area/demchok,Q1057797,Natural Earth disputed-area feature
 area/demchok-china,Q1270766,reviewed override
+area/donetsk-oblast,Q2012050,"name search, reviewed"
 area/east-jerusalem,Q212938,reviewed override
 area/essequibo,Q816253,"name search, reviewed"
 area/ivangorod,Q15256,"name search, reviewed"
 area/petserimaa,Q2534084,"name search, reviewed"
+area/ghajar,Q105688216,name search (to be reviewed)
 area/gilgit-baltistan,Q200697,Natural Earth disputed-area feature
 area/golan-heights,Q83210,register wikidata_id
 area/gornja-siga,Q102285156,"name search, reviewed"
-area/guantanamo-bay,Q762570,register wikidata_id
 area/halaib-triangle,Q796684,"name search, reviewed"
 area/hatay,Q83274,"name search, reviewed"
 area/ilemi-triangle,Q973527,Natural Earth disputed-area feature
@@ -280,66 +281,32 @@ area/indian-jammu-kashmir-ladakh,,reviewed override: no item
 area/junagadh,Q19807103,"name search, reviewed"
 area/kafia-kingi,Q844262,"name search, reviewed"
 area/kalapani,Q6350651,"name search, reviewed"
-area/karki,Q201557,"name search, reviewed"
+area/kherson-oblast,Q163271,"name search, reviewed"
 area/koalou,,"name search, reviewed"
 area/korean-dmz,Q331990,"name search, reviewed"
 area/kosovo,Q1246,Natural Earth disputed-area feature
 area/kuril-islands,Q80389,Natural Earth disputed-area feature
-area/kwajalein-leased-islands,,reviewed override: no item
+area/luhansk-oblast,Q171965,"name search, reviewed"
 area/melilla,Q5831,register wikidata_id
 area/migingo,Q1568935,"name search, reviewed"
 area/moldovan-held-left-bank,,"name search, reviewed"
 area/northern-cyprus,Q23681,Natural Earth disputed-area feature
 area/paracel-islands,Q274388,Natural Earth disputed-area feature
+area/sabah,Q179029,"name search, reviewed"
 area/shaksgam,Q1819167,Natural Earth disputed-area feature
 area/somaliland,Q34754,Natural Earth disputed-area feature
 area/sool-sanaag-cayn,Q2621587,"name search, reviewed"
 area/south-ossetia,Q23427,Natural Earth disputed-area feature
 area/spratly-vietnam,,reviewed override: no item
 area/spratly-philippines,,reviewed override: no item
+area/spratly-china,,reviewed override: no item
+area/spratly-malaysia,,reviewed override: no item
+area/spratly-taiwan,,reviewed override: no item
 area/fourteen-mile-area,,"name search, reviewed"
 area/tigri,Q5671580,"name search, reviewed"
 area/transnistria,Q907112,"name search, reviewed"
 area/tunbs,Q1475754,"name search, reviewed"
 area/undof-zone,,"name search, reviewed"
+area/west-bank,Q36678,"name search, reviewed"
 area/western-sahara-moroccan-controlled,,reviewed override: no item
-rule/az-karabakh-east-zangezur,Q44302,"name search, reviewed"
-rule/bd-saint-martins-island,Q254495,"name search, reviewed"
-rule/cl-rapa-nui,Q115116609,"name search, reviewed"
-rule/cn-hainan,Q42200,"name search, reviewed"
-rule/cn-tibet,Q17269,"name search, reviewed"
-rule/co-san-andres,Q26855,"name search, reviewed"
-rule/ec-galapagos,Q475038,"name search, reviewed"
-rule/er-maekel,Q27710,"name search, reviewed"
-rule/fm-chuuk,Q221684,"name search, reviewed"
-rule/fm-kosrae,Q459848,"name search, reviewed"
-rule/fm-pohnpei,Q7771127,"name search, reviewed"
-rule/fm-yap,Q11342951,"name search, reviewed"
-rule/gr-mount-athos,Q780149,"name search, reviewed"
-rule/in-lakshadweep,Q26927,"name search, reviewed"
-rule/in-manipur,Q1193,"name search, reviewed"
-rule/in-mizoram,Q1502,"name search, reviewed"
-rule/in-nagaland,Q1599,"name search, reviewed"
-rule/in-sikkim,Q1505,"name search, reviewed"
-rule/iq-kurdistan,Q205047,"name search, reviewed"
-rule/ir-kharg,Q913355,"name search, reviewed"
-rule/it-gorgona,Q19347,"name search, reviewed"
-rule/kp-pyongyang,Q18808,"name search, reviewed"
-rule/kp-rason,Q221734,"name search, reviewed"
-rule/kr-jeju,Q41164,"name search, reviewed"
-rule/my-labuan,Q214504,"name search, reviewed"
-rule/my-sabah,Q179029,"name search, reviewed"
-rule/my-sarawak,Q170462,"name search, reviewed"
-rule/ps-gaza,Q39760,"name search, reviewed"
-rule/ru-chukotka,Q7984,"name search, reviewed"
-rule/sd-red-sea,Q310120,"name search, reviewed"
-rule/sh-ascension,Q46197,"name search, reviewed"
-rule/sh-saint-helena,Q34497,"name search, reviewed"
-rule/sh-tristan-da-cunha,Q220982,"name search, reviewed"
-rule/so-puntland,Q485112,"name search, reviewed"
-rule/td-ndjamena,Q3659,"name search, reviewed"
-rule/tg-savanes,Q279945,"name search, reviewed"
-rule/tj-gbao,Q207319,"name search, reviewed"
-rule/tm-dashoguz,Q487393,"name search, reviewed"
-rule/tz-zanzibar,Q1774,"name search, reviewed"
-rule/vn-phu-quoc,Q146695,"name search, reviewed"
+area/zaporizhzhia-oblast,Q171334,"name search, reviewed"

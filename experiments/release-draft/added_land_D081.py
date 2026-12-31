@@ -232,6 +232,9 @@ class Land:
 
     def __init__(self, region_of, region_of_country, code_of, outlines, own_land):
         self.gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
+        # the Caspian Sea is a unit of GADM and belongs to nobody: land that World Polygons draws in it (Derbent's shore)
+        # is land that no unit covers
+        self.water = {fid for fid, in self.gadm.execute("select fid from gadm_410 where GID_0 = 'XCA'")}
         self.region_of, self.region_of_country, self.code_of = region_of, region_of_country, code_of
         self.outlines, self.own_land = outlines, own_land
         self.outline_tree = shapely.STRtree([g for g, _ in outlines])
@@ -251,7 +254,7 @@ class Land:
         x0, y0, x1, y1 = g.bounds
         fids = [fid for (fid,) in self.gadm.execute(
             "select id from rtree_gadm_410_geom where minx <= ? and maxx >= ? and miny <= ? and maxy >= ?",
-            (x1, x0, y1, y0))]
+            (x1, x0, y1, y0)) if fid not in self.water]
         return [(fid, self.unit(fid)) for fid in fids]
 
     @staticmethod

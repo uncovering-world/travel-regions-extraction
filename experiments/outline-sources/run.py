@@ -112,11 +112,11 @@ def main() -> None:
                 item, how = register[area]["wikidata_id"], "register wikidata_id"
             elif neid and by_neid.get(neid):
                 item, how = by_neid[neid], "Natural Earth disputed-area feature"
-        elif not rid.startswith("rule/") and "#" in rid:
+        elif "#" in rid:
             item, how = by_neid.get(rid.rsplit("#", 1)[1], ""), "Natural Earth disputed-area feature"
         if not item:
             if rid not in name_ties:
-                name = census[rid[5:]]["name"] if rid.startswith("rule/") else r["name"]
+                name = r["name"]
                 found = api({"action": "wbsearchentities", "search": name.split(" (")[0], "language": "en",
                              "type": "item", "limit": 1}).get("search", [])
                 name_ties[rid] = {"region": rid, "searched": name.split(" (")[0],

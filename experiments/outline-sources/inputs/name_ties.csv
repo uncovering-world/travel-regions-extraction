@@ -1,12 +1,14 @@
 region,searched,item,label,description,reviewed
 area/abu-musa,Abu Musa,Q167217,Abu Musa Island,"Disputed territory in the persian Gulf (the first search hit, Q167852, was an alchemist)",2026-11-21
 area/al-fashaga,Al-Fashaga,Q60488966,Al-Fashaga District,the district the dispute is named after,2026-12-27
-area/baikonur,Baikonur Cosmodrome and city,Q165413,Baikonur,"city in Kazakhstan, administered by Russia (the lease also covers the cosmodrome, Q177477)",2026-10-04
+area/artsvashen,Artsvashen,Q514729,Artsvashen,village in the Gegharkunik Province of Armenia,2026-12-31
 area/belize-guatemala-claim,Belize south of the Sibun River,,,no item for the land; Q4883000 is the dispute,2026-12-23
-area/demchok-china,Demchok,Q1270766,Demchok,"village-level division in Zhaxigang, Gar, Ngari Prefecture, China",
+area/demchok-china,Demchok,Q1270766,Demchok,"village-level division in Zhaxigang, Gar, Ngari Prefecture, China",2026-12-31
 area/diego-garcia,Diego Garcia base,Q184851,Diego Garcia,Chagos atoll in the Indian Ocean,2026-10-04
+area/donetsk-oblast,Donetsk Oblast,Q2012050,Donetsk Oblast,oblast of Ukraine,2026-12-31
 area/essequibo,Guayana Esequiba,Q816253,Guayana Esequiba,"Territory west of the Essequibo River, controlled by Guyana; claimed by Venezuela",2026-11-21
 area/fourteen-mile-area,14 Mile Area,,,no item found,2026-12-27
+area/ghajar,Ghajar,Q105688216,Ghajar,family name,
 area/gornja-siga,Gornja Siga and other west-bank pockets,Q102285156,Gornja Siga,terra nullius between Croatia and Serbia (the other pockets have no item),2026-10-04
 area/halaib-triangle,Hala'ib Triangle,Q796684,Hala'ib Triangle,"triangle-shaped territory in northeastern Africa, which is Owned and administered by Egypt.",2026-11-21
 area/hatay,Hatay Province,Q83274,Hatay Province,province of Turkey,2026-12-24
@@ -14,20 +16,24 @@ area/ivangorod,Ivangorod,Q15256,Ivangorod,"town in Leningrad Oblast, Russia",202
 area/junagadh,Junagadh and Manavadar,Q19807103,Junagadh and Manavadar,,2026-11-21
 area/kafia-kingi,Kafia Kingi enclave,Q844262,Kafia Kingi,human settlement; English Wikipedia's article on it covers the enclave,2026-11-21
 area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",Q6350651,Kalapani territory,Disputed territory between India and Nepal,2026-11-21
-area/karki,Karki,Q201557,Karki,village in the Sadarak district of Azerbaijan,2026-11-21
+area/kherson-oblast,Kherson Oblast,Q163271,Kherson Oblast,oblast (region) of Ukraine,2026-12-31
 area/kinmen-matsu,"Kinmen, Matsu and Wuqiu",Q249870,Kinmen County,"Kinmen only; Matsu is Lienchiang County, Q249872",2026-10-04
 area/koalou,Koalou,,,"the item found is a village, not the zone; no item for the zone",2026-10-04
 area/korean-dmz,Korean Demilitarized Zone,Q331990,Korean Demilitarized Zone,demilitarized zone in Korea,2026-10-04
-area/kwajalein-leased-islands,Kwajalein Atoll: islands leased to the United States,,,,
 area/lawa-headwaters,Marouini-Litani area,,,no item covers the region (searched 2026-11-21),2026-11-21
+area/luhansk-oblast,Luhansk Oblast,Q171965,Luhansk Oblast,administrative division (oblast) in eastern Ukraine,2026-12-31
 area/migingo,Migingo Island and nearby Lake Victoria islets,Q1568935,Migingo Island,island (the nearby islets have no item),2026-11-21
 area/moldauhafen,Moldauhafen and Saalehafen,Q280224,Moldauhafen,lot in the port of Hamburg (Saalehafen not tied),2026-10-04
 area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",,,no item covers the region (searched 2026-11-21),2026-11-21
 area/petserimaa,Petserimaa,Q2534084,Pechorsky District,"district of Pskov Oblast, Russia",2026-12-27
 area/rukwanzi-semliki,Rukwanzi Island,Q1714359,Rukwanzi Island,island in Democratic Republic of the Congo,2026-10-04
 area/russian-ranges-kazakhstan,Russian-leased military test ranges in Kazakhstan,Q782082,Sary Shagan,one of the ranges,2026-10-04
+area/sabah,Sabah,Q179029,Sabah,state of Malaysia,2026-10-04
 area/sool-sanaag-cayn,North Eastern State of Somalia,Q2621587,Northeastern State of Somalia,federal member state of Somalia,2026-12-27
+area/spratly-china,Spratly Islands held by China,,,,
+area/spratly-malaysia,Spratly Islands held by Malaysia,,,,
 area/spratly-philippines,Spratly Islands held by the Philippines,,,,
+area/spratly-taiwan,Spratly Islands held by Taiwan,,,,
 area/spratly-vietnam,Spratly Islands held by Vietnam,,,,
 area/tigri,New River Triangle,Q5671580,Tigri Area,disputed area between Guyana and Suriname,2026-11-21
 area/tiwinza,Tiwinza,Q124045778,Tiwinza area,,2026-10-04
@@ -36,51 +42,5 @@ area/transnistria-security-zone,Dniester Security Zone,,,no item found,2026-10-0
 area/tunbs,Greater and Lesser Tunb,Q1475754,Greater and Lesser Tunbs,two islands in the Persian Gulf,2026-12-23
 area/undof-zone,UNDOF area of separation,,,no item found,2026-10-04
 area/varosha,Varosha,Q75666,Varosha,human settlement in Cyprus,2026-10-04
-rule/az-karabakh-east-zangezur,Nagorno-Karabakh,Q44302,Nagorno-Karabakh,the region at the middle of the place; the seven districts around it have no item together with it,2026-12-27
-rule/az-nakhchivan,Nakhchivan Autonomous Republic,Q131083,Nakhchivan Autonomous Republic,autonomous republic of Azerbaijan,2026-10-04
-rule/bd-saint-martins-island,St. Martin's Island,Q254495,Saint Martin's Island,Island in Bangladesh,2026-12-24
-rule/cl-rapa-nui,Rapa Nui,Q115116609,Easter Island,special territory of Chile,2026-10-04
-rule/cn-hainan,Hainan Province,Q42200,Hainan,province of China,2026-10-04
-rule/cn-tibet,Tibet Autonomous Region,Q17269,Tibet Autonomous Region,autonomous region of China,2026-10-04
-rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",Q26855,"Archipelago of San Andrés, Providencia and Santa Catalina",department of Colombia,2026-10-04
-rule/ec-galapagos,Galápagos Province,Q475038,Galápagos Province,province of Ecuador,2026-10-04
-rule/er-dahlak,Dahlak Archipelago,Q639648,Dahlak Archipelago,archipelago,2026-12-27
-rule/er-maekel,Maekel,Q27710,Central region (Eritrea),Administrative region in central Eritrea,2026-12-24
-rule/fm-chuuk,Chuuk,Q221684,Chuuk State,State in the Federated States of Micronesia,2026-12-24
-rule/fm-kosrae,Kosrae,Q459848,Kosrae,State in Federated States of Micronesia,2026-12-24
-rule/fm-pohnpei,Pohnpei,Q7771127,Pohnpei State,State in Federated States of Micronesia,2026-12-24
-rule/fm-yap,Yap,Q11342951,Yap State,Constituent state of the Federation of Micronesia,2026-12-24
-rule/gr-mount-athos,Mount Athos,Q780149,monastic community of Mount Athos,autonomous part of Greece,2026-10-04
-rule/in-andaman-nicobar,Andaman and Nicobar Islands,Q40888,Andaman and Nicobar Islands,Union territory of India,2026-12-24
-rule/in-lakshadweep,Lakshadweep,Q26927,Lakshadweep,union territory of India,2026-10-04
-rule/in-manipur,Manipur,Q1193,Manipur,state in northeastern India,2026-10-04
-rule/in-minicoy-maldivians,Minicoy,Q162448,Minicoy,atoll in India,2026-10-04
-rule/in-mizoram,Mizoram,Q1502,Mizoram,state in northeastern India,2026-10-04
-rule/in-nagaland,Nagaland,Q1599,Nagaland,state in Northeastern India,2026-10-04
-rule/in-sikkim,Sikkim,Q1505,Sikkim,state in northeastern India,2026-10-04
-rule/iq-kurdistan,Kurdistan Region of Iraq,Q205047,Kurdistan Region of Iraq,federal region of the Republic of Iraq,2026-10-04
-rule/ir-kharg,Kharg Island,Q913355,Kharg Island,"island in Bushehr County, Iran",2026-12-27
-rule/it-gorgona,Gorgona (Italy),Q19347,Gorgona,island in the Tuscan Archipelago,2026-12-27
-rule/kp-pyongyang,Pyongyang,Q18808,Pyongyang,capital of North Korea (about 3.18 million residents in 2024),2026-12-27
-rule/kp-rason,Rason,Q221734,Rason,North Korean city and ice-free port in the East Sea,2026-12-27
-rule/kr-jeju,Jeju Province,Q41164,Jeju Province,province of South Korea,2026-10-04
-rule/mm-coco-islands,Coco Islands,Q1518043,Coco Islands,territory of Myanmar in the Bay of Bengal,2026-12-27
-rule/mm-mergui,Mergui Archipelago,Q1140416,Mergui Archipelago,archipelago in far southern Myanmar,2026-12-27
-rule/mu-agalega,Agaléga,Q196042,Agaléga,island,2026-12-27
-rule/my-labuan,Labuan,Q214504,Labuan,federal territory of Malaysia,2026-10-04
-rule/my-sabah,Sabah,Q179029,Sabah,state of Malaysia,2026-10-04
-rule/my-sarawak,Sarawak,Q170462,Sarawak,state of Malaysia,2026-10-04
-rule/ps-gaza,Gaza Strip,Q39760,Gaza Strip,Autonomous territory in the Middle East,2026-12-24
-rule/ru-chukotka,Chukotka Autonomous Okrug,Q7984,Chukotka Autonomous District,federal subject of Russia,2026-10-04
-rule/sd-red-sea,Red Sea State,Q310120,Red Sea,state in Sudan,2026-12-27
-rule/sh-ascension,Ascension Island,Q46197,Ascension Island,"equatorial island in the Atlantic Ocean, a British overseas territory belonging to the United Kingdom",2026-10-04
-rule/sh-saint-helena,Saint Helena,Q34497,Saint Helena,island in the South Atlantic Ocean,2026-10-04
-rule/sh-tristan-da-cunha,Tristan da Cunha,Q220982,Tristan da Cunha,South Atlantic island group,2026-10-04
-rule/so-puntland,Puntland,Q485112,Puntland,semi-autonomous state that considers itself to be part of Somalia,2026-12-23
-rule/td-ndjamena,N'Djamena,Q3659,N'Djamena,capital and largest city of Chad,2026-12-27
-rule/tg-savanes,Savanes Region,Q279945,"Savanes Region, Togo",Region of Togo,2026-12-24
-rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast,Q207319,Gorno-Badakhshan Autonomous Region,autonomous region of Tajikistan,2026-10-04
-rule/tm-dashoguz,Daşoguz Region,Q487393,Daşoguz Region,region of Turkmenistan,2026-12-27
-rule/tw-penghu,Penghu County,Q198525,Penghu County,county of Taiwan,2026-10-04
-rule/tz-zanzibar,Zanzibar,Q1774,Zanzibar Islands,semi-autonomous part of Tanzania,2026-10-04
-rule/vn-phu-quoc,Phu Quoc Island,Q146695,Phú Quốc,"Special zone of An Giang province, Vietnam",2026-10-04
+area/west-bank,West Bank,Q36678,West Bank,"Palestinian territory on the western bank of the Jordan River, occupied by Israel",2026-12-31
+area/zaporizhzhia-oblast,Zaporizhzhia Oblast,Q171334,Zaporizhzhia Oblast,oblast (region) of Ukraine,2026-12-31

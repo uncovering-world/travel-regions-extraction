@@ -50,7 +50,6 @@ INPUTS = [
     "experiments/outline-sources/outputs/items.csv",
     "data/entry-rules/census.csv",
     "experiments/release-draft/inputs/attribution.csv",
-    "experiments/release-draft/inputs/leases.csv",
     "experiments/release-draft/inputs/binding_overrides.csv",
     "experiments/release-draft/inputs/gadm_leftovers.csv",
     "experiments/release-draft/inputs/cut_off_hand.csv",
@@ -74,7 +73,7 @@ import lists  # noqa: E402
 import own_outlines  # noqa: E402
 import positions  # noqa: E402
 
-FORMAT = "1.0.0"
+FORMAT = "2.0.0"
 
 
 def read(rel: str) -> list[dict]:
@@ -131,19 +130,19 @@ def cldr_name(cldr, code):
 
 def rule_of(basis: str) -> str:
     """The rule of docs/spec.md that makes a region, from the list's basis (R057: a boundary states its rule)."""
-    for start, rule in (("ISO 3166-1 entry", "R045"), ("registry", "R045"), ("residents; points of view differ (line dispute)", "R050"),
-                        ("residents; no single holder", "R052"), ("residents", "R051"), ("large uninhabited claim", "R069"),
-                        ("leased area", "R053"), ("unclaimed land", "R058"), ("entry rule", "R056")):
-        if basis.startswith(start):
-            return rule
-    raise SystemExit(f"no rule for the basis {basis!r}")
+    rules = {"ISO 3166-1 entry": "R045", "points of view differ": "R076", "zone of its own": "R052", "unclaimed land": "R058"}
+    if basis not in rules:
+        raise SystemExit(f"no rule for the basis {basis!r}")
+    return rules[basis]
 
 
-def no_country_basis(rid, country, attribution):
+def no_country_basis(rid, country, attribution, holder=""):
     """Why a region has no country (TYR request 20): land nobody claims (R058), a zone with no single holder (R052),
     or several holders (Q016; R048 as amended by D055). Blank where the region has a country."""
     if country != "none":
         return ""
+    if holder.startswith("split"):
+        return "several_holders"
     basis = attribution.get(rid, {}).get("basis", "")
     for key, value in (("R058", "unclaimed"), ("R052", "own_regime"), ("several holders", "several_holders")):
         if key in basis:
@@ -160,8 +159,6 @@ def main() -> None:
     items = {r["region"]: r["item"] for r in read("experiments/outline-sources/outputs/items.csv")}
     census = {r["id"]: r for r in read("data/entry-rules/census.csv")}
     attribution = {r["region"]: r for r in read("experiments/release-draft/inputs/attribution.csv")}
-    # a leased region's lessee and the lease's end (D047, D057; TYR request 11): from the register, see inputs/leases.csv
-    leases = {r["region_id"]: r for r in read("experiments/release-draft/inputs/leases.csv")}
     claims = {r["area_id"]: r for r in read("experiments/stage1-list/inputs/claims.csv")}
     for p in read("experiments/stage1-list/inputs/parts.csv"):       # land held in parts: each part has its own holder
         claims[p["area_id"]] = {**claims[p["part_of"]], "area_id": p["area_id"], "holder": p["holder"], "claimants": p["claimants"]}
@@ -182,11 +179,10 @@ def main() -> None:
         elif rid in attribution:
             code = attribution[rid]["code"]
             country = iso_names.get(code, attribution[rid]["country"])
-        elif rid.startswith("rule/"):
-            code = census[rid[5:]]["iso_code"]
-            country = iso_names.get(code, code)
         elif claims.get(rid[5:], {}).get("holder") == "none":
             country, code = "none", ""                         # no single holder (R048 as amended by D055)
+        elif claims.get(rid[5:], {}).get("holder", "").startswith("split"):
+            country, code = "none", ""                         # several states run parts of it (R076)
         elif single(claims.get(rid[5:], {}).get("holder", "")):
             # a region made by a claim goes with its holder (R050, R051); an area whose control is not yet accepted
             # goes with the party it was taken from, its last settled holder (R049)
@@ -200,10 +196,8 @@ def main() -> None:
             country, code = "", ""
             gaps.append({"item": rid, "missing": "country attribution"})
         table.append({"region_id": rid, "name": r["name"], "wikidata_id": items.get(rid, ""),
-                      "basis": r["basis"].split(":")[0].split(";")[0], "rule": rule_of(r["basis"]), "country": country, "country_code": code,
-                      "no_country_basis": no_country_basis(rid, country, attribution),
-                      "lessee": leases[rid]["lessee"] if r["basis"].startswith("leased") else "",
-                      "lease_until": leases.get(rid, {}).get("lease_until", ""),
+                      "basis": r["basis"], "rule": rule_of(r["basis"]), "country": country, "country_code": code,
+                      "no_country_basis": no_country_basis(rid, country, attribution, claims.get(rid[5:], {}).get("holder", "") if "/" in rid else ""),
                       "evidence": r["evidence"], "open": r["open"]})
 
     # the country of each region under each party's point of view (R045 as amended by D064-D069): a party counts the
@@ -223,8 +217,6 @@ def main() -> None:
         link = links.get(area_id, {})
         if link.get("iso") and link.get("basis", "").startswith("own ISO entry"):
             rid = link["iso"]                                 # a claim to a whole ISO entry
-        elif link.get("part_of", "").startswith("rule/"):
-            rid = link["part_of"]                             # a claim to the whole of a region made for another reason
         else:
             rid = "area/" + area_id
         if rid not in ids:
@@ -255,9 +247,7 @@ def main() -> None:
         canon = r["country_code"] or ("none" if r["country"] == "none" else slug if "area/" + slug in parties else
                                      next((view_name[p] for p in parties if p.startswith("area/") and
                                            attribution.get(p, {}).get("country") == r["country"]), ""))
-        # a claim to a whole ISO entry is a claim to its parts: a region by an entry rule that nobody claims by itself
-        whole = canon if r["basis"] == "entry rule" and rid not in own and canon in own and canon in ids else rid
-        sides = own.get(whole, {})
+        sides = own.get(rid, {})
         if attribution.get(rid, {}).get("basis", "").endswith("(R058)"):
             sides = {}                                    # land nobody claims: who administers it does not count it its own
         party = claims.get(slug, {}).get("holder", "")
@@ -273,7 +263,7 @@ def main() -> None:
                 views.append({"region_id": rid, "view": view_name.get(viewer, viewer), "country": country,
                               "basis": "party", "evidence": "", "source_url": ""})
             else:
-                country, basis, evidence, source = third.view(whole, viewer, sides, holder)
+                country, basis, evidence, source = third.view(rid, viewer, sides, holder)
                 if country != "unknown":
                     views.append({"region_id": rid, "view": view_name.get(viewer, viewer), "country": country,
                                   "basis": basis, "evidence": evidence, "source_url": source})
@@ -403,7 +393,7 @@ def main() -> None:
         r["access_evidence"] = (f"{v}; experiments/expedition-regions" if v and not v.startswith("undecided")
                                 else "unverified")
     write_csv(OUT / "regions.csv", sorted(table, key=lambda r: r["region_id"]),
-              ["region_id", "name", "common_name", "wikidata_id", "basis", "rule", "country", "country_code", "no_country_basis", "controller", "claimants", "lessee", "lease_until", "evidence", "open", "access",
+              ["region_id", "name", "common_name", "wikidata_id", "basis", "rule", "country", "country_code", "no_country_basis", "controller", "claimants", "evidence", "open", "access",
                "access_evidence"])
     # R049: the state of every area taken by force, and of a part of a region that is unsettled or fought over
     control = read("experiments/stage1-list/outputs/control.csv")

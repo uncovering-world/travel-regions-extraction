@@ -1,7 +1,7 @@
 {
  "name": "political-territory-set",
  "title": "Package of the political territory set",
- "version": "1.0.0",
+ "version": "2.0.0",
  "profile": "data-package",
  "homepage": "https://github.com/uncovering-world/travel-regions-extraction",
  "description": "The format of a release of the political territory set: Frictionless Data Package descriptor (specs.frictionlessdata.io). Properties that start with x- are ours: x-role is data (a consumer needs the file) or report (what our checks found; nothing depends on it), x-list describes a cell that holds a list, x-optional marks a file that may be absent. What a descriptor cannot say is in README.md beside this file.",
@@ -92,12 +92,9 @@
        "required": true,
        "enum": [
         "ISO 3166-1 entry",
-        "registry",
-        "residents",
-        "entry rule",
-        "leased area held by the lessee",
-        "unclaimed land",
-        "large uninhabited claim"
+        "points of view differ",
+        "zone of its own",
+        "unclaimed land"
        ]
       }
      },
@@ -155,19 +152,6 @@
        "separator": " ",
        "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
       }
-     },
-     {
-      "name": "lessee",
-      "type": "string",
-      "description": "Code of the state that leases and holds it.",
-      "constraints": {
-       "pattern": "^([A-Z]{2}|[a-z][a-z0-9-]+)$"
-      }
-     },
-     {
-      "name": "lease_until",
-      "type": "string",
-      "description": "Year the lease ends, or: no fixed end."
      },
      {
       "name": "evidence",

@@ -23,8 +23,8 @@ SEEDS = {
     "BE": "enclaves", "NL": "enclaves", "area/belize-guatemala-claim": "disputed, divided by a line",
     "area/crimea": "disputed, settled, active conflict", "UA": "parts of it are unsettled",
     "area/kafia-kingi": "unsettled, its holder has no point of view", "area/korean-dmz": "nobody holds it alone",
-    "area/bir-tawil": "nobody claims it", "area/shaksgam": "a GADM unit that is no country", "area/guantanamo-bay": "a lease",
-    "rule/kr-jeju": "an entry rule", "CO": "added land", "BD": "its copy in the neighbour is moved",
+    "area/bir-tawil": "nobody claims it", "area/shaksgam": "a GADM unit that is no country", "area/west-bank": "several states run parts of it",
+    "CO": "added land", "BD": "its copy in the neighbour is moved",
 }
 PIECES = 3                                                     # added pieces kept per territory
 

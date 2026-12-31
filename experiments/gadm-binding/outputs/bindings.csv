@@ -248,98 +248,65 @@ YT,Mayotte,ISO 3166-1 entry,MYT,GID_0,ISO alpha-3,
 ZA,South Africa,ISO 3166-1 entry,ZAF,GID_0,ISO alpha-3,
 ZM,Zambia,ISO 3166-1 entry,ZMB,GID_0,ISO alpha-3,
 ZW,Zimbabwe,ISO 3166-1 entry,ZWE,GID_0,ISO alpha-3,
-area/abkhazia,Abkhazia,residents,GEO.1_1,GID_1,exact name,"searched ['abkhazia']; country not known, all searched"
-area/abu-musa,Abu Musa,residents,IRN.11.1_1,GID_2,reviewed,"GADM keeps the island of Abu Musa as its own unit of Hormozgan (14.0 km², outline search of 2026-10-04)"
-area/abyei,Abyei Area,residents,SDN.17.1_1,GID_2,reviewed,GADM's unit named Abyei (in West Kurdufan); outline not compared with the Abyei Area
-area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,residents,XAD,GID_0,GADM pseudo-country,GADM NAME_0 Akrotiri and Dhekelia
-area/aksai-chin,Aksai Chin,residents,Z03,GID_0,GADM pseudo-country,GADM NAME_0 Aksai Chin
-area/al-fashaga,Al-Fashaga district,residents,,,reviewed,no unit of GADM: custom geometry
-area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",residents,,,,no GADM unit named ['1949 no man s lands']
-area/arunachal-pradesh,Arunachal Pradesh,residents,Z07,GID_0,GADM pseudo-country,GADM NAME_0 Arunachal Pradesh
-area/azad-kashmir,Azad Jammu and Kashmir,residents,Z06.1_1,GID_1,reviewed,GADM's pseudo-country Z06 also holds Gilgit-Baltistan (Z06.6_1); Azad Kashmir is Z06.1_1
-area/baikonur,Baikonur Cosmodrome and city,leased area held by the lessee,,,reviewed,no GADM unit named for Baikonur: custom geometry
-area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),residents,,,,no GADM unit named ['belize south sibun river']
+area/abkhazia,Abkhazia,points of view differ,GEO.1_1,GID_1,exact name,"searched ['abkhazia']; country not known, all searched"
+area/abu-musa,Abu Musa,points of view differ,IRN.11.1_1,GID_2,reviewed,"GADM keeps the island of Abu Musa as its own unit of Hormozgan (14.0 km², outline search of 2026-10-04)"
+area/abyei,Abyei Area,zone of its own,SDN.17.1_1,GID_2,reviewed,GADM's unit named Abyei (in West Kurdufan); outline not compared with the Abyei Area
+area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,points of view differ,XAD,GID_0,GADM pseudo-country,GADM NAME_0 Akrotiri and Dhekelia
+area/aksai-chin,Aksai Chin,points of view differ,Z03,GID_0,GADM pseudo-country,GADM NAME_0 Aksai Chin
+area/al-fashaga,Al-Fashaga district,points of view differ,,,reviewed,no unit of GADM: custom geometry
+area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",points of view differ,,,,no GADM unit named ['1949 no man s lands']
+area/artsvashen,Artsvashen (Bashkend),points of view differ,,,,no GADM unit named ['artsvashen']
+area/arunachal-pradesh,Arunachal Pradesh,points of view differ,Z07,GID_0,GADM pseudo-country,GADM NAME_0 Arunachal Pradesh
+area/azad-kashmir,Azad Jammu and Kashmir,points of view differ,Z06.1_1,GID_1,reviewed,GADM's pseudo-country Z06 also holds Gilgit-Baltistan (Z06.6_1); Azad Kashmir is Z06.1_1
+area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),points of view differ,,,,no GADM unit named ['belize south sibun river']
 area/bir-tawil,Bir Tawil,unclaimed land,,,,no GADM unit named ['bir tawil']
-area/ceuta,Ceuta,residents,ESP.7.1_1,GID_2,exact name,"searched ['ceuta']; country not known, all searched"
-area/crimea,Crimea and Sevastopol,residents,UKR.4_1 UKR.20_1,GID_1,reviewed,GADM's units Crimea and Sevastopol' (attributed to Ukraine)
-area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,residents,,,,no GADM unit named ['un buffer zone in cyprus']
-area/demchok,Demchok (held by India),residents,,,,no GADM unit named ['demchok']
-area/demchok-china,Demchok (held by China),residents,,,,no GADM unit named ['demchok']
-area/east-jerusalem,East Jerusalem,residents,,,reviewed,"GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry"
-area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),residents,,,,no GADM unit named ['guayana esequiba']
-area/ivangorod,Ivangorod and the land east of the Narva,residents,,,reviewed,no unit of GADM: custom geometry
-area/petserimaa,Pechory district (Petserimaa),residents,,,reviewed,no unit of GADM: custom geometry
-area/gilgit-baltistan,Gilgit-Baltistan,residents,Z06.6_1,GID_1,exact name,"searched ['gilgit baltistan']; country not known, all searched"
-area/golan-heights,Golan Heights,residents,ISR.1_1,GID_1,reviewed,GADM's unit Golan is attributed to Israel; Syria's Quneitra (SYR.12_1) is a separate unit
+area/ceuta,Ceuta,points of view differ,ESP.7.1_1,GID_2,exact name,"searched ['ceuta']; country not known, all searched"
+area/crimea,Crimea and Sevastopol,points of view differ,UKR.4_1 UKR.20_1,GID_1,reviewed,GADM's units Crimea and Sevastopol' (attributed to Ukraine)
+area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,zone of its own,,,,no GADM unit named ['un buffer zone in cyprus']
+area/demchok,Demchok (held by India),points of view differ,,,,no GADM unit named ['demchok']
+area/demchok-china,Demchok (held by China),points of view differ,,,,no GADM unit named ['demchok']
+area/donetsk-oblast,Donetsk Oblast,points of view differ,UKR.6_1,GID_1,reviewed,GADM's unit Donets'k: the whole oblast
+area/east-jerusalem,East Jerusalem,points of view differ,,,reviewed,"GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry"
+area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),points of view differ,,,,no GADM unit named ['guayana esequiba']
+area/ivangorod,Ivangorod and the land east of the Narva,points of view differ,,,reviewed,no unit of GADM: custom geometry
+area/petserimaa,Pechory district (Petserimaa),points of view differ,,,reviewed,no unit of GADM: custom geometry
+area/ghajar,Ghajar (northern part),points of view differ,,,,no GADM unit named ['ghajar']
+area/gilgit-baltistan,Gilgit-Baltistan,points of view differ,Z06.6_1,GID_1,exact name,"searched ['gilgit baltistan']; country not known, all searched"
+area/golan-heights,Golan Heights,points of view differ,ISR.1_1,GID_1,reviewed,GADM's unit Golan is attributed to Israel; Syria's Quneitra (SYR.12_1) is a separate unit
 area/gornja-siga,Gornja Siga and other west-bank pockets,unclaimed land,,,,no GADM unit named ['gornja siga and other west bank pockets']
-area/guantanamo-bay,Guantanamo Bay Naval Base,leased area held by the lessee,,,reviewed,the base is not a GADM unit (it lies in Guantánamo province): custom geometry
-area/halaib-triangle,Hala'ib Triangle,residents,,,,no GADM unit named ['hala ib triangle']
-area/hatay,Hatay Province,residents,TUR.37_1,GID_1,reviewed,"GADM's province Hatay; the claim names the former Sanjak of Alexandretta, whose edge differs a little"
-area/ilemi-triangle,Ilemi Triangle,residents,,,,no GADM unit named ['ilemi triangle']
-area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),residents,Z01,GID_0,GADM pseudo-country,GADM NAME_0 Jammu and Kashmir
-area/junagadh,Junagadh and Manavadar,residents,,,,no GADM unit named ['junagadh and manavadar']
-area/kafia-kingi,Kafia Kingi enclave,residents,,,,no GADM unit named ['kafia kingi enclave']
-area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",residents,,,,no GADM unit named ['kalapani']
-area/karki,Karki (Tigranashen),residents,,,,no GADM unit named ['karki']
-area/koalou,Koalou (Kourou) neutral zone,residents,,,,no GADM unit named ['koalou']
-area/korean-dmz,Korean Demilitarized Zone,residents,,,,no GADM unit named ['korean demilitarized zone']
-area/kosovo,Kosovo,residents,XKO,GID_0,GADM pseudo-country,GADM NAME_0 Kosovo
-area/kuril-islands,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",residents,,,reviewed,GADM has only Kuril'skiy rayon (RUS.61.9_1); the other southern islands are not a named unit: custom geometry
-area/kwajalein-leased-islands,Kwajalein Atoll: islands leased to the United States,leased area held by the lessee,,,,no GADM unit named ['kwajalein atoll leased to the united states']
-area/melilla,Melilla,residents,ESP.7.2_1,GID_2,exact name,"searched ['melilla']; country not known, all searched"
-area/migingo,Migingo Island and nearby Lake Victoria islets,residents,,,,no GADM unit named ['migingo and nearby lake victoria islets']
-area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",residents,,,,no GADM unit named ['moldovan controlled dubasari villages']
-area/northern-cyprus,Turkish Republic of Northern Cyprus,residents,,,,no GADM unit named ['turkish republic northern cyprus']
-area/paracel-islands,Paracel Islands,residents,XPI,GID_0,GADM pseudo-country,GADM NAME_0 Paracel Islands
-area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),large uninhabited claim,,,,no GADM unit named ['trans karakoram tract']
-area/somaliland,Somaliland,residents,,,reviewed,"no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions"
-area/sool-sanaag-cayn,"Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",residents,SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1,GID_2,reviewed,"GADM's districts Las Anod, Taleh, Hudun, Buhodle and Badhan: the districts whose main towns the EUAA's report on territorial control of 31 March 2026 puts under forces that stand with Somalia, not with Somaliland (https://www.euaa.europa.eu/somalia-security-situation/271-sool and 272-sanaag, read 2026-12-27). The line of control crosses some of them: Qorilugud in the district of Buhodle is held by Somaliland, the south-east of Erigavo district is mixed"
-area/south-ossetia,South Ossetia,residents,,,reviewed,no GADM unit: custom geometry
-area/spratly-vietnam,Spratly Islands held by Vietnam,residents,,,,no GADM unit named ['spratly held by vietnam']
-area/spratly-philippines,Spratly Islands held by the Philippines,residents,XSP,GID_0,GADM pseudo-country,GADM NAME_0 Spratly Islands
-area/fourteen-mile-area,14-Mile Area,residents,,,reviewed,no unit of GADM: custom geometry
-area/tigri,New River Triangle (Tigri),residents,,,,no GADM unit named ['new river triangle']
-area/transnistria,Transnistria (including Bender),residents,MDA.36_1 MDA.4_1,GID_1,reviewed,"GADM's Transnistria plus Bender (MDA.4_1), which GADM keeps as a separate unit of Moldova; Bender's holder: Wikipedia, Bender, Moldova, oldid 1377486422 (read 2026-10-04): 'a city within the internationally recognized borders of Moldova under de facto control of the unrecognized Pridnestrovian Moldavian Republic (Transnistria) (PMR) since 1992'. The left-bank villages Moldova holds lie inside MDA.36_1 and are not cut out (no unit, no outline found)"
-area/tunbs,Greater and Lesser Tunb,residents,IRN.11.7_1 IRN.11.12_1,GID_2,reviewed,GADM keeps the islands Greater Tonb and Lesser Tonb as units of Hormozgan; both contain the islands' points of World Polygons 11.4 feature 1
-area/undof-zone,UNDOF area of separation,residents,,,,no GADM unit named ['undof area separation']
-area/western-sahara-moroccan-controlled,Western Sahara west of the berm,residents,,,reviewed,GADM's units of Western Sahara are not cut at the berm: custom geometry
-rule/az-karabakh-east-zangezur,Nagorno-Karabakh and the seven districts around it,entry rule,AZE.5_1 AZE.10_1,GID_1,reviewed,GADM's Kalbajar-Lachin and Yukhari-Karabakh: together the twelve districts the British travel advice names
-rule/bd-saint-martins-island,St. Martin's Island,entry rule,,,reviewed,GADM files the island under Myanmar: custom geometry
-rule/cl-rapa-nui,Rapa Nui (Easter Island),entry rule,CHL.16.1_1,GID_2,reviewed,GADM's unit Isla de Pascua
-rule/cn-hainan,Hainan Province,entry rule,CHN.9_1,GID_1,exact name,searched ['hainan']
-rule/cn-tibet,Tibet Autonomous Region,entry rule,CHN.29_1,GID_1,exact name,searched ['tibet']
-rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",entry rule,COL.27_1,GID_1,reviewed,GADM's department San Andrés y Providencia (an exact-name match had picked three municipalities named San Andrés elsewhere)
-rule/ec-galapagos,Galápagos Province,entry rule,ECU.9_1,GID_1,exact name,searched ['galapagos']
-rule/er-maekel,"Maekel (Central Region, with Asmara)",entry rule,ERI.1_1,GID_1,reviewed,GADM's unit Maekel
-rule/fm-chuuk,Chuuk,entry rule,FSM.1_1,GID_1,reviewed,GADM's unit Chuuk
-rule/fm-kosrae,Kosrae,entry rule,FSM.2_1,GID_1,reviewed,GADM's unit Kosrae
-rule/fm-pohnpei,Pohnpei,entry rule,FSM.3_1,GID_1,reviewed,GADM's unit Pohnpei
-rule/fm-yap,Yap,entry rule,FSM.4_1,GID_1,reviewed,GADM's unit Yap
-rule/gr-mount-athos,Mount Athos,entry rule,GRC.2_1,GID_1,reviewed,GADM's unit Athos
-rule/in-lakshadweep,Lakshadweep,entry rule,IND.18_1,GID_1,exact name,searched ['lakshadweep']
-rule/in-manipur,Manipur,entry rule,IND.21_1,GID_1,exact name,searched ['manipur']
-rule/in-mizoram,Mizoram,entry rule,IND.23_1,GID_1,exact name,searched ['mizoram']
-rule/in-nagaland,Nagaland,entry rule,IND.24_1,GID_1,exact name,searched ['nagaland']
-rule/in-sikkim,Sikkim,entry rule,IND.30_1,GID_1,exact name,searched ['sikkim']
-rule/iq-kurdistan,Kurdistan Region of Iraq,entry rule,IRQ.6_1 IRQ.7_1 IRQ.12_1,GID_1,reviewed,"GADM's governorates Arbil, As-Sulaymaniyah, Dihok; the region's extent is not checked against them"
-rule/ir-kharg,Kharg Island,entry rule,,,reviewed,an island or islands that are no unit of GADM: custom geometry
-rule/it-gorgona,Gorgona,entry rule,,,reviewed,an island or islands that are no unit of GADM: custom geometry
-rule/kp-pyongyang,Pyongyang,entry rule,PRK.11_1,GID_1,reviewed,GADM's unit P'yŏngyang
-rule/kp-rason,Rason,entry rule,PRK.12_1,GID_1,reviewed,GADM's unit Rasŏn
-rule/kr-jeju,Jeju Province,entry rule,KOR.12_1,GID_1,exact name,searched ['jeju']
-rule/my-labuan,Labuan,entry rule,MYS.5_1,GID_1,exact name,searched ['labuan']
-rule/my-sabah,Sabah,entry rule,MYS.13_1,GID_1,exact name,searched ['sabah']
-rule/my-sarawak,Sarawak,entry rule,MYS.14_1,GID_1,exact name,searched ['sarawak']
-rule/ps-gaza,Gaza Strip,entry rule,PSE.1_1,GID_1,reviewed,GADM's unit Gaza
-rule/ru-chukotka,Chukotka Autonomous Okrug,entry rule,RUS.12_1,GID_1,exact name,searched ['chukotka']
-rule/sd-red-sea,Red Sea State,entry rule,SDN.11_1,GID_1,reviewed,GADM's unit Red Sea; the Hala'ib Triangle is cut out of it
-rule/sh-ascension,Ascension Island,entry rule,SHN.1_1,GID_1,exact name,searched ['ascension']
-rule/sh-saint-helena,Saint Helena,entry rule,SHN.2_1,GID_1,exact name,searched ['saint helena']
-rule/sh-tristan-da-cunha,Tristan da Cunha,entry rule,SHN.3_1,GID_1,exact name,searched ['tristan da cunha']
-rule/so-puntland,Puntland,entry rule,,,,no GADM unit named ['puntland']
-rule/td-ndjamena,N'Djamena,entry rule,TCD.22_1,GID_1,reviewed,GADM's unit Ville de N'Djamena
-rule/tg-savanes,Savanes Region,entry rule,TGO.5_1,GID_1,reviewed,GADM's unit Savanes
-rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),entry rule,TJK.2_1,GID_1,exact name,searched ['gorno badakhshan']
-rule/tm-dashoguz,Daşoguz Region,entry rule,TKM.6_1,GID_1,reviewed,GADM's unit Daşoguz
-rule/tz-zanzibar,Zanzibar,entry rule,TZA.18_1 TZA.19_1 TZA.28_1 TZA.29_1 TZA.30_1,GID_1,reviewed,GADM's five regions of Unguja and Pemba
-rule/vn-phu-quoc,Phu Quoc Island,entry rule,VNM.33.11_1,GID_2,exact name,searched ['phu quoc']
+area/halaib-triangle,Hala'ib Triangle,points of view differ,,,,no GADM unit named ['hala ib triangle']
+area/hatay,Hatay Province,points of view differ,TUR.37_1,GID_1,reviewed,"GADM's province Hatay; the claim names the former Sanjak of Alexandretta, whose edge differs a little"
+area/ilemi-triangle,Ilemi Triangle,points of view differ,,,,no GADM unit named ['ilemi triangle']
+area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),points of view differ,Z01,GID_0,GADM pseudo-country,GADM NAME_0 Jammu and Kashmir
+area/junagadh,Junagadh and Manavadar,points of view differ,,,,no GADM unit named ['junagadh and manavadar']
+area/kafia-kingi,Kafia Kingi enclave,points of view differ,,,,no GADM unit named ['kafia kingi enclave']
+area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",points of view differ,,,,no GADM unit named ['kalapani']
+area/kherson-oblast,Kherson Oblast,points of view differ,UKR.9_1,GID_1,reviewed,GADM's unit Kherson: the whole oblast
+area/koalou,Koalou (Kourou) neutral zone,zone of its own,,,,no GADM unit named ['koalou']
+area/korean-dmz,Korean Demilitarized Zone,zone of its own,,,,no GADM unit named ['korean demilitarized zone']
+area/kosovo,Kosovo,points of view differ,XKO,GID_0,GADM pseudo-country,GADM NAME_0 Kosovo
+area/kuril-islands,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",points of view differ,,,reviewed,GADM has only Kuril'skiy rayon (RUS.61.9_1); the other southern islands are not a named unit: custom geometry
+area/luhansk-oblast,Luhansk Oblast,points of view differ,UKR.15_1,GID_1,reviewed,GADM's unit Luhans'k: the whole oblast
+area/melilla,Melilla,points of view differ,ESP.7.2_1,GID_2,exact name,"searched ['melilla']; country not known, all searched"
+area/migingo,Migingo Island and nearby Lake Victoria islets,points of view differ,,,,no GADM unit named ['migingo and nearby lake victoria islets']
+area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",points of view differ,,,,no GADM unit named ['moldovan controlled dubasari villages']
+area/northern-cyprus,Turkish Republic of Northern Cyprus,points of view differ,,,,no GADM unit named ['turkish republic northern cyprus']
+area/paracel-islands,Paracel Islands,points of view differ,XPI,GID_0,GADM pseudo-country,GADM NAME_0 Paracel Islands
+area/sabah,Eastern Sabah (North Borneo),points of view differ,MYS.13_1,GID_1,reviewed,GADM's unit Sabah
+area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),points of view differ,,,,no GADM unit named ['trans karakoram tract']
+area/somaliland,Somaliland,points of view differ,,,reviewed,"no GADM unit; the region is Natural Earth's feature, which does not follow GADM's regions"
+area/sool-sanaag-cayn,"Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",points of view differ,SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1,GID_2,reviewed,"GADM's districts Las Anod, Taleh, Hudun, Buhodle and Badhan: the districts whose main towns the EUAA's report on territorial control of 31 March 2026 puts under forces that stand with Somalia, not with Somaliland (https://www.euaa.europa.eu/somalia-security-situation/271-sool and 272-sanaag, read 2026-12-27). The line of control crosses some of them: Qorilugud in the district of Buhodle is held by Somaliland, the south-east of Erigavo district is mixed"
+area/south-ossetia,South Ossetia,points of view differ,,,reviewed,no GADM unit: custom geometry
+area/spratly-vietnam,Spratly Islands held by Vietnam,points of view differ,,,,no GADM unit named ['spratly held by vietnam']
+area/spratly-philippines,Spratly Islands held by the Philippines,points of view differ,XSP,GID_0,GADM pseudo-country,GADM NAME_0 Spratly Islands
+area/spratly-china,Spratly Islands held by China,points of view differ,,,,no GADM unit named ['spratly held by china']
+area/spratly-malaysia,Spratly Islands held by Malaysia,points of view differ,,,,no GADM unit named ['spratly held by malaysia']
+area/spratly-taiwan,Spratly Islands held by Taiwan (Taiping),points of view differ,,,,no GADM unit named ['spratly held by taiwan']
+area/fourteen-mile-area,14-Mile Area,points of view differ,,,reviewed,no unit of GADM: custom geometry
+area/tigri,New River Triangle (Tigri),points of view differ,,,,no GADM unit named ['new river triangle']
+area/transnistria,Transnistria (including Bender),points of view differ,MDA.36_1 MDA.4_1,GID_1,reviewed,"GADM's Transnistria plus Bender (MDA.4_1), which GADM keeps as a separate unit of Moldova; Bender's holder: Wikipedia, Bender, Moldova, oldid 1377486422 (read 2026-10-04): 'a city within the internationally recognized borders of Moldova under de facto control of the unrecognized Pridnestrovian Moldavian Republic (Transnistria) (PMR) since 1992'. The left-bank villages Moldova holds lie inside MDA.36_1 and are not cut out (no unit, no outline found)"
+area/tunbs,Greater and Lesser Tunb,points of view differ,IRN.11.7_1 IRN.11.12_1,GID_2,reviewed,GADM keeps the islands Greater Tonb and Lesser Tonb as units of Hormozgan; both contain the islands' points of World Polygons 11.4 feature 1
+area/undof-zone,UNDOF area of separation,zone of its own,,,,no GADM unit named ['undof area separation']
+area/west-bank,West Bank,points of view differ,PSE.2_1,GID_1,reviewed,GADM's unit West Bank; East Jerusalem and the no-man's-lands are cut out by their own outlines
+area/western-sahara-moroccan-controlled,Western Sahara west of the berm,points of view differ,,,reviewed,GADM's units of Western Sahara are not cut at the berm: custom geometry
+area/zaporizhzhia-oblast,Zaporizhzhia Oblast,points of view differ,UKR.26_1,GID_1,reviewed,GADM's unit Zaporizhzhya: the whole oblast

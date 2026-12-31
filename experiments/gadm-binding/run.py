@@ -92,10 +92,8 @@ def main() -> None:
             else:
                 out["note"] = f"no GADM country {g0 or '(no alpha-3)'}"
         else:
-            country = census[rid[5:]]["iso_code"] if rid.startswith("rule/") else ""
+            country = ""
             names = {short(r["name"])}
-            if rid.startswith("rule/"):
-                names.add(short(census[rid[5:]]["name"]))
             names.discard("")
             g0s = [alpha3[country]] if country in alpha3 else list(countries)
             hits = sorted({h for g0 in g0s for n in names for h in by_name.get((g0, n), set())})

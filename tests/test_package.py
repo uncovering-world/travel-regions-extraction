@@ -48,12 +48,12 @@ def replace(path, old, new):
 
 @pytest.mark.parametrize("name, old, new, said", [
     ("regions.csv", "controller", "holder", "columns are"),
-    ("regions.csv", "entry rule", "entry", "basis is 'entry'"),
+    ("regions.csv", "zone of its own", "zone", "basis is 'zone'"),
     ("regions.csv", "area/crimea,", "area/krym,", "area/crimea"),
     ("views.csv", "area/crimea,UA,UA,party,,", "area/crimea,UA,UA,party,,https://example.org", "exactly when the state is not a party"),
     ("membership.csv", "belize-south-of-sibun.geojson", "belize.geojson", "geometry/"),
     ("control.csv", "whole,settled", "whole,unsettled", "state or extent"),
-    ("manifest.json", '"format": "1', '"format": "9', "the schema is"),
+    ("manifest.json", '"format": "2', '"format": "9', "the schema is"),
     ("manifest.json", '"parties"', '"sides"', "no parties"),
 ])
 def test_a_break_is_named(tmp_path, name, old, new, said):

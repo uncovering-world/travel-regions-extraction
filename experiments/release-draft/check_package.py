@@ -127,8 +127,6 @@ def check(package: Path, hashes: bool = False, building: bool = False) -> list[s
             wrong("disputed, yet it has a country")
         if r["controller"] and not r["claimants"]:
             wrong("a controller without claimants")
-        if bool(r["lessee"]) != bool(r["lease_until"]):
-            wrong("lessee and lease_until go together")
         for p in filter(None, [r["controller"], *r["claimants"].split()]):
             if p not in parties and p != rid:
                 wrong(f"{p} is not among the manifest's parties")
