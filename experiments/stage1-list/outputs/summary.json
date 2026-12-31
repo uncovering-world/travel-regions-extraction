@@ -8,10 +8,10 @@
   },
   "regions_with_nothing_open": 314,
   "regions_with_an_open_point": 0,
-  "special_places": 117,
+  "special_places": 116,
   "special_places_by_kind": {
     "line_position": 41,
-    "paper_claim": 24,
+    "paper_claim": 23,
     "lease_or_base": 16,
     "islets_for_maritime_zone": 12,
     "no_agreed_boundary": 11,
@@ -19,11 +19,11 @@
     "occupied_or_annexed": 5
   },
   "markers": 157,
-  "gaps": 60,
+  "gaps": 59,
   "gaps_by_missing_fact": {
-    "whether civilians live there": 60
+    "whether civilians live there": 59
   },
-  "register_areas": 225,
+  "register_areas": 224,
   "register_areas_linked": 81,
   "registry_cells": 29,
   "registry_cells_not_tied_to_an_area": 0
