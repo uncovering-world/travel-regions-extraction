@@ -1,6 +1,6 @@
 # Political territories: before and now
 
-Written by `experiments/release-draft/changes.py`, against commit `5d479a5`. Before: 342. Now: 317.
+Written by `experiments/release-draft/changes.py`, against commit `5d479a5`. Before: 342. Now: 314.
 
 ## New: 19
 
@@ -10,11 +10,11 @@ Written by `experiments/release-draft/changes.py`, against commit `5d479a5`. Bef
 | St. Helena | `SH` | ISO 3166-1 entry | - | - |
 | Artsvashen | `area/artsvashen` | points of view differ | AZ | AM |
 | Donetsk Oblast | `area/donetsk-oblast` | points of view differ | - | RU UA |
+| Eastern Sabah (North Borneo) | `area/sabah` | points of view differ | MY | PH |
 | Ghajar (northern part) | `area/ghajar` | points of view differ | IL | LB |
 | Kherson Oblast | `area/kherson-oblast` | points of view differ | - | RU UA |
 | Liancourt Rocks (Dokdo, Takeshima) | `area/dokdo` | points of view differ | KR | JP |
 | Luhansk Oblast | `area/luhansk-oblast` | points of view differ | - | RU UA |
-| Sabah | `area/sabah` | points of view differ | MY | PH |
 | Sapodilla Cayes | `area/sapodilla-cayes` | points of view differ | BZ | GT HN |
 | Scarborough Shoal | `area/scarborough-shoal` | points of view differ | CN | PH TW |
 | Senkaku (Diaoyu) Islands | `area/senkaku` | points of view differ | JP | CN TW |
@@ -26,7 +26,7 @@ Written by `experiments/release-draft/changes.py`, against commit `5d479a5`. Bef
 | West Bank | `area/west-bank` | points of view differ | - | IL PS |
 | Zaporizhzhia Oblast | `area/zaporizhzhia-oblast` | points of view differ | - | RU UA |
 
-## Gone: 44
+## Gone: 47
 
 | territory | id | why it was one | run by | claimed by |
 |---|---|---|---|---|
@@ -73,7 +73,10 @@ Written by `experiments/release-draft/changes.py`, against commit `5d479a5`. Bef
 | Baikonur | `area/baikonur` | leased area held by the lessee | - | - |
 | Guantanamo Bay Naval Base | `area/guantanamo-bay` | leased area held by the lessee | - | - |
 | Kwajalein Atoll (islands leased to the United States) | `area/kwajalein-leased-islands` | leased area held by the lessee | - | - |
+| Akrotiri and Dhekelia | `area/akrotiri-dhekelia` | residents | GB | CY |
+| Ivangorod | `area/ivangorod` | residents | RU | EE |
 | Karki | `area/karki` | residents | AM | AZ |
+| Pechory | `area/petserimaa` | residents | RU | EE |
 
 ## Run or claimed by others than before: 0
 

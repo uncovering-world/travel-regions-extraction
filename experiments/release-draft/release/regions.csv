@@ -251,7 +251,6 @@ ZW,Zimbabwe,Zimbabwe,Q954,ISO 3166-1 entry,R045,Zimbabwe,ZW,,,,registry,,ordinar
 area/abkhazia,Abkhazia,Abkhazia,Q23334,points of view differ,R076,none,,disputed,abkhazia,GE,secondary,,ordinary,unverified
 area/abu-musa,Abu Musa,Abu Musa,Q167217,points of view differ,R076,none,,disputed,IR,AE,secondary,,ordinary,unverified
 area/abyei,Abyei Area,Abyei,Q336494,zone of its own,R052,none,,own_regime,,SD SS,secondary,,ordinary,unverified
-area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,Akrotiri and Dhekelia,Q9206745,points of view differ,R076,none,,disputed,GB,CY,secondary,,ordinary,unverified
 area/aksai-chin,Aksai Chin,Aksai Chin,Q230830,points of view differ,R076,none,,disputed,CN,IN,secondary,,ordinary,unverified
 area/al-fashaga,Al-Fashaga district,Al-Fashaga,Q60488966,points of view differ,R076,none,,disputed,SD,ET,secondary,,ordinary,unverified
 area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave","1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",,points of view differ,R076,none,,disputed,IL,PS,secondary,,ordinary,unverified
@@ -278,7 +277,6 @@ area/halaib-triangle,Hala'ib Triangle,Halaib Triangle,Q796684,points of view dif
 area/hatay,Hatay Province,Hatay Province,Q83274,points of view differ,R076,none,,disputed,TR,SY,secondary,,ordinary,unverified
 area/ilemi-triangle,Ilemi Triangle,Ilemi Triangle,Q973527,points of view differ,R076,none,,disputed,KE,SS,secondary,,ordinary,unverified
 area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),Jammu and Kashmir and Ladakh (Indian-administered),,points of view differ,R076,none,,disputed,IN,PK,secondary,,ordinary,unverified
-area/ivangorod,Ivangorod and the land east of the Narva,Ivangorod,Q15256,points of view differ,R076,none,,disputed,RU,EE,secondary,,ordinary,unverified
 area/junagadh,Junagadh and Manavadar,Junagadh and Manavadar,Q19807103,points of view differ,R076,none,,disputed,IN,PK,secondary,,ordinary,unverified
 area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,points of view differ,R076,none,,disputed,SD,SS,secondary,,ordinary,unverified
 area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",Kalapani territory,Q6350651,points of view differ,R076,none,,disputed,IN,NP,secondary,,ordinary,unverified
@@ -293,8 +291,7 @@ area/migingo,Migingo Island and nearby Lake Victoria islets,Migingo Island,Q1568
 area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca","Moldovan-controlled Dubăsari villages, Varnița and Copanca",,points of view differ,R076,none,,disputed,MD,transnistria,secondary,,ordinary,unverified
 area/northern-cyprus,Turkish Republic of Northern Cyprus,Northern Cyprus,Q23681,points of view differ,R076,none,,disputed,northern-cyprus,CY,secondary,,ordinary,unverified
 area/paracel-islands,Paracel Islands,Paracel Islands,Q274388,points of view differ,R076,none,,disputed,CN,TW VN,secondary,,ordinary,unverified
-area/petserimaa,Pechory district (Petserimaa),Pechory,Q2534084,points of view differ,R076,none,,disputed,RU,EE,secondary,,ordinary,unverified
-area/sabah,Eastern Sabah (North Borneo),Sabah,Q179029,points of view differ,R076,none,,disputed,MY,PH,secondary,,ordinary,unverified
+area/sabah,Eastern Sabah (North Borneo),Eastern Sabah (North Borneo),Q179029,points of view differ,R076,none,,disputed,MY,PH,secondary,,ordinary,unverified
 area/sapodilla-cayes,Sapodilla Cayes,Sapodilla Cayes,Q766270,points of view differ,R076,none,,disputed,BZ,GT HN,secondary,,ordinary,unverified
 area/scarborough-shoal,Scarborough Shoal,Scarborough Shoal,Q628716,points of view differ,R076,none,,disputed,CN,PH TW,secondary,,ordinary,unverified
 area/senkaku,Senkaku Islands (Diaoyu),Senkaku (Diaoyu) Islands,Q29460,points of view differ,R076,none,,disputed,JP,CN TW,secondary,,ordinary,unverified

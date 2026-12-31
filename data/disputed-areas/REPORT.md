@@ -19,8 +19,8 @@ Areas: 217. Facts: 1372 (1236 manual, 136 machine).
 
 ## Manual facts by evidence
 
-- primary: 91
-- secondary: 1145
+- primary: 90
+- secondary: 1146
 
 ## Work list
 

@@ -5,12 +5,12 @@
     "sha256": "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2",
     "countries": 263
   },
-  "regions": 317,
+  "regions": 314,
   "matched_by": {
     "ISO alpha-3": 246,
     "unbound": 33,
-    "reviewed": 27,
-    "GADM pseudo-country": 7,
+    "reviewed": 25,
+    "GADM pseudo-country": 6,
     "exact name": 4
   },
   "by_basis": {
@@ -20,8 +20,8 @@
     },
     "points of view differ": {
       "unbound": 27,
-      "reviewed": 23,
-      "GADM pseudo-country": 7,
+      "reviewed": 21,
+      "GADM pseudo-country": 6,
       "exact name": 4
     },
     "unclaimed land": {
@@ -44,8 +44,6 @@
     "area/dokdo: no GADM unit named ['liancourt rocks']",
     "area/east-jerusalem: GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry",
     "area/essequibo: no GADM unit named ['guayana esequiba']",
-    "area/ivangorod: no unit of GADM: custom geometry",
-    "area/petserimaa: no unit of GADM: custom geometry",
     "area/ghajar: no GADM unit named ['ghajar']",
     "area/gornja-siga: no GADM unit named ['gornja siga and other west bank pockets']",
     "area/halaib-triangle: no GADM unit named ['hala ib triangle']",
@@ -59,6 +57,7 @@
     "area/migingo: no GADM unit named ['migingo and nearby lake victoria islets']",
     "area/moldovan-held-left-bank: no GADM unit named ['moldovan controlled dubasari villages']",
     "area/northern-cyprus: no GADM unit named ['turkish republic northern cyprus']",
+    "area/sabah: no unit of GADM: custom geometry",
     "area/sapodilla-cayes: no GADM unit named ['sapodilla cayes']",
     "area/scarborough-shoal: no GADM unit named ['scarborough shoal']",
     "area/senkaku: no GADM unit named ['senkaku']",
@@ -78,6 +77,7 @@
   ],
   "several_units": [],
   "gadm_countries_not_used": [
+    "XAD Akrotiri and Dhekelia",
     "XCA Caspian Sea",
     "XCL Clipperton Island",
     "Z02 Shaksgam Valley",

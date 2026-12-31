@@ -46,8 +46,6 @@ rule/er-dahlak,,,an island or islands that are no unit of GADM: custom geometry
 rule/mm-mergui,,,an island or islands that are no unit of GADM: custom geometry
 area/sool-sanaag-cayn,SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1,GID_2,"GADM's districts Las Anod, Taleh, Hudun, Buhodle and Badhan: the districts whose main towns the EUAA's report on territorial control of 31 March 2026 puts under forces that stand with Somalia, not with Somaliland (https://www.euaa.europa.eu/somalia-security-situation/271-sool and 272-sanaag, read 2026-12-27). The line of control crosses some of them: Qorilugud in the district of Buhodle is held by Somaliland, the south-east of Erigavo district is mixed"
 area/al-fashaga,,,no unit of GADM: custom geometry
-area/ivangorod,,,no unit of GADM: custom geometry
-area/petserimaa,,,no unit of GADM: custom geometry
 area/fourteen-mile-area,,,no unit of GADM: custom geometry
 rule/az-karabakh-east-zangezur,AZE.5_1 AZE.10_1,GID_1,GADM's Kalbajar-Lachin and Yukhari-Karabakh: together the twelve districts the British travel advice names
 area/donetsk-oblast,UKR.6_1,GID_1,GADM's unit Donets'k: the whole oblast
@@ -55,4 +53,4 @@ area/luhansk-oblast,UKR.15_1,GID_1,GADM's unit Luhans'k: the whole oblast
 area/zaporizhzhia-oblast,UKR.26_1,GID_1,GADM's unit Zaporizhzhya: the whole oblast
 area/kherson-oblast,UKR.9_1,GID_1,GADM's unit Kherson: the whole oblast
 area/west-bank,PSE.2_1,GID_1,GADM's unit West Bank; East Jerusalem and the no-man's-lands are cut out by their own outlines
-area/sabah,MYS.13_1,GID_1,GADM's unit Sabah
+area/sabah,,,no unit of GADM: custom geometry

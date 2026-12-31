@@ -443,10 +443,10 @@
    "polygon_km2": 3.72,
    "on_gadm_land_km2": 3.67,
    "donors": [
-    "area/akrotiri-dhekelia"
+    "GB"
    ],
    "taken_from": {
-    "area/akrotiri-dhekelia": 3.67
+    "GB": 3.67
    }
   },
   {
@@ -1271,10 +1271,11 @@
    "polygon_km2": 3.63,
    "on_gadm_land_km2": 3.44,
    "donors": [
+    "MY",
     "area/sabah"
    ],
    "taken_from": {
-    "area/sabah": 3.44
+    "MY": 3.44
    }
   },
   {
@@ -2066,7 +2067,7 @@
    ],
    "taken_from": {
     "CY": 243.99,
-    "clipped away: area/akrotiri-dhekelia": 1.75
+    "clipped away: GB": 1.75
    }
   },
   {
@@ -2236,20 +2237,6 @@
    }
   },
   {
-   "region": "area/ivangorod",
-   "source": "custom geometry",
-   "unit": "ivangorod.geojson",
-   "polygon_km2": 2597.78,
-   "on_gadm_land_km2": 2347.03,
-   "donors": [
-    "RU"
-   ],
-   "taken_from": {
-    "clipped away: EE": 1607.19,
-    "RU": 739.83
-   }
-  },
-  {
    "region": "area/junagadh",
    "source": "custom geometry",
    "unit": "junagadh.geojson",
@@ -2390,22 +2377,21 @@
    ],
    "taken_from": {
     "CY": 3256.13,
-    "clipped away: area/akrotiri-dhekelia": 6.21
+    "clipped away: GB": 6.21
    }
   },
   {
-   "region": "area/petserimaa",
+   "region": "area/sabah",
    "source": "custom geometry",
-   "unit": "petserimaa.geojson",
-   "polygon_km2": 3404.01,
-   "on_gadm_land_km2": 3403.27,
+   "unit": "sabah-east.geojson",
+   "polygon_km2": 77523.21,
+   "on_gadm_land_km2": 39052.16,
    "donors": [
-    "RU"
+    "MY"
    ],
    "taken_from": {
-    "clipped away: EE": 2256.37,
-    "RU": 1136.22,
-    "clipped away: LV": 10.67
+    "MY": 39031.86,
+    "clipped away: PH": 20.3
    }
   },
   {
@@ -2664,6 +2650,12 @@
    "resolved": "area/junagadh takes it (the other is its donor)"
   },
   {
+   "a": "PH (turtle-islands.geojson)",
+   "b": "area/sabah (sabah-east.geojson)",
+   "km2": 3.629,
+   "resolved": "PH takes it (the other is its donor)"
+  },
+  {
    "a": "area/cyprus-buffer-zone (cyprus-buffer-zone.geojson)",
    "b": "area/northern-cyprus (northern-cyprus.geojson)",
    "km2": 0.002,
@@ -2727,7 +2719,7 @@
   },
   {
    "unit": "turtle-islands.geojson",
-   "pair": "area/sabah>PH",
+   "pair": "MY>PH",
    "result": "no leftover found or no receiver polygon"
   },
   {

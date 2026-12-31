@@ -5,7 +5,7 @@
   "libya-algeria-claim",
   "libya-niger-tummo"
  ],
- "steps": 819,
+ "steps": 821,
  "by_N": {
   "3": {
    "regions_at_2025": 27,
@@ -161,7 +161,7 @@
   },
   "N3_K2": {
    "pressed_at_2025": 20,
-   "status_changes_2005_2025": 68,
+   "status_changes_2005_2025": 66,
    "claims_that_change": [
     "abu-musa",
     "aksai-chin",
@@ -173,7 +173,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "melilla",
     "moldovan-held-left-bank",
     "north-korea-claimed-by-rok",
@@ -329,7 +328,7 @@
   },
   "N5_K2": {
    "pressed_at_2025": 22,
-   "status_changes_2005_2025": 43,
+   "status_changes_2005_2025": 41,
    "claims_that_change": [
     "al-fashaga",
     "armistice-no-mans-lands",
@@ -338,7 +337,6 @@
     "durand-line",
     "eastern-ossetia-claim",
     "essequibo",
-    "estonia-russia-border",
     "hatay",
     "junagadh",
     "kangwane-ingwavuma",
@@ -477,15 +475,14 @@
    ]
   },
   "N10_K2": {
-   "pressed_at_2025": 29,
-   "status_changes_2005_2025": 27,
+   "pressed_at_2025": 28,
+   "status_changes_2005_2025": 26,
    "claims_that_change": [
     "al-fashaga",
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "hatay",
     "junagadh",
     "kangwane-ingwavuma",
@@ -498,6 +495,7 @@
     "sool-sanaag-cayn"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "ilemi-triangle",
     "libya-algeria-claim",
@@ -608,14 +606,13 @@
    ]
   },
   "N15_K2": {
-   "pressed_at_2025": 32,
-   "status_changes_2005_2025": 16,
+   "pressed_at_2025": 31,
+   "status_changes_2005_2025": 15,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "hatay",
     "ilemi-triangle",
     "junagadh",
@@ -628,6 +625,7 @@
     "saudi-uae-border"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
@@ -729,14 +727,13 @@
    ]
   },
   "N20_K2": {
-   "pressed_at_2025": 32,
-   "status_changes_2005_2025": 14,
+   "pressed_at_2025": 31,
+   "status_changes_2005_2025": 13,
    "claims_that_change": [
     "arunachal-pradesh",
     "ceuta",
     "durand-line",
     "eastern-ossetia-claim",
-    "estonia-russia-border",
     "hatay",
     "ilemi-triangle",
     "junagadh",
@@ -748,6 +745,7 @@
     "saudi-uae-border"
    ],
    "not_pressed_at_2025": [
+    "estonia-russia-border",
     "heglig",
     "libya-algeria-claim",
     "libya-niger-tummo",
@@ -822,6 +820,6 @@
   }
  },
  "inputs_sha256": {
-  "inputs/steps.csv": "b6de1b32b0ccf341a9a58d73b58872e4436dd9584030250223fc2427748b8690"
+  "inputs/steps.csv": "e52beccc1a237b9ec8977dbf0111ced33a801902485813031b73bca7fcb35849"
  }
 }

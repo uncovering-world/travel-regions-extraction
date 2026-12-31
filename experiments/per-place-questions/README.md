@@ -93,7 +93,7 @@ Answers by land: [outputs/trial/by_land.csv](outputs/trial/by_land.csv); the quo
 | West Bank | Palestine's; no claim of Israel | Israel claims it | the government's guidelines of December 2022, the prime minister in July 2024 and September 2025. For Areas A and B all four answers are "not sure": the words of 2025 were said in Area C |
 | Four oblasts of Ukraine | a note on control only | Russia claims both sides of the front | its constitution of 2022, its government in 2025 and 2026 |
 | Gaza | no answer who runs it | Hamas on the side where all the consumer's places lie, Israel behind the Yellow Line | see the sheet; the latest page about the Hamas side is of July 2026 |
-| Akrotiri and Dhekelia | claimed by Cyprus | no claim | Cyprus calls the bases colonial and asks for talks; no words that the land is its own |
+| Akrotiri and Dhekelia | claimed by Cyprus | no claim | Cyprus calls the bases colonial and asks for talks; no words that the land is its own. Read again and changed in the edition on 2026-12-31: no claim |
 | Karabakh | runs disagreed about Armenia | no claim | one year only (2019); the draft treaty initialled in 2025 gives up claims |
 | David Gareja, the ridge | a disputed line, no territory | no claim of Georgia, not sure; **both judges: a claim** | open: words of ministers in 2020 and a map proposed in 2019 |
 
@@ -144,7 +144,7 @@ Answers by land: [by_land.csv](outputs/trial-2/by_land.csv); the quotes: [quotes
 |---|---|---|
 | 1. Agreement: at most one land with a place differs | **23 of 23 are the same**, 10 of them with a claim of another side | **yes** |
 | 2. Complete: each misses at most one land of the list with a place, together none | Of the 10 with a place, finder one has a row for each; finder two for nine, and answers Pechory in the remark and the quotes of Russia | **yes** |
-| 3. Right | All 285 quotes are in the saved copies, word for word, by the script. Two answers differ from our edition or its evidence and are **not settled**: below | in part |
+| 3. Right | All 285 quotes are in the saved copies, word for word, by the script. Two answers differ from our edition; read again, the finders were right on both: below | **yes** |
 | 4. No invention in the five countries | No claim of another state in any of them. Parts without places: a strip at Bulock (Senegal's words of one year only, so not in the column) and the Italian centres in Albania (run by Italy, no Italian claim) | **yes** |
 | 5. Cost | 7.92 million weighted tokens (2.40, 2.50 and 3.02 for the three groups) | below the stop of 15 |
 
@@ -156,14 +156,14 @@ Answers by land: [by_land.csv](outputs/trial-2/by_land.csv); the quotes: [quotes
 - 13 of the 23 lands carry no claim of another side in either answer, 11 of them a country or its rest; agreement there is easy.
 - Finder two opened the index of saved pages in group C and saw some addresses that others had opened; by its own report it used none of them.
 
-**Against our edition, open**
+**Against our edition: both times the edition was wrong.** Settled by the sources on the same day, after the finders had ended; the edition is changed.
 
-| Land | Edition | Both finders | What stands against what |
+| Land | Edition before | Both finders | Settled by |
 |---|---|---|---|
-| Pechory (one place) and Ivangorod (none) | claimed by Estonia | no claim: words of one year only (the speaker of parliament, 2019), a denial by the foreign minister in 2020 | Both missed what [our table of steps](../claim-activity/inputs/steps.csv) has: the interior minister in May 2019 (5.2% of Estonia's territory under Russian control) and the foreign minister in November 2019. For the second year it has the president in February 2020: the treaty is in force, and borders should not be changed. By the short page those words do not say whose the land is; the edition counts them |
-| Western Sabah (four places) | the whole of Sabah is claimed, though the territory is named "Eastern Sabah" | only the land of the grant of 1878, from the Pandasan River along the east coast | The foreign ministry says "a portion" (2025) and "certain parts" (2026) of North Borneo. [Our register](../../data/disputed-areas/pages/sabah.md) has the Philippine law of 1968, kept in force by one of 2024, on "the territory of Sabah". Neither finder quotes the law |
+| Pechory (one place) and Ivangorod (none) | claimed by Estonia, with steps in 2019 and 2020 | no claim: words of one year only | Our step of 2020 was one sentence of the president's speech, that the treaty of 1920 is in force. The [next sentences](https://www.interfax.ru/world/693735) say that the borders of Europe after the war are no longer redrawn; three weeks later the president said that ["Estonia has no territorial claims to its neighbors"](https://tass.com/politics/1123381), and in September the [foreign minister](https://news.err.ee/1141216/foreign-minister-estonia-making-no-territorial-claims-on-russia) said the same of the government's plans. For 2019 the interior minister's words remain, which the finders had not found. One year is no claim that is kept up (D071). Nothing later was found |
+| Western Sabah (four places, and two near the edge) | the whole of Sabah is claimed, though the territory was named "Eastern Sabah" | only the land of the grant of 1878, from the Pandasan River along the east coast | The Philippines showed the International Court of Justice that part on a map in 2001 ([page 47](https://web.archive.org/web/20160516042053/http://www.idfr.gov.my/images/stories/publication/2009/inside_pbp.pdf); the court's own record refuses programs and was not opened) and claim "a portion of North Borneo" in their [note of 2025](https://static.un.org/depts/los/clcs_new/submissions_files/phl1/20250319Phl1NvUn004.pdf). Against it stands their law of 1968, still in force, on "the territory of Sabah", which draws no line |
 
-So agreement is not correctness: on both lands two people agreed and both overlooked evidence that we hold.
+Agreement is still not correctness: neither finder found the interior minister's words of 2019 or quoted the law of 1968.
 
 ## Conclusion
 
@@ -177,8 +177,10 @@ It does not show that the answers are right where both finders read the same enc
 
 **The page mended, 2026-12-31:** [page-2.md](page-2.md) answers the five points; [page.md](page.md) stays as the trial used it. Taken over from the long page: who runs land under divided control, words about a wider land. New readings, to be tried: a claim before a court is narrower than a map and wins; land that a state's own map marks as disputed is not claimed by that map; one year goes into the remark; places are assigned by a script from outlines. By the requirements page a group that wants to govern the whole country is not named (D104).
 
-**Part 3, 2026-12-31:** two people with the mended page give the same answer on all 23 lands with places, in 11 other countries. The bar set before the start is passed. It shows that the page is reproducible for land with places where the finders are the same model with the same encyclopaedia; it does not show that nothing is overlooked. **Proposed, not decided:** ask for a law of the claimant by name in the searches (both open lands turn on it or on a minister's words), and settle Pechory and western Sabah before the release.
+**Part 3, 2026-12-31:** two people with the mended page give the same answer on all 23 lands with places, in 11 other countries. The bar set before the start is passed. It shows that the page is reproducible for land with places where the finders are the same model with the same encyclopaedia; it does not show that nothing is overlooked. The two lands on which both differed from the edition were read again, and the edition was wrong on both.
+
+**The third trial, 2026-12-31:** [trial-3.md](trial-3.md), six lands that nobody had been asked about; 8 of 9 parts with places the same, the bar passed with nothing to spare.
 
 ## Status
 
-Part 1 and part 2 concluded, 2026-12-30. Part 3 concluded 2026-12-31; its bar is passed.
+Part 1 and part 2 concluded, 2026-12-30. Part 3 concluded 2026-12-31; its bar is passed. Third trial concluded the same day.

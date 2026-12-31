@@ -22,7 +22,7 @@ What states that are not parties to a dispute say about whose a political territ
 
 One or two web searches for each territory, for a list of states or a recorded vote that says whose the land is. The view of third states stays unknown for:
 
-- Gibraltar, Ceuta, Melilla, Akrotiri and Dhekelia, Hatay, Sabah, Junagadh, Arunachal Pradesh, Petserimaa, the Sapodilla Cayes, Ta Muen Thom, the Korean DMZ, the no-man's lands of the 1949 armistice: nothing that covers the states.
+- Gibraltar, Ceuta, Melilla, Hatay, Sabah, Junagadh, Arunachal Pradesh, the Sapodilla Cayes, Ta Muen Thom, the Korean DMZ, the no-man's lands of the 1949 armistice: nothing that covers the states.
 - Falkland Islands and South Georgia: Argentina's foreign ministry publishes a collection of statements; it is a party, and the texts speak of "legitimate rights" and negotiations. The votes of the General Assembly ask for negotiations.
 - Gibraltar: resolution 2353 (XXII) of 1967 is about negotiations and decolonisation.
 

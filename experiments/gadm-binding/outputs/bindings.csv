@@ -251,7 +251,6 @@ ZW,Zimbabwe,ISO 3166-1 entry,ZWE,GID_0,ISO alpha-3,
 area/abkhazia,Abkhazia,points of view differ,GEO.1_1,GID_1,exact name,"searched ['abkhazia']; country not known, all searched"
 area/abu-musa,Abu Musa,points of view differ,IRN.11.1_1,GID_2,reviewed,"GADM keeps the island of Abu Musa as its own unit of Hormozgan (14.0 km², outline search of 2026-10-04)"
 area/abyei,Abyei Area,zone of its own,SDN.17.1_1,GID_2,reviewed,GADM's unit named Abyei (in West Kurdufan); outline not compared with the Abyei Area
-area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,points of view differ,XAD,GID_0,GADM pseudo-country,GADM NAME_0 Akrotiri and Dhekelia
 area/aksai-chin,Aksai Chin,points of view differ,Z03,GID_0,GADM pseudo-country,GADM NAME_0 Aksai Chin
 area/al-fashaga,Al-Fashaga district,points of view differ,,,reviewed,no unit of GADM: custom geometry
 area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",points of view differ,,,,no GADM unit named ['1949 no man s lands']
@@ -269,8 +268,6 @@ area/dokdo,Liancourt Rocks (Dokdo / Takeshima),points of view differ,,,,no GADM 
 area/donetsk-oblast,Donetsk Oblast,points of view differ,UKR.6_1,GID_1,reviewed,GADM's unit Donets'k: the whole oblast
 area/east-jerusalem,East Jerusalem,points of view differ,,,reviewed,"GADM's Jerusalem units (ISR.6_1, PSE.2.5_1) are not East Jerusalem: custom geometry"
 area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),points of view differ,,,,no GADM unit named ['guayana esequiba']
-area/ivangorod,Ivangorod and the land east of the Narva,points of view differ,,,reviewed,no unit of GADM: custom geometry
-area/petserimaa,Pechory district (Petserimaa),points of view differ,,,reviewed,no unit of GADM: custom geometry
 area/ghajar,Ghajar (northern part),points of view differ,,,,no GADM unit named ['ghajar']
 area/gilgit-baltistan,Gilgit-Baltistan,points of view differ,Z06.6_1,GID_1,exact name,"searched ['gilgit baltistan']; country not known, all searched"
 area/golan-heights,Golan Heights,points of view differ,ISR.1_1,GID_1,reviewed,GADM's unit Golan is attributed to Israel; Syria's Quneitra (SYR.12_1) is a separate unit
@@ -293,7 +290,7 @@ area/migingo,Migingo Island and nearby Lake Victoria islets,points of view diffe
 area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca",points of view differ,,,,no GADM unit named ['moldovan controlled dubasari villages']
 area/northern-cyprus,Turkish Republic of Northern Cyprus,points of view differ,,,,no GADM unit named ['turkish republic northern cyprus']
 area/paracel-islands,Paracel Islands,points of view differ,XPI,GID_0,GADM pseudo-country,GADM NAME_0 Paracel Islands
-area/sabah,Eastern Sabah (North Borneo),points of view differ,MYS.13_1,GID_1,reviewed,GADM's unit Sabah
+area/sabah,Eastern Sabah (North Borneo),points of view differ,,,reviewed,no unit of GADM: custom geometry
 area/sapodilla-cayes,Sapodilla Cayes,points of view differ,,,,no GADM unit named ['sapodilla cayes']
 area/scarborough-shoal,Scarborough Shoal,points of view differ,,,,no GADM unit named ['scarborough shoal']
 area/senkaku,Senkaku Islands (Diaoyu),points of view differ,,,,no GADM unit named ['senkaku']

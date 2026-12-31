@@ -2,7 +2,7 @@ place,decision,because,in_the_edition
 area/abkhazia,territory,claimed by GE,True
 area/abu-musa,territory,claimed by AE,True
 area/abyei,territory,"a zone of its own, and people live there",True
-area/akrotiri-dhekelia,territory,claimed by CY,True
+area/akrotiri-dhekelia,no,the claim is not kept up,False
 area/aksai-chin,territory,claimed by IN,True
 area/al-fashaga,territory,claimed by ET,True
 area/ankoko-island,no,the claim is not kept up,False
@@ -56,8 +56,8 @@ area/durand-line,no,"its holder does not claim it, and only one state does",Fals
 area/east-jerusalem,territory,claimed by PS,True
 area/eastern-ossetia-claim,no,"a territory by whose land it is, but no source on the list has its outline",False
 area/essequibo,territory,claimed by VE,True
-area/ivangorod,territory,claimed by EE,True
-area/petserimaa,territory,claimed by EE,True
+area/ivangorod,no,the claim is not kept up,False
+area/petserimaa,no,the claim is not kept up,False
 area/ethiopia-somalia-provisional-line,no,the claim is not kept up,False
 area/falkland-islands,inside,land of FK,False
 area/fasht-ad-dibal-qitat-jaradah,no,nobody but the holder claims it,False

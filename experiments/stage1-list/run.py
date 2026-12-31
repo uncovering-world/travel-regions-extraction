@@ -100,6 +100,8 @@ def main() -> None:
     decide = to_facts.step.decide
     used_cells, used_census = set(), set()
     looked_at = {r["area_id"] for f in ("steps", "searched") for r in read(REPO / "experiments" / "claim-activity" / "inputs" / f"{f}.csv")}
+    # a part of an area whose claimant's steps were searched has been looked at with it
+    looked_at |= {r["area_id"] for r in read(ROOT / "inputs" / "parts.csv") if r["part_of"] in looked_at}
     for a in areas:
         link = links.get(a["area_id"], {})
         kind, lives = a["kind"], a["inhabited"]

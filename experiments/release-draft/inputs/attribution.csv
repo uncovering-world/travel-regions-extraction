@@ -1,7 +1,6 @@
 region,country,code,basis
 area/abkhazia,Abkhazia,,settling rule: Abkhaz authorities accepted as holder (list build)
 area/abyei,none,,zone with no single holder (R052)
-area/akrotiri-dhekelia,United Kingdom,GB,register: United Kingdom (sovereign); its own registry cell
 area/aksai-chin,China,CN,register parties: China (administers)
 area/armistice-no-mans-lands,Israel,IL,register parties: administered by Israel (Natural Earth note 'Admin. By Israel')
 area/arunachal-pradesh,India,IN,register parties: India (administers as a state)
@@ -39,8 +38,6 @@ area/western-sahara-moroccan-controlled,Morocco,MA,settling rule: held by Morocc
 area/kwajalein-leased-islands,Marshall Islands,MH,lease: attributed to the lessor (R053); held by the United States
 area/lawa-headwaters,French Guiana,GF,"register holder: France (administers the area de facto), as part of French Guiana"
 area/al-fashaga,Sudan,SD,register holder: Sudan
-area/ivangorod,Russia,RU,register holder: Russia
-area/petserimaa,Russia,RU,register holder: Russia
 area/fourteen-mile-area,South Sudan,SS,register holder: South Sudan
 area/sool-sanaag-cayn,Somalia,SO,"register holder: Somalia, through its member states"
 area/karki,Azerbaijan,AZ,no territory: Armenia holds it and says it is Azerbaijan's (holder_does_not_claim.csv)

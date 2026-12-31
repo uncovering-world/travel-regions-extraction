@@ -8,7 +8,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## State of the candidate
 
-- **317 territories** by the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104, R076; adopted 2026-12-31, to be tried): 249 entries of ISO, 61 where states disagree whose the land is, 5 zones of their own, 2 that nobody claims. An entry rule makes no territory (D101), nor does a lease (D105). By name, against the 342 of 27 December: [2026-changes.md](releases/2026-changes.md).
+- **314 territories** by the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104, R076; adopted 2026-12-31, to be tried): 249 entries of ISO, 58 where states disagree whose the land is, 5 zones of their own, 2 that nobody claims. An entry rule makes no territory (D101), nor does a lease (D105). By name, against the 342 of 27 December: [2026-changes.md](releases/2026-changes.md).
 - One page of rules, [process/rules.md](../process/rules.md), and `process/4-decide.py` decide the list. The format of the package is 2.0.0.
 - Claims were searched at the places of the consumer and at the best-known lands. 67 lands are "not checked" and stand with their holder; about 35 of them have an outline, none of those holds a place.
 - A place at the land, but no outline of the land in any source: Preah Vihear and David Gareja. The temple and the monastery themselves stand in the right country.
@@ -17,26 +17,28 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Experiment at work
 
-- [from-nothing](../experiments/from-nothing/README.md) and the trial of 2026-12-30 on 11 countries ([#49](https://github.com/uncovering-world/travel-regions-extraction/issues/49)): two separate collectors gave the same answer to "who holds it, who claims it" for 39 of 41 lands, one short of the bar. **The second trial, 2026-12-31, on 11 other countries with the mended page: 23 of 23 lands with places the same, the bar is passed** ([part 3](../experiments/per-place-questions/README.md#part-3-the-second-trial-with-the-mended-page-done-2026-12-31)). Reproducibility is measured by these answers for land with places (D103), and by the points of view (99.6% in run 4).
+- [from-nothing](../experiments/from-nothing/README.md) and the trial of 2026-12-30 on 11 countries ([#49](https://github.com/uncovering-world/travel-regions-extraction/issues/49)): two separate collectors gave the same answer to "who holds it, who claims it" for 39 of 41 lands, one short of the bar. **The second trial, 2026-12-31, on 11 other countries with the mended page: 23 of 23 lands with places the same, the bar is passed** ([part 3](../experiments/per-place-questions/README.md#part-3-the-second-trial-with-the-mended-page-done-2026-12-31)). The third, the same day, on the six lands that nobody had been asked about: 8 of 9 parts the same, passed by the one difference allowed ([trial-3.md](../experiments/per-place-questions/trial-3.md)). Reproducibility is measured by these answers for land with places (D103), and by the points of view (99.6% in run 4).
 
 ## Waiting for the owner
 
-- Whether the second trial is enough for reproducibility (D094, D103); then the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
+- Whether the second and the third trial are enough for reproducibility (D094, D103); then the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
+
+- Gibraltar: does a state claim land that it says it ceded by a treaty in force, if it asks for it back every year? By the letter of the rules no, and both finders of the third trial said no, unsure; the edition says yes (10 places).
 
 ## Next step
 
 **Reproducibility comes first (D094).**
 
-1. Settle the two lands on which both collectors differ from the edition: does Estonia still claim Pechory and Ivangorod, and does the Philippine claim take in western Sabah? Today the edition says yes to both.
+1. The owner's word that reproducibility is shown. The two lands on which both collectors of the second trial differed from the edition were read again on 2026-12-31, and the edition was corrected: Estonia keeps up no claim to Pechory and Ivangorod, the Philippines claim the east of Sabah only. So was the British base areas in Cyprus, on which both collectors of the first trial had differed: Cyprus calls them colonial but does not say that the land is its own (all three made by the agent under the owner's delegation; the owner is to be told).
 2. The owner reviews the rules ([process/rules.md](../process/rules.md)); a person from outside reads five to ten places by them; release.
 3. The rest of the unchecked claims, those with an outline first; lower than the above, since nobody goes there.
 
 Work that needs no decision, in this order:
 
 1. The daily summary of 31 December, once the day is over. Archive copies: 8 of the 21 missing ones were made on 2026-12-31; 13 pages are refused by the archive or by our reader (`archive_sources.py --dry-run` lists them).
-2. Third states' views are done for this edition: Taiwan, Kashmir and Western Sahara by their sources; the part of Belize that Guatemala claims by a vote of 1980 (D107, made by the agent under the owner's delegation; the owner is to be told); for the other 15 territories with places no list of states was found, so their views stay unknown ([what was searched](../data/state-positions/README.md)).
+2. Third states' views are done for this edition: Taiwan, Kashmir and Western Sahara by their sources; the part of Belize that Guatemala claims by a vote of 1980 (D107, made by the agent under the owner's delegation; the owner is to be told); for the other 14 territories with places no list of states was found, so their views stay unknown ([what was searched](../data/state-positions/README.md)).
 
 Also:
 

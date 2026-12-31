@@ -1,0 +1,100 @@
+{
+ "document": "Territory in the 1878 agreement between Sulu and the British syndicate: File:North Borneo Dispute territory.PNG on Wikimedia Commons, by the user Kawaputra",
+ "locator": "https://commons.wikimedia.org/wiki/File:North_Borneo_Dispute_territory.PNG",
+ "file": "https://upload.wikimedia.org/wikipedia/commons/9/9c/North_Borneo_Dispute_territory.PNG",
+ "file_sha256": "774864f15964783e78706c97b1f941370dcd8f845ed498dddb4d3836b7cb8a0f",
+ "publisher": "Wikimedia Commons",
+ "parties": "the Philippines, which claim the land of the Sultan of Sulu's grant of 1878; the grant names the two rivers, the straight line between them is the map's",
+ "read": "2026-12-31",
+ "transcribed_from": "the two points that the description of the map gives in decimal degrees; the map draws a straight line between them",
+ "coordinates": "decimal degrees in the source (6.526386 N 116.502644 E; 4.437895 N 117.603570 E), written here as degrees minutes seconds",
+ "quotes": {
+  "description": "Territory in 1878 agreement between Sulu and British syndicate - Pandassan River (6.526386 N 116.502644 S) on the north west coast to Sibuco River (4.437895 N 117.603570 S) in the south.",
+  "grant": "commencing from the Pandasan River on the north-west coast and extending along the whole east coast as far as the Sibuco River in the south",
+  "note_2025": "claim to a portion of North Borneo"
+ },
+ "line": {
+  "points": [
+   {
+    "n": 1,
+    "lat": "7 27 0.00",
+    "lon": "116 0 56.84",
+    "what": "beyond the river mouth, on the same straight line, in the sea"
+   },
+   {
+    "n": 2,
+    "lat": "6 31 34.99",
+    "lon": "116 30 9.52",
+    "what": "Pandasan River"
+   },
+   {
+    "n": 3,
+    "lat": "4 26 16.42",
+    "lon": "117 36 12.85",
+    "what": "Sibuco River"
+   },
+   {
+    "n": 4,
+    "lat": "4 10 3.00",
+    "lon": "117 44 45.91",
+    "what": "beyond, on the same straight line, to the border with Indonesia on Sebatik (4°10' N)"
+   },
+   {
+    "n": 5,
+    "lat": "4 10 3.00",
+    "lon": "118 0 0.00",
+    "what": "along that border, into the sea"
+   },
+   {
+    "n": 6,
+    "lat": "3 53 60.00",
+    "lon": "118 0 0.00",
+    "what": "sea"
+   },
+   {
+    "n": 7,
+    "lat": "3 54 0.00",
+    "lon": "119 0 0.00",
+    "what": "sea"
+   },
+   {
+    "n": 8,
+    "lat": "4 51 0.00",
+    "lon": "119 0 0.00",
+    "what": "sea, west of the Philippine islands"
+   },
+   {
+    "n": 9,
+    "lat": "4 57 0.00",
+    "lon": "119 18 0.00",
+    "what": "sea"
+   },
+   {
+    "n": 10,
+    "lat": "5 24 0.00",
+    "lon": "119 17 60.00",
+    "what": "sea, between Sabah and the Philippine islands"
+   },
+   {
+    "n": 11,
+    "lat": "6 0 0.00",
+    "lon": "118 32 60.00",
+    "what": "sea"
+   },
+   {
+    "n": 12,
+    "lat": "6 35 60.00",
+    "lon": "118 15 0.00",
+    "what": "sea"
+   },
+   {
+    "n": 13,
+    "lat": "7 27 0.00",
+    "lon": "118 15 0.00",
+    "what": "sea"
+   }
+  ]
+ },
+ "none": {},
+ "not_drawn": "only points 2 and 3 are the source's; the others close the ring, in the sea and along the agreed border with Indonesia, so that it holds no land of Indonesia and of the Philippines only the Turtle Islands, which have an outline of their own"
+}

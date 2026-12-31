@@ -163,6 +163,8 @@ Steps that do not name the area (D071), applied evenly the same day: Sakteng kee
 
 D104 and D105, 2026-12-31: claimed land is a territory however small and whether anybody lives there, if the claim is kept up and a source on the list has its outline; a lease and an entry rule make none. The claims at places of Track Your Regions and the best-known ones were searched first (`experiments/claim-activity/inputs/steps.csv`, `searched.csv`). Result: 317 territories; what came and went is in [2026-changes.md](../../docs/releases/2026-changes.md). In `outputs/special_places.csv` 67 areas are "not checked": nobody has looked yet whether their claims are kept up, and they are drawn with their holder.
 
+Two claims read again, 2026-12-31, after both collectors of the [second trial](../per-place-questions/README.md#result-of-the-second-trial) differed from the list: Estonia's (Pechory, Ivangorod) has official steps in one year only and becomes two special places; the Philippines claim the east of Sabah, not the whole. A third from the first trial: Cyprus calls the British base areas colonial and wants talks, but no words of the last ten years say that the land is its own, so Akrotiri and Dhekelia becomes a special place drawn with the United Kingdom. Result: 314 territories.
+
 ## Status
 
 The list of the 2026 edition. Open: the 67 areas that are not checked.

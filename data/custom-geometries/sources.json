@@ -244,25 +244,6 @@
    "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
    "retrieved": "2026-12-27"
   },
-  "ohm-2026-12-26": {
-   "kind": "osm-overpass",
-   "endpoints": [
-    "https://overpass-api.openhistoricalmap.org/api/interpreter"
-   ],
-   "date": "2026-12-26T00:00:00Z",
-   "elements": {
-    "relation": [
-     2801387
-    ]
-   },
-   "cache_file": "ohm_2026-12-26T000000Z.json",
-   "sha256": "39e1fe08426ce7dca2d85f29cde47dcf7644ba0a2057b3517920b63b630fff5a",
-   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header and each element's last contributor are dropped)",
-   "publisher": "OpenHistoricalMap contributors (Overpass API attic query)",
-   "version": "OpenHistoricalMap as of 2026-12-26T00:00:00Z",
-   "licence": "CC0 1.0 (https://www.openhistoricalmap.org/copyright)",
-   "retrieved": "2026-12-27"
-  },
   "osm-2026-12-26-israel": {
    "kind": "osm-overpass",
    "endpoints": [
@@ -320,6 +301,17 @@
    "publisher": "OpenStreetMap contributors (Overpass API attic query)",
    "version": "OpenStreetMap as of 2026-12-26T00:00:00Z",
    "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+   "retrieved": "2026-12-31"
+  },
+  "north-borneo-grant-1878": {
+   "kind": "document-points",
+   "path": "documents/north-borneo-grant-1878.json",
+   "cache_file": "-",
+   "sha256": "1e7cece3b455e49f09c8a2fb5619bfc73d23cc93ed7246a289089a0580af89cf",
+   "sha256_of": "the committed transcription",
+   "publisher": "Wikimedia Commons (user Kawaputra)",
+   "version": "file read 2026-12-31",
+   "licence": "CC0 1.0",
    "retrieved": "2026-12-31"
   }
  },
@@ -3278,9 +3270,29 @@
    "remnants_to": "SJ>RU"
   },
   {
+   "place": "sabah-east",
+   "region": "area/sabah",
+   "donors": "MY",
+   "rank": 3,
+   "whose_line": "the Philippines, which claim the land of the Sultan of Sulu's grant of 1878, from the Pandasan River along the whole east coast to the Sibuco River; the straight line inland between the two is a Wikimedia Commons map's",
+   "publisher": "Wikimedia Commons (user Kawaputra)",
+   "source_url": "https://commons.wikimedia.org/wiki/File:North_Borneo_Dispute_territory.PNG",
+   "version_or_date": "file read 2026-12-31",
+   "licence": "CC0 1.0",
+   "input": "north-borneo-grant-1878",
+   "feature_id": "the two river mouths",
+   "select": {
+    "ring": "line",
+    "holes": "none"
+   },
+   "file": "sabah-east.geojson",
+   "notes": "No party says how far inland the claim goes, so the inland edge is rough: places within some 25 km of it may stand on either side. Compared with the map that the Philippines showed the International Court of Justice on 25 June 2001 (an area coloured by hand; reproduced in https://web.archive.org/web/20160516042053/http://www.idfr.gov.my/images/stories/publication/2009/inside_pbp.pdf, page 47): Sandakan and Darvel Bay inside, the west coast with Kota Kinabalu outside, on both.",
+   "remnants_to": ""
+  },
+  {
    "place": "turtle-islands",
    "region": "PH",
-   "donors": "area/sabah",
+   "donors": "area/sabah;MY",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -3335,8 +3347,8 @@
     ]
    },
    "file": "turtle-islands.geojson",
-   "notes": "The Turtle Islands, Philippines. GADM 4.1 files the land under area/sabah; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
-   "remnants_to": "area/sabah>PH"
+   "notes": "The Turtle Islands, Philippines. GADM 4.1 files the land under Sabah; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "MY>PH"
   },
   {
    "place": "northwestern-hawaiian-islands",
@@ -3468,7 +3480,7 @@
   {
    "place": "dhekelia-enclaves",
    "region": "CY",
-   "donors": "area/akrotiri-dhekelia",
+   "donors": "GB",
    "rank": 2,
    "whose_line": "the uncontested border as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -5531,82 +5543,6 @@
    },
    "file": "fourteen-mile-area.geojson",
    "notes": "The land between the river and the line 14 miles south of it, which GADM draws as the border. It ends in the east at the Abyei Area, in the west where the river comes to that line. Both lines: Small Arms Survey, HSBA Working Paper 34 (2014).",
-   "remnants_to": ""
-  },
-  {
-   "place": "ivangorod",
-   "region": "area/ivangorod",
-   "donors": "RU",
-   "rank": 3,
-   "whose_line": "Estonia, which invokes the border of the Treaty of Tartu of 1920; the line as drawn by OpenHistoricalMap mappers",
-   "publisher": "OpenHistoricalMap contributors",
-   "source_url": "https://www.openhistoricalmap.org/relation/2801387",
-   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); relation 2801387 v30 (2026-09-15T22:38:52Z)",
-   "licence": "CC0 1.0",
-   "input": "ohm-2026-12-26",
-   "feature_id": "relation 2801387 v30 (Estonia, 1918-02-24 to 1940-07-21)",
-   "select": {
-    "elements": [
-     [
-      "relation",
-      2801387,
-      30
-     ]
-    ],
-    "attributes": [
-     "name:en",
-     "boundary",
-     "admin_level",
-     "start_date",
-     "end_date"
-    ],
-    "box": [
-     27.4,
-     58.9,
-     28.6,
-     59.8
-    ]
-   },
-   "file": "ivangorod.geojson",
-   "notes": "East of the Narva, from the Gulf of Finland southwards. Only what lies in Russia is taken. The mappers name no source for the line; compared with Article 3 of the treaty (https://en.wikisource.org/wiki/Treaty_of_Peace_between_Russia_and_Estonia) it passes the villages it names on the side the treaty says or within 1.6 km of it.",
-   "remnants_to": ""
-  },
-  {
-   "place": "petserimaa",
-   "region": "area/petserimaa",
-   "donors": "RU",
-   "rank": 3,
-   "whose_line": "Estonia, which invokes the border of the Treaty of Tartu of 1920; the line as drawn by OpenHistoricalMap mappers",
-   "publisher": "OpenHistoricalMap contributors",
-   "source_url": "https://www.openhistoricalmap.org/relation/2801387",
-   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); relation 2801387 v30 (2026-09-15T22:38:52Z)",
-   "licence": "CC0 1.0",
-   "input": "ohm-2026-12-26",
-   "feature_id": "relation 2801387 v30 (Estonia, 1918-02-24 to 1940-07-21)",
-   "select": {
-    "elements": [
-     [
-      "relation",
-      2801387,
-      30
-     ]
-    ],
-    "attributes": [
-     "name:en",
-     "boundary",
-     "admin_level",
-     "start_date",
-     "end_date"
-    ],
-    "box": [
-     27.0,
-     57.3,
-     28.6,
-     58.15
-    ]
-   },
-   "file": "petserimaa.geojson",
-   "notes": "The former county of Petseri as far as Russia holds it, with Pechory and Izborsk. Only what lies in Russia is taken. The mappers name no source for the line; compared with Article 3 of the treaty (https://en.wikisource.org/wiki/Treaty_of_Peace_between_Russia_and_Estonia) it passes the villages it names on the side the treaty says or within 1.6 km of it.",
    "remnants_to": ""
   },
   {

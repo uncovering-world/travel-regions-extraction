@@ -2,7 +2,6 @@ area_id,edge
 abkhazia,GADM GEO.1_1
 abu-musa,GADM IRN.11.1_1
 abyei,GADM SDN.17.1_1; data/custom-geometries: abyei
-akrotiri-dhekelia,GADM XAD
 aksai-chin,GADM Z03
 armistice-no-mans-lands,"data/custom-geometries: armistice-no-mans-lands, mount-scopus-enclave"
 artsvashen,data/custom-geometries: artsvashen
@@ -57,11 +56,9 @@ tunbs,GADM IRN.11.7_1 IRN.11.12_1
 undof-zone,data/custom-geometries: undof-zone
 western-sahara-moroccan-controlled,data/custom-geometries: western-sahara-moroccan-controlled
 al-fashaga,data/custom-geometries: al-fashaga
-ivangorod,data/custom-geometries: ivangorod
-petserimaa,data/custom-geometries: petserimaa
 fourteen-mile-area,data/custom-geometries: fourteen-mile-area
 sool-sanaag-cayn,GADM SOM.16.2_1 SOM.16.3_1 SOM.16.4_1 SOM.17.2_1 SOM.13.1_1
-sabah,GADM MYS.13_1
+sabah,data/custom-geometries: sabah-east
 donetsk-oblast,GADM UKR.6_1
 luhansk-oblast,GADM UKR.15_1
 zaporizhzhia-oblast,GADM UKR.26_1

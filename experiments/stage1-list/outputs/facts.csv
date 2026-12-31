@@ -59,12 +59,10 @@ area/abyei,act,SS 2026-07-17
 area/akrotiri-dhekelia,civilians,yes
 area/akrotiri-dhekelia,holder,GB
 area/akrotiri-dhekelia,claimants,CY GB
-area/akrotiri-dhekelia,drawn,yes
+area/akrotiri-dhekelia,drawn,no
 area/akrotiri-dhekelia,places,no
 area/akrotiri-dhekelia,zone,no
 area/akrotiri-dhekelia,owner,-
-area/akrotiri-dhekelia,act,CY 2018
-area/akrotiri-dhekelia,act,CY 2026-12-01
 area/aksai-chin,civilians,yes
 area/aksai-chin,holder,CN
 area/aksai-chin,claimants,CN IN
@@ -748,23 +746,19 @@ area/essequibo,act,VE 2026-10-03
 area/ivangorod,civilians,yes
 area/ivangorod,holder,RU
 area/ivangorod,claimants,EE RU
-area/ivangorod,drawn,yes
+area/ivangorod,drawn,no
 area/ivangorod,places,no
 area/ivangorod,zone,no
 area/ivangorod,owner,-
 area/ivangorod,act,EE 2019-05-09
-area/ivangorod,act,EE 2019-11-19
-area/ivangorod,act,EE 2020-02-02
 area/petserimaa,civilians,yes
 area/petserimaa,holder,RU
 area/petserimaa,claimants,EE RU
-area/petserimaa,drawn,yes
+area/petserimaa,drawn,no
 area/petserimaa,places,no
 area/petserimaa,zone,no
 area/petserimaa,owner,-
 area/petserimaa,act,EE 2019-05-09
-area/petserimaa,act,EE 2019-11-19
-area/petserimaa,act,EE 2020-02-02
 area/ethiopia-somalia-provisional-line,civilians,unknown
 area/ethiopia-somalia-provisional-line,holder,unknown
 area/ethiopia-somalia-provisional-line,claimants,ET SO

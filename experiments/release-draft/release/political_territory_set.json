@@ -944,14 +944,6 @@
      "wikidataId": "Q7835"
     },
     {
-     "name": "Ivangorod and the land east of the Narva",
-     "wikidataId": "Q15256"
-    },
-    {
-     "name": "Pechory district (Petserimaa)",
-     "wikidataId": "Q2534084"
-    },
-    {
      "name": "Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",
      "wikidataId": "Q80389"
     }
@@ -1256,16 +1248,7 @@
   },
   {
    "name": "United Kingdom",
-   "children": [
-    {
-     "name": "United Kingdom",
-     "wikidataId": "Q26"
-    },
-    {
-     "name": "Akrotiri and Dhekelia Sovereign Base Areas",
-     "wikidataId": "Q9206745"
-    }
-   ]
+   "wikidataId": "Q26"
   },
   {
    "name": "United States",

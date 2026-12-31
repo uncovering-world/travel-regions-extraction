@@ -1,4 +1,5 @@
 id,name,kind,why,drawn_with
+place/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,lease_or_base,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",GB
 place/ankoko-island,Ankoko Island,occupied_or_annexed,not checked: nobody has looked yet for official steps of its claimant (D071),VE
 place/aves-island,Aves Island (Bird Island),islets_for_maritime_zone,nobody but the holder claims it,VE
 place/azerbaijani-held-armenian-border-areas,Border heights inside Armenia held by Azerbaijan since 2021-2022,occupied_or_annexed,not checked: nobody has looked yet for official steps of its claimant (D071),AZ
@@ -25,6 +26,8 @@ place/doi-lang,Doi Lang,line_position,not checked: nobody has looked yet for off
 place/doumeira,Ras Doumeira and Doumeira Island,line_position,not checked: nobody has looked yet for official steps of its claimant (D071),ER
 place/durand-line,Durand Line,paper_claim,"its holder does not claim it, and only one state does",
 place/eastern-ossetia-claim,"Truso Gorge, Ghuda Gorge and Kobi Plateau",paper_claim,"a territory by whose land it is, but no source on the list has its outline",GE
+place/ivangorod,Ivangorod and the land east of the Narva,paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",RU
+place/petserimaa,Pechory district (Petserimaa),paper_claim,"the claim is not pressed: official steps in fewer than two of the last ten years (D071, D095)",RU
 place/ethiopia-somalia-provisional-line,Ethiopia-Somalia provisional administrative line,no_agreed_boundary,not checked: nobody has looked yet for official steps of its claimant (D071),
 place/fasht-ad-dibal-qitat-jaradah,Fasht ad Dibal and Qit'at Jaradah,islets_for_maritime_zone,nobody but the holder claims it,
 place/gazakh-exclaves,"Barkhudarli, Sofulu and Yukhari Askipara",occupied_or_annexed,"its holder does not claim it, and only one state does",AZ
