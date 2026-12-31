@@ -130,7 +130,7 @@
     "experiments/release-draft/inputs/gadm_leftovers.csv": "9d89c40e9d484b774d7b1a1d01f391f745bb42a4100e78f6b712ef736e03f7bf",
     "experiments/release-draft/inputs/cut_off_hand.csv": "b42d5f6d36bc0cd550ba97b1720179b079f8c41aff06489fd008d97119dc2163",
     "data/state-positions/recognition.csv": "687ef02905f1317856457de3a5fdc73afa7d58d2e5e6985dc05e4553d076a4f2",
-    "data/state-positions/votes.csv": "8c3c7d59dc5ae6a6ee30186177b4135dcb47dd2af74df8e6d26a34c30cc40323",
+    "data/state-positions/votes.csv": "c056010d60721996656b1c8adfed2536fd181b800609a2cc671b8f1c5e87171d",
     "data/state-positions/positions.csv": "ae7d6a2a8aaf3edec72c896a7c72bd66137d93682a3ac0f73b48f6e6ad0da0df",
     "data/state-positions/stated.csv": "a027ef56c4330e9b46f70009f866f341fc5f4bfb44e1486ce87edc64f6b2f9b2",
     "data/custom-geometries/sources.csv": "f1d33e0bb5c0ce61668a5c45422000a6ea85913e32a896d10d5f0e61092d9b1a",
@@ -140,7 +140,7 @@
     "experiments/expedition-regions/outputs/summary.json": "f7450dac76833cece8353d21dbd3e2a4c962e704f338f74265972b41cd2d40ac",
     "data/names/common_names.csv": "9d719ae6aef019cbef2b3b7e26f17124f1ff40f6c5a9f2bf535e8791d1469e39",
     "data/names/lists.py": "1e3e8c852c2d3743fa05fba3c562575180e80158a5b94713886bdcc407c0f890",
-    "docs/spec.md": "ef806b10b5ac33a97cf29161a5353219bea34ad2d2f046c9976d131d3b979f60"
+    "docs/spec.md": "71755ca6922a2406b465df61c3e1aa598a7ce11d10e9c7d9bba4e46a2d400413"
   },
   "correspondence": "none: first draft"
 }

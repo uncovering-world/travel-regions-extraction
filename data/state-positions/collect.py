@@ -254,9 +254,10 @@ def roll_calls(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
             if cell["c"] in spec.get("former", []):          # a member of that day whose code is no state's today: counted, no row
                 former.append(VOTES[cell.get("d")])
                 continue
-            if cell["c"] not in alpha2 or alpha2[cell["c"]] in voted:
+            code = config["continued"].get(cell["c"]) or alpha2.get(cell["c"])   # the state that continued the same membership
+            if not code or code in voted:
                 raise SystemExit(f"{spec['resolution']}: no code for {cell} or a second row")
-            voted[alpha2[cell["c"]]] = VOTES[cell.get("d")]
+            voted[code] = VOTES[cell.get("d")]
         then = spec.get("members_then")                      # an old roll call: fewer members, each of them known by number
         if len(voted) + len(former) != then or not set(voted) <= members if then else set(voted) != members:
             raise SystemExit(f"{spec['resolution']}: the roll call and the UN members differ: {sorted(set(voted) ^ members)}")

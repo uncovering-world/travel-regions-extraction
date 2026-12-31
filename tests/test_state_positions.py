@@ -147,7 +147,7 @@ def test_the_collected_files_are_whole():
         assert all(r["source_url"] and r["read_on"] for r in rows)
     for region in {v["region_id"] for v in votes}:
         rows = [v for v in votes if v["region_id"] == region]
-        fewer = {"A/RES/62/243": 192, "A/RES/49/18": 183, "A/RES/35/20": 148}     # the members of that day that are states today
+        fewer = {"A/RES/62/243": 192, "A/RES/49/18": 183, "A/RES/35/20": 150}     # the members of that day that are states today
         assert len(rows) == len({v["state"] for v in rows}) == fewer.get(rows[0]["resolution"], 193)
     assert all(r["quote"] and (r["listed_under"] or len(r["quote"]) >= check.MIN_QUOTE) for r in recognition)
 
@@ -178,3 +178,4 @@ def test_a_resolution_with_a_neutral_title_carries_the_sentence_that_names_the_o
         rows = [r for r in csv.DictReader(f) if r["region_id"] == "area/belize-guatemala-claim"]
     assert {r["owner"] for r in rows} == {"BZ"} and {r["voted_on"] for r in rows} == {"1980-11-11"}
     assert not {r["state"] for r in rows if r["vote"] == "yes"} & {"GT", "BO", "SV", "HN", "IL", "MA", "PY", "UY"}
+    assert {r["state"]: r["vote"] for r in rows if r["state"] in ("DE", "RU", "CZ", "SK", "RS")} == {"DE": "yes", "RU": "yes"}

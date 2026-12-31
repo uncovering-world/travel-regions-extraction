@@ -65,14 +65,7 @@
       ],
       "owner": "BZ",
       "members_then": 154,
-      "former": [
-        "CSK",
-        "DDR",
-        "GER",
-        "SUN",
-        "YMD",
-        "YUG"
-      ],
+      "former": ["CSK", "DDR", "YMD", "YUG"],
       "title": "Question of Belize",
       "text": "Convinced that the differences that exist between the United Kingdom and Guatemala do not in any way derogate from the inalienable right of the people of Belize to self-determination, independence and territorial integrity",
       "text_url": "https://digitallibrary.un.org/record/18001/files/A_35_596-EN.pdf"
@@ -82,6 +75,8 @@
     {"resolution": "A/RES/80/264", "url": "https://digitallibrary.un.org/record/4115389", "regions": ["area/abkhazia", "area/south-ossetia"], "owner": "GE",
      "title": "Status of internally displaced persons and refugees from Abkhazia, Georgia, and the Tskhinvali region/South Ossetia, Georgia"}
   ],
+  "continued": {"GER": "DE", "SUN": "RU"},
+  "continued_source": "https://treaties.un.org/pages/HistoricalInfo.aspx",
   "not_a_state": ["Sovereign Military Order of Malta"],
   "names": {"DR Congo": "CD", "Democratic Republic of Congo": "CD", "Guinea Bissau": "GW", "Congo Republic": "CG", "Bahamas, The": "BS", "Democratic People's Republic of Korea": "KP", "Lao People's Democratic Republic": "LA", "Naoero": "NR",
     "Republic of Korea": "KR", "Republic of Moldova": "MD", "Russian Federation": "RU", "Sao Tome and Principe": "ST", "Syrian Arab Republic": "SY",
