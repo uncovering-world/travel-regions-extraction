@@ -3766,6 +3766,80 @@
    "remnants_to": ""
   },
   {
+   "place": "pojejena-romanian-side",
+   "region": "RO",
+   "donors": "RS",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-31",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 239",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     239
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     21.507,
+     44.727,
+     21.627,
+     44.807
+    ]
+   },
+   "file": "pojejena-romanian-side.geojson",
+   "notes": "The Romanian bank of the Danube at Pojejena; catalogue point Pojejena - Șitarnița. R060 (3). The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
+   "place": "yalu-broken-bridge-chinese-side",
+   "region": "CN",
+   "donors": "KP",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-31",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 56",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     56
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     124.377,
+     40.108,
+     124.401,
+     40.124
+    ]
+   },
+   "file": "yalu-broken-bridge-chinese-side.geojson",
+   "notes": "The Chinese half of the Yalu River Broken Bridge, whose Korean half no longer stands; catalogue point of the same name. R060 (3). The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
    "place": "jolfa-iranian-bank",
    "region": "IR",
    "donors": "rule/az-nakhchivan",
