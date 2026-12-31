@@ -20,11 +20,11 @@ No other member of the United Nations belongs in this table, even if some states
 
 ## 2. How states voted
 
-For every disputed territory: find the latest resolution of the General Assembly of the United Nations that was put to a recorded vote and whose title names the territory together with the state it belongs to, or calls it that state's. Take the vote of every member from the record of the United Nations.
+For every disputed territory: find the latest resolution of the General Assembly of the United Nations that was put to a recorded vote and whose title names the territory together with the state it belongs to, or calls it that state's. If no title does, take the latest whose text speaks of the dispute over this land itself and says whose the land is, or that the dispute takes nothing from that state's territory (Belize: A/RES/35/20 of 1980); put the sentence into `doubt`. Negotiations, decolonisation or "territorial integrity" in general say nothing. Take the vote of every member from the record of the United Nations.
 
 If the newest vote cannot be opened, take the newest that can, and write into `doubt` which one is missing. A title that names two places counts for both. A title that names a wider piece of disputed land, or "the occupied territories" of a state, counts for every territory that lies in it and that this state claims; say so in `doubt`.
 
-`votes.csv`: `place,resolution,date,owner,state,vote,source_url,doubt`. `owner` is the state that the title names, as a code; `vote` is `yes`, `no`, `abstained` or `absent`. If there is no such resolution, no rows: write the place into `no_vote.csv` (`place,searched`).
+`votes.csv`: `place,resolution,date,owner,state,vote,source_url,doubt`. `owner` is the state that the title or the text names, as a code; `vote` is `yes`, `no`, `abstained` or `absent`. If there is no such resolution, no rows: write the place into `no_vote.csv` (`place,searched`).
 
 ## 3. What states say, where two complete lists tell it
 
@@ -45,7 +45,7 @@ The script of step 8 decides, the first that applies:
 3. a state that recognises the entity which holds the territory and is no member of the United Nations, or whose own entry in `countries.csv` the territory is: the entity's;
 4. a state that does not recognise that entity, if the entity has no code in `countries.csv` and exactly one other state claims the territory: that state's;
 5. a state that does not recognise the only claimant beside the holder, if this claimant has no code in `countries.csv`: the holder's;
-6. a state that voted yes: the owner that the title names;
+6. a state that voted yes: the owner that the resolution names;
 7. otherwise unknown. Unknown stays unknown: it does not mean the holder's.
 
 ## Check

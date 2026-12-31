@@ -24,6 +24,7 @@ Read 2026-12-31, at the revisions in `pins.json`. 1943 rows.
 - A/RES/81/219, 2026-12-17 (`area/east-jerusalem`, `area/west-bank`): 160 yes, 9 no, 14 abstain, 10 absent.
 - A/RES/73/295, 2019-05-22 (`IO`): 116 yes, 6 no, 56 abstain, 15 absent.
 - A/RES/62/243, 2008-03-14 (`area/karki`): 39 yes, 7 no, 100 abstain, 46 absent.
+- A/RES/35/20, 1980-11-11 (`area/belize-guatemala-claim`): 139 yes, 0 no, 7 abstain, 8 absent. The title is neutral; the text says whose the land is (https://digitallibrary.un.org/record/18001/files/A_35_596-EN.pdf): "Convinced that the differences that exist between the United Kingdom and Guatemala do not in any way derogate from the inalienable right of the people of Belize to self-determination, independence and territorial integrity".
 - A/RES/49/18, 1994-11-28 (`YT`): 87 yes, 2 no, 38 abstain, 57 absent.
 - A/RES/80/264, 2026-06-04 (`area/abkhazia`, `area/south-ossetia`): 107 yes, 8 no, 55 abstain, 23 absent.
 

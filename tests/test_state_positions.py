@@ -1,5 +1,6 @@
 import csv
 import importlib.util
+import json
 from pathlib import Path
 
 import pytest
@@ -146,7 +147,7 @@ def test_the_collected_files_are_whole():
         assert all(r["source_url"] and r["read_on"] for r in rows)
     for region in {v["region_id"] for v in votes}:
         rows = [v for v in votes if v["region_id"] == region]
-        fewer = {"A/RES/62/243": 192, "A/RES/49/18": 183}     # the members of that day that are states today
+        fewer = {"A/RES/62/243": 192, "A/RES/49/18": 183, "A/RES/35/20": 148}     # the members of that day that are states today
         assert len(rows) == len({v["state"] for v in rows}) == fewer.get(rows[0]["resolution"], 193)
     assert all(r["quote"] and (r["listed_under"] or len(r["quote"]) >= check.MIN_QUOTE) for r in recognition)
 
@@ -167,3 +168,13 @@ def test_no_state_both_recognises_an_entity_and_gives_its_land_to_another():
     assert {r["region_id"] for r in stated} <= check.REGIONS and {r["state"] for r in stated} <= check.STATES
     recognises = {(r["entity"], r["state"]) for r in check.read(ROOT / "recognition.csv") if r["status"] == "recognises"}
     assert not recognises & {(r["region_id"], r["state"]) for r in stated}
+
+
+def test_a_resolution_with_a_neutral_title_carries_the_sentence_that_names_the_owner():
+    votes = json.loads((ROOT / "lists.json").read_text(encoding="utf-8"))["votes"]
+    belize = next(v for v in votes if v["resolution"] == "A/RES/35/20")
+    assert "Guatemala" in belize["text"] and "territorial integrity" in belize["text"] and belize["text_url"].startswith("https://")
+    with (ROOT / "votes.csv").open(encoding="utf-8", newline="") as f:
+        rows = [r for r in csv.DictReader(f) if r["region_id"] == "area/belize-guatemala-claim"]
+    assert {r["owner"] for r in rows} == {"BZ"} and {r["voted_on"] for r in rows} == {"1980-11-11"}
+    assert not {r["state"] for r in rows if r["vote"] == "yes"} & {"GT", "BO", "SV", "HN", "IL", "MA", "PY", "UY"}

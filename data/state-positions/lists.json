@@ -57,6 +57,26 @@
      "title": "Advisory opinion of the International Court of Justice on the legal consequences of the separation of the Chagos Archipelago from Mauritius in 1965"},
     {"resolution": "A/RES/62/243", "url": "https://digitallibrary.un.org/record/632041", "regions": ["area/karki"], "owner": "AZ", "members_then": 192,
      "title": "The situation in the occupied territories of Azerbaijan"},
+    {
+      "resolution": "A/RES/35/20",
+      "url": "https://digitallibrary.un.org/record/629380",
+      "regions": [
+        "area/belize-guatemala-claim"
+      ],
+      "owner": "BZ",
+      "members_then": 154,
+      "former": [
+        "CSK",
+        "DDR",
+        "GER",
+        "SUN",
+        "YMD",
+        "YUG"
+      ],
+      "title": "Question of Belize",
+      "text": "Convinced that the differences that exist between the United Kingdom and Guatemala do not in any way derogate from the inalienable right of the people of Belize to self-determination, independence and territorial integrity",
+      "text_url": "https://digitallibrary.un.org/record/18001/files/A_35_596-EN.pdf"
+    },
     {"resolution": "A/RES/49/18", "url": "https://digitallibrary.un.org/record/283594", "regions": ["YT"], "owner": "KM", "members_then": 184, "former": ["YUG"],
      "title": "Question of the Comorian Island of Mayotte"},
     {"resolution": "A/RES/80/264", "url": "https://digitallibrary.un.org/record/4115389", "regions": ["area/abkhazia", "area/south-ossetia"], "owner": "GE",

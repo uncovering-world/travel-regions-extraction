@@ -7,7 +7,7 @@ In this order, the first that applies:
 2. recognises     — it recognises the entity that holds the region, or whose own ISO entry the region is: the entity's.
 3. not_recognised — it does not recognise the breakaway entity: the country that claims the region (R065); and where an
                     unrecognised entity is the only claimant, the holder.
-4. vote           — it voted for a UN resolution whose title names the owner.
+4. vote           — it voted for a UN resolution whose title, or whose text on the dispute itself, names the owner.
 Otherwise the view is unknown.
 """
 from __future__ import annotations
@@ -60,5 +60,5 @@ class Positions:
                     return self.name(country), "not_recognised", "secondary", known["source_url"]
         vote = self.votes.get((region, state))
         if vote:
-            return self.name(vote["owner_in_title"]), "vote", "secondary", vote["source_url"]
+            return self.name(vote["owner"]), "vote", "secondary", vote["source_url"]
         return "unknown", "", "", ""

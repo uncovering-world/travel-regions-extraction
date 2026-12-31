@@ -4,7 +4,7 @@ Updated: 2026-12-31.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D106 in [decisions.md](decisions.md), R045–R076 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D107 in [decisions.md](decisions.md), R045–R076 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
 
 ## State of the candidate
 
@@ -23,7 +23,6 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 - The word to start the next trial, once the page for collectors is mended and the allowed number of differences is written down.
 - After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
-- May a roll call count by the text of the resolution when its title is neutral (R066 looks at the title)? The case: the part of Belize that Guatemala claims, [A/RES/35/20](https://digitallibrary.un.org/record/629380) of 1980-11-11, 139 for, none against; the text reaffirms Belize's territorial integrity. The vote is 46 years old, so its date would have to stand beside it. Holds up nothing.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
@@ -37,8 +36,8 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 Work that needs no decision, in this order:
 
-1. The daily summary of 31 December, once the day is over. The archive copies that failed are being asked for again.
-2. Third states' views are done for this edition: Taiwan, Kashmir and Western Sahara by their sources; for the other 16 territories with places no list of states was found, so their views stay unknown ([what was searched](../data/state-positions/README.md)).
+1. The daily summary of 31 December, once the day is over. Archive copies: 8 of the 21 missing ones were made on 2026-12-31; 13 pages are refused by the archive or by our reader (`archive_sources.py --dry-run` lists them).
+2. Third states' views are done for this edition: Taiwan, Kashmir and Western Sahara by their sources; the part of Belize that Guatemala claims by a vote of 1980 (D107, made by the agent under the owner's delegation; the owner is to be told); for the other 15 territories with places no list of states was found, so their views stay unknown ([what was searched](../data/state-positions/README.md)).
 
 Also:
 

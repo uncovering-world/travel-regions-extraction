@@ -11,7 +11,7 @@ the state stands in its table of non-recognisers, or it is a UN member missing f
 It says that no recognition took place, not that the state said anything. The build stops when a table, a sentence or a
 country name it expects is missing; where a list's own total differs from the rows counted, LISTS.md says so.
 
-A vote is not a statement of whose a region is. `owner_in_title` is the country the resolution's own title gives it to
+A vote is not a statement of whose a region is. `owner` is the country that the resolution's title, or its text on the dispute itself, gives it to
 ("The occupied Syrian Golan"); what a yes to such a text means for a view is the owner's rule. The Assembly
 votes on these texts every year: for a new edition put the newest resolution and its record into lists.json.
 
@@ -251,7 +251,7 @@ def roll_calls(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
         former: list[str] = []
         for state in record.findall(".//m:datafield[@tag='967']", MARC):
             cell = {x.get("code"): x.text for x in state}
-            if cell["c"] in spec.get("former", []):          # a member of that day that is no state today: counted, no row
+            if cell["c"] in spec.get("former", []):          # a member of that day whose code is no state's today: counted, no row
                 former.append(VOTES[cell.get("d")])
                 continue
             if cell["c"] not in alpha2 or alpha2[cell["c"]] in voted:
@@ -265,10 +265,11 @@ def roll_calls(config: dict, fresh: bool) -> tuple[list[dict], list[str]]:
         if counts != stated:
             raise SystemExit(f"{spec['resolution']}: {counts} counted, {stated} stated")
         rows += [{"region_id": region, "state": state, "vote": voted[state], "resolution": spec["resolution"], "title": spec["title"],
-                  "owner_in_title": spec["owner"], "source_url": spec["url"], "read_on": config["read_on"]}
+                  "owner": spec["owner"], "voted_on": day, "source_url": spec["url"], "read_on": config["read_on"]}
                  for region in spec["regions"] for state in sorted(voted)]
         total = ", ".join(f"{count} {vote}" for vote, count in counts.items())
-        notes.append(f"- {spec['resolution']}, {day} ({', '.join(f'`{x}`' for x in spec['regions'])}): {total}.")
+        notes.append(f"- {spec['resolution']}, {day} ({', '.join(f'`{x}`' for x in spec['regions'])}): {total}."
+                     + (f" The title is neutral; the text says whose the land is ({spec['text_url']}): \"{spec['text']}\"." if "text" in spec else ""))
     return rows, notes
 
 

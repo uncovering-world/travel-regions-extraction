@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.28-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.29-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -1057,3 +1057,13 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the line changes its source where the stretch near a place begins, so a border is no longer one drawing.
 - Status: accepted. Amends D074.
 - Basis: owner decision, 2026-12-31, in answer to the question whether the requirement (exact near a place with a named source, rough elsewhere) is recorded for this set too: "да".
+
+### D107 — A vote counts by the text of the resolution where its title is neutral
+
+- Decision: a vote for a UN resolution counts as the voting state's position (D085) also where the title is neutral, if the text speaks of the dispute over this land itself and says whose the land is, or that the dispute takes nothing from that country's territory. A text about negotiations, about decolonisation or about a country's territorial integrity in general does not count. The date of the vote is kept with it.
+- Rationale: the International Law Commission's commentary on which D085 rests treats consent to the *text* of a resolution as what may be understood as acceptance; the title was our own shorter test for it.
+- What it changes, 2026-12-31: one territory, the part of Belize that Guatemala claims. [A/RES/35/20](https://digitallibrary.un.org/record/629380) of 1980-11-11, "Question of Belize" (139 for, none against, 7 abstained), says that "the differences that exist between the United Kingdom and Guatemala do not in any way derogate from the inalienable right of the people of Belize to self-determination, independence and territorial integrity" ([draft resolution II of the Fourth Committee's report](https://digitallibrary.un.org/record/18001/files/A_35_596-EN.pdf), a scan; the Assembly [adopted it](https://digitallibrary.un.org/record/16317/files/A_35_PV.57-EN.pdf?version=1)). Of the other disputed territories with places of the consumer and no view of a third state, none has such a text among what one or two searches found. Those without places were not searched for one.
+- Rules: R066 amended.
+- Counterarguments: the vote is 46 years old and older than the state of Belize. Governments that cast it have fallen since; a statement of a fallen regime does not count under R066, a vote is not tested for that (so already with Mayotte, 1994). Six members of that day have no code of today and give no view, the Federal Republic of Germany among them. A later statement of a state goes before its vote.
+- Status: accepted. Amends D085.
+- Basis: made by the agent on 2026-12-31 under the owner's delegation of 2026-12-22, recorded in D085, to settle how such votes are read by common sense and published practice. The owner's own answer that day was that a vote for counts ("Да, засчитываем"); the title stood in the agent's example. The owner has not seen this decision yet and may overrule it.

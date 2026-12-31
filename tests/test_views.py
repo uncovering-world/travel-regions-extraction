@@ -10,7 +10,7 @@ import positions  # noqa: E402
 
 HEADS = {
     "recognition.csv": "entity,state,status,source_url",
-    "votes.csv": "region_id,state,vote,owner_in_title,source_url",
+    "votes.csv": "region_id,state,vote,owner,source_url",
     "positions.csv": "region_id,state,position,country,voice,regime,stated_on,evidence,source_url",
     "stated.csv": "region_id,state,country,source_url",
 }
