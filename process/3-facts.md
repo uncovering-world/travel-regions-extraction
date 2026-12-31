@@ -4,6 +4,8 @@ What the answers are used for stands in [rules.md](rules.md). Do not open it, no
 
 **Under test** (`experiments/rule-agreement` in the project): the wording changes where two people who followed it came to different results.
 
+**A short form.** [3-short.md](3-short.md) asks only who runs a piece of land and who claims it, by the same rules. Whether two people find the same answers (rule 30) is checked with it. Where it reads differently from this page, one of the two is wrong: write it into `defects.md`.
+
 For each row of `places.csv` answer the questions below. Places whose status is `settled` need them too: it shows whether the claims have really ended.
 
 "Today", "this year" and "the last ten years" or "months" are counted from the day of the edition, not from the day on which you read.
