@@ -26,3 +26,25 @@ The trial passes if 1 holds. If it fails, the points of difference are told to t
 - Six lands are few: one difference allowed is a softer bar in per cent than before.
 - Both finders are the same AI model with the same encyclopaedia, as before.
 - The new rule on guards fits one of the six lands at most; the rule on an open edge perhaps none. David Gareja and Sabah are not asked again, because the rules were written with their answers known.
+
+## Result, 2026-12-31
+
+By land: [by_land.csv](outputs/trial-3/by_land.csv); quotes: [quotes.csv](outputs/trial-3/quotes.csv); all parts named: [finder_one.csv](outputs/trial-3/finder_one.csv), [finder_two.csv](outputs/trial-3/finder_two.csv). Names of the consumer's places are left out.
+
+| Fixed before | Found | Held? |
+|---|---|---|
+| 1. Agreement: at most one land with a place differs | 9 lands with places, **8 the same, one differs: Hatay** | **yes, with nothing to spare** |
+| 2. Right | All 116 quotes are in the saved copies, by the script. Both finders differ from the edition on Gibraltar, one of them on Hatay, both on its northern districts: below | open for Gibraltar and the northern districts |
+| 3. Cost | 3.09 million weighted tokens (1.50 and 1.59) | below the stop of 10 |
+
+**Hatay (8 places).** Both found two years of Syrian words, all by the government that fell in December 2024, and maps and school books of the present one that show the province in Turkey. One finder counted the two years, the other took the maps as the end of the claim. Page-3 says nothing about it. The long page does (only an explicit act ends a claim, and acts of an earlier government count), and so does [D093](../../docs/decisions.md): the edition keeps the claim. The cause is a sentence that was lost when the page was shortened; it is back in [page-4.md](page-4.md), which nobody has tried.
+
+**Gibraltar (10 places): both agree, not sure, and against the edition.** Spain "reclaims sovereignty" (2017 to 2026) and says that the isthmus was never ceded; of the Rock its ministry says itself that it was ceded by the Treaty of Utrecht, in force, and asks for its restitution. Read by the letter, a treaty in force ends the claim to the Rock, and only the isthmus is claimed, where no place lies. The edition has Spain as a claimant of Gibraltar as one land. Both finders wrote that without the rule on treaties Spain would stand there. The rule does not say what happens when a state asks for ceded land back; that is for the owner, and the edition is not changed.
+
+**The other seven lands** carry the same answer from both. For six it is the edition's too: Taiwan, Kinmen, Matsu, Mayotte, Somaliland, the temples. In the northern districts of Hatay, which were not in the former Sanjak, both see no Syrian claim; the edition draws the whole province as claimed (one place).
+
+With the two trials before it, every disputed territory of the edition that holds a place of the consumer has now been asked about at least once, by itself or as part of a wider land; most of them only with the first page, before it was mended.
+
+## Status
+
+Concluded, 2026-12-31. The bar is passed, by the one difference that it allows.
