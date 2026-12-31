@@ -47,7 +47,10 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | land GADM files under the wrong country: `big-diomede`, `victoria-island-arctic` → RU; `saint-martins-island` → BD; `surin-islands` → TH; `preparis` → MM, `mm-coco-islands` → rule/mm-coco-islands; `nukumanu`, `bougainville-islets` → PG; `reitoru` → PF; `petit-saint-vincent` → VC; `juncal-islands` → UY; `turtle-islands` → PH; `northwestern-hawaiian-islands` → US; `kuril-islets` → its area; `kinmen-matsu-islets` → TW (Kinmen and Matsu are no territory of their own since D098) | the coastline, US DoS | US government work |
 | 2 | towns and exclaves GADM never cut out: `campione-ditalia` → IT; `dhekelia-enclaves` (Ormidhia, Xylotymbou) → CY; `sankovo-medvezhye` → RU; `baarle-belgian-parcels` → BE, `baarle-dutch-parcels` → NL; `macao-bridge-port` → MO | the border nobody contests, US DoS | US government work |
 | 2 | stretches where GADM's coarse border puts a town or a catalogue point in the next country (R060): `tornio` → FI; `gorizia-slovenian-side` → SI; `solinka-polish-side` → PL; `rozok-slovak-side` → SK; `jolfa-iranian-bank` → IR; `hamat-gader` → IL | the border as drawn by US DoS, inside a box | US government work |
-| 2 | islands with an entry rule of their own: `er-dahlak`, `ir-kharg`, `it-gorgona`, `mm-mergui` → the entry rule of the same name | the coastline, US DoS | US government work |
+| 2 | `west-bank` → area/west-bank, `west-bank-israeli-side` → IL; `dan-israeli-side` → IL; `snezka-polish-side` → PL: GADM's line puts a catalogue place on the wrong side (R060) | the 1949 armistice line and the uncontested borders, US DoS | US government work |
+| 3 | `ghajar` → area/ghajar | the village, OSM, north of the Lebanon–Israel line, US DoS | ODbL 1.0; US government work |
+| 1 | `east-jerusalem` → area/east-jerusalem | the land both lines include: Israel's municipal boundary (OSM) and the 1949 line (US DoS) | ODbL 1.0; US government work |
+| 2 | islands with an entry rule of their own (R075: no territories since the edition of 2026, so not used): `er-dahlak`, `ir-kharg`, `it-gorgona`, `mm-mergui` → the entry rule of the same name | the coastline, US DoS | US government work |
 | 3 | `al-fashaga`, `fourteen-mile-area` → areas of the same name: the land between a river and the border | the rivers as OSM draws them; the border side is the donors' own | ODbL 1.0 |
 | 3 | `ivangorod`, `petserimaa` → areas of the same name | the border of the Treaty of Tartu of 1920, as OpenHistoricalMap draws it | CC0 1.0 |
 | 3 | `sool-boocame` → area/sool-sanaag-cayn (the rest of it is districts of GADM) | the south-eastern corner of the land Somaliland claims, OSM | ODbL 1.0 |
@@ -59,14 +62,14 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 3 | `bhutan-china-north` → BT | OSM: Bhutan-controlled part of the northern disputed area | ODbL 1.0 |
 | 3 | `bajo-nuevo`, `serranilla` → CO; `penon-de-alhucemas` → ES; `rockall` → GB; `bird-island` → VE | OSM coastlines | ODbL 1.0 |
 | 1 | `kafia-kingi` → area/kafia-kingi | the land both parties' lines include: South Sudan's 1956 line as the State Department draws it, and Sudan's official boundary (COD-AB), as for Koalou (D061) | US government work; CC BY-IGO |
-| 2 | `artsvashen` → AZ (nobody lives there, so no territory), `karki`, `gazakh-exclaves` → their areas | the exclave parts of the State Department's Armenia and Azerbaijan polygons | US government work |
+| 2 | `artsvashen` → its area, `karki`, `gazakh-exclaves` → AZ (Armenia holds them and says that they are Azerbaijan's) | the exclave parts of the State Department's Armenia and Azerbaijan polygons | US government work |
 | 3 | `essequibo`, `la-guera`, `moldovan-held-left-bank`, `lawa-headwaters`, `tigri` → their areas | OSM: Venezuela's claim area; Morocco's commune of La Güera; the communes Moldova holds that Transnistria claims; the Lawa and Tigri areas between both parties' lines | ODbL 1.0 |
-| 2 | land held in parts, one outline per holder (R048): `spratly-vietnam`, `spratly-philippines` → their areas; `itu-aba` → TW, `hughes-reef` → CN, `mariveles-reef` → MY, where no source says that anybody lives | the coastline, US DoS | US government work |
+| 2 | land held in parts, one outline per holder (R048): `spratly-vietnam`, `spratly-philippines` → their areas; `itu-aba` → area/spratly-taiwan, `hughes-reef` → area/spratly-china, `mariveles-reef` → area/spratly-malaysia | the coastline, US DoS | US government work |
 | 2 | `kwajalein-leased-islands` → area/kwajalein-leased-islands: the eleven islands of the atoll that the United States lease | the coastline, US DoS | US government work |
 | 3 | `ankoko-island` → its area | OSM's island outline intersected with the State Department's Guyana polygon | ODbL 1.0; US government work |
-| 4 | `golan-heights-north` → area/golan-heights | Natural Earth's Golan Heights cut by the State Department's Israel–Lebanon line: Israeli-held land GADM files in Lebanon | public domain; US government work |
-| 4 | `junagadh` → area/junagadh | Natural Earth editors: the princely state of Junagadh with Manavadar, as Pakistan claims it | public domain |
-| 4 | `east-jerusalem`, `shebaa-farms`, `western-sahara-moroccan-controlled` | Natural Earth editors | public domain |
+| 3 | `golan-heights-north` → area/golan-heights | OSM: Israel's Golan Subdistrict cut by the State Department's Israel–Lebanon line: Israeli-held land GADM files in Lebanon | ODbL 1.0; US government work |
+| 4 | `junagadh` → area/junagadh | Natural Earth editors: the princely state of Junagadh with Manavadar, as Pakistan claims it, without Diu (OSM) | public domain; ODbL 1.0 |
+| 4 | `shebaa-farms`, `western-sahara-moroccan-controlled` | Natural Earth editors | public domain |
 
 An outline of a place that is no territory goes with the country that holds the place: `lawa-headwaters` → GF; `rincon-de-artigas` lies in Brazil anyway and is not used (`experiments/release-draft/own_outlines.py`).
 

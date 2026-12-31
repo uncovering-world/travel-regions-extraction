@@ -262,6 +262,45 @@
    "version": "OpenHistoricalMap as of 2026-12-26T00:00:00Z",
    "licence": "CC0 1.0 (https://www.openhistoricalmap.org/copyright)",
    "retrieved": "2026-12-27"
+  },
+  "osm-2026-12-26-israel": {
+   "kind": "osm-overpass",
+   "endpoints": [
+    "https://overpass-api.de/api/interpreter"
+   ],
+   "date": "2026-12-26T00:00:00Z",
+   "elements": {
+    "relation": [
+     1381350,
+     11585174
+    ]
+   },
+   "cache_file": "osm_israel_2026-12-26T000000Z.json",
+   "sha256": "95eb3b82bd1a618cafde80c30cf9cc4babe40a81002205e02180dea717b4aa75",
+   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header and each element's last contributor are dropped)",
+   "publisher": "OpenStreetMap contributors (Overpass API attic query)",
+   "version": "OpenStreetMap as of 2026-12-26T00:00:00Z",
+   "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+   "retrieved": "2026-12-31"
+  },
+  "osm-2026-12-26-diu": {
+   "kind": "osm-overpass",
+   "endpoints": [
+    "https://overpass-api.de/api/interpreter"
+   ],
+   "date": "2026-12-26T00:00:00Z",
+   "elements": {
+    "relation": [
+     9576276
+    ]
+   },
+   "cache_file": "osm_diu_2026-12-26T000000Z.json",
+   "sha256": "dbb80dc83c497f9e764e6f682c8365adfe69808409a93f893d9381da6108013b",
+   "sha256_of": "the canonical cache file (elements sorted by type and id, JSON with sorted keys; the Overpass run-time header and each element's last contributor are dropped)",
+   "publisher": "OpenStreetMap contributors (Overpass API attic query)",
+   "version": "OpenStreetMap as of 2026-12-26T00:00:00Z",
+   "licence": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+   "retrieved": "2026-12-31"
   }
  },
  "places": [
@@ -316,7 +355,7 @@
   {
    "place": "armistice-no-mans-lands",
    "region": "area/armistice-no-mans-lands",
-   "donors": "IL;PS area/east-jerusalem",
+   "donors": "IL;area/west-bank area/east-jerusalem",
    "rank": 2,
    "whose_line": "the 1949 Israel–Jordan armistice lines (limits of the no-man's-lands) as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -348,8 +387,8 @@
   },
   {
    "place": "artsvashen",
-   "region": "AZ",
-   "donors": "AM",
+   "region": "area/artsvashen",
+   "donors": "AM;AZ",
    "rank": 2,
    "whose_line": "the US State Department's international boundaries (World Polygons 11.4)",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -380,7 +419,7 @@
     ]
    },
    "file": "artsvashen.geojson",
-   "notes": "Since the edition of 2026 no territory of its own: nobody lives there (register fact artsvashen / inhabited), so the land is drawn with its holder. Held by Azerbaijan since August 1992; Armenia claims it. GADM puts the land in Azerbaijan's Gadabay and its own Artsvashen part overlaps the State Department's outline by only 7 of 38 km²; Armenia's own COD-AB boundary has no exclave. OSM relation 10853047 (Chambarak community) agrees with this outline (37.4 km² overlap).",
+   "notes": "A territory of its own since D104. Held by Azerbaijan since August 1992; Armenia claims it. GADM puts the land in Azerbaijan's Gadabay and its own Artsvashen part overlaps the State Department's outline by only 7 of 38 km²; Armenia's own COD-AB boundary has no exclave. OSM relation 10853047 (Chambarak community) agrees with this outline (37.4 km² overlap).",
    "remnants_to": "AM>AZ"
   },
   {
@@ -771,31 +810,111 @@
   {
    "place": "east-jerusalem",
    "region": "area/east-jerusalem",
-   "donors": "PS;IL",
-   "rank": 4,
-   "whose_line": "Natural Earth editors",
-   "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas)",
-   "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_disputed_areas.geojson",
-   "version_or_date": "v5.1.2 (git tag); read 2026-10-04",
-   "licence": "public domain",
-   "input": "ne-5.1.2-disputed-areas",
-   "feature_id": "NE_ID 1746265961",
+   "donors": "area/west-bank;IL",
+   "rank": 1,
+   "whose_line": "the land both parties' lines include: Israel's municipal boundary of Jerusalem, as OpenStreetMap mappers draw it, east of the 1949 armistice line, as the State Department draws it",
+   "publisher": "OpenStreetMap contributors; US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
+   "source_url": "https://www.openstreetmap.org/relation/1381350",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); World Polygons 11.4 BETA, 2025-02-24",
+   "licence": "ODbL 1.0; US government work",
+   "input": "osm-2026-12-26-israel",
+   "feature_id": "relation 1381350; DoS_WP_11_4 fid 319",
    "select": {
-    "property": "NE_ID",
-    "values": [
-     1746265961
+    "elements": [
+     [
+      "relation",
+      1381350,
+      103
+     ]
     ],
     "attributes": [
-     "NE_ID",
-     "NAME",
-     "BRK_NAME",
-     "NOTE_BRK",
-     "TYPE",
-     "ADMIN"
-    ]
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level"
+    ],
+    "intersect_with": {
+     "input": "dos-worldpolygons-11.4",
+     "layer": "DoS_WP_11_4",
+     "fids": [
+      319
+     ],
+     "attributes": [
+      "WP_Name",
+      "GENC_3"
+     ]
+    }
    },
    "file": "east-jerusalem.geojson",
-   "notes": "Two parties, two lines (register: Israel's position follows the extended municipal boundary, the Palestinian one the 1949 Agreements); not chosen here. Neither is available as a polygon of East Jerusalem: HDX COD-AB Palestine has only the whole Jerusalem governorate (344.5 km²); OpenStreetMap relation 1381350 is the whole Israeli municipality. Natural Earth kept until the owner decides.",
+   "notes": "Two parties, two lines (register): Israel's position follows the extended municipal boundary, the Palestinian one the 1949 Agreements. The outline is the land inside both. It replaces Natural Earth's rough one, which left the Christian Quarter of the Old City in Israel.",
+   "remnants_to": ""
+  },
+  {
+   "place": "west-bank",
+   "region": "area/west-bank",
+   "donors": "IL",
+   "rank": 2,
+   "whose_line": "the 1949 armistice line as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-31",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 319",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     319
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ]
+   },
+   "file": "west-bank.geojson",
+   "notes": "GADM draws the line up to some hundred metres off; the State Department's 1949 line puts the catalogue place Battir in the West Bank. East Jerusalem and the no-man's-lands, which stand before it in this list, keep their land.",
+   "remnants_to": ""
+  },
+  {
+   "place": "west-bank-israeli-side",
+   "region": "IL",
+   "donors": "area/west-bank",
+   "rank": 2,
+   "whose_line": "the 1949 armistice line as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-31",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 143",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     143
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     34.8,
+     31.3,
+     35.65,
+     32.6
+    ]
+   },
+   "file": "west-bank-israeli-side.geojson",
+   "notes": "What GADM files under the West Bank on the Israeli side of the 1949 line (catalogue point: 9/11 Living Memorial Plaza).",
    "remnants_to": ""
   },
   {
@@ -1137,12 +1256,12 @@
    "donors": "IN",
    "rank": 4,
    "whose_line": "Natural Earth editors: the princely state of Junagadh with Manavadar, as Pakistan claims it",
-   "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas)",
+   "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas); OpenStreetMap contributors",
    "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_disputed_areas.geojson",
-   "version_or_date": "v5.1.2 (git tag); read 2026-10-04",
-   "licence": "public domain",
+   "version_or_date": "v5.1.2 (git tag); read 2026-10-04; OpenStreetMap as of 2026-12-26T00:00:00Z",
+   "licence": "public domain; ODbL 1.0",
    "input": "ne-5.1.2-disputed-areas",
-   "feature_id": "NE_ID 1746598035",
+   "feature_id": "NE_ID 1746598035; without relation 9576276 (Diu)",
    "select": {
     "property": "NE_ID",
     "values": [
@@ -1155,10 +1274,26 @@
      "NOTE_BRK",
      "TYPE",
      "ADMIN"
-    ]
+    ],
+    "without": {
+     "input": "osm-2026-12-26-diu",
+     "elements": [
+      [
+       "relation",
+       9576276,
+       19
+      ]
+     ],
+     "attributes": [
+      "name",
+      "name:en",
+      "boundary",
+      "admin_level"
+     ]
+    }
    },
    "file": "junagadh.geojson",
-   "notes": "Pakistan claims the princely state of Junagadh and Manavadar (its 2020 political map; deshgujarat.com 2020-08-04); its own line exists only as a raster map. The area (8,651 km²) matches the princely state's 8,643 km² of 1921; no set of current districts or talukas fits.",
+   "notes": "Pakistan claims the princely state of Junagadh and Manavadar (its 2020 political map; deshgujarat.com 2020-08-04); its own line exists only as a raster map. The area (8,651 km²) matches the princely state's 8,643 km² of 1921; no set of current districts or talukas fits. Natural Earth's outline takes in Diu, which was no part of the princely state: \"Diu remained a possession of the Portuguese from 1535 until 1961\" (https://en.wikipedia.org/w/index.php?oldid=1383073118, read 2026-12-31); the district of Diu, as OpenStreetMap draws it, is left out.",
    "remnants_to": ""
   },
   {
@@ -1617,7 +1752,7 @@
   {
    "place": "mount-scopus-enclave",
    "region": "area/armistice-no-mans-lands",
-   "donors": "IL PS area/east-jerusalem",
+   "donors": "IL area/west-bank area/east-jerusalem",
    "rank": 2,
    "whose_line": "the 1949 Israel–Jordan armistice lines (limits of the no-man's-lands) as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -2473,29 +2608,73 @@
    "remnants_to": "rule/in-andaman-nicobar>MM"
   },
   {
+   "place": "ghajar",
+   "region": "area/ghajar",
+   "donors": "LB;IL area/golan-heights",
+   "rank": 3,
+   "whose_line": "OSM mappers (the village) cut by the US State Department's Lebanon-Israel line: the part north of it",
+   "publisher": "OpenStreetMap contributors; US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
+   "source_url": "https://www.openstreetmap.org/relation/1377972",
+   "version_or_date": "snapshot 2026-10-04T06:57:51Z (Overpass attic query); relation 1377972 v35",
+   "licence": "ODbL 1.0; US government work",
+   "input": "osm-2026-10-04-claims",
+   "feature_id": "relation 1377972",
+   "select": {
+    "elements": [
+     [
+      "relation",
+      1377972,
+      35
+     ]
+    ],
+    "attributes": [
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level",
+     "place"
+    ],
+    "intersect_with": {
+     "input": "dos-worldpolygons-11.4",
+     "layer": "DoS_WP_11_4",
+     "fids": [
+      170
+     ],
+     "attributes": [
+      "WP_Name",
+      "GENC_3"
+     ]
+    }
+   },
+   "file": "ghajar.geojson",
+   "notes": "The part of the village that lies north of the line of 2000, which Israel holds and Lebanon claims. A territory of its own since D104.",
+   "remnants_to": ""
+  },
+  {
    "place": "golan-heights-north",
    "region": "area/golan-heights",
    "donors": "LB",
-   "rank": 4,
-   "whose_line": "Natural Earth editors (the Golan Heights) cut by the US State Department's Israel-Lebanon line",
-   "publisher": "Natural Earth (ne_10m_admin_0_disputed_areas); US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
-   "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_disputed_areas.geojson",
-   "version_or_date": "v5.1.2 (git tag); read 2026-10-04",
-   "licence": "public domain; US government work",
-   "input": "ne-5.1.2-disputed-areas",
-   "feature_id": "NE_ID 1159320905; DoS_WP_11_4 fid 143",
+   "rank": 3,
+   "whose_line": "OSM mappers (Israel's Golan Subdistrict) cut by the US State Department's Israel-Lebanon line",
+   "publisher": "OpenStreetMap contributors; US Department of State, Office of the Geographer and Global Issues (World Polygons 11.4)",
+   "source_url": "https://www.openstreetmap.org/relation/11585174",
+   "version_or_date": "snapshot 2026-12-26T00:00:00Z (Overpass attic query); World Polygons 11.4 BETA, 2025-02-24",
+   "licence": "ODbL 1.0; US government work",
+   "input": "osm-2026-12-26-israel",
+   "feature_id": "relation 11585174; DoS_WP_11_4 fid 143",
    "select": {
-    "property": "NE_ID",
-    "values": [
-     1159320905
+    "elements": [
+     [
+      "relation",
+      11585174,
+      20
+     ]
     ],
     "attributes": [
-     "NE_ID",
-     "NAME",
-     "BRK_NAME",
-     "NOTE_BRK",
-     "TYPE",
-     "ADMIN"
+     "name",
+     "name:en",
+     "boundary",
+     "admin_level"
     ],
     "intersect_with": {
      "layer": "DoS_WP_11_4",
@@ -2515,7 +2694,44 @@
     }
    },
    "file": "golan-heights-north.geojson",
-   "notes": "Israeli-held land between the Shebaa Farms and GADM's unit Golan that GADM files in Lebanon's Hasbaya; both sources put it on the Israeli-held side. Ghajar keeps its own outline. The file is the source's whole outline; only the land in the donor (LB) is taken.",
+   "notes": "Israeli-held land between the Shebaa Farms and GADM's unit Golan that GADM files in Lebanon's Hasbaya. Ghajar keeps its own outline. The file is the source's whole outline; only the land in the donor (LB) is taken. Natural Earth's rougher outline, used before, put Tel Dan, in Israel's Safed Subdistrict, into the Golan Heights.",
+   "remnants_to": ""
+  },
+  {
+   "place": "dan-israeli-side",
+   "region": "IL",
+   "donors": "LB",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-31",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 143",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     143
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     35.55,
+     33.05,
+     35.7,
+     33.3
+    ]
+   },
+   "file": "dan-israeli-side.geojson",
+   "notes": "Israel's land west of the Golan Heights that GADM files in Lebanon's Hasbaya (catalogue point: Tel Dan).",
    "remnants_to": ""
   },
   {
@@ -2982,7 +3198,7 @@
   {
    "place": "turtle-islands",
    "region": "PH",
-   "donors": "rule/my-sabah",
+   "donors": "area/sabah",
    "rank": 2,
    "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
    "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
@@ -3037,8 +3253,8 @@
     ]
    },
    "file": "turtle-islands.geojson",
-   "notes": "The Turtle Islands, Philippines. GADM 4.1 files the land under rule/my-sabah; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
-   "remnants_to": "rule/my-sabah>PH"
+   "notes": "The Turtle Islands, Philippines. GADM 4.1 files the land under area/sabah; the State Department's polygon of the country and Natural Earth's nearest land put it here. Found by experiments/release-draft/check_countries.py.",
+   "remnants_to": "area/sabah>PH"
   },
   {
    "place": "northwestern-hawaiian-islands",
@@ -3513,6 +3729,43 @@
    "remnants_to": ""
   },
   {
+   "place": "snezka-polish-side",
+   "region": "PL",
+   "donors": "CZ",
+   "rank": 2,
+   "whose_line": "the uncontested border as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-31",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 234",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     234
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "box": [
+     15.7,
+     50.72,
+     15.78,
+     50.75
+    ]
+   },
+   "file": "snezka-polish-side.geojson",
+   "notes": "The Polish side of the summit of Śnieżka; catalogue point St. Lawrence's Chapel. OpenStreetMap (read 2026-12-31) also puts it in Poland; R060 (3). The box only limits the file to this stretch.",
+   "remnants_to": ""
+  },
+  {
    "place": "jolfa-iranian-bank",
    "region": "IR",
    "donors": "rule/az-nakhchivan",
@@ -3842,7 +4095,7 @@
   },
   {
    "place": "itu-aba",
-   "region": "TW",
+   "region": "area/spratly-taiwan",
    "donors": "area/spratly-philippines",
    "rank": 2,
    "whose_line": "the coastline, as drawn by the US Department of State",
@@ -3874,12 +4127,12 @@
     ]
    },
    "file": "itu-aba.geojson",
-   "notes": "The islands of the State Department's feature \"Spratly Islands\" that Taiwan holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. No civilians are known to live on them, so they are no political territory and are drawn with their holder (R070).",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that Taiwan holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. A territory of its own since D104.",
    "remnants_to": ""
   },
   {
    "place": "hughes-reef",
-   "region": "CN",
+   "region": "area/spratly-china",
    "donors": "area/spratly-philippines",
    "rank": 2,
    "whose_line": "the coastline, as drawn by the US Department of State",
@@ -3911,12 +4164,12 @@
     ]
    },
    "file": "hughes-reef.geojson",
-   "notes": "The islands of the State Department's feature \"Spratly Islands\" that China holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. No civilians are known to live on them, so they are no political territory and are drawn with their holder (R070).",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that China holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. A territory of its own since D104.",
    "remnants_to": ""
   },
   {
    "place": "mariveles-reef",
-   "region": "MY",
+   "region": "area/spratly-malaysia",
    "donors": "area/spratly-philippines",
    "rank": 2,
    "whose_line": "the coastline, as drawn by the US Department of State",
@@ -3952,7 +4205,7 @@
     ]
    },
    "file": "mariveles-reef.geojson",
-   "notes": "The islands of the State Department's feature \"Spratly Islands\" that Malaysia holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. No civilians are known to live on them, so they are no political territory and are drawn with their holder (R070).",
+   "notes": "The islands of the State Department's feature \"Spratly Islands\" that Malaysia holds, matched by position with the list of features and their occupiers in https://en.wikipedia.org/w/index.php?title=List_of_maritime_features_in_the_Spratly_Islands&oldid=1381584514 (read 2026-12-26). GADM has eleven of the islands in one unit, XSP, and does not say who holds which. A territory of its own since D104.",
    "remnants_to": ""
   },
   {
