@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.27-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.28-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -1044,3 +1044,16 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: a visitor to Guantanamo Bay or Baikonur meets the rules of another state than the one whose land it is. That is a matter of travel and belongs to the travel canon, for which the facts are kept.
 - Status: accepted. Supersedes D057 and D058, amends D047.
 - Basis: owner decision, 2026-12-31, in answer to the question whether the three territories that exist only because of a lease leave the set: "Да".
+
+### D106 — How exact a border between countries is
+
+- Decision: every place of the consumer, present or expected, lies in the territory it really stands in. Within about 1 km of a place the border follows a source that draws that border itself, and the release names the source. Elsewhere the border may stay rough, even by several kilometres.
+- Read in the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/9538b705bf72684819d496405eb20a97645ccdcc/docs/vision/political-territory-set.md), commit 9538b705, section "What comes first". The page adds, not in the owner's words: where no source draws the border near a place, the release says so and is not held back, as long as the place itself lies right.
+- Rationale: whoever visits a place has to get the right country; nobody notices the exact line in a desert, and work there is wasted.
+- What it changes for us, measured on 2026-12-31: 263 places of the catalogue stand within 1 km of a border that both sides agree on. The strip where GADM and the State Department differ there is wider than 100 m at 134 of them, than 200 m at 89, than 500 m at 27, and nowhere wider than 1 km. Nearly all of these places already stand in the right country.
+- Rules: R060 amended.
+- How it is carried out (not from the owner): by a script, for the agreed borders, with the line of the World Polygons of the US State Department. That line is a source and not the truth: a treaty or a national survey, where we have one, comes before it. A place that would change its country by it is looked at singly, with a second source on whose it is. Where the corrected stretch ends there must be neither gap nor overlap. A front, and a line that no party states, are not borders between countries: they concern who holds the land.
+- Not decided: borders inside a country and coasts ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)). Expected places have no coordinates yet and are not covered.
+- Counterarguments: the line changes its source where the stretch near a place begins, so a border is no longer one drawing.
+- Status: accepted. Amends D074.
+- Basis: owner decision, 2026-12-31, in answer to the question whether the requirement (exact near a place with a named source, rough elsewhere) is recorded for this set too: "да".
