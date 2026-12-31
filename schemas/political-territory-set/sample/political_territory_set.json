@@ -3,12 +3,7 @@
  "children": [
   {
    "name": "Bangladesh",
-   "children": [
-    {
-     "name": "Bangladesh",
-     "wikidataId": "Q902"
-    }
-   ]
+   "wikidataId": "Q902"
   },
   {
    "name": "Belgium",
@@ -37,25 +32,7 @@
   },
   {
    "name": "Colombia",
-   "children": [
-    {
-     "name": "Colombia",
-     "wikidataId": "Q739"
-    }
-   ]
-  },
-  {
-   "name": "Cuba",
-   "children": [
-    {
-     "name": "Cuba",
-     "wikidataId": "Q241"
-    },
-    {
-     "name": "Guantanamo Bay Naval Base",
-     "wikidataId": "Q762570"
-    }
-   ]
+   "wikidataId": "Q739"
   },
   {
    "name": "Egypt",
@@ -67,17 +44,46 @@
    ]
   },
   {
+   "name": "India",
+   "children": [
+    {
+     "name": "India",
+     "wikidataId": "Q668"
+    }
+   ]
+  },
+  {
+   "name": "Israel",
+   "children": [
+    {
+     "name": "Israel",
+     "wikidataId": "Q801"
+    },
+    {
+     "name": "Golan Heights",
+     "wikidataId": "Q83210"
+    }
+   ]
+  },
+  {
+   "name": "Jordan",
+   "wikidataId": "Q810"
+  },
+  {
+   "name": "Lebanon",
+   "wikidataId": "Q822"
+  },
+  {
+   "name": "Myanmar",
+   "wikidataId": "Q836"
+  },
+  {
    "name": "Netherlands",
    "wikidataId": "Q55"
   },
   {
    "name": "North Korea",
-   "children": [
-    {
-     "name": "North Korea",
-     "wikidataId": "Q423"
-    }
-   ]
+   "wikidataId": "Q423"
   },
   {
    "name": "Russian Federation",
@@ -94,10 +100,6 @@
     {
      "name": "South Korea",
      "wikidataId": "Q884"
-    },
-    {
-     "name": "Jeju Province",
-     "wikidataId": "Q41164"
     }
    ]
   },
@@ -120,10 +122,6 @@
     {
      "name": "Kafia Kingi enclave",
      "wikidataId": "Q844262"
-    },
-    {
-     "name": "Red Sea State",
-     "wikidataId": "Q310120"
     }
    ]
   },
@@ -141,6 +139,10 @@
     {
      "name": "Korean Demilitarized Zone",
      "wikidataId": "Q331990"
+    },
+    {
+     "name": "West Bank",
+     "wikidataId": "Q36678"
     }
    ]
   }

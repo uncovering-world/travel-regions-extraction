@@ -53,17 +53,17 @@
      {
       "name": "region_id",
       "type": "string",
-      "description": "Stable identifier: an ISO 3166-1 alpha-2 code, area/<slug> for a disputed or special-status area, rule/<slug> for a unit with its own entry rule. Never reused with another meaning.",
+      "description": "Stable identifier: an ISO 3166-1 alpha-2 code, or area/<slug> for a disputed or special-status area. Never reused with another meaning.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$",
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$",
        "unique": true
       }
      },
      {
       "name": "name",
       "type": "string",
-      "description": "Name in the source that defines it: ISO 3166-1, the register of disputed areas or the census of entry rules.",
+      "description": "Name in the source that defines it: ISO 3166-1 or the register of disputed areas.",
       "constraints": {
        "required": true
       }
@@ -218,7 +218,7 @@
       "description": "The disputed political territory.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -308,7 +308,7 @@
       "description": "The territory: the area itself, or the one whose part it is. A part has no outline of its own in the package.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -332,7 +332,7 @@
      {
       "name": "extent",
       "type": "string",
-      "description": "whole: the area is the territory; part: it lies inside it.",
+      "description": "whole: the area is the territory and the holder has all of it; part: the holder has a part of the territory, or the area lies inside it.",
       "constraints": {
        "required": true,
        "enum": [
@@ -441,7 +441,7 @@
       "description": "The political territory.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$",
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$",
        "unique": true
       }
      },
@@ -521,7 +521,7 @@
       "description": "The political territory.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -573,7 +573,7 @@
       "description": "custom geometry: the territories it may take land from, separated by spaces. Empty: it takes none and only its land file counts.",
       "x-list": {
        "separator": " ",
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -621,7 +621,7 @@
       "description": "The territory the piece was cut from.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -630,7 +630,7 @@
       "description": "The territory it goes to when outcome is moved.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -734,7 +734,7 @@
       "type": "string",
       "description": "The territory that gets it. Empty only when basis is undecided.",
       "constraints": {
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -852,7 +852,7 @@
       "description": "The territory it belongs to.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -999,7 +999,7 @@
       "description": "Its territory.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -1017,7 +1017,7 @@
       "description": "Its territory.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -1026,7 +1026,7 @@
       "description": "The territory that keeps the piece.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -1144,7 +1144,7 @@
       "description": "The territory that has it.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -1264,7 +1264,7 @@
       "description": "The territory it lies in.",
       "constraints": {
        "required": true,
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {
@@ -1348,7 +1348,7 @@
       "type": "string",
       "description": "Its territory.",
       "constraints": {
-       "pattern": "^([A-Z]{2}|(area|rule)/[a-z0-9-]+)$"
+       "pattern": "^([A-Z]{2}|area/[a-z0-9-]+)$"
       }
      },
      {

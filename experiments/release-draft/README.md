@@ -73,6 +73,7 @@ For the release notes. Nothing here stops a consumer from loading the package.
 - **Kept whole:** Hans Island stands with Greenland until the entry into force of the 2022 agreement is confirmed.
 - **Claims that get no territory of their own,** each with its reason in the [Stage 1 list](../stage1-list/outputs/special_places.csv): the north of the Bhutan–China border (no agreed line, R058, although people live there); the land beyond the Durand Line, the Saudi–Emirati border and the strip along the Orange River (no stated outline, R047); Lawa headwaters and Rincón de Artigas (official steps in fewer than two of the last ten years, D095).
 - **Who holds it since when** is not known for Kafia Kingi (`control.csv`).
+- **Borders near a place** do not follow a source that draws the border itself yet, as D106 asks: within 1 km of 134 places GADM's line is more than 100 m off, of 27 more than 500 m, nowhere more than 1 km. Where a place stood in the wrong country, the line has been mended.
 - **Borders two sources draw differently** follow GADM; the largest difference is 237 km² between Malawi and Zambia (`countries_check.csv`). The villages near the Okpara River stay on GADM's line.
 - **Single places:** Roca Partida is in none of our sources of land. One catalogue point is in doubt: Malinithan (Arunachal Pradesh for TYR, Assam for GADM).
 - **Codes** that ISO has used for two countries have no key of their own yet; it matters only for releases of earlier years (#30).

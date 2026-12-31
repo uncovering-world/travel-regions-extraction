@@ -47,16 +47,7 @@
   },
   {
    "name": "Armenia",
-   "children": [
-    {
-     "name": "Armenia",
-     "wikidataId": "Q399"
-    },
-    {
-     "name": "Karki (Tigranashen)",
-     "wikidataId": "Q201557"
-    }
-   ]
+   "wikidataId": "Q399"
   },
   {
    "name": "Aruba",
@@ -78,8 +69,8 @@
      "wikidataId": "Q227"
     },
     {
-     "name": "Nagorno-Karabakh and the seven districts around it",
-     "wikidataId": "Q44302"
+     "name": "Artsvashen (Bashkend)",
+     "wikidataId": "Q514729"
     }
    ]
   },
@@ -93,16 +84,7 @@
   },
   {
    "name": "Bangladesh",
-   "children": [
-    {
-     "name": "Bangladesh",
-     "wikidataId": "Q902"
-    },
-    {
-     "name": "St. Martin's Island",
-     "wikidataId": "Q254495"
-    }
-   ]
+   "wikidataId": "Q902"
   },
   {
    "name": "Barbados",
@@ -125,6 +107,10 @@
     },
     {
      "name": "Belize south of the Sibun River (and Belize as a whole)"
+    },
+    {
+     "name": "Sapodilla Cayes",
+     "wikidataId": "Q766270"
     }
    ]
   },
@@ -210,29 +196,11 @@
   },
   {
    "name": "Chad",
-   "children": [
-    {
-     "name": "Chad",
-     "wikidataId": "Q657"
-    },
-    {
-     "name": "N'Djamena",
-     "wikidataId": "Q3659"
-    }
-   ]
+   "wikidataId": "Q657"
   },
   {
    "name": "Chile",
-   "children": [
-    {
-     "name": "Chile",
-     "wikidataId": "Q298"
-    },
-    {
-     "name": "Rapa Nui (Easter Island)",
-     "wikidataId": "Q115116609"
-    }
-   ]
+   "wikidataId": "Q298"
   },
   {
    "name": "China",
@@ -250,16 +218,15 @@
      "wikidataId": "Q1270766"
     },
     {
-     "name": "Hainan Province",
-     "wikidataId": "Q42200"
-    },
-    {
      "name": "Paracel Islands",
      "wikidataId": "Q274388"
     },
     {
-     "name": "Tibet Autonomous Region",
-     "wikidataId": "Q17269"
+     "name": "Scarborough Shoal",
+     "wikidataId": "Q628716"
+    },
+    {
+     "name": "Spratly Islands held by China"
     },
     {
      "name": "Trans-Karakoram Tract (Shaksgam Valley)",
@@ -277,16 +244,7 @@
   },
   {
    "name": "Colombia",
-   "children": [
-    {
-     "name": "Colombia",
-     "wikidataId": "Q739"
-    },
-    {
-     "name": "Archipelago of San Andrés, Providencia and Santa Catalina",
-     "wikidataId": "Q26855"
-    }
-   ]
+   "wikidataId": "Q739"
   },
   {
    "name": "Comoros",
@@ -314,16 +272,7 @@
   },
   {
    "name": "Cuba",
-   "children": [
-    {
-     "name": "Cuba",
-     "wikidataId": "Q241"
-    },
-    {
-     "name": "Guantanamo Bay Naval Base",
-     "wikidataId": "Q762570"
-    }
-   ]
+   "wikidataId": "Q241"
   },
   {
    "name": "Curaçao",
@@ -359,16 +308,7 @@
   },
   {
    "name": "Ecuador",
-   "children": [
-    {
-     "name": "Ecuador",
-     "wikidataId": "Q736"
-    },
-    {
-     "name": "Galápagos Province",
-     "wikidataId": "Q475038"
-    }
-   ]
+   "wikidataId": "Q736"
   },
   {
    "name": "Egypt",
@@ -393,16 +333,7 @@
   },
   {
    "name": "Eritrea",
-   "children": [
-    {
-     "name": "Eritrea",
-     "wikidataId": "Q986"
-    },
-    {
-     "name": "Maekel (Central Region, with Asmara)",
-     "wikidataId": "Q27710"
-    }
-   ]
+   "wikidataId": "Q986"
   },
   {
    "name": "Estonia",
@@ -474,16 +405,7 @@
   },
   {
    "name": "Greece",
-   "children": [
-    {
-     "name": "Greece",
-     "wikidataId": "Q41"
-    },
-    {
-     "name": "Mount Athos",
-     "wikidataId": "Q780149"
-    }
-   ]
+   "wikidataId": "Q41"
   },
   {
    "name": "Greenland",
@@ -587,26 +509,6 @@
     {
      "name": "Kalapani, Lipulekh and Limpiyadhura",
      "wikidataId": "Q6350651"
-    },
-    {
-     "name": "Lakshadweep",
-     "wikidataId": "Q26927"
-    },
-    {
-     "name": "Manipur",
-     "wikidataId": "Q1193"
-    },
-    {
-     "name": "Mizoram",
-     "wikidataId": "Q1502"
-    },
-    {
-     "name": "Nagaland",
-     "wikidataId": "Q1599"
-    },
-    {
-     "name": "Sikkim",
-     "wikidataId": "Q1505"
     }
    ]
   },
@@ -628,25 +530,12 @@
     {
      "name": "Greater and Lesser Tunb",
      "wikidataId": "Q1475754"
-    },
-    {
-     "name": "Kharg Island",
-     "wikidataId": "Q913355"
     }
    ]
   },
   {
    "name": "Iraq",
-   "children": [
-    {
-     "name": "Iraq",
-     "wikidataId": "Q796"
-    },
-    {
-     "name": "Kurdistan Region of Iraq",
-     "wikidataId": "Q205047"
-    }
-   ]
+   "wikidataId": "Q796"
   },
   {
    "name": "Ireland",
@@ -671,23 +560,22 @@
      "wikidataId": "Q212938"
     },
     {
+     "name": "Ghajar (northern part)",
+     "wikidataId": "Q105688216"
+    },
+    {
      "name": "Golan Heights",
      "wikidataId": "Q83210"
+    },
+    {
+     "name": "Shebaa Farms and Kfarchouba hills",
+     "wikidataId": "Q1133272"
     }
    ]
   },
   {
    "name": "Italy",
-   "children": [
-    {
-     "name": "Italy",
-     "wikidataId": "Q38"
-    },
-    {
-     "name": "Gorgona",
-     "wikidataId": "Q19347"
-    }
-   ]
+   "wikidataId": "Q38"
   },
   {
    "name": "Jamaica",
@@ -695,7 +583,16 @@
   },
   {
    "name": "Japan",
-   "wikidataId": "Q17"
+   "children": [
+    {
+     "name": "Japan",
+     "wikidataId": "Q17"
+    },
+    {
+     "name": "Senkaku Islands (Diaoyu)",
+     "wikidataId": "Q29460"
+    }
+   ]
   },
   {
    "name": "Jersey",
@@ -707,16 +604,7 @@
   },
   {
    "name": "Kazakhstan",
-   "children": [
-    {
-     "name": "Kazakhstan",
-     "wikidataId": "Q232"
-    },
-    {
-     "name": "Baikonur Cosmodrome and city",
-     "wikidataId": "Q165413"
-    }
-   ]
+   "wikidataId": "Q232"
   },
   {
    "name": "Kenya",
@@ -803,16 +691,11 @@
      "wikidataId": "Q833"
     },
     {
-     "name": "Labuan",
-     "wikidataId": "Q214504"
-    },
-    {
-     "name": "Sabah",
+     "name": "Eastern Sabah (North Borneo)",
      "wikidataId": "Q179029"
     },
     {
-     "name": "Sarawak",
-     "wikidataId": "Q170462"
+     "name": "Spratly Islands held by Malaysia"
     }
    ]
   },
@@ -830,15 +713,7 @@
   },
   {
    "name": "Marshall Islands",
-   "children": [
-    {
-     "name": "Marshall Islands",
-     "wikidataId": "Q709"
-    },
-    {
-     "name": "Kwajalein Atoll: islands leased to the United States"
-    }
-   ]
+   "wikidataId": "Q709"
   },
   {
    "name": "Martinique",
@@ -862,24 +737,7 @@
   },
   {
    "name": "Micronesia, Federated States of",
-   "children": [
-    {
-     "name": "Chuuk",
-     "wikidataId": "Q221684"
-    },
-    {
-     "name": "Kosrae",
-     "wikidataId": "Q459848"
-    },
-    {
-     "name": "Pohnpei",
-     "wikidataId": "Q7771127"
-    },
-    {
-     "name": "Yap",
-     "wikidataId": "Q11342951"
-    }
-   ]
+   "wikidataId": "Q702"
   },
   {
    "name": "Moldova",
@@ -975,20 +833,7 @@
   },
   {
    "name": "North Korea",
-   "children": [
-    {
-     "name": "North Korea",
-     "wikidataId": "Q423"
-    },
-    {
-     "name": "Pyongyang",
-     "wikidataId": "Q18808"
-    },
-    {
-     "name": "Rason",
-     "wikidataId": "Q221734"
-    }
-   ]
+   "wikidataId": "Q423"
   },
   {
    "name": "North Macedonia",
@@ -1033,16 +878,7 @@
   },
   {
    "name": "Palestine, State of",
-   "children": [
-    {
-     "name": "Palestine, State of",
-     "wikidataId": "Q219060"
-    },
-    {
-     "name": "Gaza Strip",
-     "wikidataId": "Q39760"
-    }
-   ]
+   "wikidataId": "Q219060"
   },
   {
    "name": "Panama",
@@ -1104,10 +940,6 @@
      "wikidataId": "Q159"
     },
     {
-     "name": "Chukotka Autonomous Okrug",
-     "wikidataId": "Q7984"
-    },
-    {
      "name": "Crimea and Sevastopol",
      "wikidataId": "Q7835"
     },
@@ -1139,20 +971,7 @@
   },
   {
    "name": "Saint Helena, Ascension and Tristan da Cunha",
-   "children": [
-    {
-     "name": "Ascension Island",
-     "wikidataId": "Q46197"
-    },
-    {
-     "name": "Saint Helena",
-     "wikidataId": "Q34497"
-    },
-    {
-     "name": "Tristan da Cunha",
-     "wikidataId": "Q220982"
-    }
-   ]
+   "wikidataId": "Q34497"
   },
   {
    "name": "Saint Kitts and Nevis",
@@ -1234,10 +1053,6 @@
      "wikidataId": "Q1045"
     },
     {
-     "name": "Puntland",
-     "wikidataId": "Q485112"
-    },
-    {
      "name": "Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",
      "wikidataId": "Q2621587"
     }
@@ -1263,8 +1078,8 @@
      "wikidataId": "Q884"
     },
     {
-     "name": "Jeju Province",
-     "wikidataId": "Q41164"
+     "name": "Liancourt Rocks (Dokdo / Takeshima)",
+     "wikidataId": "Q20317"
     }
    ]
   },
@@ -1319,10 +1134,6 @@
     {
      "name": "Kafia Kingi enclave",
      "wikidataId": "Q844262"
-    },
-    {
-     "name": "Red Sea State",
-     "wikidataId": "Q310120"
     }
    ]
   },
@@ -1348,37 +1159,35 @@
   },
   {
    "name": "Taiwan",
-   "wikidataId": "Q865"
+   "children": [
+    {
+     "name": "Taiwan",
+     "wikidataId": "Q865"
+    },
+    {
+     "name": "Spratly Islands held by Taiwan (Taiping)"
+    }
+   ]
   },
   {
    "name": "Tajikistan",
-   "children": [
-    {
-     "name": "Tajikistan",
-     "wikidataId": "Q863"
-    },
-    {
-     "name": "Gorno-Badakhshan Autonomous Oblast (GBAO)",
-     "wikidataId": "Q207319"
-    }
-   ]
+   "wikidataId": "Q863"
   },
   {
    "name": "Tanzania",
-   "children": [
-    {
-     "name": "Tanzania",
-     "wikidataId": "Q924"
-    },
-    {
-     "name": "Zanzibar",
-     "wikidataId": "Q1774"
-    }
-   ]
+   "wikidataId": "Q924"
   },
   {
    "name": "Thailand",
-   "wikidataId": "Q869"
+   "children": [
+    {
+     "name": "Thailand",
+     "wikidataId": "Q869"
+    },
+    {
+     "name": "Other contested Thai-Cambodian border areas (Ta Muen Thom, Ta Krabey, Emerald Triangle/Chong Bok)"
+    }
+   ]
   },
   {
    "name": "Timor-Leste",
@@ -1386,16 +1195,7 @@
   },
   {
    "name": "Togo",
-   "children": [
-    {
-     "name": "Togo",
-     "wikidataId": "Q945"
-    },
-    {
-     "name": "Savanes Region",
-     "wikidataId": "Q279945"
-    }
-   ]
+   "wikidataId": "Q945"
   },
   {
    "name": "Tokelau",
@@ -1419,16 +1219,7 @@
   },
   {
    "name": "Turkmenistan",
-   "children": [
-    {
-     "name": "Turkmenistan",
-     "wikidataId": "Q874"
-    },
-    {
-     "name": "Daşoguz Region",
-     "wikidataId": "Q487393"
-    }
-   ]
+   "wikidataId": "Q874"
   },
   {
    "name": "Turks and Caicos Islands",
@@ -1508,10 +1299,6 @@
      "wikidataId": "Q881"
     },
     {
-     "name": "Phu Quoc Island",
-     "wikidataId": "Q146695"
-    },
-    {
      "name": "Spratly Islands held by Vietnam"
     }
    ]
@@ -1556,8 +1343,16 @@
      "wikidataId": "Q620634"
     },
     {
+     "name": "Donetsk Oblast",
+     "wikidataId": "Q2012050"
+    },
+    {
      "name": "Gornja Siga and other west-bank pockets",
      "wikidataId": "Q102285156"
+    },
+    {
+     "name": "Kherson Oblast",
+     "wikidataId": "Q163271"
     },
     {
      "name": "Koalou (Kourou) neutral zone"
@@ -1565,6 +1360,10 @@
     {
      "name": "Korean Demilitarized Zone",
      "wikidataId": "Q331990"
+    },
+    {
+     "name": "Luhansk Oblast",
+     "wikidataId": "Q171965"
     },
     {
      "name": "Migingo Island and nearby Lake Victoria islets",
@@ -1576,6 +1375,14 @@
     },
     {
      "name": "UNDOF area of separation"
+    },
+    {
+     "name": "West Bank",
+     "wikidataId": "Q36678"
+    },
+    {
+     "name": "Zaporizhzhia Oblast",
+     "wikidataId": "Q171334"
     }
    ]
   },

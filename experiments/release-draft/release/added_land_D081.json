@@ -1,26 +1,26 @@
 {
  "bbox": null,
  "wp_parts": 352608,
- "pieces": 554138,
+ "pieces": 554619,
  "below_floor": {
   "floor_km2": 0.01,
-  "pieces": 1772750,
-  "km2": 3039.062
+  "pieces": 1774423,
+  "km2": 3040.642
  },
  "by_basis": {
-  "country_code": 79813,
+  "country_code": 79821,
   "hand_decided": 4,
-  "longest_border": 474317,
+  "longest_border": 474790,
   "undecided": 4
  },
- "regions_gaining_land": 236,
- "added_km2": 155625.734,
+ "regions_gaining_land": 224,
+ "added_km2": 527349.909,
  "undecided_km2": 48.04,
  "pieces_by_km2": {
-  "<0.1": 429658,
-  "<1": 107817,
-  "<10": 15236,
-  ">=10": 1427
+  "<0.1": 429878,
+  "<1": 107933,
+  "<10": 15320,
+  ">=10": 1488
  },
  "cut_against": "GADM 4.1 units as stored (not coverage-cleaned) and the canon's own land files; edges meet cleaned units within compare_within_deg",
  "compare_within_deg": 1e-07,
@@ -30,5 +30,11 @@
  "inputs": {
   "WorldPolygons11_4.gpkg": "55fab422ef09e35eb48d68141b9ece0ace86d4276dfe332a04dfd401c0bfc80c",
   "gadm_410.gpkg size": 2759749632
- }
+ },
+ "changed_since_full_run": [
+  "dan-israeli-side",
+  "golan-heights-north",
+  "guantanamo-bay",
+  "shebaa-farms"
+ ]
 }

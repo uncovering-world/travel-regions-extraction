@@ -265,6 +265,7 @@ area/crimea,Q7835,Natural Earth disputed-area feature
 area/cyprus-buffer-zone,Q116970,register wikidata_id
 area/demchok,Q1057797,Natural Earth disputed-area feature
 area/demchok-china,Q1270766,reviewed override
+area/dokdo,Q20317,register wikidata_id
 area/donetsk-oblast,Q2012050,"name search, reviewed"
 area/east-jerusalem,Q212938,reviewed override
 area/essequibo,Q816253,"name search, reviewed"
@@ -293,7 +294,11 @@ area/moldovan-held-left-bank,,"name search, reviewed"
 area/northern-cyprus,Q23681,Natural Earth disputed-area feature
 area/paracel-islands,Q274388,Natural Earth disputed-area feature
 area/sabah,Q179029,"name search, reviewed"
+area/sapodilla-cayes,Q766270,name search (to be reviewed)
+area/scarborough-shoal,Q628716,register wikidata_id
+area/senkaku,Q29460,Natural Earth disputed-area feature
 area/shaksgam,Q1819167,Natural Earth disputed-area feature
+area/shebaa-farms,Q1133272,Natural Earth disputed-area feature
 area/somaliland,Q34754,Natural Earth disputed-area feature
 area/sool-sanaag-cayn,Q2621587,"name search, reviewed"
 area/south-ossetia,Q23427,Natural Earth disputed-area feature
@@ -303,6 +308,7 @@ area/spratly-china,,reviewed override: no item
 area/spratly-malaysia,,reviewed override: no item
 area/spratly-taiwan,,reviewed override: no item
 area/fourteen-mile-area,,"name search, reviewed"
+area/ta-muen-thom-emerald-triangle,,name search (to be reviewed)
 area/tigri,Q5671580,"name search, reviewed"
 area/transnistria,Q907112,"name search, reviewed"
 area/tunbs,Q1475754,"name search, reviewed"

@@ -3,20 +3,6 @@
   {
    "region": "AZ",
    "source": "custom geometry",
-   "unit": "artsvashen.geojson",
-   "polygon_km2": 38.06,
-   "on_gadm_land_km2": 38.06,
-   "donors": [
-    "AM"
-   ],
-   "taken_from": {
-    "already its own": 31.1,
-    "AM": 6.96
-   }
-  },
-  {
-   "region": "AZ",
-   "source": "custom geometry",
    "unit": "gazakh-exclaves.geojson",
    "polygon_km2": 36.13,
    "on_gadm_land_km2": 36.13,
@@ -27,6 +13,32 @@
    "taken_from": {
     "AM": 23.35,
     "already its own": 12.79
+   }
+  },
+  {
+   "region": "AZ",
+   "source": "custom geometry",
+   "unit": "karki.geojson",
+   "polygon_km2": 8.23,
+   "on_gadm_land_km2": 8.23,
+   "donors": [
+    "AM"
+   ],
+   "taken_from": {
+    "AM": 8.23
+   }
+  },
+  {
+   "region": "BD",
+   "source": "custom geometry",
+   "unit": "saint-martins-island.geojson",
+   "polygon_km2": 3.68,
+   "on_gadm_land_km2": 3.38,
+   "donors": [
+    "MM"
+   ],
+   "taken_from": {
+    "MM": 3.38
    }
   },
   {
@@ -50,43 +62,25 @@
    "polygon_km2": 52.62,
    "on_gadm_land_km2": 52.62,
    "donors": [
-    "CN",
-    "rule/cn-tibet"
+    "CN"
    ],
    "taken_from": {
     "already its own": 52.62
    }
   },
   {
-   "region": "BZ",
-   "source": "custom geometry",
-   "unit": "sapodilla-cayes.geojson",
-   "polygon_km2": 0.2,
-   "on_gadm_land_km2": 0.17,
-   "donors": [],
-   "taken_from": {
-    "already its own": 0.17
-   }
-  },
-  {
    "region": "CN",
    "source": "custom geometry",
-   "unit": "hughes-reef.geojson",
-   "polygon_km2": 0.08,
-   "on_gadm_land_km2": 0.0,
+   "unit": "yalu-broken-bridge-chinese-side.geojson",
+   "polygon_km2": 1.74,
+   "on_gadm_land_km2": 1.74,
    "donors": [
-    "area/spratly-philippines"
+    "KP"
    ],
-   "taken_from": {}
-  },
-  {
-   "region": "CN",
-   "source": "custom geometry",
-   "unit": "scarborough-shoal.geojson",
-   "polygon_km2": 0.36,
-   "on_gadm_land_km2": 0.0,
-   "donors": [],
-   "taken_from": {}
+   "taken_from": {
+    "already its own": 0.88,
+    "KP": 0.86
+   }
   },
   {
    "region": "CO",
@@ -105,7 +99,7 @@
    "on_gadm_land_km2": 0.01,
    "donors": [],
    "taken_from": {
-    "clipped away: rule/co-san-andres": 0.01
+    "already its own": 0.01
    }
   },
   {
@@ -218,6 +212,22 @@
   {
    "region": "IL",
    "source": "custom geometry",
+   "unit": "dan-israeli-side.geojson",
+   "polygon_km2": 237.96,
+   "on_gadm_land_km2": 237.96,
+   "donors": [
+    "LB",
+    "area/golan-heights"
+   ],
+   "taken_from": {
+    "already its own": 236.82,
+    "area/golan-heights": 0.73,
+    "LB": 0.41
+   }
+  },
+  {
+   "region": "IL",
+   "source": "custom geometry",
    "unit": "hamat-gader.geojson",
    "polygon_km2": 6.33,
    "on_gadm_land_km2": 6.33,
@@ -228,6 +238,21 @@
     "JO": 2.93,
     "clipped away: area/golan-heights": 2.36,
     "already its own": 1.05
+   }
+  },
+  {
+   "region": "IL",
+   "source": "custom geometry",
+   "unit": "west-bank-israeli-side.geojson",
+   "polygon_km2": 3803.56,
+   "on_gadm_land_km2": 3802.73,
+   "donors": [
+    "area/west-bank"
+   ],
+   "taken_from": {
+    "already its own": 3704.74,
+    "area/west-bank": 96.02,
+    "clipped away: JO": 1.97
    }
   },
   {
@@ -283,17 +308,6 @@
    }
   },
   {
-   "region": "JP",
-   "source": "custom geometry",
-   "unit": "senkaku.geojson",
-   "polygon_km2": 5.92,
-   "on_gadm_land_km2": 5.79,
-   "donors": [],
-   "taken_from": {
-    "already its own": 5.79
-   }
-  },
-  {
    "region": "KG",
    "source": "custom geometry",
    "unit": "chong-kara.geojson",
@@ -305,17 +319,6 @@
    "taken_from": {
     "already its own": 2.85,
     "UZ": 1.35
-   }
-  },
-  {
-   "region": "KR",
-   "source": "custom geometry",
-   "unit": "dokdo.geojson",
-   "polygon_km2": 0.15,
-   "on_gadm_land_km2": 0.11,
-   "donors": [],
-   "taken_from": {
-    "already its own": 0.11
    }
   },
   {
@@ -356,17 +359,6 @@
    "taken_from": {
     "CN": 0.71
    }
-  },
-  {
-   "region": "MY",
-   "source": "custom geometry",
-   "unit": "mariveles-reef.geojson",
-   "polygon_km2": 0.03,
-   "on_gadm_land_km2": 0.0,
-   "donors": [
-    "area/spratly-philippines"
-   ],
-   "taken_from": {}
   },
   {
    "region": "NC",
@@ -440,10 +432,24 @@
    "polygon_km2": 3.63,
    "on_gadm_land_km2": 3.44,
    "donors": [
-    "rule/my-sabah"
+    "area/sabah"
    ],
    "taken_from": {
-    "rule/my-sabah": 3.44
+    "area/sabah": 3.44
+   }
+  },
+  {
+   "region": "PL",
+   "source": "custom geometry",
+   "unit": "snezka-polish-side.geojson",
+   "polygon_km2": 6.4,
+   "on_gadm_land_km2": 6.4,
+   "donors": [
+    "CZ"
+   ],
+   "taken_from": {
+    "already its own": 4.65,
+    "CZ": 1.75
    }
   },
   {
@@ -459,6 +465,20 @@
     "already its own": 21.88,
     "SK": 0.64,
     "clipped away: UA": 0.07
+   }
+  },
+  {
+   "region": "RO",
+   "source": "custom geometry",
+   "unit": "pojejena-romanian-side.geojson",
+   "polygon_km2": 51.19,
+   "on_gadm_land_km2": 51.19,
+   "donors": [
+    "RS"
+   ],
+   "taken_from": {
+    "already its own": 50.19,
+    "RS": 1.0
    }
   },
   {
@@ -600,19 +620,6 @@
   {
    "region": "TW",
    "source": "custom geometry",
-   "unit": "itu-aba.geojson",
-   "polygon_km2": 0.41,
-   "on_gadm_land_km2": 0.4,
-   "donors": [
-    "area/spratly-philippines"
-   ],
-   "taken_from": {
-    "area/spratly-philippines": 0.4
-   }
-  },
-  {
-   "region": "TW",
-   "source": "custom geometry",
    "unit": "kinmen-matsu-islets.geojson",
    "polygon_km2": 1.41,
    "on_gadm_land_km2": 1.39,
@@ -735,11 +742,11 @@
    "on_gadm_land_km2": 52.62,
    "donors": [
     "IL",
-    "PS",
-    "area/east-jerusalem"
+    "area/east-jerusalem",
+    "area/west-bank"
    ],
    "taken_from": {
-    "PS": 39.33,
+    "area/west-bank": 39.33,
     "IL": 13.29
    }
   },
@@ -751,24 +758,26 @@
    "on_gadm_land_km2": 1.05,
    "donors": [
     "IL",
-    "PS",
-    "area/east-jerusalem"
+    "area/east-jerusalem",
+    "area/west-bank"
    ],
    "taken_from": {
-    "PS": 1.05
+    "area/west-bank": 1.05
    }
   },
   {
-   "region": "area/baikonur",
+   "region": "area/artsvashen",
    "source": "custom geometry",
-   "unit": "baikonur.geojson",
-   "polygon_km2": 6438.15,
-   "on_gadm_land_km2": 6437.28,
+   "unit": "artsvashen.geojson",
+   "polygon_km2": 38.06,
+   "on_gadm_land_km2": 38.06,
    "donors": [
-    "KZ"
+    "AM",
+    "AZ"
    ],
    "taken_from": {
-    "KZ": 6437.28
+    "AZ": 31.1,
+    "AM": 6.96
    }
   },
   {
@@ -793,13 +802,11 @@
    "on_gadm_land_km2": 2002.24,
    "donors": [
     "EG",
-    "SD",
-    "rule/sd-red-sea"
+    "SD"
    ],
    "taken_from": {
     "EG": 1979.21,
-    "SD": 17.93,
-    "rule/sd-red-sea": 5.09
+    "SD": 23.02
    }
   },
   {
@@ -826,28 +833,40 @@
    "donors": [
     "CN",
     "area/demchok-china",
-    "area/indian-jammu-kashmir-ladakh",
-    "rule/cn-tibet"
+    "area/indian-jammu-kashmir-ladakh"
    ],
    "taken_from": {
     "area/demchok-china": 434.74,
     "area/indian-jammu-kashmir-ladakh": 84.74,
-    "rule/cn-tibet": 13.41
+    "CN": 13.41
+   }
+  },
+  {
+   "region": "area/dokdo",
+   "source": "custom geometry",
+   "unit": "dokdo.geojson",
+   "polygon_km2": 0.15,
+   "on_gadm_land_km2": 0.11,
+   "donors": [
+    "KR"
+   ],
+   "taken_from": {
+    "KR": 0.11
    }
   },
   {
    "region": "area/east-jerusalem",
    "source": "custom geometry",
    "unit": "east-jerusalem.geojson",
-   "polygon_km2": 66.55,
-   "on_gadm_land_km2": 66.55,
+   "polygon_km2": 67.07,
+   "on_gadm_land_km2": 67.07,
    "donors": [
     "IL",
-    "PS"
+    "area/west-bank"
    ],
    "taken_from": {
-    "PS": 60.39,
-    "IL": 6.16
+    "area/west-bank": 59.93,
+    "IL": 7.14
    }
   },
   {
@@ -880,32 +899,34 @@
    }
   },
   {
-   "region": "area/golan-heights",
+   "region": "area/ghajar",
    "source": "custom geometry",
-   "unit": "golan-heights-north.geojson",
-   "polygon_km2": 1178.37,
-   "on_gadm_land_km2": 1178.37,
+   "unit": "ghajar.geojson",
+   "polygon_km2": 0.21,
+   "on_gadm_land_km2": 0.21,
    "donors": [
-    "LB"
+    "IL",
+    "LB",
+    "area/golan-heights"
    ],
    "taken_from": {
-    "already its own": 1041.9,
-    "clipped away: IL": 107.92,
-    "LB": 28.08,
-    "clipped away: JO": 0.47
+    "LB": 0.21
    }
   },
   {
    "region": "area/golan-heights",
    "source": "custom geometry",
-   "unit": "shebaa-farms.geojson",
-   "polygon_km2": 17.94,
-   "on_gadm_land_km2": 17.94,
+   "unit": "golan-heights-north.geojson",
+   "polygon_km2": 1141.92,
+   "on_gadm_land_km2": 1141.92,
    "donors": [
     "LB"
    ],
    "taken_from": {
-    "LB": 17.94
+    "already its own": 1063.13,
+    "clipped away: IL": 40.63,
+    "LB": 36.75,
+    "clipped away: JO": 1.41
    }
   },
   {
@@ -924,19 +945,6 @@
    }
   },
   {
-   "region": "area/guantanamo-bay",
-   "source": "custom geometry",
-   "unit": "guantanamo-bay.geojson",
-   "polygon_km2": 80.61,
-   "on_gadm_land_km2": 79.89,
-   "donors": [
-    "CU"
-   ],
-   "taken_from": {
-    "CU": 79.89
-   }
-  },
-  {
    "region": "area/halaib-triangle",
    "source": "custom geometry",
    "unit": "halaib-triangle.geojson",
@@ -944,11 +952,10 @@
    "on_gadm_land_km2": 17851.6,
    "donors": [
     "EG",
-    "SD",
-    "rule/sd-red-sea"
+    "SD"
    ],
    "taken_from": {
-    "rule/sd-red-sea": 17799.25,
+    "SD": 17799.25,
     "EG": 52.34
    }
   },
@@ -1001,13 +1008,13 @@
    "region": "area/junagadh",
    "source": "custom geometry",
    "unit": "junagadh.geojson",
-   "polygon_km2": 8650.56,
-   "on_gadm_land_km2": 8637.88,
+   "polygon_km2": 8624.45,
+   "on_gadm_land_km2": 8612.09,
    "donors": [
     "IN"
    ],
    "taken_from": {
-    "IN": 8637.88
+    "IN": 8612.09
    }
   },
   {
@@ -1039,20 +1046,7 @@
    "taken_from": {
     "IN": 331.96,
     "NP": 65.7,
-    "clipped away: rule/cn-tibet": 12.84
-   }
-  },
-  {
-   "region": "area/karki",
-   "source": "custom geometry",
-   "unit": "karki.geojson",
-   "polygon_km2": 8.23,
-   "on_gadm_land_km2": 8.23,
-   "donors": [
-    "AM"
-   ],
-   "taken_from": {
-    "AM": 8.23
+    "clipped away: CN": 12.84
    }
   },
   {
@@ -1067,7 +1061,7 @@
    ],
    "taken_from": {
     "BJ": 64.11,
-    "clipped away: rule/tg-savanes": 0.12
+    "clipped away: TG": 0.12
    }
   },
   {
@@ -1109,19 +1103,6 @@
    ],
    "taken_from": {
     "RU": 2.22
-   }
-  },
-  {
-   "region": "area/kwajalein-leased-islands",
-   "source": "custom geometry",
-   "unit": "kwajalein-leased-islands.geojson",
-   "polygon_km2": 6.27,
-   "on_gadm_land_km2": 6.19,
-   "donors": [
-    "MH"
-   ],
-   "taken_from": {
-    "MH": 6.19
    }
   },
   {
@@ -1183,6 +1164,55 @@
    }
   },
   {
+   "region": "area/sapodilla-cayes",
+   "source": "custom geometry",
+   "unit": "sapodilla-cayes.geojson",
+   "polygon_km2": 0.2,
+   "on_gadm_land_km2": 0.17,
+   "donors": [
+    "BZ"
+   ],
+   "taken_from": {
+    "BZ": 0.17
+   }
+  },
+  {
+   "region": "area/scarborough-shoal",
+   "source": "custom geometry",
+   "unit": "scarborough-shoal.geojson",
+   "polygon_km2": 0.36,
+   "on_gadm_land_km2": 0.0,
+   "donors": [],
+   "taken_from": {}
+  },
+  {
+   "region": "area/senkaku",
+   "source": "custom geometry",
+   "unit": "senkaku.geojson",
+   "polygon_km2": 5.92,
+   "on_gadm_land_km2": 5.79,
+   "donors": [
+    "JP"
+   ],
+   "taken_from": {
+    "JP": 5.79
+   }
+  },
+  {
+   "region": "area/shebaa-farms",
+   "source": "custom geometry",
+   "unit": "shebaa-farms.geojson",
+   "polygon_km2": 17.94,
+   "on_gadm_land_km2": 17.94,
+   "donors": [
+    "LB",
+    "area/golan-heights"
+   ],
+   "taken_from": {
+    "LB": 17.94
+   }
+  },
+  {
    "region": "area/somaliland",
    "source": "custom geometry",
    "unit": "somaliland.geojson",
@@ -1228,6 +1258,28 @@
    }
   },
   {
+   "region": "area/spratly-china",
+   "source": "custom geometry",
+   "unit": "hughes-reef.geojson",
+   "polygon_km2": 0.08,
+   "on_gadm_land_km2": 0.0,
+   "donors": [
+    "area/spratly-philippines"
+   ],
+   "taken_from": {}
+  },
+  {
+   "region": "area/spratly-malaysia",
+   "source": "custom geometry",
+   "unit": "mariveles-reef.geojson",
+   "polygon_km2": 0.03,
+   "on_gadm_land_km2": 0.0,
+   "donors": [
+    "area/spratly-philippines"
+   ],
+   "taken_from": {}
+  },
+  {
    "region": "area/spratly-philippines",
    "source": "custom geometry",
    "unit": "spratly-philippines.geojson",
@@ -1236,6 +1288,19 @@
    "donors": [],
    "taken_from": {
     "already its own": 0.87
+   }
+  },
+  {
+   "region": "area/spratly-taiwan",
+   "source": "custom geometry",
+   "unit": "itu-aba.geojson",
+   "polygon_km2": 0.41,
+   "on_gadm_land_km2": 0.4,
+   "donors": [
+    "area/spratly-philippines"
+   ],
+   "taken_from": {
+    "area/spratly-philippines": 0.4
    }
   },
   {
@@ -1249,6 +1314,21 @@
    ],
    "taken_from": {
     "area/spratly-philippines": 0.24
+   }
+  },
+  {
+   "region": "area/ta-muen-thom-emerald-triangle",
+   "source": "custom geometry",
+   "unit": "dangrek-temples.geojson",
+   "polygon_km2": 0.0,
+   "on_gadm_land_km2": 0.0,
+   "donors": [
+    "KH",
+    "TH"
+   ],
+   "taken_from": {
+    "KH": 0.0,
+    "TH": 0.0
    }
   },
   {
@@ -1285,6 +1365,21 @@
    }
   },
   {
+   "region": "area/west-bank",
+   "source": "custom geometry",
+   "unit": "west-bank.geojson",
+   "polygon_km2": 5790.45,
+   "on_gadm_land_km2": 5790.45,
+   "donors": [
+    "IL"
+   ],
+   "taken_from": {
+    "already its own": 5710.37,
+    "IL": 71.42,
+    "clipped away: JO": 8.66
+   }
+  },
+  {
    "region": "area/western-sahara-moroccan-controlled",
    "source": "custom geometry",
    "unit": "western-sahara-moroccan-controlled.geojson",
@@ -1296,86 +1391,44 @@
    "taken_from": {
     "EH": 177278.06
    }
-  },
-  {
-   "region": "rule/bd-saint-martins-island",
-   "source": "custom geometry",
-   "unit": "saint-martins-island.geojson",
-   "polygon_km2": 3.68,
-   "on_gadm_land_km2": 3.38,
-   "donors": [
-    "MM"
-   ],
-   "taken_from": {
-    "MM": 3.38
-   }
-  },
-  {
-   "region": "rule/ir-kharg",
-   "source": "custom geometry",
-   "unit": "ir-kharg.geojson",
-   "polygon_km2": 21.55,
-   "on_gadm_land_km2": 21.02,
-   "donors": [
-    "IR"
-   ],
-   "taken_from": {
-    "IR": 21.02
-   }
-  },
-  {
-   "region": "rule/it-gorgona",
-   "source": "custom geometry",
-   "unit": "it-gorgona.geojson",
-   "polygon_km2": 2.16,
-   "on_gadm_land_km2": 2.15,
-   "donors": [
-    "IT"
-   ],
-   "taken_from": {
-    "IT": 2.15
-   }
-  },
-  {
-   "region": "rule/so-puntland",
-   "source": "custom geometry",
-   "unit": "puntland.geojson",
-   "polygon_km2": 116038.64,
-   "on_gadm_land_km2": 94808.3,
-   "donors": [
-    "SO"
-   ],
-   "taken_from": {
-    "SO": 94788.46,
-    "clipped away: area/sool-sanaag-cayn": 15.97,
-    "clipped away: ET": 3.88
-   }
   }
  ],
  "overlaps_between_regions": [
   {
    "a": "IL (hamat-gader.geojson)",
    "b": "area/golan-heights (golan-heights-north.geojson)",
-   "km2": 3.358,
+   "km2": 4.776,
    "resolved": "no: neither is the other's donor"
   },
   {
-   "a": "area/armistice-no-mans-lands (armistice-no-mans-lands.geojson)",
-   "b": "area/east-jerusalem (east-jerusalem.geojson)",
-   "km2": 0.096,
+   "a": "IL (west-bank-israeli-side.geojson)",
+   "b": "area/armistice-no-mans-lands (mount-scopus-enclave.geojson)",
+   "km2": 1.045,
    "resolved": "area/armistice-no-mans-lands takes it (the other is its donor)"
   },
   {
-   "a": "area/armistice-no-mans-lands (mount-scopus-enclave.geojson)",
+   "a": "IL (west-bank-israeli-side.geojson)",
    "b": "area/east-jerusalem (east-jerusalem.geojson)",
-   "km2": 0.025,
-   "resolved": "area/armistice-no-mans-lands takes it (the other is its donor)"
+   "km2": 0.0,
+   "resolved": "area/east-jerusalem takes it (the other is its donor)"
   },
   {
    "a": "area/cyprus-buffer-zone (cyprus-buffer-zone.geojson)",
    "b": "area/northern-cyprus (northern-cyprus.geojson)",
    "km2": 0.002,
    "resolved": "area/cyprus-buffer-zone takes it (the other is its donor)"
+  },
+  {
+   "a": "area/east-jerusalem (east-jerusalem.geojson)",
+   "b": "area/west-bank (west-bank.geojson)",
+   "km2": 67.072,
+   "resolved": "area/east-jerusalem takes it (the other is its donor)"
+  },
+  {
+   "a": "area/golan-heights (golan-heights-north.geojson)",
+   "b": "area/shebaa-farms (shebaa-farms.geojson)",
+   "km2": 7.292,
+   "resolved": "area/shebaa-farms takes it (the other is its donor)"
   },
   {
    "a": "area/golan-heights (golan-heights-north.geojson)",
@@ -1386,16 +1439,15 @@
  ],
  "leftover_copies_D072": [
   {
-   "unit": "artsvashen.geojson",
-   "pair": "AM>AZ",
-   "leftover_km2": 13.39,
-   "share_in_receiver_per_source": 1.0
-  },
-  {
    "unit": "gazakh-exclaves.geojson",
    "pair": "AZ>AM",
    "leftover_km2": 13.08,
    "share_in_receiver_per_source": 0.977
+  },
+  {
+   "unit": "saint-martins-island.geojson",
+   "pair": "MM>BD",
+   "result": "no leftover found or no receiver polygon"
   },
   {
    "unit": "mm-coco-islands.geojson",
@@ -1424,7 +1476,7 @@
   },
   {
    "unit": "turtle-islands.geojson",
-   "pair": "rule/my-sabah>PH",
+   "pair": "area/sabah>PH",
    "result": "no leftover found or no receiver polygon"
   },
   {
@@ -1463,13 +1515,14 @@
    "result": "no leftover found or no receiver polygon"
   },
   {
-   "unit": "kuril-islets.geojson",
-   "pair": "RU>area/kuril-islands",
-   "result": "no leftover found or no receiver polygon"
+   "unit": "artsvashen.geojson",
+   "pair": "AM>AZ",
+   "leftover_km2": 13.39,
+   "share_in_receiver_per_source": 1.0
   },
   {
-   "unit": "saint-martins-island.geojson",
-   "pair": "MM>rule/bd-saint-martins-island",
+   "unit": "kuril-islets.geojson",
+   "pair": "RU>area/kuril-islands",
    "result": "no leftover found or no receiver polygon"
   }
  ]

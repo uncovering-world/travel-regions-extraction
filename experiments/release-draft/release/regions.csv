@@ -1,343 +1,318 @@
-region_id,name,common_name,wikidata_id,basis,rule,country,country_code,no_country_basis,controller,claimants,lessee,lease_until,evidence,open,access,access_evidence
-AD,Andorra,Andorra,Q228,ISO 3166-1 entry,R045,Andorra,AD,,,,,,registry,,ordinary,unverified
-AE,United Arab Emirates,United Arab Emirates,Q878,ISO 3166-1 entry,R045,United Arab Emirates,AE,,,,,,registry,,ordinary,unverified
-AF,Afghanistan,Afghanistan,Q889,ISO 3166-1 entry,R045,Afghanistan,AF,,,,,,registry,,ordinary,unverified
-AG,Antigua and Barbuda,Antigua & Barbuda,Q316390,ISO 3166-1 entry,R045,Antigua and Barbuda,AG,,,,,,registry,,ordinary,unverified
-AI,Anguilla,Anguilla,Q25228,ISO 3166-1 entry,R045,Anguilla,AI,,,,,,registry,,ordinary,unverified
-AL,Albania,Albania,Q222,ISO 3166-1 entry,R045,Albania,AL,,,,,,registry,,ordinary,unverified
-AM,Armenia,Armenia,Q399,ISO 3166-1 entry,R045,Armenia,AM,,,,,,registry,,ordinary,unverified
-AO,Angola,Angola,Q916,ISO 3166-1 entry,R045,Angola,AO,,,,,,registry,,ordinary,unverified
-AQ,Antarctica,Antarctica,Q51,ISO 3166-1 entry,R045,Antarctica,AQ,,,,,,registry,,expedition,expedition (sold expedition landings); experiments/expedition-regions
-AR,Argentina,Argentina,Q414,ISO 3166-1 entry,R045,Argentina,AR,,,,,,registry,,ordinary,unverified
-AS,American Samoa,American Samoa,Q16641,ISO 3166-1 entry,R045,American Samoa,AS,,,,,,registry,,ordinary,unverified
-AT,Austria,Austria,Q40,ISO 3166-1 entry,R045,Austria,AT,,,,,,registry,,ordinary,unverified
-AU,Australia,Australia,Q408,ISO 3166-1 entry,R045,Australia,AU,,,,,,registry,,ordinary,unverified
-AW,Aruba,Aruba,Q21203,ISO 3166-1 entry,R045,Aruba,AW,,,,,,registry,,ordinary,unverified
-AX,Åland Islands,Åland Islands,Q5689,ISO 3166-1 entry,R045,Åland Islands,AX,,,,,,registry,,ordinary,unverified
-AZ,Azerbaijan,Azerbaijan,Q227,ISO 3166-1 entry,R045,Azerbaijan,AZ,,,,,,registry,,ordinary,unverified
-BA,Bosnia and Herzegovina,Bosnia & Herzegovina,Q11198,ISO 3166-1 entry,R045,Bosnia and Herzegovina,BA,,,,,,registry,,ordinary,unverified
-BB,Barbados,Barbados,Q244,ISO 3166-1 entry,R045,Barbados,BB,,,,,,registry,,ordinary,unverified
-BD,Bangladesh,Bangladesh,Q902,ISO 3166-1 entry,R045,Bangladesh,BD,,,,,,registry,,ordinary,unverified
-BE,Belgium,Belgium,Q31,ISO 3166-1 entry,R045,Belgium,BE,,,,,,registry,,ordinary,unverified
-BF,Burkina Faso,Burkina Faso,Q965,ISO 3166-1 entry,R045,Burkina Faso,BF,,,,,,registry,,ordinary,unverified
-BG,Bulgaria,Bulgaria,Q219,ISO 3166-1 entry,R045,Bulgaria,BG,,,,,,registry,,ordinary,unverified
-BH,Bahrain,Bahrain,Q398,ISO 3166-1 entry,R045,Bahrain,BH,,,,,,registry,,ordinary,unverified
-BI,Burundi,Burundi,Q967,ISO 3166-1 entry,R045,Burundi,BI,,,,,,registry,,ordinary,unverified
-BJ,Benin,Benin,Q962,ISO 3166-1 entry,R045,Benin,BJ,,,,,,registry,,ordinary,unverified
-BL,Saint Barthélemy,St. Barthélemy,Q25362,ISO 3166-1 entry,R045,Saint Barthélemy,BL,,,,,,registry,,ordinary,unverified
-BM,Bermuda,Bermuda,Q23635,ISO 3166-1 entry,R045,Bermuda,BM,,,,,,registry,,ordinary,unverified
-BN,Brunei Darussalam,Brunei,Q921,ISO 3166-1 entry,R045,Brunei Darussalam,BN,,,,,,registry,,ordinary,unverified
-BO,"Bolivia, Plurinational State of",Bolivia,Q750,ISO 3166-1 entry,R045,Bolivia,BO,,,,,,registry,,ordinary,unverified
-BQ,"Bonaire, Sint Eustatius and Saba",Caribbean Netherlands,Q27561,ISO 3166-1 entry,R045,"Bonaire, Sint Eustatius and Saba",BQ,,,,,,registry,,ordinary,unverified
-BR,Brazil,Brazil,Q155,ISO 3166-1 entry,R045,Brazil,BR,,,,,,registry,,ordinary,unverified
-BS,Bahamas,Bahamas,Q778,ISO 3166-1 entry,R045,Bahamas,BS,,,,,,registry,,ordinary,unverified
-BT,Bhutan,Bhutan,Q917,ISO 3166-1 entry,R045,Bhutan,BT,,,,,,registry,,ordinary,unverified
-BV,Bouvet Island,Bouvet Island,Q23408,ISO 3166-1 entry,R045,Bouvet Island,BV,,,,,,registry,,expedition,expedition; experiments/expedition-regions
-BW,Botswana,Botswana,Q963,ISO 3166-1 entry,R045,Botswana,BW,,,,,,registry,,ordinary,unverified
-BY,Belarus,Belarus,Q184,ISO 3166-1 entry,R045,Belarus,BY,,,,,,registry,,ordinary,unverified
-BZ,Belize,Belize,Q242,ISO 3166-1 entry,R045,Belize,BZ,,,,,,registry,,ordinary,unverified
-CA,Canada,Canada,Q16,ISO 3166-1 entry,R045,Canada,CA,,,,,,registry,,ordinary,unverified
-CC,Cocos (Keeling) Islands,Cocos (Keeling) Islands,Q36004,ISO 3166-1 entry,R045,Cocos (Keeling) Islands,CC,,,,,,registry,,ordinary,ordinary: residents; experiments/expedition-regions
-CD,"Congo, The Democratic Republic of the",Congo (DRC),Q974,ISO 3166-1 entry,R045,"Congo, The Democratic Republic of the",CD,,,,,,registry,,ordinary,unverified
-CF,Central African Republic,Central African Republic,Q929,ISO 3166-1 entry,R045,Central African Republic,CF,,,,,,registry,,ordinary,unverified
-CG,Congo,Congo (Republic),Q971,ISO 3166-1 entry,R045,Congo,CG,,,,,,registry,,ordinary,unverified
-CH,Switzerland,Switzerland,Q39,ISO 3166-1 entry,R045,Switzerland,CH,,,,,,registry,,ordinary,unverified
-CI,Côte d'Ivoire,Côte d’Ivoire,Q1008,ISO 3166-1 entry,R045,Côte d'Ivoire,CI,,,,,,registry,,ordinary,unverified
-CK,Cook Islands,Cook Islands,Q26988,ISO 3166-1 entry,R045,Cook Islands,CK,,,,,,registry,,ordinary,unverified
-CL,Chile,Chile,Q298,ISO 3166-1 entry,R045,Chile,CL,,,,,,registry,,ordinary,unverified
-CM,Cameroon,Cameroon,Q1009,ISO 3166-1 entry,R045,Cameroon,CM,,,,,,registry,,ordinary,unverified
-CN,China,China,Q148,ISO 3166-1 entry,R045,China,CN,,,,,,registry,,ordinary,unverified
-CO,Colombia,Colombia,Q739,ISO 3166-1 entry,R045,Colombia,CO,,,,,,registry,,ordinary,unverified
-CR,Costa Rica,Costa Rica,Q800,ISO 3166-1 entry,R045,Costa Rica,CR,,,,,,registry,,ordinary,unverified
-CU,Cuba,Cuba,Q241,ISO 3166-1 entry,R045,Cuba,CU,,,,,,registry,,ordinary,unverified
-CV,Cabo Verde,Cape Verde,Q1011,ISO 3166-1 entry,R045,Cabo Verde,CV,,,,,,registry,,ordinary,unverified
-CW,Curaçao,Curaçao,Q25279,ISO 3166-1 entry,R045,Curaçao,CW,,,,,,registry,,ordinary,unverified
-CX,Christmas Island,Christmas Island,Q31063,ISO 3166-1 entry,R045,Christmas Island,CX,,,,,,registry,,ordinary,unverified
-CY,Cyprus,Cyprus,Q229,ISO 3166-1 entry,R045,Cyprus,CY,,,,,,registry,,ordinary,unverified
-CZ,Czechia,Czechia,Q213,ISO 3166-1 entry,R045,Czechia,CZ,,,,,,registry,,ordinary,unverified
-DE,Germany,Germany,Q183,ISO 3166-1 entry,R045,Germany,DE,,,,,,registry,,ordinary,unverified
-DJ,Djibouti,Djibouti,Q977,ISO 3166-1 entry,R045,Djibouti,DJ,,,,,,registry,,ordinary,unverified
-DK,Denmark,Denmark,Q35,ISO 3166-1 entry,R045,Denmark,DK,,,,,,registry,,ordinary,unverified
-DM,Dominica,Dominica,Q784,ISO 3166-1 entry,R045,Dominica,DM,,,,,,registry,,ordinary,unverified
-DO,Dominican Republic,Dominican Republic,Q786,ISO 3166-1 entry,R045,Dominican Republic,DO,,,,,,registry,,ordinary,unverified
-DZ,Algeria,Algeria,Q262,ISO 3166-1 entry,R045,Algeria,DZ,,,,,,registry,,ordinary,unverified
-EC,Ecuador,Ecuador,Q736,ISO 3166-1 entry,R045,Ecuador,EC,,,,,,registry,,ordinary,unverified
-EE,Estonia,Estonia,Q191,ISO 3166-1 entry,R045,Estonia,EE,,,,,,registry,,ordinary,unverified
-EG,Egypt,Egypt,Q79,ISO 3166-1 entry,R045,Egypt,EG,,,,,,registry,,ordinary,unverified
-EH,Western Sahara,Western Sahara,Q6250,ISO 3166-1 entry,R045,none,,disputed,EH,MA,,,registry,,ordinary,unverified
-ER,Eritrea,Eritrea,Q986,ISO 3166-1 entry,R045,Eritrea,ER,,,,,,registry,,ordinary,unverified
-ES,Spain,Spain,Q29,ISO 3166-1 entry,R045,Spain,ES,,,,,,registry,,ordinary,unverified
-ET,Ethiopia,Ethiopia,Q115,ISO 3166-1 entry,R045,Ethiopia,ET,,,,,,registry,,ordinary,unverified
-FI,Finland,Finland,Q33,ISO 3166-1 entry,R045,Finland,FI,,,,,,registry,,ordinary,unverified
-FJ,Fiji,Fiji,Q712,ISO 3166-1 entry,R045,Fiji,FJ,,,,,,registry,,ordinary,unverified
-FK,Falkland Islands (Malvinas),Falkland Islands,Q9648,ISO 3166-1 entry,R045,none,,disputed,FK,AR,,,registry,,ordinary,unverified
-FO,Faroe Islands,Faroe Islands,Q4628,ISO 3166-1 entry,R045,Faroe Islands,FO,,,,,,registry,,ordinary,unverified
-FR,France,France,Q142,ISO 3166-1 entry,R045,France,FR,,,,,,registry,,ordinary,unverified
-GA,Gabon,Gabon,Q1000,ISO 3166-1 entry,R045,Gabon,GA,,,,,,registry,,ordinary,unverified
-GB,United Kingdom,United Kingdom,Q26,ISO 3166-1 entry,R045,United Kingdom,GB,,,,,,registry,,ordinary,unverified
-GD,Grenada,Grenada,Q769,ISO 3166-1 entry,R045,Grenada,GD,,,,,,registry,,ordinary,unverified
-GE,Georgia,Georgia,Q230,ISO 3166-1 entry,R045,Georgia,GE,,,,,,registry,,ordinary,unverified
-GF,French Guiana,French Guiana,Q3769,ISO 3166-1 entry,R045,French Guiana,GF,,,,,,registry,,ordinary,unverified
-GG,Guernsey,Guernsey,Q25230,ISO 3166-1 entry,R045,Guernsey,GG,,,,,,registry,,ordinary,unverified
-GH,Ghana,Ghana,Q117,ISO 3166-1 entry,R045,Ghana,GH,,,,,,registry,,ordinary,unverified
-GI,Gibraltar,Gibraltar,Q1410,ISO 3166-1 entry,R045,none,,disputed,GI,ES,,,registry,,ordinary,unverified
-GL,Greenland,Greenland,Q223,ISO 3166-1 entry,R045,Greenland,GL,,,,,,registry,,ordinary,unverified
-GM,Gambia,Gambia,Q1005,ISO 3166-1 entry,R045,Gambia,GM,,,,,,registry,,ordinary,unverified
-GN,Guinea,Guinea,Q1006,ISO 3166-1 entry,R045,Guinea,GN,,,,,,registry,,ordinary,unverified
-GP,Guadeloupe,Guadeloupe,Q17012,ISO 3166-1 entry,R045,Guadeloupe,GP,,,,,,registry,,ordinary,unverified
-GQ,Equatorial Guinea,Equatorial Guinea,Q983,ISO 3166-1 entry,R045,Equatorial Guinea,GQ,,,,,,registry,,ordinary,unverified
-GR,Greece,Greece,Q41,ISO 3166-1 entry,R045,Greece,GR,,,,,,registry,,ordinary,unverified
-GS,South Georgia and the South Sandwich Islands,South Georgia & South Sandwich Islands,Q35086,ISO 3166-1 entry,R045,none,,disputed,GS,AR,,,registry,,expedition,expedition (sold expedition landings); experiments/expedition-regions
-GT,Guatemala,Guatemala,Q774,ISO 3166-1 entry,R045,Guatemala,GT,,,,,,registry,,ordinary,unverified
-GU,Guam,Guam,Q16635,ISO 3166-1 entry,R045,Guam,GU,,,,,,registry,,ordinary,unverified
-GW,Guinea-Bissau,Guinea-Bissau,Q1007,ISO 3166-1 entry,R045,Guinea-Bissau,GW,,,,,,registry,,ordinary,unverified
-GY,Guyana,Guyana,Q734,ISO 3166-1 entry,R045,Guyana,GY,,,,,,registry,,ordinary,unverified
-HK,Hong Kong,Hong Kong,Q8646,ISO 3166-1 entry,R045,Hong Kong,HK,,,,,,registry,,ordinary,unverified
-HM,Heard Island and McDonald Islands,Heard & McDonald Islands,Q131198,ISO 3166-1 entry,R045,Heard Island and McDonald Islands,HM,,,,,,registry,,expedition,expedition; experiments/expedition-regions
-HN,Honduras,Honduras,Q783,ISO 3166-1 entry,R045,Honduras,HN,,,,,,registry,,ordinary,unverified
-HR,Croatia,Croatia,Q224,ISO 3166-1 entry,R045,Croatia,HR,,,,,,registry,,ordinary,unverified
-HT,Haiti,Haiti,Q790,ISO 3166-1 entry,R045,Haiti,HT,,,,,,registry,,ordinary,unverified
-HU,Hungary,Hungary,Q28,ISO 3166-1 entry,R045,Hungary,HU,,,,,,registry,,ordinary,unverified
-ID,Indonesia,Indonesia,Q252,ISO 3166-1 entry,R045,Indonesia,ID,,,,,,registry,,ordinary,unverified
-IE,Ireland,Ireland,Q27,ISO 3166-1 entry,R045,Ireland,IE,,,,,,registry,,ordinary,unverified
-IL,Israel,Israel,Q801,ISO 3166-1 entry,R045,Israel,IL,,,,,,registry,,ordinary,unverified
-IM,Isle of Man,Isle of Man,Q9676,ISO 3166-1 entry,R045,Isle of Man,IM,,,,,,registry,,ordinary,unverified
-IN,India,India,Q668,ISO 3166-1 entry,R045,India,IN,,,,,,registry,,ordinary,unverified
-IO,British Indian Ocean Territory,British Indian Ocean Territory,Q43448,ISO 3166-1 entry,R045,none,,disputed,IO,MU,,,registry,,ordinary,unverified
-IQ,Iraq,Iraq,Q796,ISO 3166-1 entry,R045,Iraq,IQ,,,,,,registry,,ordinary,unverified
-IR,"Iran, Islamic Republic of",Iran,Q794,ISO 3166-1 entry,R045,Iran,IR,,,,,,registry,,ordinary,unverified
-IS,Iceland,Iceland,Q189,ISO 3166-1 entry,R045,Iceland,IS,,,,,,registry,,ordinary,unverified
-IT,Italy,Italy,Q38,ISO 3166-1 entry,R045,Italy,IT,,,,,,registry,,ordinary,unverified
-JE,Jersey,Jersey,Q785,ISO 3166-1 entry,R045,Jersey,JE,,,,,,registry,,ordinary,unverified
-JM,Jamaica,Jamaica,Q766,ISO 3166-1 entry,R045,Jamaica,JM,,,,,,registry,,ordinary,unverified
-JO,Jordan,Jordan,Q810,ISO 3166-1 entry,R045,Jordan,JO,,,,,,registry,,ordinary,unverified
-JP,Japan,Japan,Q17,ISO 3166-1 entry,R045,Japan,JP,,,,,,registry,,ordinary,unverified
-KE,Kenya,Kenya,Q114,ISO 3166-1 entry,R045,Kenya,KE,,,,,,registry,,ordinary,unverified
-KG,Kyrgyzstan,Kyrgyzstan,Q813,ISO 3166-1 entry,R045,Kyrgyzstan,KG,,,,,,registry,,ordinary,unverified
-KH,Cambodia,Cambodia,Q424,ISO 3166-1 entry,R045,Cambodia,KH,,,,,,registry,,ordinary,unverified
-KI,Kiribati,Kiribati,Q710,ISO 3166-1 entry,R045,Kiribati,KI,,,,,,registry,,ordinary,unverified
-KM,Comoros,Comoros,Q970,ISO 3166-1 entry,R045,Comoros,KM,,,,,,registry,,ordinary,unverified
-KN,Saint Kitts and Nevis,St. Kitts & Nevis,Q763,ISO 3166-1 entry,R045,Saint Kitts and Nevis,KN,,,,,,registry,,ordinary,unverified
-KP,"Korea, Democratic People's Republic of",North Korea,Q423,ISO 3166-1 entry,R045,none,,disputed,KP,KR,,,registry,,ordinary,unverified
-KR,"Korea, Republic of",South Korea,Q884,ISO 3166-1 entry,R045,South Korea,KR,,,,,,registry,,ordinary,unverified
-KW,Kuwait,Kuwait,Q817,ISO 3166-1 entry,R045,Kuwait,KW,,,,,,registry,,ordinary,unverified
-KY,Cayman Islands,Cayman Islands,Q5785,ISO 3166-1 entry,R045,Cayman Islands,KY,,,,,,registry,,ordinary,unverified
-KZ,Kazakhstan,Kazakhstan,Q232,ISO 3166-1 entry,R045,Kazakhstan,KZ,,,,,,registry,,ordinary,unverified
-LA,Lao People's Democratic Republic,Laos,Q819,ISO 3166-1 entry,R045,Laos,LA,,,,,,registry,,ordinary,unverified
-LB,Lebanon,Lebanon,Q822,ISO 3166-1 entry,R045,Lebanon,LB,,,,,,registry,,ordinary,unverified
-LC,Saint Lucia,St. Lucia,Q760,ISO 3166-1 entry,R045,Saint Lucia,LC,,,,,,registry,,ordinary,unverified
-LI,Liechtenstein,Liechtenstein,Q347,ISO 3166-1 entry,R045,Liechtenstein,LI,,,,,,registry,,ordinary,unverified
-LK,Sri Lanka,Sri Lanka,Q854,ISO 3166-1 entry,R045,Sri Lanka,LK,,,,,,registry,,ordinary,unverified
-LR,Liberia,Liberia,Q1014,ISO 3166-1 entry,R045,Liberia,LR,,,,,,registry,,ordinary,unverified
-LS,Lesotho,Lesotho,Q1013,ISO 3166-1 entry,R045,Lesotho,LS,,,,,,registry,,ordinary,unverified
-LT,Lithuania,Lithuania,Q37,ISO 3166-1 entry,R045,Lithuania,LT,,,,,,registry,,ordinary,unverified
-LU,Luxembourg,Luxembourg,Q32,ISO 3166-1 entry,R045,Luxembourg,LU,,,,,,registry,,ordinary,unverified
-LV,Latvia,Latvia,Q211,ISO 3166-1 entry,R045,Latvia,LV,,,,,,registry,,ordinary,unverified
-LY,Libya,Libya,Q1016,ISO 3166-1 entry,R045,Libya,LY,,,,,,registry,,ordinary,unverified
-MA,Morocco,Morocco,Q1028,ISO 3166-1 entry,R045,Morocco,MA,,,,,,registry,,ordinary,unverified
-MC,Monaco,Monaco,Q235,ISO 3166-1 entry,R045,Monaco,MC,,,,,,registry,,ordinary,unverified
-MD,"Moldova, Republic of",Moldova,Q217,ISO 3166-1 entry,R045,Moldova,MD,,,,,,registry,,ordinary,unverified
-ME,Montenegro,Montenegro,Q236,ISO 3166-1 entry,R045,Montenegro,ME,,,,,,registry,,ordinary,unverified
-MF,Saint Martin (French part),St. Martin,Q126125,ISO 3166-1 entry,R045,Saint Martin (French part),MF,,,,,,registry,,ordinary,unverified
-MG,Madagascar,Madagascar,Q1019,ISO 3166-1 entry,R045,Madagascar,MG,,,,,,registry,,ordinary,unverified
-MH,Marshall Islands,Marshall Islands,Q709,ISO 3166-1 entry,R045,Marshall Islands,MH,,,,,,registry,,ordinary,unverified
-MK,North Macedonia,North Macedonia,Q221,ISO 3166-1 entry,R045,North Macedonia,MK,,,,,,registry,,ordinary,unverified
-ML,Mali,Mali,Q912,ISO 3166-1 entry,R045,Mali,ML,,,,,,registry,,ordinary,unverified
-MM,Myanmar,Myanmar,Q836,ISO 3166-1 entry,R045,Myanmar,MM,,,,,,registry,,ordinary,unverified
-MN,Mongolia,Mongolia,Q711,ISO 3166-1 entry,R045,Mongolia,MN,,,,,,registry,,ordinary,unverified
-MO,Macao,Macao,Q14773,ISO 3166-1 entry,R045,Macao,MO,,,,,,registry,,ordinary,unverified
-MP,Northern Mariana Islands,Northern Mariana Islands,Q16644,ISO 3166-1 entry,R045,Northern Mariana Islands,MP,,,,,,registry,,ordinary,unverified
-MQ,Martinique,Martinique,Q17054,ISO 3166-1 entry,R045,Martinique,MQ,,,,,,registry,,ordinary,unverified
-MR,Mauritania,Mauritania,Q1025,ISO 3166-1 entry,R045,Mauritania,MR,,,,,,registry,,ordinary,unverified
-MS,Montserrat,Montserrat,Q13353,ISO 3166-1 entry,R045,Montserrat,MS,,,,,,registry,,ordinary,unverified
-MT,Malta,Malta,Q233,ISO 3166-1 entry,R045,Malta,MT,,,,,,registry,,ordinary,unverified
-MU,Mauritius,Mauritius,Q1027,ISO 3166-1 entry,R045,Mauritius,MU,,,,,,registry,,ordinary,unverified
-MV,Maldives,Maldives,Q826,ISO 3166-1 entry,R045,Maldives,MV,,,,,,registry,,ordinary,unverified
-MW,Malawi,Malawi,Q1020,ISO 3166-1 entry,R045,Malawi,MW,,,,,,registry,,ordinary,unverified
-MX,Mexico,Mexico,Q96,ISO 3166-1 entry,R045,Mexico,MX,,,,,,registry,,ordinary,unverified
-MY,Malaysia,Malaysia,Q833,ISO 3166-1 entry,R045,Malaysia,MY,,,,,,registry,,ordinary,unverified
-MZ,Mozambique,Mozambique,Q1029,ISO 3166-1 entry,R045,Mozambique,MZ,,,,,,registry,,ordinary,unverified
-NA,Namibia,Namibia,Q1030,ISO 3166-1 entry,R045,Namibia,NA,,,,,,registry,,ordinary,unverified
-NC,New Caledonia,New Caledonia,Q33788,ISO 3166-1 entry,R045,New Caledonia,NC,,,,,,registry,,ordinary,unverified
-NE,Niger,Niger,Q1032,ISO 3166-1 entry,R045,Niger,NE,,,,,,registry,,ordinary,unverified
-NF,Norfolk Island,Norfolk Island,Q31057,ISO 3166-1 entry,R045,Norfolk Island,NF,,,,,,registry,,ordinary,unverified
-NG,Nigeria,Nigeria,Q1033,ISO 3166-1 entry,R045,Nigeria,NG,,,,,,registry,,ordinary,unverified
-NI,Nicaragua,Nicaragua,Q811,ISO 3166-1 entry,R045,Nicaragua,NI,,,,,,registry,,ordinary,unverified
-NL,Netherlands,Netherlands,Q55,ISO 3166-1 entry,R045,Netherlands,NL,,,,,,registry,,ordinary,unverified
-NO,Norway,Norway,Q20,ISO 3166-1 entry,R045,Norway,NO,,,,,,registry,,ordinary,unverified
-NP,Nepal,Nepal,Q837,ISO 3166-1 entry,R045,Nepal,NP,,,,,,registry,,ordinary,unverified
-NR,Nauru,Nauru,Q697,ISO 3166-1 entry,R045,Nauru,NR,,,,,,registry,,ordinary,unverified
-NU,Niue,Niue,Q34020,ISO 3166-1 entry,R045,Niue,NU,,,,,,registry,,ordinary,unverified
-NZ,New Zealand,New Zealand,Q664,ISO 3166-1 entry,R045,New Zealand,NZ,,,,,,registry,,ordinary,unverified
-OM,Oman,Oman,Q842,ISO 3166-1 entry,R045,Oman,OM,,,,,,registry,,ordinary,unverified
-PA,Panama,Panama,Q804,ISO 3166-1 entry,R045,Panama,PA,,,,,,registry,,ordinary,unverified
-PE,Peru,Peru,Q419,ISO 3166-1 entry,R045,Peru,PE,,,,,,registry,,ordinary,unverified
-PF,French Polynesia,French Polynesia,Q30971,ISO 3166-1 entry,R045,French Polynesia,PF,,,,,,registry,,ordinary,unverified
-PG,Papua New Guinea,Papua New Guinea,Q691,ISO 3166-1 entry,R045,Papua New Guinea,PG,,,,,,registry,,ordinary,unverified
-PH,Philippines,Philippines,Q928,ISO 3166-1 entry,R045,Philippines,PH,,,,,,registry,,ordinary,unverified
-PK,Pakistan,Pakistan,Q843,ISO 3166-1 entry,R045,Pakistan,PK,,,,,,registry,,ordinary,unverified
-PL,Poland,Poland,Q36,ISO 3166-1 entry,R045,Poland,PL,,,,,,registry,,ordinary,unverified
-PM,Saint Pierre and Miquelon,St. Pierre & Miquelon,Q34617,ISO 3166-1 entry,R045,Saint Pierre and Miquelon,PM,,,,,,registry,,ordinary,unverified
-PN,Pitcairn,Pitcairn Islands,Q35672,ISO 3166-1 entry,R045,Pitcairn,PN,,,,,,registry,,ordinary,ordinary: residents; experiments/expedition-regions
-PR,Puerto Rico,Puerto Rico,Q1183,ISO 3166-1 entry,R045,Puerto Rico,PR,,,,,,registry,,ordinary,unverified
-PS,"Palestine, State of",West Bank,Q219060,ISO 3166-1 entry,R045,"Palestine, State of",PS,,,,,,registry,,ordinary,unverified
-PT,Portugal,Portugal,Q45,ISO 3166-1 entry,R045,Portugal,PT,,,,,,registry,,ordinary,unverified
-PW,Palau,Palau,Q695,ISO 3166-1 entry,R045,Palau,PW,,,,,,registry,,ordinary,unverified
-PY,Paraguay,Paraguay,Q733,ISO 3166-1 entry,R045,Paraguay,PY,,,,,,registry,,ordinary,unverified
-QA,Qatar,Qatar,Q846,ISO 3166-1 entry,R045,Qatar,QA,,,,,,registry,,ordinary,unverified
-RE,Réunion,Réunion,Q17070,ISO 3166-1 entry,R045,Réunion,RE,,,,,,registry,,ordinary,unverified
-RO,Romania,Romania,Q218,ISO 3166-1 entry,R045,Romania,RO,,,,,,registry,,ordinary,unverified
-RS,Serbia,Serbia,Q403,ISO 3166-1 entry,R045,Serbia,RS,,,,,,registry,,ordinary,unverified
-RU,Russian Federation,Russia,Q159,ISO 3166-1 entry,R045,Russian Federation,RU,,,,,,registry,,ordinary,unverified
-RW,Rwanda,Rwanda,Q1037,ISO 3166-1 entry,R045,Rwanda,RW,,,,,,registry,,ordinary,unverified
-SA,Saudi Arabia,Saudi Arabia,Q851,ISO 3166-1 entry,R045,Saudi Arabia,SA,,,,,,registry,,ordinary,unverified
-SB,Solomon Islands,Solomon Islands,Q685,ISO 3166-1 entry,R045,Solomon Islands,SB,,,,,,registry,,ordinary,unverified
-SC,Seychelles,Seychelles,Q1042,ISO 3166-1 entry,R045,Seychelles,SC,,,,,,registry,,ordinary,unverified
-SD,Sudan,Sudan,Q1049,ISO 3166-1 entry,R045,Sudan,SD,,,,,,registry,,ordinary,unverified
-SE,Sweden,Sweden,Q34,ISO 3166-1 entry,R045,Sweden,SE,,,,,,registry,,ordinary,unverified
-SG,Singapore,Singapore,Q334,ISO 3166-1 entry,R045,Singapore,SG,,,,,,registry,,ordinary,unverified
-SI,Slovenia,Slovenia,Q215,ISO 3166-1 entry,R045,Slovenia,SI,,,,,,registry,,ordinary,unverified
-SJ,Svalbard and Jan Mayen,Svalbard & Jan Mayen,Q25231,ISO 3166-1 entry,R045,Svalbard and Jan Mayen,SJ,,,,,,registry,,ordinary,unverified
-SK,Slovakia,Slovakia,Q214,ISO 3166-1 entry,R045,Slovakia,SK,,,,,,registry,,ordinary,unverified
-SL,Sierra Leone,Sierra Leone,Q1044,ISO 3166-1 entry,R045,Sierra Leone,SL,,,,,,registry,,ordinary,unverified
-SM,San Marino,San Marino,Q238,ISO 3166-1 entry,R045,San Marino,SM,,,,,,registry,,ordinary,unverified
-SN,Senegal,Senegal,Q1041,ISO 3166-1 entry,R045,Senegal,SN,,,,,,registry,,ordinary,unverified
-SO,Somalia,Somalia,Q1045,ISO 3166-1 entry,R045,Somalia,SO,,,,,,registry,,ordinary,unverified
-SR,Suriname,Suriname,Q730,ISO 3166-1 entry,R045,Suriname,SR,,,,,,registry,,ordinary,unverified
-SS,South Sudan,South Sudan,Q958,ISO 3166-1 entry,R045,South Sudan,SS,,,,,,registry,,ordinary,unverified
-ST,Sao Tome and Principe,São Tomé & Príncipe,Q1039,ISO 3166-1 entry,R045,Sao Tome and Principe,ST,,,,,,registry,,ordinary,unverified
-SV,El Salvador,El Salvador,Q792,ISO 3166-1 entry,R045,El Salvador,SV,,,,,,registry,,ordinary,unverified
-SX,Sint Maarten (Dutch part),Sint Maarten,Q26273,ISO 3166-1 entry,R045,Sint Maarten (Dutch part),SX,,,,,,registry,,ordinary,unverified
-SY,Syrian Arab Republic,Syria,Q858,ISO 3166-1 entry,R045,Syria,SY,,,,,,registry,,ordinary,unverified
-SZ,Eswatini,Eswatini,Q1050,ISO 3166-1 entry,R045,Eswatini,SZ,,,,,,registry,,ordinary,unverified
-TC,Turks and Caicos Islands,Turks & Caicos Islands,Q18221,ISO 3166-1 entry,R045,Turks and Caicos Islands,TC,,,,,,registry,,ordinary,unverified
-TD,Chad,Chad,Q657,ISO 3166-1 entry,R045,Chad,TD,,,,,,registry,,ordinary,unverified
-TF,French Southern Territories,French Southern Territories,Q129003,ISO 3166-1 entry,R045,French Southern Territories,TF,,,,,,registry,,expedition,expedition; experiments/expedition-regions
-TG,Togo,Togo,Q945,ISO 3166-1 entry,R045,Togo,TG,,,,,,registry,,ordinary,unverified
-TH,Thailand,Thailand,Q869,ISO 3166-1 entry,R045,Thailand,TH,,,,,,registry,,ordinary,unverified
-TJ,Tajikistan,Tajikistan,Q863,ISO 3166-1 entry,R045,Tajikistan,TJ,,,,,,registry,,ordinary,unverified
-TK,Tokelau,Tokelau,Q36823,ISO 3166-1 entry,R045,Tokelau,TK,,,,,,registry,,ordinary,unverified
-TL,Timor-Leste,Timor-Leste,Q574,ISO 3166-1 entry,R045,Timor-Leste,TL,,,,,,registry,,ordinary,unverified
-TM,Turkmenistan,Turkmenistan,Q874,ISO 3166-1 entry,R045,Turkmenistan,TM,,,,,,registry,,ordinary,unverified
-TN,Tunisia,Tunisia,Q948,ISO 3166-1 entry,R045,Tunisia,TN,,,,,,registry,,ordinary,unverified
-TO,Tonga,Tonga,Q678,ISO 3166-1 entry,R045,Tonga,TO,,,,,,registry,,ordinary,unverified
-TR,Türkiye,Türkiye,Q43,ISO 3166-1 entry,R045,Türkiye,TR,,,,,,registry,,ordinary,unverified
-TT,Trinidad and Tobago,Trinidad & Tobago,Q754,ISO 3166-1 entry,R045,Trinidad and Tobago,TT,,,,,,registry,,ordinary,unverified
-TV,Tuvalu,Tuvalu,Q672,ISO 3166-1 entry,R045,Tuvalu,TV,,,,,,registry,,ordinary,unverified
-TW,"Taiwan, Province of China",Taiwan,Q865,ISO 3166-1 entry,R045,none,,disputed,TW,CN,,,registry,,ordinary,unverified
-TZ,"Tanzania, United Republic of",Tanzania,Q924,ISO 3166-1 entry,R045,Tanzania,TZ,,,,,,registry,,ordinary,unverified
-UA,Ukraine,Ukraine,Q212,ISO 3166-1 entry,R045,Ukraine,UA,,,,,,registry,,ordinary,unverified
-UG,Uganda,Uganda,Q1036,ISO 3166-1 entry,R045,Uganda,UG,,,,,,registry,,ordinary,unverified
-UM,United States Minor Outlying Islands,U.S. Outlying Islands,Q16645,ISO 3166-1 entry,R045,United States Minor Outlying Islands,UM,,,,,,registry,,expedition,expedition; experiments/expedition-regions
-US,United States,United States,Q30,ISO 3166-1 entry,R045,United States,US,,,,,,registry,,ordinary,unverified
-UY,Uruguay,Uruguay,Q77,ISO 3166-1 entry,R045,Uruguay,UY,,,,,,registry,,ordinary,unverified
-UZ,Uzbekistan,Uzbekistan,Q265,ISO 3166-1 entry,R045,Uzbekistan,UZ,,,,,,registry,,ordinary,unverified
-VA,Holy See (Vatican City State),Vatican City,Q237,ISO 3166-1 entry,R045,Holy See (Vatican City State),VA,,,,,,registry,,ordinary,ordinary: residents; experiments/expedition-regions
-VC,Saint Vincent and the Grenadines,St. Vincent & Grenadines,Q757,ISO 3166-1 entry,R045,Saint Vincent and the Grenadines,VC,,,,,,registry,,ordinary,unverified
-VE,"Venezuela, Bolivarian Republic of",Venezuela,Q717,ISO 3166-1 entry,R045,Venezuela,VE,,,,,,registry,,ordinary,unverified
-VG,"Virgin Islands, British",British Virgin Islands,Q25305,ISO 3166-1 entry,R045,"Virgin Islands, British",VG,,,,,,registry,,ordinary,unverified
-VI,"Virgin Islands, U.S.",U.S. Virgin Islands,Q11703,ISO 3166-1 entry,R045,"Virgin Islands, U.S.",VI,,,,,,registry,,ordinary,unverified
-VN,Viet Nam,Vietnam,Q881,ISO 3166-1 entry,R045,Vietnam,VN,,,,,,registry,,ordinary,unverified
-VU,Vanuatu,Vanuatu,Q686,ISO 3166-1 entry,R045,Vanuatu,VU,,,,,,registry,,ordinary,unverified
-WF,Wallis and Futuna,Wallis & Futuna,Q35555,ISO 3166-1 entry,R045,Wallis and Futuna,WF,,,,,,registry,,ordinary,unverified
-WS,Samoa,Samoa,Q683,ISO 3166-1 entry,R045,Samoa,WS,,,,,,registry,,ordinary,unverified
-YE,Yemen,Yemen,Q805,ISO 3166-1 entry,R045,Yemen,YE,,,,,,registry,,ordinary,unverified
-YT,Mayotte,Mayotte,Q17063,ISO 3166-1 entry,R045,none,,disputed,YT,KM,,,registry,,ordinary,unverified
-ZA,South Africa,South Africa,Q258,ISO 3166-1 entry,R045,South Africa,ZA,,,,,,registry,,ordinary,unverified
-ZM,Zambia,Zambia,Q953,ISO 3166-1 entry,R045,Zambia,ZM,,,,,,registry,,ordinary,unverified
-ZW,Zimbabwe,Zimbabwe,Q954,ISO 3166-1 entry,R045,Zimbabwe,ZW,,,,,,registry,,ordinary,unverified
-area/abkhazia,Abkhazia,Abkhazia,Q23334,residents,R051,none,,disputed,abkhazia,GE,,,secondary,,ordinary,unverified
-area/abu-musa,Abu Musa,Abu Musa,Q167217,residents,R051,none,,disputed,IR,AE,,,secondary,,ordinary,unverified
-area/abyei,Abyei Area,Abyei,Q336494,residents,R052,none,,own_regime,,SD SS,,,secondary,,ordinary,unverified
-area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,Akrotiri and Dhekelia,Q9206745,residents,R051,none,,disputed,GB,CY,,,secondary,,ordinary,unverified
-area/aksai-chin,Aksai Chin,Aksai Chin,Q230830,residents,R051,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
-area/al-fashaga,Al-Fashaga district,Al-Fashaga,Q60488966,residents,R051,none,,disputed,SD,ET,,,secondary,,ordinary,unverified
-area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave","1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",,residents,R051,none,,disputed,IL,PS,,,secondary,,ordinary,unverified
-area/arunachal-pradesh,Arunachal Pradesh,Arunachal Pradesh,Q1162,residents,R051,none,,disputed,IN,CN,,,secondary,,ordinary,unverified
-area/azad-kashmir,Azad Jammu and Kashmir,Azad Kashmir,Q200130,residents,R051,none,,disputed,PK,IN,,,secondary,,ordinary,unverified
-area/baikonur,Baikonur Cosmodrome and city,Baikonur,Q165413,leased area held by the lessee,R053,Kazakhstan,KZ,,,,RU,2050,secondary,,ordinary,unverified
-area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),Belize south of the Sibun River,,residents,R051,none,,disputed,BZ,GT,,,secondary,,ordinary,unverified
-area/bir-tawil,Bir Tawil,Bir Tawil,Q620634,unclaimed land,R058,none,,unclaimed,,,,,secondary,,ordinary,unverified
-area/ceuta,Ceuta,Ceuta,Q5823,residents,R051,none,,disputed,ES,MA,,,secondary,,ordinary,unverified
-area/crimea,Crimea and Sevastopol,Crimea,Q7835,residents,R051,none,,disputed,RU,UA,,,secondary,,ordinary,unverified
-area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,UN Buffer Zone in Cyprus,Q116970,residents,R052,none,,own_regime,,CY,,,secondary,,ordinary,unverified
-area/demchok,Demchok (held by India),Demchok (held by India),Q1057797,residents,R051,none,,disputed,IN,CN,,,secondary,,ordinary,unverified
-area/demchok-china,Demchok (held by China),Demchok (held by China),Q1270766,residents,R051,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
-area/east-jerusalem,East Jerusalem,East Jerusalem,Q212938,residents,R051,none,,disputed,IL,PS,,,secondary,,ordinary,unverified
-area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),Guayana Esequiba,Q816253,residents,R051,none,,disputed,GY,VE,,,secondary,,ordinary,unverified
-area/fourteen-mile-area,14-Mile Area,14-Mile Area,,residents,R051,none,,disputed,SS,SD,,,secondary,,ordinary,unverified
-area/gilgit-baltistan,Gilgit-Baltistan,Gilgit-Baltistan,Q200697,residents,R051,none,,disputed,PK,IN,,,secondary,,ordinary,unverified
-area/golan-heights,Golan Heights,Golan Heights,Q83210,residents,R051,none,,disputed,IL,SY,,,secondary,,ordinary,unverified
-area/gornja-siga,Gornja Siga and other west-bank pockets,Gornja Siga,Q102285156,unclaimed land,R058,none,,unclaimed,,,,,secondary,,ordinary,unverified
-area/guantanamo-bay,Guantanamo Bay Naval Base,Guantanamo Bay Naval Base,Q762570,leased area held by the lessee,R053,Cuba,CU,,,,US,no fixed end,secondary,,ordinary,unverified
-area/halaib-triangle,Hala'ib Triangle,Halaib Triangle,Q796684,residents,R051,none,,disputed,EG,SD,,,secondary,,ordinary,unverified
-area/hatay,Hatay Province,Hatay Province,Q83274,residents,R051,none,,disputed,TR,SY,,,secondary,,ordinary,unverified
-area/ilemi-triangle,Ilemi Triangle,Ilemi Triangle,Q973527,residents,R051,none,,disputed,KE,SS,,,secondary,,ordinary,unverified
-area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),Jammu and Kashmir and Ladakh (Indian-administered),,residents,R051,none,,disputed,IN,PK,,,secondary,,ordinary,unverified
-area/ivangorod,Ivangorod and the land east of the Narva,Ivangorod,Q15256,residents,R051,none,,disputed,RU,EE,,,secondary,,ordinary,unverified
-area/junagadh,Junagadh and Manavadar,Junagadh and Manavadar,Q19807103,residents,R051,none,,disputed,IN,PK,,,secondary,,ordinary,unverified
-area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,residents,R051,none,,disputed,SD,SS,,,secondary,,ordinary,unverified
-area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",Kalapani territory,Q6350651,residents,R051,none,,disputed,IN,NP,,,secondary,,ordinary,unverified
-area/karki,Karki (Tigranashen),Karki,Q201557,residents,R051,none,,disputed,AM,AZ,,,secondary,,ordinary,unverified
-area/koalou,Koalou (Kourou) neutral zone,Koalou,,residents,R052,none,,own_regime,,BF BJ,,,secondary,,ordinary,unverified
-area/korean-dmz,Korean Demilitarized Zone,Korean Demilitarized Zone,Q331990,residents,R052,none,,own_regime,,KP KR,,,secondary,,ordinary,unverified
-area/kosovo,Kosovo,Kosovo,Q1246,residents,R051,none,,disputed,XK,RS,,,secondary,,ordinary,unverified
-area/kuril-islands,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",South Kuril Islands,Q80389,residents,R051,none,,disputed,RU,JP,,,secondary,,ordinary,unverified
-area/kwajalein-leased-islands,Kwajalein Atoll: islands leased to the United States,Kwajalein Atoll (islands leased to the United States),,leased area held by the lessee,R053,Marshall Islands,MH,,,,US,2066,secondary,,ordinary,unverified
-area/melilla,Melilla,Melilla,Q5831,residents,R051,none,,disputed,ES,MA,,,secondary,,ordinary,unverified
-area/migingo,Migingo Island and nearby Lake Victoria islets,Migingo Island,Q1568935,residents,R051,none,,several_holders,,KE UG,,,secondary,,ordinary,unverified
-area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca","Moldovan-controlled Dubăsari villages, Varnița and Copanca",,residents,R051,none,,disputed,MD,transnistria,,,secondary,,ordinary,unverified
-area/northern-cyprus,Turkish Republic of Northern Cyprus,Northern Cyprus,Q23681,residents,R051,none,,disputed,northern-cyprus,CY,,,secondary,,ordinary,unverified
-area/paracel-islands,Paracel Islands,Paracel Islands,Q274388,residents,R051,none,,disputed,CN,TW VN,,,secondary,,ordinary,unverified
-area/petserimaa,Pechory district (Petserimaa),Pechory,Q2534084,residents,R051,none,,disputed,RU,EE,,,secondary,,ordinary,unverified
-area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,Q1819167,large uninhabited claim,R069,none,,disputed,CN,IN,,,secondary,,ordinary,unverified
-area/somaliland,Somaliland,Somaliland,Q34754,residents,R051,none,,disputed,somaliland,SO,,,secondary,,ordinary,unverified
-area/sool-sanaag-cayn,"Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",North Eastern State of Somalia,Q2621587,residents,R051,none,,disputed,SO,somaliland,,,secondary,,ordinary,unverified
-area/south-ossetia,South Ossetia,South Ossetia,Q23427,residents,R051,none,,disputed,south-ossetia,GE,,,secondary,,ordinary,unverified
-area/spratly-philippines,Spratly Islands held by the Philippines,Spratly Islands (held by the Philippines),,residents,R051,none,,disputed,PH,CN MY TW VN,,,secondary,,ordinary,unverified
-area/spratly-vietnam,Spratly Islands held by Vietnam,Spratly Islands (held by Vietnam),,residents,R051,none,,disputed,VN,CN MY PH TW,,,secondary,,ordinary,unverified
-area/tigri,New River Triangle (Tigri),Tigri Area,Q5671580,residents,R051,none,,disputed,GY,SR,,,secondary,,ordinary,unverified
-area/transnistria,Transnistria (including Bender),Transnistria,Q907112,residents,R051,none,,disputed,transnistria,MD,,,secondary,,ordinary,unverified
-area/tunbs,Greater and Lesser Tunb,Greater and Lesser Tunbs,Q1475754,residents,R051,none,,disputed,IR,AE,,,secondary,,ordinary,unverified
-area/undof-zone,UNDOF area of separation,UNDOF Zone,,residents,R052,none,,own_regime,,IL SY,,,secondary,,ordinary,unverified
-area/western-sahara-moroccan-controlled,Western Sahara west of the berm,Western Sahara west of the berm,,residents,R051,none,,disputed,MA,EH,,,secondary,,ordinary,unverified
-rule/az-karabakh-east-zangezur,Nagorno-Karabakh and the seven districts around it,Nagorno-Karabakh,Q44302,entry rule,R056,Azerbaijan,AZ,,,,,,cited_secondary,,ordinary,unverified
-rule/bd-saint-martins-island,St. Martin's Island,St. Martin's Island,Q254495,entry rule,R056,Bangladesh,BD,,,,,,cited_secondary,,ordinary,unverified
-rule/cl-rapa-nui,Rapa Nui (Easter Island),Easter Island,Q115116609,entry rule,R056,Chile,CL,,,,,,cited_secondary,,ordinary,unverified
-rule/cn-hainan,Hainan Province,Hainan,Q42200,entry rule,R056,China,CN,,,,,,cited_secondary,,ordinary,unverified
-rule/cn-tibet,Tibet Autonomous Region,Tibet Autonomous Region,Q17269,entry rule,R056,China,CN,,,,,,cited_secondary,,ordinary,unverified
-rule/co-san-andres,"Archipelago of San Andrés, Providencia and Santa Catalina",San Andrés and Providencia,Q26855,entry rule,R056,Colombia,CO,,,,,,cited_secondary,,ordinary,unverified
-rule/ec-galapagos,Galápagos Province,Galápagos Islands,Q475038,entry rule,R056,Ecuador,EC,,,,,,cited_secondary,,ordinary,unverified
-rule/er-maekel,"Maekel (Central Region, with Asmara)",Central Region (Eritrea),Q27710,entry rule,R056,Eritrea,ER,,,,,,cited_secondary,,ordinary,unverified
-rule/fm-chuuk,Chuuk,Chuuk,Q221684,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
-rule/fm-kosrae,Kosrae,Kosrae,Q459848,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
-rule/fm-pohnpei,Pohnpei,Pohnpei,Q7771127,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
-rule/fm-yap,Yap,Yap,Q11342951,entry rule,R056,"Micronesia, Federated States of",FM,,,,,,cited_secondary,,ordinary,unverified
-rule/gr-mount-athos,Mount Athos,Mount Athos,Q780149,entry rule,R056,Greece,GR,,,,,,cited_secondary,,ordinary,unverified
-rule/in-lakshadweep,Lakshadweep,Lakshadweep,Q26927,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
-rule/in-manipur,Manipur,Manipur,Q1193,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
-rule/in-mizoram,Mizoram,Mizoram,Q1502,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
-rule/in-nagaland,Nagaland,Nagaland,Q1599,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
-rule/in-sikkim,Sikkim,Sikkim,Q1505,entry rule,R056,India,IN,,,,,,cited_secondary,,ordinary,unverified
-rule/iq-kurdistan,Kurdistan Region of Iraq,Kurdistan Region,Q205047,entry rule,R056,Iraq,IQ,,,,,,cited_secondary,,ordinary,unverified
-rule/ir-kharg,Kharg Island,Kharg Island,Q913355,entry rule,R056,Iran,IR,,,,,,cited_secondary,,ordinary,unverified
-rule/it-gorgona,Gorgona,Gorgona,Q19347,entry rule,R056,Italy,IT,,,,,,cited_secondary,,ordinary,unverified
-rule/kp-pyongyang,Pyongyang,Pyongyang,Q18808,entry rule,R056,none,,disputed,KP,KR,,,cited_secondary,,ordinary,unverified
-rule/kp-rason,Rason,Rason,Q221734,entry rule,R056,none,,disputed,KP,KR,,,cited_secondary,,ordinary,unverified
-rule/kr-jeju,Jeju Province,Jeju Island,Q41164,entry rule,R056,South Korea,KR,,,,,,cited_secondary,,ordinary,unverified
-rule/my-labuan,Labuan,Labuan,Q214504,entry rule,R056,Malaysia,MY,,,,,,cited_secondary,,ordinary,unverified
-rule/my-sabah,Sabah,Sabah,Q179029,entry rule,R056,none,,disputed,MY,PH,,,cited_secondary,,ordinary,unverified
-rule/my-sarawak,Sarawak,Sarawak,Q170462,entry rule,R056,Malaysia,MY,,,,,,cited_secondary,,ordinary,unverified
-rule/ps-gaza,Gaza Strip,Gaza Strip,Q39760,entry rule,R056,"Palestine, State of",PS,,,,,,cited_secondary,,ordinary,unverified
-rule/ru-chukotka,Chukotka Autonomous Okrug,Chukotka,Q7984,entry rule,R056,Russian Federation,RU,,,,,,cited_secondary,,ordinary,unverified
-rule/sd-red-sea,Red Sea State,Red Sea State,Q310120,entry rule,R056,Sudan,SD,,,,,,cited_secondary,,ordinary,unverified
-rule/sh-ascension,Ascension Island,Ascension Island,Q46197,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,ordinary: scheduled transport; experiments/expedition-regions
-rule/sh-saint-helena,Saint Helena,Saint Helena,Q34497,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,unverified
-rule/sh-tristan-da-cunha,Tristan da Cunha,Tristan da Cunha,Q220982,entry rule,R056,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,,,cited_secondary,,ordinary,ordinary: residents; experiments/expedition-regions
-rule/so-puntland,Puntland,Puntland,Q485112,entry rule,R056,Somalia,SO,,,,,,cited_secondary,,ordinary,unverified
-rule/td-ndjamena,N'Djamena,N'Djamena,Q3659,entry rule,R056,Chad,TD,,,,,,cited_secondary,,ordinary,unverified
-rule/tg-savanes,Savanes Region,Savanes Region,Q279945,entry rule,R056,Togo,TG,,,,,,cited_secondary,,ordinary,unverified
-rule/tj-gbao,Gorno-Badakhshan Autonomous Oblast (GBAO),Gorno-Badakhshan,Q207319,entry rule,R056,Tajikistan,TJ,,,,,,cited_secondary,,ordinary,unverified
-rule/tm-dashoguz,Daşoguz Region,Daşoguz Region,Q487393,entry rule,R056,Turkmenistan,TM,,,,,,cited_secondary,,ordinary,unverified
-rule/tz-zanzibar,Zanzibar,Zanzibar,Q1774,entry rule,R056,Tanzania,TZ,,,,,,cited_secondary,,ordinary,unverified
-rule/vn-phu-quoc,Phu Quoc Island,Phú Quốc,Q146695,entry rule,R056,Vietnam,VN,,,,,,cited_secondary,,ordinary,unverified
+region_id,name,common_name,wikidata_id,basis,rule,country,country_code,no_country_basis,controller,claimants,evidence,open,access,access_evidence
+AD,Andorra,Andorra,Q228,ISO 3166-1 entry,R045,Andorra,AD,,,,registry,,ordinary,unverified
+AE,United Arab Emirates,United Arab Emirates,Q878,ISO 3166-1 entry,R045,United Arab Emirates,AE,,,,registry,,ordinary,unverified
+AF,Afghanistan,Afghanistan,Q889,ISO 3166-1 entry,R045,Afghanistan,AF,,,,registry,,ordinary,unverified
+AG,Antigua and Barbuda,Antigua & Barbuda,Q316390,ISO 3166-1 entry,R045,Antigua and Barbuda,AG,,,,registry,,ordinary,unverified
+AI,Anguilla,Anguilla,Q25228,ISO 3166-1 entry,R045,Anguilla,AI,,,,registry,,ordinary,unverified
+AL,Albania,Albania,Q222,ISO 3166-1 entry,R045,Albania,AL,,,,registry,,ordinary,unverified
+AM,Armenia,Armenia,Q399,ISO 3166-1 entry,R045,Armenia,AM,,,,registry,,ordinary,unverified
+AO,Angola,Angola,Q916,ISO 3166-1 entry,R045,Angola,AO,,,,registry,,ordinary,unverified
+AQ,Antarctica,Antarctica,Q51,ISO 3166-1 entry,R045,Antarctica,AQ,,,,registry,,expedition,expedition (sold expedition landings); experiments/expedition-regions
+AR,Argentina,Argentina,Q414,ISO 3166-1 entry,R045,Argentina,AR,,,,registry,,ordinary,unverified
+AS,American Samoa,American Samoa,Q16641,ISO 3166-1 entry,R045,American Samoa,AS,,,,registry,,ordinary,unverified
+AT,Austria,Austria,Q40,ISO 3166-1 entry,R045,Austria,AT,,,,registry,,ordinary,unverified
+AU,Australia,Australia,Q408,ISO 3166-1 entry,R045,Australia,AU,,,,registry,,ordinary,unverified
+AW,Aruba,Aruba,Q21203,ISO 3166-1 entry,R045,Aruba,AW,,,,registry,,ordinary,unverified
+AX,Åland Islands,Åland Islands,Q5689,ISO 3166-1 entry,R045,Åland Islands,AX,,,,registry,,ordinary,unverified
+AZ,Azerbaijan,Azerbaijan,Q227,ISO 3166-1 entry,R045,Azerbaijan,AZ,,,,registry,,ordinary,unverified
+BA,Bosnia and Herzegovina,Bosnia & Herzegovina,Q11198,ISO 3166-1 entry,R045,Bosnia and Herzegovina,BA,,,,registry,,ordinary,unverified
+BB,Barbados,Barbados,Q244,ISO 3166-1 entry,R045,Barbados,BB,,,,registry,,ordinary,unverified
+BD,Bangladesh,Bangladesh,Q902,ISO 3166-1 entry,R045,Bangladesh,BD,,,,registry,,ordinary,unverified
+BE,Belgium,Belgium,Q31,ISO 3166-1 entry,R045,Belgium,BE,,,,registry,,ordinary,unverified
+BF,Burkina Faso,Burkina Faso,Q965,ISO 3166-1 entry,R045,Burkina Faso,BF,,,,registry,,ordinary,unverified
+BG,Bulgaria,Bulgaria,Q219,ISO 3166-1 entry,R045,Bulgaria,BG,,,,registry,,ordinary,unverified
+BH,Bahrain,Bahrain,Q398,ISO 3166-1 entry,R045,Bahrain,BH,,,,registry,,ordinary,unverified
+BI,Burundi,Burundi,Q967,ISO 3166-1 entry,R045,Burundi,BI,,,,registry,,ordinary,unverified
+BJ,Benin,Benin,Q962,ISO 3166-1 entry,R045,Benin,BJ,,,,registry,,ordinary,unverified
+BL,Saint Barthélemy,St. Barthélemy,Q25362,ISO 3166-1 entry,R045,Saint Barthélemy,BL,,,,registry,,ordinary,unverified
+BM,Bermuda,Bermuda,Q23635,ISO 3166-1 entry,R045,Bermuda,BM,,,,registry,,ordinary,unverified
+BN,Brunei Darussalam,Brunei,Q921,ISO 3166-1 entry,R045,Brunei Darussalam,BN,,,,registry,,ordinary,unverified
+BO,"Bolivia, Plurinational State of",Bolivia,Q750,ISO 3166-1 entry,R045,Bolivia,BO,,,,registry,,ordinary,unverified
+BQ,"Bonaire, Sint Eustatius and Saba",Caribbean Netherlands,Q27561,ISO 3166-1 entry,R045,"Bonaire, Sint Eustatius and Saba",BQ,,,,registry,,ordinary,unverified
+BR,Brazil,Brazil,Q155,ISO 3166-1 entry,R045,Brazil,BR,,,,registry,,ordinary,unverified
+BS,Bahamas,Bahamas,Q778,ISO 3166-1 entry,R045,Bahamas,BS,,,,registry,,ordinary,unverified
+BT,Bhutan,Bhutan,Q917,ISO 3166-1 entry,R045,Bhutan,BT,,,,registry,,ordinary,unverified
+BV,Bouvet Island,Bouvet Island,Q23408,ISO 3166-1 entry,R045,Bouvet Island,BV,,,,registry,,expedition,expedition; experiments/expedition-regions
+BW,Botswana,Botswana,Q963,ISO 3166-1 entry,R045,Botswana,BW,,,,registry,,ordinary,unverified
+BY,Belarus,Belarus,Q184,ISO 3166-1 entry,R045,Belarus,BY,,,,registry,,ordinary,unverified
+BZ,Belize,Belize,Q242,ISO 3166-1 entry,R045,Belize,BZ,,,,registry,,ordinary,unverified
+CA,Canada,Canada,Q16,ISO 3166-1 entry,R045,Canada,CA,,,,registry,,ordinary,unverified
+CC,Cocos (Keeling) Islands,Cocos (Keeling) Islands,Q36004,ISO 3166-1 entry,R045,Cocos (Keeling) Islands,CC,,,,registry,,ordinary,ordinary: residents; experiments/expedition-regions
+CD,"Congo, The Democratic Republic of the",Congo (DRC),Q974,ISO 3166-1 entry,R045,"Congo, The Democratic Republic of the",CD,,,,registry,,ordinary,unverified
+CF,Central African Republic,Central African Republic,Q929,ISO 3166-1 entry,R045,Central African Republic,CF,,,,registry,,ordinary,unverified
+CG,Congo,Congo (Republic),Q971,ISO 3166-1 entry,R045,Congo,CG,,,,registry,,ordinary,unverified
+CH,Switzerland,Switzerland,Q39,ISO 3166-1 entry,R045,Switzerland,CH,,,,registry,,ordinary,unverified
+CI,Côte d'Ivoire,Côte d’Ivoire,Q1008,ISO 3166-1 entry,R045,Côte d'Ivoire,CI,,,,registry,,ordinary,unverified
+CK,Cook Islands,Cook Islands,Q26988,ISO 3166-1 entry,R045,Cook Islands,CK,,,,registry,,ordinary,unverified
+CL,Chile,Chile,Q298,ISO 3166-1 entry,R045,Chile,CL,,,,registry,,ordinary,unverified
+CM,Cameroon,Cameroon,Q1009,ISO 3166-1 entry,R045,Cameroon,CM,,,,registry,,ordinary,unverified
+CN,China,China,Q148,ISO 3166-1 entry,R045,China,CN,,,,registry,,ordinary,unverified
+CO,Colombia,Colombia,Q739,ISO 3166-1 entry,R045,Colombia,CO,,,,registry,,ordinary,unverified
+CR,Costa Rica,Costa Rica,Q800,ISO 3166-1 entry,R045,Costa Rica,CR,,,,registry,,ordinary,unverified
+CU,Cuba,Cuba,Q241,ISO 3166-1 entry,R045,Cuba,CU,,,,registry,,ordinary,unverified
+CV,Cabo Verde,Cape Verde,Q1011,ISO 3166-1 entry,R045,Cabo Verde,CV,,,,registry,,ordinary,unverified
+CW,Curaçao,Curaçao,Q25279,ISO 3166-1 entry,R045,Curaçao,CW,,,,registry,,ordinary,unverified
+CX,Christmas Island,Christmas Island,Q31063,ISO 3166-1 entry,R045,Christmas Island,CX,,,,registry,,ordinary,unverified
+CY,Cyprus,Cyprus,Q229,ISO 3166-1 entry,R045,Cyprus,CY,,,,registry,,ordinary,unverified
+CZ,Czechia,Czechia,Q213,ISO 3166-1 entry,R045,Czechia,CZ,,,,registry,,ordinary,unverified
+DE,Germany,Germany,Q183,ISO 3166-1 entry,R045,Germany,DE,,,,registry,,ordinary,unverified
+DJ,Djibouti,Djibouti,Q977,ISO 3166-1 entry,R045,Djibouti,DJ,,,,registry,,ordinary,unverified
+DK,Denmark,Denmark,Q35,ISO 3166-1 entry,R045,Denmark,DK,,,,registry,,ordinary,unverified
+DM,Dominica,Dominica,Q784,ISO 3166-1 entry,R045,Dominica,DM,,,,registry,,ordinary,unverified
+DO,Dominican Republic,Dominican Republic,Q786,ISO 3166-1 entry,R045,Dominican Republic,DO,,,,registry,,ordinary,unverified
+DZ,Algeria,Algeria,Q262,ISO 3166-1 entry,R045,Algeria,DZ,,,,registry,,ordinary,unverified
+EC,Ecuador,Ecuador,Q736,ISO 3166-1 entry,R045,Ecuador,EC,,,,registry,,ordinary,unverified
+EE,Estonia,Estonia,Q191,ISO 3166-1 entry,R045,Estonia,EE,,,,registry,,ordinary,unverified
+EG,Egypt,Egypt,Q79,ISO 3166-1 entry,R045,Egypt,EG,,,,registry,,ordinary,unverified
+EH,Western Sahara,Western Sahara,Q6250,ISO 3166-1 entry,R045,none,,disputed,EH,MA,registry,,ordinary,unverified
+ER,Eritrea,Eritrea,Q986,ISO 3166-1 entry,R045,Eritrea,ER,,,,registry,,ordinary,unverified
+ES,Spain,Spain,Q29,ISO 3166-1 entry,R045,Spain,ES,,,,registry,,ordinary,unverified
+ET,Ethiopia,Ethiopia,Q115,ISO 3166-1 entry,R045,Ethiopia,ET,,,,registry,,ordinary,unverified
+FI,Finland,Finland,Q33,ISO 3166-1 entry,R045,Finland,FI,,,,registry,,ordinary,unverified
+FJ,Fiji,Fiji,Q712,ISO 3166-1 entry,R045,Fiji,FJ,,,,registry,,ordinary,unverified
+FK,Falkland Islands (Malvinas),Falkland Islands,Q9648,ISO 3166-1 entry,R045,none,,disputed,FK,AR,registry,,ordinary,unverified
+FM,"Micronesia, Federated States of",Micronesia,Q702,ISO 3166-1 entry,R045,"Micronesia, Federated States of",FM,,,,registry,,ordinary,unverified
+FO,Faroe Islands,Faroe Islands,Q4628,ISO 3166-1 entry,R045,Faroe Islands,FO,,,,registry,,ordinary,unverified
+FR,France,France,Q142,ISO 3166-1 entry,R045,France,FR,,,,registry,,ordinary,unverified
+GA,Gabon,Gabon,Q1000,ISO 3166-1 entry,R045,Gabon,GA,,,,registry,,ordinary,unverified
+GB,United Kingdom,United Kingdom,Q26,ISO 3166-1 entry,R045,United Kingdom,GB,,,,registry,,ordinary,unverified
+GD,Grenada,Grenada,Q769,ISO 3166-1 entry,R045,Grenada,GD,,,,registry,,ordinary,unverified
+GE,Georgia,Georgia,Q230,ISO 3166-1 entry,R045,Georgia,GE,,,,registry,,ordinary,unverified
+GF,French Guiana,French Guiana,Q3769,ISO 3166-1 entry,R045,French Guiana,GF,,,,registry,,ordinary,unverified
+GG,Guernsey,Guernsey,Q25230,ISO 3166-1 entry,R045,Guernsey,GG,,,,registry,,ordinary,unverified
+GH,Ghana,Ghana,Q117,ISO 3166-1 entry,R045,Ghana,GH,,,,registry,,ordinary,unverified
+GI,Gibraltar,Gibraltar,Q1410,ISO 3166-1 entry,R045,none,,disputed,GI,ES,registry,,ordinary,unverified
+GL,Greenland,Greenland,Q223,ISO 3166-1 entry,R045,Greenland,GL,,,,registry,,ordinary,unverified
+GM,Gambia,Gambia,Q1005,ISO 3166-1 entry,R045,Gambia,GM,,,,registry,,ordinary,unverified
+GN,Guinea,Guinea,Q1006,ISO 3166-1 entry,R045,Guinea,GN,,,,registry,,ordinary,unverified
+GP,Guadeloupe,Guadeloupe,Q17012,ISO 3166-1 entry,R045,Guadeloupe,GP,,,,registry,,ordinary,unverified
+GQ,Equatorial Guinea,Equatorial Guinea,Q983,ISO 3166-1 entry,R045,Equatorial Guinea,GQ,,,,registry,,ordinary,unverified
+GR,Greece,Greece,Q41,ISO 3166-1 entry,R045,Greece,GR,,,,registry,,ordinary,unverified
+GS,South Georgia and the South Sandwich Islands,South Georgia & South Sandwich Islands,Q35086,ISO 3166-1 entry,R045,none,,disputed,GS,AR,registry,,expedition,expedition (sold expedition landings); experiments/expedition-regions
+GT,Guatemala,Guatemala,Q774,ISO 3166-1 entry,R045,Guatemala,GT,,,,registry,,ordinary,unverified
+GU,Guam,Guam,Q16635,ISO 3166-1 entry,R045,Guam,GU,,,,registry,,ordinary,unverified
+GW,Guinea-Bissau,Guinea-Bissau,Q1007,ISO 3166-1 entry,R045,Guinea-Bissau,GW,,,,registry,,ordinary,unverified
+GY,Guyana,Guyana,Q734,ISO 3166-1 entry,R045,Guyana,GY,,,,registry,,ordinary,unverified
+HK,Hong Kong,Hong Kong,Q8646,ISO 3166-1 entry,R045,Hong Kong,HK,,,,registry,,ordinary,unverified
+HM,Heard Island and McDonald Islands,Heard & McDonald Islands,Q131198,ISO 3166-1 entry,R045,Heard Island and McDonald Islands,HM,,,,registry,,expedition,expedition; experiments/expedition-regions
+HN,Honduras,Honduras,Q783,ISO 3166-1 entry,R045,Honduras,HN,,,,registry,,ordinary,unverified
+HR,Croatia,Croatia,Q224,ISO 3166-1 entry,R045,Croatia,HR,,,,registry,,ordinary,unverified
+HT,Haiti,Haiti,Q790,ISO 3166-1 entry,R045,Haiti,HT,,,,registry,,ordinary,unverified
+HU,Hungary,Hungary,Q28,ISO 3166-1 entry,R045,Hungary,HU,,,,registry,,ordinary,unverified
+ID,Indonesia,Indonesia,Q252,ISO 3166-1 entry,R045,Indonesia,ID,,,,registry,,ordinary,unverified
+IE,Ireland,Ireland,Q27,ISO 3166-1 entry,R045,Ireland,IE,,,,registry,,ordinary,unverified
+IL,Israel,Israel,Q801,ISO 3166-1 entry,R045,Israel,IL,,,,registry,,ordinary,unverified
+IM,Isle of Man,Isle of Man,Q9676,ISO 3166-1 entry,R045,Isle of Man,IM,,,,registry,,ordinary,unverified
+IN,India,India,Q668,ISO 3166-1 entry,R045,India,IN,,,,registry,,ordinary,unverified
+IO,British Indian Ocean Territory,British Indian Ocean Territory,Q43448,ISO 3166-1 entry,R045,none,,disputed,IO,MU,registry,,ordinary,unverified
+IQ,Iraq,Iraq,Q796,ISO 3166-1 entry,R045,Iraq,IQ,,,,registry,,ordinary,unverified
+IR,"Iran, Islamic Republic of",Iran,Q794,ISO 3166-1 entry,R045,Iran,IR,,,,registry,,ordinary,unverified
+IS,Iceland,Iceland,Q189,ISO 3166-1 entry,R045,Iceland,IS,,,,registry,,ordinary,unverified
+IT,Italy,Italy,Q38,ISO 3166-1 entry,R045,Italy,IT,,,,registry,,ordinary,unverified
+JE,Jersey,Jersey,Q785,ISO 3166-1 entry,R045,Jersey,JE,,,,registry,,ordinary,unverified
+JM,Jamaica,Jamaica,Q766,ISO 3166-1 entry,R045,Jamaica,JM,,,,registry,,ordinary,unverified
+JO,Jordan,Jordan,Q810,ISO 3166-1 entry,R045,Jordan,JO,,,,registry,,ordinary,unverified
+JP,Japan,Japan,Q17,ISO 3166-1 entry,R045,Japan,JP,,,,registry,,ordinary,unverified
+KE,Kenya,Kenya,Q114,ISO 3166-1 entry,R045,Kenya,KE,,,,registry,,ordinary,unverified
+KG,Kyrgyzstan,Kyrgyzstan,Q813,ISO 3166-1 entry,R045,Kyrgyzstan,KG,,,,registry,,ordinary,unverified
+KH,Cambodia,Cambodia,Q424,ISO 3166-1 entry,R045,Cambodia,KH,,,,registry,,ordinary,unverified
+KI,Kiribati,Kiribati,Q710,ISO 3166-1 entry,R045,Kiribati,KI,,,,registry,,ordinary,unverified
+KM,Comoros,Comoros,Q970,ISO 3166-1 entry,R045,Comoros,KM,,,,registry,,ordinary,unverified
+KN,Saint Kitts and Nevis,St. Kitts & Nevis,Q763,ISO 3166-1 entry,R045,Saint Kitts and Nevis,KN,,,,registry,,ordinary,unverified
+KP,"Korea, Democratic People's Republic of",North Korea,Q423,ISO 3166-1 entry,R045,none,,disputed,KP,KR,registry,,ordinary,unverified
+KR,"Korea, Republic of",South Korea,Q884,ISO 3166-1 entry,R045,South Korea,KR,,,,registry,,ordinary,unverified
+KW,Kuwait,Kuwait,Q817,ISO 3166-1 entry,R045,Kuwait,KW,,,,registry,,ordinary,unverified
+KY,Cayman Islands,Cayman Islands,Q5785,ISO 3166-1 entry,R045,Cayman Islands,KY,,,,registry,,ordinary,unverified
+KZ,Kazakhstan,Kazakhstan,Q232,ISO 3166-1 entry,R045,Kazakhstan,KZ,,,,registry,,ordinary,unverified
+LA,Lao People's Democratic Republic,Laos,Q819,ISO 3166-1 entry,R045,Laos,LA,,,,registry,,ordinary,unverified
+LB,Lebanon,Lebanon,Q822,ISO 3166-1 entry,R045,Lebanon,LB,,,,registry,,ordinary,unverified
+LC,Saint Lucia,St. Lucia,Q760,ISO 3166-1 entry,R045,Saint Lucia,LC,,,,registry,,ordinary,unverified
+LI,Liechtenstein,Liechtenstein,Q347,ISO 3166-1 entry,R045,Liechtenstein,LI,,,,registry,,ordinary,unverified
+LK,Sri Lanka,Sri Lanka,Q854,ISO 3166-1 entry,R045,Sri Lanka,LK,,,,registry,,ordinary,unverified
+LR,Liberia,Liberia,Q1014,ISO 3166-1 entry,R045,Liberia,LR,,,,registry,,ordinary,unverified
+LS,Lesotho,Lesotho,Q1013,ISO 3166-1 entry,R045,Lesotho,LS,,,,registry,,ordinary,unverified
+LT,Lithuania,Lithuania,Q37,ISO 3166-1 entry,R045,Lithuania,LT,,,,registry,,ordinary,unverified
+LU,Luxembourg,Luxembourg,Q32,ISO 3166-1 entry,R045,Luxembourg,LU,,,,registry,,ordinary,unverified
+LV,Latvia,Latvia,Q211,ISO 3166-1 entry,R045,Latvia,LV,,,,registry,,ordinary,unverified
+LY,Libya,Libya,Q1016,ISO 3166-1 entry,R045,Libya,LY,,,,registry,,ordinary,unverified
+MA,Morocco,Morocco,Q1028,ISO 3166-1 entry,R045,Morocco,MA,,,,registry,,ordinary,unverified
+MC,Monaco,Monaco,Q235,ISO 3166-1 entry,R045,Monaco,MC,,,,registry,,ordinary,unverified
+MD,"Moldova, Republic of",Moldova,Q217,ISO 3166-1 entry,R045,Moldova,MD,,,,registry,,ordinary,unverified
+ME,Montenegro,Montenegro,Q236,ISO 3166-1 entry,R045,Montenegro,ME,,,,registry,,ordinary,unverified
+MF,Saint Martin (French part),St. Martin,Q126125,ISO 3166-1 entry,R045,Saint Martin (French part),MF,,,,registry,,ordinary,unverified
+MG,Madagascar,Madagascar,Q1019,ISO 3166-1 entry,R045,Madagascar,MG,,,,registry,,ordinary,unverified
+MH,Marshall Islands,Marshall Islands,Q709,ISO 3166-1 entry,R045,Marshall Islands,MH,,,,registry,,ordinary,unverified
+MK,North Macedonia,North Macedonia,Q221,ISO 3166-1 entry,R045,North Macedonia,MK,,,,registry,,ordinary,unverified
+ML,Mali,Mali,Q912,ISO 3166-1 entry,R045,Mali,ML,,,,registry,,ordinary,unverified
+MM,Myanmar,Myanmar,Q836,ISO 3166-1 entry,R045,Myanmar,MM,,,,registry,,ordinary,unverified
+MN,Mongolia,Mongolia,Q711,ISO 3166-1 entry,R045,Mongolia,MN,,,,registry,,ordinary,unverified
+MO,Macao,Macao,Q14773,ISO 3166-1 entry,R045,Macao,MO,,,,registry,,ordinary,unverified
+MP,Northern Mariana Islands,Northern Mariana Islands,Q16644,ISO 3166-1 entry,R045,Northern Mariana Islands,MP,,,,registry,,ordinary,unverified
+MQ,Martinique,Martinique,Q17054,ISO 3166-1 entry,R045,Martinique,MQ,,,,registry,,ordinary,unverified
+MR,Mauritania,Mauritania,Q1025,ISO 3166-1 entry,R045,Mauritania,MR,,,,registry,,ordinary,unverified
+MS,Montserrat,Montserrat,Q13353,ISO 3166-1 entry,R045,Montserrat,MS,,,,registry,,ordinary,unverified
+MT,Malta,Malta,Q233,ISO 3166-1 entry,R045,Malta,MT,,,,registry,,ordinary,unverified
+MU,Mauritius,Mauritius,Q1027,ISO 3166-1 entry,R045,Mauritius,MU,,,,registry,,ordinary,unverified
+MV,Maldives,Maldives,Q826,ISO 3166-1 entry,R045,Maldives,MV,,,,registry,,ordinary,unverified
+MW,Malawi,Malawi,Q1020,ISO 3166-1 entry,R045,Malawi,MW,,,,registry,,ordinary,unverified
+MX,Mexico,Mexico,Q96,ISO 3166-1 entry,R045,Mexico,MX,,,,registry,,ordinary,unverified
+MY,Malaysia,Malaysia,Q833,ISO 3166-1 entry,R045,Malaysia,MY,,,,registry,,ordinary,unverified
+MZ,Mozambique,Mozambique,Q1029,ISO 3166-1 entry,R045,Mozambique,MZ,,,,registry,,ordinary,unverified
+NA,Namibia,Namibia,Q1030,ISO 3166-1 entry,R045,Namibia,NA,,,,registry,,ordinary,unverified
+NC,New Caledonia,New Caledonia,Q33788,ISO 3166-1 entry,R045,New Caledonia,NC,,,,registry,,ordinary,unverified
+NE,Niger,Niger,Q1032,ISO 3166-1 entry,R045,Niger,NE,,,,registry,,ordinary,unverified
+NF,Norfolk Island,Norfolk Island,Q31057,ISO 3166-1 entry,R045,Norfolk Island,NF,,,,registry,,ordinary,unverified
+NG,Nigeria,Nigeria,Q1033,ISO 3166-1 entry,R045,Nigeria,NG,,,,registry,,ordinary,unverified
+NI,Nicaragua,Nicaragua,Q811,ISO 3166-1 entry,R045,Nicaragua,NI,,,,registry,,ordinary,unverified
+NL,Netherlands,Netherlands,Q55,ISO 3166-1 entry,R045,Netherlands,NL,,,,registry,,ordinary,unverified
+NO,Norway,Norway,Q20,ISO 3166-1 entry,R045,Norway,NO,,,,registry,,ordinary,unverified
+NP,Nepal,Nepal,Q837,ISO 3166-1 entry,R045,Nepal,NP,,,,registry,,ordinary,unverified
+NR,Nauru,Nauru,Q697,ISO 3166-1 entry,R045,Nauru,NR,,,,registry,,ordinary,unverified
+NU,Niue,Niue,Q34020,ISO 3166-1 entry,R045,Niue,NU,,,,registry,,ordinary,unverified
+NZ,New Zealand,New Zealand,Q664,ISO 3166-1 entry,R045,New Zealand,NZ,,,,registry,,ordinary,unverified
+OM,Oman,Oman,Q842,ISO 3166-1 entry,R045,Oman,OM,,,,registry,,ordinary,unverified
+PA,Panama,Panama,Q804,ISO 3166-1 entry,R045,Panama,PA,,,,registry,,ordinary,unverified
+PE,Peru,Peru,Q419,ISO 3166-1 entry,R045,Peru,PE,,,,registry,,ordinary,unverified
+PF,French Polynesia,French Polynesia,Q30971,ISO 3166-1 entry,R045,French Polynesia,PF,,,,registry,,ordinary,unverified
+PG,Papua New Guinea,Papua New Guinea,Q691,ISO 3166-1 entry,R045,Papua New Guinea,PG,,,,registry,,ordinary,unverified
+PH,Philippines,Philippines,Q928,ISO 3166-1 entry,R045,Philippines,PH,,,,registry,,ordinary,unverified
+PK,Pakistan,Pakistan,Q843,ISO 3166-1 entry,R045,Pakistan,PK,,,,registry,,ordinary,unverified
+PL,Poland,Poland,Q36,ISO 3166-1 entry,R045,Poland,PL,,,,registry,,ordinary,unverified
+PM,Saint Pierre and Miquelon,St. Pierre & Miquelon,Q34617,ISO 3166-1 entry,R045,Saint Pierre and Miquelon,PM,,,,registry,,ordinary,unverified
+PN,Pitcairn,Pitcairn Islands,Q35672,ISO 3166-1 entry,R045,Pitcairn,PN,,,,registry,,ordinary,ordinary: residents; experiments/expedition-regions
+PR,Puerto Rico,Puerto Rico,Q1183,ISO 3166-1 entry,R045,Puerto Rico,PR,,,,registry,,ordinary,unverified
+PS,"Palestine, State of",Gaza Strip,Q219060,ISO 3166-1 entry,R045,"Palestine, State of",PS,,,,registry,,ordinary,unverified
+PT,Portugal,Portugal,Q45,ISO 3166-1 entry,R045,Portugal,PT,,,,registry,,ordinary,unverified
+PW,Palau,Palau,Q695,ISO 3166-1 entry,R045,Palau,PW,,,,registry,,ordinary,unverified
+PY,Paraguay,Paraguay,Q733,ISO 3166-1 entry,R045,Paraguay,PY,,,,registry,,ordinary,unverified
+QA,Qatar,Qatar,Q846,ISO 3166-1 entry,R045,Qatar,QA,,,,registry,,ordinary,unverified
+RE,Réunion,Réunion,Q17070,ISO 3166-1 entry,R045,Réunion,RE,,,,registry,,ordinary,unverified
+RO,Romania,Romania,Q218,ISO 3166-1 entry,R045,Romania,RO,,,,registry,,ordinary,unverified
+RS,Serbia,Serbia,Q403,ISO 3166-1 entry,R045,Serbia,RS,,,,registry,,ordinary,unverified
+RU,Russian Federation,Russia,Q159,ISO 3166-1 entry,R045,Russian Federation,RU,,,,registry,,ordinary,unverified
+RW,Rwanda,Rwanda,Q1037,ISO 3166-1 entry,R045,Rwanda,RW,,,,registry,,ordinary,unverified
+SA,Saudi Arabia,Saudi Arabia,Q851,ISO 3166-1 entry,R045,Saudi Arabia,SA,,,,registry,,ordinary,unverified
+SB,Solomon Islands,Solomon Islands,Q685,ISO 3166-1 entry,R045,Solomon Islands,SB,,,,registry,,ordinary,unverified
+SC,Seychelles,Seychelles,Q1042,ISO 3166-1 entry,R045,Seychelles,SC,,,,registry,,ordinary,unverified
+SD,Sudan,Sudan,Q1049,ISO 3166-1 entry,R045,Sudan,SD,,,,registry,,ordinary,unverified
+SE,Sweden,Sweden,Q34,ISO 3166-1 entry,R045,Sweden,SE,,,,registry,,ordinary,unverified
+SG,Singapore,Singapore,Q334,ISO 3166-1 entry,R045,Singapore,SG,,,,registry,,ordinary,unverified
+SH,"Saint Helena, Ascension and Tristan da Cunha",St. Helena,Q34497,ISO 3166-1 entry,R045,"Saint Helena, Ascension and Tristan da Cunha",SH,,,,registry,,ordinary,unverified
+SI,Slovenia,Slovenia,Q215,ISO 3166-1 entry,R045,Slovenia,SI,,,,registry,,ordinary,unverified
+SJ,Svalbard and Jan Mayen,Svalbard & Jan Mayen,Q25231,ISO 3166-1 entry,R045,Svalbard and Jan Mayen,SJ,,,,registry,,ordinary,unverified
+SK,Slovakia,Slovakia,Q214,ISO 3166-1 entry,R045,Slovakia,SK,,,,registry,,ordinary,unverified
+SL,Sierra Leone,Sierra Leone,Q1044,ISO 3166-1 entry,R045,Sierra Leone,SL,,,,registry,,ordinary,unverified
+SM,San Marino,San Marino,Q238,ISO 3166-1 entry,R045,San Marino,SM,,,,registry,,ordinary,unverified
+SN,Senegal,Senegal,Q1041,ISO 3166-1 entry,R045,Senegal,SN,,,,registry,,ordinary,unverified
+SO,Somalia,Somalia,Q1045,ISO 3166-1 entry,R045,Somalia,SO,,,,registry,,ordinary,unverified
+SR,Suriname,Suriname,Q730,ISO 3166-1 entry,R045,Suriname,SR,,,,registry,,ordinary,unverified
+SS,South Sudan,South Sudan,Q958,ISO 3166-1 entry,R045,South Sudan,SS,,,,registry,,ordinary,unverified
+ST,Sao Tome and Principe,São Tomé & Príncipe,Q1039,ISO 3166-1 entry,R045,Sao Tome and Principe,ST,,,,registry,,ordinary,unverified
+SV,El Salvador,El Salvador,Q792,ISO 3166-1 entry,R045,El Salvador,SV,,,,registry,,ordinary,unverified
+SX,Sint Maarten (Dutch part),Sint Maarten,Q26273,ISO 3166-1 entry,R045,Sint Maarten (Dutch part),SX,,,,registry,,ordinary,unverified
+SY,Syrian Arab Republic,Syria,Q858,ISO 3166-1 entry,R045,Syria,SY,,,,registry,,ordinary,unverified
+SZ,Eswatini,Eswatini,Q1050,ISO 3166-1 entry,R045,Eswatini,SZ,,,,registry,,ordinary,unverified
+TC,Turks and Caicos Islands,Turks & Caicos Islands,Q18221,ISO 3166-1 entry,R045,Turks and Caicos Islands,TC,,,,registry,,ordinary,unverified
+TD,Chad,Chad,Q657,ISO 3166-1 entry,R045,Chad,TD,,,,registry,,ordinary,unverified
+TF,French Southern Territories,French Southern Territories,Q129003,ISO 3166-1 entry,R045,French Southern Territories,TF,,,,registry,,expedition,expedition; experiments/expedition-regions
+TG,Togo,Togo,Q945,ISO 3166-1 entry,R045,Togo,TG,,,,registry,,ordinary,unverified
+TH,Thailand,Thailand,Q869,ISO 3166-1 entry,R045,Thailand,TH,,,,registry,,ordinary,unverified
+TJ,Tajikistan,Tajikistan,Q863,ISO 3166-1 entry,R045,Tajikistan,TJ,,,,registry,,ordinary,unverified
+TK,Tokelau,Tokelau,Q36823,ISO 3166-1 entry,R045,Tokelau,TK,,,,registry,,ordinary,unverified
+TL,Timor-Leste,Timor-Leste,Q574,ISO 3166-1 entry,R045,Timor-Leste,TL,,,,registry,,ordinary,unverified
+TM,Turkmenistan,Turkmenistan,Q874,ISO 3166-1 entry,R045,Turkmenistan,TM,,,,registry,,ordinary,unverified
+TN,Tunisia,Tunisia,Q948,ISO 3166-1 entry,R045,Tunisia,TN,,,,registry,,ordinary,unverified
+TO,Tonga,Tonga,Q678,ISO 3166-1 entry,R045,Tonga,TO,,,,registry,,ordinary,unverified
+TR,Türkiye,Türkiye,Q43,ISO 3166-1 entry,R045,Türkiye,TR,,,,registry,,ordinary,unverified
+TT,Trinidad and Tobago,Trinidad & Tobago,Q754,ISO 3166-1 entry,R045,Trinidad and Tobago,TT,,,,registry,,ordinary,unverified
+TV,Tuvalu,Tuvalu,Q672,ISO 3166-1 entry,R045,Tuvalu,TV,,,,registry,,ordinary,unverified
+TW,"Taiwan, Province of China",Taiwan,Q865,ISO 3166-1 entry,R045,none,,disputed,TW,CN,registry,,ordinary,unverified
+TZ,"Tanzania, United Republic of",Tanzania,Q924,ISO 3166-1 entry,R045,Tanzania,TZ,,,,registry,,ordinary,unverified
+UA,Ukraine,Ukraine,Q212,ISO 3166-1 entry,R045,Ukraine,UA,,,,registry,,ordinary,unverified
+UG,Uganda,Uganda,Q1036,ISO 3166-1 entry,R045,Uganda,UG,,,,registry,,ordinary,unverified
+UM,United States Minor Outlying Islands,U.S. Outlying Islands,Q16645,ISO 3166-1 entry,R045,United States Minor Outlying Islands,UM,,,,registry,,expedition,expedition; experiments/expedition-regions
+US,United States,United States,Q30,ISO 3166-1 entry,R045,United States,US,,,,registry,,ordinary,unverified
+UY,Uruguay,Uruguay,Q77,ISO 3166-1 entry,R045,Uruguay,UY,,,,registry,,ordinary,unverified
+UZ,Uzbekistan,Uzbekistan,Q265,ISO 3166-1 entry,R045,Uzbekistan,UZ,,,,registry,,ordinary,unverified
+VA,Holy See (Vatican City State),Vatican City,Q237,ISO 3166-1 entry,R045,Holy See (Vatican City State),VA,,,,registry,,ordinary,ordinary: residents; experiments/expedition-regions
+VC,Saint Vincent and the Grenadines,St. Vincent & Grenadines,Q757,ISO 3166-1 entry,R045,Saint Vincent and the Grenadines,VC,,,,registry,,ordinary,unverified
+VE,"Venezuela, Bolivarian Republic of",Venezuela,Q717,ISO 3166-1 entry,R045,Venezuela,VE,,,,registry,,ordinary,unverified
+VG,"Virgin Islands, British",British Virgin Islands,Q25305,ISO 3166-1 entry,R045,"Virgin Islands, British",VG,,,,registry,,ordinary,unverified
+VI,"Virgin Islands, U.S.",U.S. Virgin Islands,Q11703,ISO 3166-1 entry,R045,"Virgin Islands, U.S.",VI,,,,registry,,ordinary,unverified
+VN,Viet Nam,Vietnam,Q881,ISO 3166-1 entry,R045,Vietnam,VN,,,,registry,,ordinary,unverified
+VU,Vanuatu,Vanuatu,Q686,ISO 3166-1 entry,R045,Vanuatu,VU,,,,registry,,ordinary,unverified
+WF,Wallis and Futuna,Wallis & Futuna,Q35555,ISO 3166-1 entry,R045,Wallis and Futuna,WF,,,,registry,,ordinary,unverified
+WS,Samoa,Samoa,Q683,ISO 3166-1 entry,R045,Samoa,WS,,,,registry,,ordinary,unverified
+YE,Yemen,Yemen,Q805,ISO 3166-1 entry,R045,Yemen,YE,,,,registry,,ordinary,unverified
+YT,Mayotte,Mayotte,Q17063,ISO 3166-1 entry,R045,none,,disputed,YT,KM,registry,,ordinary,unverified
+ZA,South Africa,South Africa,Q258,ISO 3166-1 entry,R045,South Africa,ZA,,,,registry,,ordinary,unverified
+ZM,Zambia,Zambia,Q953,ISO 3166-1 entry,R045,Zambia,ZM,,,,registry,,ordinary,unverified
+ZW,Zimbabwe,Zimbabwe,Q954,ISO 3166-1 entry,R045,Zimbabwe,ZW,,,,registry,,ordinary,unverified
+area/abkhazia,Abkhazia,Abkhazia,Q23334,points of view differ,R076,none,,disputed,abkhazia,GE,secondary,,ordinary,unverified
+area/abu-musa,Abu Musa,Abu Musa,Q167217,points of view differ,R076,none,,disputed,IR,AE,secondary,,ordinary,unverified
+area/abyei,Abyei Area,Abyei,Q336494,zone of its own,R052,none,,own_regime,,SD SS,secondary,,ordinary,unverified
+area/akrotiri-dhekelia,Akrotiri and Dhekelia Sovereign Base Areas,Akrotiri and Dhekelia,Q9206745,points of view differ,R076,none,,disputed,GB,CY,secondary,,ordinary,unverified
+area/aksai-chin,Aksai Chin,Aksai Chin,Q230830,points of view differ,R076,none,,disputed,CN,IN,secondary,,ordinary,unverified
+area/al-fashaga,Al-Fashaga district,Al-Fashaga,Q60488966,points of view differ,R076,none,,disputed,SD,ET,secondary,,ordinary,unverified
+area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave","1949 no-man's-lands (Latrun, Jerusalem) and Mount Scopus enclave",,points of view differ,R076,none,,disputed,IL,PS,secondary,,ordinary,unverified
+area/artsvashen,Artsvashen (Bashkend),Artsvashen,Q514729,points of view differ,R076,none,,disputed,AZ,AM,secondary,,ordinary,unverified
+area/arunachal-pradesh,Arunachal Pradesh,Arunachal Pradesh,Q1162,points of view differ,R076,none,,disputed,IN,CN,secondary,,ordinary,unverified
+area/azad-kashmir,Azad Jammu and Kashmir,Azad Kashmir,Q200130,points of view differ,R076,none,,disputed,PK,IN,secondary,,ordinary,unverified
+area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),Belize south of the Sibun River,,points of view differ,R076,none,,disputed,BZ,GT,secondary,,ordinary,unverified
+area/bir-tawil,Bir Tawil,Bir Tawil,Q620634,unclaimed land,R058,none,,unclaimed,,,secondary,,ordinary,unverified
+area/ceuta,Ceuta,Ceuta,Q5823,points of view differ,R076,none,,disputed,ES,MA,secondary,,ordinary,unverified
+area/crimea,Crimea and Sevastopol,Crimea,Q7835,points of view differ,R076,none,,disputed,RU,UA,secondary,,ordinary,unverified
+area/cyprus-buffer-zone,UN Buffer Zone in Cyprus,UN Buffer Zone in Cyprus,Q116970,zone of its own,R052,none,,own_regime,,CY,secondary,,ordinary,unverified
+area/demchok,Demchok (held by India),Demchok (held by India),Q1057797,points of view differ,R076,none,,disputed,IN,CN,secondary,,ordinary,unverified
+area/demchok-china,Demchok (held by China),Demchok (held by China),Q1270766,points of view differ,R076,none,,disputed,CN,IN,secondary,,ordinary,unverified
+area/dokdo,Liancourt Rocks (Dokdo / Takeshima),"Liancourt Rocks (Dokdo, Takeshima)",Q20317,points of view differ,R076,none,,disputed,KR,JP,secondary,,ordinary,unverified
+area/donetsk-oblast,Donetsk Oblast,Donetsk Oblast,Q2012050,points of view differ,R076,none,,several_holders,,RU UA,secondary,,ordinary,unverified
+area/east-jerusalem,East Jerusalem,East Jerusalem,Q212938,points of view differ,R076,none,,disputed,IL,PS,secondary,,ordinary,unverified
+area/essequibo,Guayana Esequiba (Guyana west of the Essequibo River),Guayana Esequiba,Q816253,points of view differ,R076,none,,disputed,GY,VE,secondary,,ordinary,unverified
+area/fourteen-mile-area,14-Mile Area,14-Mile Area,,points of view differ,R076,none,,disputed,SS,SD,secondary,,ordinary,unverified
+area/ghajar,Ghajar (northern part),Ghajar (northern part),Q105688216,points of view differ,R076,none,,disputed,IL,LB,secondary,,ordinary,unverified
+area/gilgit-baltistan,Gilgit-Baltistan,Gilgit-Baltistan,Q200697,points of view differ,R076,none,,disputed,PK,IN,secondary,,ordinary,unverified
+area/golan-heights,Golan Heights,Golan Heights,Q83210,points of view differ,R076,none,,disputed,IL,SY,secondary,,ordinary,unverified
+area/gornja-siga,Gornja Siga and other west-bank pockets,Gornja Siga,Q102285156,unclaimed land,R058,none,,unclaimed,,,secondary,,ordinary,unverified
+area/halaib-triangle,Hala'ib Triangle,Halaib Triangle,Q796684,points of view differ,R076,none,,disputed,EG,SD,secondary,,ordinary,unverified
+area/hatay,Hatay Province,Hatay Province,Q83274,points of view differ,R076,none,,disputed,TR,SY,secondary,,ordinary,unverified
+area/ilemi-triangle,Ilemi Triangle,Ilemi Triangle,Q973527,points of view differ,R076,none,,disputed,KE,SS,secondary,,ordinary,unverified
+area/indian-jammu-kashmir-ladakh,Jammu and Kashmir and Ladakh (Indian-administered),Jammu and Kashmir and Ladakh (Indian-administered),,points of view differ,R076,none,,disputed,IN,PK,secondary,,ordinary,unverified
+area/ivangorod,Ivangorod and the land east of the Narva,Ivangorod,Q15256,points of view differ,R076,none,,disputed,RU,EE,secondary,,ordinary,unverified
+area/junagadh,Junagadh and Manavadar,Junagadh and Manavadar,Q19807103,points of view differ,R076,none,,disputed,IN,PK,secondary,,ordinary,unverified
+area/kafia-kingi,Kafia Kingi enclave,Kafia Kingi,Q844262,points of view differ,R076,none,,disputed,SD,SS,secondary,,ordinary,unverified
+area/kalapani,"Kalapani, Lipulekh and Limpiyadhura",Kalapani territory,Q6350651,points of view differ,R076,none,,disputed,IN,NP,secondary,,ordinary,unverified
+area/kherson-oblast,Kherson Oblast,Kherson Oblast,Q163271,points of view differ,R076,none,,several_holders,,RU UA,secondary,,ordinary,unverified
+area/koalou,Koalou (Kourou) neutral zone,Koalou,,zone of its own,R052,none,,own_regime,,BF BJ,secondary,,ordinary,unverified
+area/korean-dmz,Korean Demilitarized Zone,Korean Demilitarized Zone,Q331990,zone of its own,R052,none,,own_regime,,KP KR,secondary,,ordinary,unverified
+area/kosovo,Kosovo,Kosovo,Q1246,points of view differ,R076,none,,disputed,XK,RS,secondary,,ordinary,unverified
+area/kuril-islands,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",South Kuril Islands,Q80389,points of view differ,R076,none,,disputed,RU,JP,secondary,,ordinary,unverified
+area/luhansk-oblast,Luhansk Oblast,Luhansk Oblast,Q171965,points of view differ,R076,none,,several_holders,,RU UA,secondary,,ordinary,unverified
+area/melilla,Melilla,Melilla,Q5831,points of view differ,R076,none,,disputed,ES,MA,secondary,,ordinary,unverified
+area/migingo,Migingo Island and nearby Lake Victoria islets,Migingo Island,Q1568935,points of view differ,R076,none,,several_holders,,KE UG,secondary,,ordinary,unverified
+area/moldovan-held-left-bank,"Moldovan-controlled Dubăsari villages, Varnița and Copanca","Moldovan-controlled Dubăsari villages, Varnița and Copanca",,points of view differ,R076,none,,disputed,MD,transnistria,secondary,,ordinary,unverified
+area/northern-cyprus,Turkish Republic of Northern Cyprus,Northern Cyprus,Q23681,points of view differ,R076,none,,disputed,northern-cyprus,CY,secondary,,ordinary,unverified
+area/paracel-islands,Paracel Islands,Paracel Islands,Q274388,points of view differ,R076,none,,disputed,CN,TW VN,secondary,,ordinary,unverified
+area/petserimaa,Pechory district (Petserimaa),Pechory,Q2534084,points of view differ,R076,none,,disputed,RU,EE,secondary,,ordinary,unverified
+area/sabah,Eastern Sabah (North Borneo),Sabah,Q179029,points of view differ,R076,none,,disputed,MY,PH,secondary,,ordinary,unverified
+area/sapodilla-cayes,Sapodilla Cayes,Sapodilla Cayes,Q766270,points of view differ,R076,none,,disputed,BZ,GT HN,secondary,,ordinary,unverified
+area/scarborough-shoal,Scarborough Shoal,Scarborough Shoal,Q628716,points of view differ,R076,none,,disputed,CN,PH TW,secondary,,ordinary,unverified
+area/senkaku,Senkaku Islands (Diaoyu),Senkaku (Diaoyu) Islands,Q29460,points of view differ,R076,none,,disputed,JP,CN TW,secondary,,ordinary,unverified
+area/shaksgam,Trans-Karakoram Tract (Shaksgam Valley),Trans-Karakoram Tract,Q1819167,points of view differ,R076,none,,disputed,CN,IN,secondary,,ordinary,unverified
+area/shebaa-farms,Shebaa Farms and Kfarchouba hills,Shebaa Farms,Q1133272,points of view differ,R076,none,,disputed,IL,LB,secondary,,ordinary,unverified
+area/somaliland,Somaliland,Somaliland,Q34754,points of view differ,R076,none,,disputed,somaliland,SO,secondary,,ordinary,unverified
+area/sool-sanaag-cayn,"Sool, Sanaag and Cayn (SSC-Khatumo / North Eastern State)",North Eastern State of Somalia,Q2621587,points of view differ,R076,none,,disputed,SO,somaliland,secondary,,ordinary,unverified
+area/south-ossetia,South Ossetia,South Ossetia,Q23427,points of view differ,R076,none,,disputed,south-ossetia,GE,secondary,,ordinary,unverified
+area/spratly-china,Spratly Islands held by China,Spratly Islands (held by China),,points of view differ,R076,none,,disputed,CN,PH TW VN,secondary,,ordinary,unverified
+area/spratly-malaysia,Spratly Islands held by Malaysia,Spratly Islands (held by Malaysia),,points of view differ,R076,none,,disputed,MY,CN PH TW VN,secondary,,ordinary,unverified
+area/spratly-philippines,Spratly Islands held by the Philippines,Spratly Islands (held by the Philippines),,points of view differ,R076,none,,disputed,PH,CN MY TW VN,secondary,,ordinary,unverified
+area/spratly-taiwan,Spratly Islands held by Taiwan (Taiping),Spratly Islands (held by Taiwan),,points of view differ,R076,none,,disputed,TW,CN PH VN,secondary,,ordinary,unverified
+area/spratly-vietnam,Spratly Islands held by Vietnam,Spratly Islands (held by Vietnam),,points of view differ,R076,none,,disputed,VN,CN MY PH TW,secondary,,ordinary,unverified
+area/ta-muen-thom-emerald-triangle,"Other contested Thai-Cambodian border areas (Ta Muen Thom, Ta Krabey, Emerald Triangle/Chong Bok)",Ta Muen Thom and Ta Krabey,,points of view differ,R076,none,,disputed,TH,KH,secondary,,ordinary,unverified
+area/tigri,New River Triangle (Tigri),Tigri Area,Q5671580,points of view differ,R076,none,,disputed,GY,SR,secondary,,ordinary,unverified
+area/transnistria,Transnistria (including Bender),Transnistria,Q907112,points of view differ,R076,none,,disputed,transnistria,MD,secondary,,ordinary,unverified
+area/tunbs,Greater and Lesser Tunb,Greater and Lesser Tunbs,Q1475754,points of view differ,R076,none,,disputed,IR,AE,secondary,,ordinary,unverified
+area/undof-zone,UNDOF area of separation,UNDOF Zone,,zone of its own,R052,none,,own_regime,,IL SY,secondary,,ordinary,unverified
+area/west-bank,West Bank,West Bank,Q36678,points of view differ,R076,none,,several_holders,,IL PS,secondary,,ordinary,unverified
+area/western-sahara-moroccan-controlled,Western Sahara west of the berm,Western Sahara west of the berm,,points of view differ,R076,none,,disputed,MA,EH,secondary,,ordinary,unverified
+area/zaporizhzhia-oblast,Zaporizhzhia Oblast,Zaporizhzhia Oblast,Q171334,points of view differ,R076,none,,several_holders,,RU UA,secondary,,ordinary,unverified

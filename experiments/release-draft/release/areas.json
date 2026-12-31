@@ -1,65 +1,65 @@
 {
- "territories": 342,
- "total_km2": 147111967,
+ "territories": 317,
+ "total_km2": 147483545,
  "of_it_gadm_water_km2": 494713,
  "gadm_rows_in_no_territory_km2": 371582.9,
- "median_km2": 22359,
+ "median_km2": 26970,
  "by_size_km2": {
-  "under 1": 3,
-  "1 to 10": 9,
-  "10 to 100": 29,
-  "100 to 1,000": 59,
-  "1,000 to 10,000": 43,
-  "10,000 to 100,000": 86,
-  "100,000 to 1,000,000": 82,
-  "1,000,000 and more": 31
+  "under 1": 11,
+  "1 to 10": 6,
+  "10 to 100": 25,
+  "100 to 1,000": 50,
+  "1,000 to 10,000": 35,
+  "10,000 to 100,000": 79,
+  "100,000 to 1,000,000": 81,
+  "1,000,000 and more": 30
  },
  "smallest": [
+  [
+   "area/ta-muen-thom-emerald-triangle",
+   0.0
+  ],
   [
    "area/migingo",
    0.01
   ],
   [
+   "area/spratly-malaysia",
+   0.03
+  ],
+  [
+   "area/spratly-china",
+   0.08
+  ],
+  [
+   "area/ghajar",
+   0.21
+  ],
+  [
+   "area/dokdo",
+   0.22
+  ],
+  [
+   "area/sapodilla-cayes",
+   0.27
+  ],
+  [
+   "area/scarborough-shoal",
+   0.36
+  ],
+  [
+   "area/spratly-taiwan",
+   0.45
+  ],
+  [
    "VA",
    0.53
-  ],
-  [
-   "area/spratly-vietnam",
-   0.72
-  ],
-  [
-   "area/spratly-philippines",
-   2.44
-  ],
-  [
-   "MC",
-   2.44
-  ],
-  [
-   "rule/it-gorgona",
-   2.45
-  ],
-  [
-   "rule/bd-saint-martins-island",
-   4.26
-  ],
-  [
-   "area/gornja-siga",
-   5.96
-  ],
-  [
-   "GI",
-   7.42
-  ],
-  [
-   "area/melilla",
-   7.59
   ]
  ],
  "largest": [
   [
    "RU",
-   16210295
+   16933325
   ],
   [
    "AQ",
@@ -74,55 +74,37 @@
    9480822
   ],
   [
-   "BR",
-   8509741
+   "CN",
+   9354161
   ]
  ],
  "countries_with_several": {
-  "IN": 11,
-  "none": 8,
+  "none": 13,
   "CN": 7,
-  "RU": 6,
-  "IL": 4,
-  "IR": 4,
-  "MY": 4,
-  "SD": 4,
-  "FM": 4,
+  "IL": 6,
+  "IN": 6,
+  "RU": 5,
+  "BZ": 3,
   "ES": 3,
   "GY": 3,
-  "KP": 3,
+  "IR": 3,
+  "MY": 3,
   "PK": 3,
-  "SO": 3,
-  "VN": 3,
-  "SH": 3,
-  "AM": 2,
+  "SD": 3,
   "AZ": 2,
-  "BD": 2,
-  "BZ": 2,
-  "CL": 2,
-  "CO": 2,
-  "CU": 2,
-  "EC": 2,
   "EG": 2,
-  "ER": 2,
   "GB": 2,
-  "GR": 2,
-  "IQ": 2,
-  "IT": 2,
+  "JP": 2,
   "KE": 2,
   "KR": 2,
-  "KZ": 2,
   "MA": 2,
   "MD": 2,
-  "MH": 2,
   "PH": 2,
-  "PS": 2,
+  "SO": 2,
   "SS": 2,
-  "TD": 2,
-  "TG": 2,
-  "TJ": 2,
-  "TM": 2,
+  "TH": 2,
   "TR": 2,
-  "TZ": 2
+  "TW": 2,
+  "VN": 2
  }
 }

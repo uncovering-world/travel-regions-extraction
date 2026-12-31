@@ -3,7 +3,6 @@ GADM,MW,ZM,0.59,236.935,33.3048,-11.9611,MWI.17.6_1,TA Chindi,"Two sources draw 
 World Polygons,MZ,MW,0.96,95.893,34.6198,-12.0296,MOZ.8.2_1,Lago,"The waters round Chizumulu Island, which World Polygons draws as land. The island itself is a GADM unit of Malawi and is in MW."
 GADM,IN,CN,0.79,86.614,78.8016,31.3235,Z09.13.5_1,Kinnaur,"Register area india-china-middle-sector: India holds these pockets, China claims them (line_position); the land stays with its holder."
 GADM,TJ,UZ,0.82,66.783,68.8569,40.0162,TJK.4.6_1,Istaravshan,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
-World Polygons,AZ,AM,0.82,38.065,45.5144,40.6289,AZE.4.3_1,Gədəbəy,"Artsvashen: an exclave of Armenia by the borders of the Soviet republics, held by Azerbaijan since August 1992; nobody lives there, so it is no territory and is drawn with its holder (register: artsvashen)"
 GADM,TJ,UZ,0.63,34.042,68.9045,39.9533,TJK.4.6_1,Istaravshan,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
 GADM,TJ,KG,0.69,28.491,70.877,40.173,TJK.4.5_1,Isfara,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
 GADM,TJ,UZ,0.63,23.798,70.6356,40.956,TJK.4.1_1,Asht,"Two sources draw this land border differently. Natural Earth 5.1.2 agrees with GADM, so GADM's line stays. The line itself was not checked against a treaty."
@@ -67,9 +66,7 @@ World Polygons,TZ,MZ,1.0,0.156,40.4025,-10.5071,TZA.15.3_1,Mtwara Rural,
 World Polygons,CL,AR,1.0,0.151,-67.0307,-54.9507,CHL.11.1_1,Antártica Chilena,
 GADM,CL,AR,0.63,0.14,-67.0061,-54.9559,CHL.11.1_1,Antártica Chilena,
 World Polygons,LR,CI,1.0,0.139,-7.5317,4.3633,LBR.10.2_1,Pleebo/Sodeken,
-World Polygons,rule/my-sabah,PH,1.0,0.137,119.1471,4.7196,MYS.13.19_1,Semporna,
 World Polygons,LT,RU,1.0,0.136,21.2649,55.2445,LTU.3.5_1,Šilutės,
-GADM,rule/my-sabah,PH,0.91,0.126,119.1469,4.7196,MYS.13.19_1,Semporna,
 GADM,DZ,MA,0.59,0.122,-3.7054,31.1488,DZA.7.8_1,Erg Ferradj,
 GADM,UA,MD,1.0,0.122,30.1579,46.419,UKR.17.7_1,Bilia‹vs'kyi,
 World Polygons,GF,SR,0.99,0.121,-54.1899,5.3253,GUF.2.7_1,Saint-Laurent (du Maroni),
@@ -80,26 +77,20 @@ World Polygons,GF,SR,1.0,0.108,-54.1843,5.3292,GUF.2.7_1,Saint-Laurent (du Maron
 GADM,SB,PG,0.68,0.108,159.4145,-4.5933,SLB.7.23_1,Pelau,
 GADM,IN,BD,1.0,0.102,88.8839,26.2428,IND.36.10_1,Koch Bihar,
 World Polygons,UM,US,1.0,0.1,-166.2845,23.8703,UMI.6_1,Midway,
-GADM,rule/my-sabah,PH,0.86,0.1,119.2364,4.7269,MYS.13.19_1,Semporna,
 GADM,YE,ER,0.83,0.099,42.6092,13.5247,YEM.5.7_1,Al Khawkhah,
 World Polygons,UY,BR,1.0,0.096,-53.2828,-32.8992,URY.19.4_2,Rincón,
 World Polygons,CL,AR,1.0,0.093,-67.007,-54.9559,CHL.11.1_1,Antártica Chilena,
 World Polygons,PK,IN,1.0,0.091,68.3356,23.9743,PAK.8.1_1,Hyderabad,
-World Polygons,rule/my-sabah,PH,1.0,0.091,119.2363,4.727,MYS.13.19_1,Semporna,
-GADM,rule/my-sabah,PH,0.68,0.086,119.0315,4.7099,MYS.13.19_1,Semporna,
 World Polygons,BZ,MX,1.0,0.085,-87.8668,18.1929,BLZ.3_1,Corozal,
 GADM,CF,CM,0.56,0.084,15.3064,3.6517,CAF.8.3_1,Gamboula,
 GADM,AE,SA,1.0,0.082,51.5833,24.2527,ARE.1.3_1,Al Gharbia,
 GADM,SB,PG,0.65,0.078,159.3834,-4.5893,SLB.7.23_1,Pelau,
 World Polygons,SB,PG,1.0,0.078,159.3926,-4.4467,SLB.7.23_1,Pelau,
-World Polygons,rule/my-sabah,PH,1.0,0.075,119.2073,4.6699,MYS.13.19_1,Semporna,
 GADM,IN,BD,1.0,0.074,89.0241,26.2419,IND.36.10_1,Koch Bihar,
 World Polygons,SB,PG,1.0,0.074,159.4145,-4.5933,SLB.7.23_1,Pelau,
 GADM,CH,IT,1.0,0.071,10.2257,46.6137,CHE.10.5_1,Inn,
 GADM,SE,FI,0.86,0.069,24.1698,65.6979,SWE.10.6_1,Haparanda,
 World Polygons,SB,PG,1.0,0.068,159.3966,-4.4488,SLB.7.23_1,Pelau,
-GADM,rule/my-sabah,PH,0.8,0.068,119.2074,4.6696,MYS.13.19_1,Semporna,
-World Polygons,rule/my-sabah,PH,1.0,0.067,119.0314,4.7105,MYS.13.19_1,Semporna,
 GADM,IN,NP,1.0,0.065,87.2586,27.8477,IND.5.35_1,Sitamarhi,
 World Polygons,SI,HR,1.0,0.063,15.3043,45.6942,SVN.3.6_1,Metlika,
 World Polygons,YE,ER,1.0,0.063,42.6185,13.5354,YEM.5.7_1,Al Khawkhah,

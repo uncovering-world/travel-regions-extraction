@@ -4,7 +4,7 @@ Updated: 2026-12-31.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D105 in [decisions.md](decisions.md), R045–R076 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D106 in [decisions.md](decisions.md), R045–R076 in [spec.md](spec.md)). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
 
 ## State of the candidate
 
@@ -12,7 +12,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 - One page of rules, [process/rules.md](../process/rules.md), and `process/4-decide.py` decide the list. The format of the package is 2.0.0.
 - Claims were searched at the places of the consumer and at the best-known lands. 67 lands are "not checked" and stand with their holder; about 35 of them have an outline, none of those holds a place.
 - A place at the land, but no outline of the land in any source: Preah Vihear and David Gareja. The temple and the monastery themselves stand in the right country.
-- Catalogue places near a border: the 60 that GADM and the State Department put into different countries were gone through (TYR's session measured them, [track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)); outlines were added where GADM was wrong. Bridges and tunnels stand in two countries by nature.
+- Catalogue places near a border: the 60 that GADM and the State Department put into different countries were gone through (TYR's session measured them, [track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)); outlines were added where GADM was wrong. Bridges and tunnels stand in two countries by nature. Next: the line itself within 1 km of a place (D106), by a script, for 276 places.
 - Known gaps for the release notes: in the [package's README](../experiments/release-draft/README.md#known-gaps-of-the-2026-edition).
 
 ## Experiment at work
@@ -30,7 +30,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).**
 
-1. Mend the page for collectors ([process/3-facts.md](../process/3-facts.md)): an official map wider than what is claimed in court or called "disputed"; words that do not name the place; "ancestral" land; who runs land under divided control; a claim made in one year only. Which places are asked about comes from the outlines, by script. Then the trial, on other countries.
+1. The page for collectors is mended ([page-2.md](../experiments/per-place-questions/page-2.md)). The trial of it, on other countries, half of them without a known dispute; the bar is written down before.
 2. The owner reviews the rules ([process/rules.md](../process/rules.md)); a person from outside reads five to ten places by them; release.
 3. The rest of the unchecked claims, those with an outline first; lower than the above, since nobody goes there.
 
@@ -41,7 +41,7 @@ Also:
 
 ## Good to know
 
-- How precise a border must be: R060 stands until the consumer's page says otherwise ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)); no hand work on strips that meet none of its conditions.
+- How precise a border must be: exact within 1 km of a place, with the source named (D106); borders inside a country and coasts are open ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)); no hand work on strips that meet none of its conditions.
 - UCDP's conflict data end in 2025: 2026 is unknown, not quiet.
 - Known GADM defects for Stage 2: Lake Erie filed wholly under Ohio on the United States' side, Uttarakhand and Himachal Pradesh listed three times each, a Ukrainian unit named "?" (#45).
 - Tools: Python with shapely and pyproj is `~/.cache/ctr-env/py314/bin/python` (3.14, installed by uv; the system went to 3.15 on 2026-12-23, and the older environments broke). Drawing the map takes a quarter of an hour and goes through `~/.cache/tyr-heavy.lock`; TYR shares the machine. Catalogue points are a read-only snapshot under `~/tyr-scratch/real-points/`; OpenStreetMap extracts come from the Syncer session, one request per planet pass.
