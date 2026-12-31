@@ -30,7 +30,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 **Reproducibility comes first (D094).**
 
 1. The owner's word that reproducibility is shown. The two lands on which both collectors of the second trial differed from the edition were read again on 2026-12-31, and the edition was corrected: Estonia keeps up no claim to Pechory and Ivangorod, the Philippines claim the east of Sabah only. So was the British base areas in Cyprus, on which both collectors of the first trial had differed: Cyprus calls them colonial but does not say that the land is its own (all three made by the agent under the owner's delegation; the owner was told on 2026-12-31). In the third trial both collectors saw no Spanish claim to the Rock, because the page said that a treaty ends a claim and not that a later demand is a new one; the edition keeps the claim, and the page is mended (how rule 11 is read, by the agent; for the owner's look at the rules).
-2. The owner reviews the rules ([process/rules.md](../process/rules.md)); a person from outside reads five to ten places by them; release.
+2. The owner reviews the rules ([process/rules.md](../process/rules.md)); a person from outside reads five to ten places by them; release. The trials show that the answers repeat, not that they are right (on Gibraltar both collectors agreed on a wrong one); the review and that person are the check of right. Gibraltar, the west of Sabah and Pechory are to be among the places, since they were changed last.
 3. The rest of the unchecked claims, those with an outline first; lower than the above, since nobody goes there.
 
 Work that needs no decision, in this order:
