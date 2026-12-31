@@ -17,12 +17,11 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Experiment at work
 
-- [from-nothing](../experiments/from-nothing/README.md) and the trial of 2026-12-30 on 11 countries ([#49](https://github.com/uncovering-world/travel-regions-extraction/issues/49)): two separate collectors gave the same answer to "who holds it, who claims it" for 39 of 41 lands, one short of the bar. Reproducibility is measured by these answers for land with places (D103), and by the points of view (99.6% in run 4).
+- [from-nothing](../experiments/from-nothing/README.md) and the trial of 2026-12-30 on 11 countries ([#49](https://github.com/uncovering-world/travel-regions-extraction/issues/49)): two separate collectors gave the same answer to "who holds it, who claims it" for 39 of 41 lands, one short of the bar. **The second trial, 2026-12-31, on 11 other countries with the mended page: 23 of 23 lands with places the same, the bar is passed** ([part 3](../experiments/per-place-questions/README.md#part-3-the-second-trial-with-the-mended-page-done-2026-12-31)). Reproducibility is measured by these answers for land with places (D103), and by the points of view (99.6% in run 4).
 
 ## Waiting for the owner
 
-- The word to start the next trial, once the page for collectors is mended and the allowed number of differences is written down.
-- After reproducibility is shown: the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
+- Whether the second trial is enough for reproducibility (D094, D103); then the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
@@ -30,7 +29,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 **Reproducibility comes first (D094).**
 
-1. The page for collectors is mended ([page-2.md](../experiments/per-place-questions/page-2.md)). The trial of it, on other countries, half of them without a known dispute; the bar is written down before.
+1. Settle the two lands on which both collectors differ from the edition: does Estonia still claim Pechory and Ivangorod, and does the Philippine claim take in western Sabah? Today the edition says yes to both.
 2. The owner reviews the rules ([process/rules.md](../process/rules.md)); a person from outside reads five to ten places by them; release.
 3. The rest of the unchecked claims, those with an outline first; lower than the above, since nobody goes there.
 

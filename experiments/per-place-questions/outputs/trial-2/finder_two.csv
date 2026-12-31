@@ -1,0 +1,45 @@
+country,land,runs,claims,sure
+MY,Malaysia,MY,MY,yes
+MY,Eastern and northern Sabah (from the Pandasan River along the east coast to the Sibuco River),MY,MY PH,yes
+MY,Swallow Reef (Layang-Layang) and other reefs of the Spratlys held by Malaysia,MY,MY CN TW VN,no
+MY,Spratly reefs claimed by Malaysia and held by others (Amboyna Cay: Vietnam),VN,VN MY CN TW,no
+MY,"Bukit Jeli, 8.5 km of the border with Thailand",TH,MY TH,no
+MY,"Nine open pieces of the land border with Indonesia (Sungai Sinapat, Sungai Sesai, Sungai Simantipal, Sebatik, Batu Aum, Sungai Buan, Gunung Raya, D400 and one more)",unknown,MY ID,no
+MD,Moldova,MD,MD,yes
+MD,"Transnistria (left bank of the Dniester, with Bender and the villages Proteagailovca, Gîsca, Chițcani, Cremenciug on the right bank)",Transnistria,MD Transnistria,yes
+MD,"Villages near Dubăsari on the left bank (Cocieri, Molovata Nouă, Corjova, Pîrîta, Coșnița, Doroțcaia), Varnița and Copanca",MD,MD Transnistria,no
+MD,Road through Palanca (7.7 km),UA,MD,no
+GM,Gambia,GM,GM,yes
+GM,Strip at the Bulock military post (border village in Foni),GM,GM,no
+AL,Albania,AL,AL,yes
+AL,Italian migrant centres at Shëngjin and Gjadër,IT,AL,no
+GE,"Georgia, the whole except the parts below",GE,-,yes
+GE,Abkhazia,Abkhazia,Abkhazia GE,yes
+GE,South Ossetia,South_Ossetia,South_Ossetia GE,yes
+GE,"David Gareja, the ridge with the upper monastery Udabno",none,-,no
+GE,"Truso gorge, Ghuda gorge and Kobi plateau",GE,-,yes
+GE,Bertubani and the other caves on the Azerbaijani side of David Gareja,AZ,-,no
+RS,"Serbia, the whole except the parts below",RS,-,yes
+RS,Kosovo,Kosovo,Kosovo RS,yes
+RS,Pockets on the left bank of the Danube with the islands of Vukovar and Šarengrad,RS,HR RS,no
+RS,Pockets on the right bank of the Danube (Gornja Siga and others),HR,-,no
+RS,"Međurečje, enclave of Bosnia and Herzegovina near Priboj",RS,BA,no
+RS,Land that Kosovo gave to Montenegro in the border treaty of 2015,ME,RS ME,no
+RO,"Romania, the whole",RO,-,yes
+RO,"Maican, an islet of Ukraine in the Danube",UA,-,yes
+HU,"Hungary, the whole",HU,-,yes
+RU,Russia,RU,RU,yes
+RU,Crimea with Sevastopol,RU,RU UA,yes
+RU,"Parts of Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts held by Russia",RU,RU UA,yes
+RU,"Parts of Donetsk, Zaporizhzhia and Kherson oblasts held by Ukraine",UA,RU UA,yes
+RU,"Parts of Kharkiv, Sumy and Dnipropetrovsk oblasts held by Russia",RU,UA,no
+RU,Kinburn Peninsula (Mykolaiv oblast),RU,RU UA,no
+RU,Four southern Kuril Islands,RU,JP RU,yes
+RU,Baikonur (town and spaceport),RU,-,no
+RU,"Saimaa Canal, Russian section",RU,-,no
+AR,Argentina,AR,AR,yes
+AR,"Southern Patagonian Ice Field, undelimited section (Fitz Roy to Cerro Murallón)",none,AR CL,no
+AR,Falkland Islands,GB,AR GB,yes
+AR,South Georgia and the South Sandwich Islands,GB,AR GB,yes
+AR,"Argentine Antarctic sector (25°W-74°W, south of 60°S)",none,AR GB CL,no
+MZ,Mozambique,MZ,MZ,yes

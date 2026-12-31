@@ -109,7 +109,9 @@ The list made before the start had a gap of its own: the strip of southern Leban
 
 **Places are not a helper's work.** Both assigned them from coordinates and general knowledge, and in part by groups: Ledra Street stands with one finder under Cyprus, with the other in three parts. Which place lies on which land has to come from an outline and a script.
 
-## Part 3: the second trial, with the mended page. Planned 2026-12-31, before the start
+## Part 3: the second trial, with the mended page. Done, 2026-12-31
+
+The plan down to "Known limits before the start" was committed before the start (`2ff26a0`) and is left as it was.
 
 **Question.** Do two finders who work alone, with [page-2.md](page-2.md), give the same answer to "who runs it, who claims it" on other countries? The owner agreed to the trial on 2026-12-31, on this plan: about 11 new countries, half of them without a known dispute, the same bar, about the cost of the first.
 
@@ -134,6 +136,35 @@ The trial passes if 1, 2 and 4 hold. If 1 fails, the points where they differ ar
 
 **Known limits before the start.** There are fewer disputed lands with places here than in the first trial (about 12 against 22), so one difference allowed is a softer bar in per cent. The four southern Kuril Islands are the page's example and lie in one of the countries; they hold no place and are not counted. The lands of Ukraine that Russia holds were in the first trial too, asked there from Ukraine's side.
 
+### Result of the second trial
+
+Answers by land: [by_land.csv](outputs/trial-2/by_land.csv); the quotes: [quotes.csv](outputs/trial-2/quotes.csv); all parts that the finders named: [finder_one.csv](outputs/trial-2/finder_one.csv), [finder_two.csv](outputs/trial-2/finder_two.csv). The names of the consumer's places and the remarks that hold them are left out.
+
+| Fixed before | Found | Held? |
+|---|---|---|
+| 1. Agreement: at most one land with a place differs | **23 of 23 are the same**, 10 of them with a claim of another side | **yes** |
+| 2. Complete: each misses at most one land of the list with a place, together none | Of the 10 with a place, finder one has a row for each; finder two for nine, and answers Pechory in the remark and the quotes of Russia | **yes** |
+| 3. Right | All 285 quotes are in the saved copies, word for word, by the script. Two answers differ from our edition or its evidence and are **not settled**: below | in part |
+| 4. No invention in the five countries | No claim of another state in any of them. Parts without places: a strip at Bulock (Senegal's words of one year only, so not in the column) and the Italian centres in Albania (run by Italy, no Italian claim) | **yes** |
+| 5. Cost | 7.92 million weighted tokens (2.40, 2.50 and 3.02 for the three groups) | below the stop of 15 |
+
+**The bar is passed.** What stands close to it, told so that nobody has to find it out:
+
+- **David Gareja, the ridge.** The finders differ: Azerbaijan runs it, or nobody does because guards of both stand there. Both are not sure, both name no claimant. It is not counted, because no source has an outline and the consumer's point stands at the lower monastery, which both give to Georgia. Counted, it is the one difference that the bar allows.
+- **How far inland the Philippine claim in Sabah reaches.** Both cut Sabah at the same river, but no source gives a line inland. Two places near the edge stand with one finder inside the claim, with the other outside, and both say they are not sure. The plan leaves places to outlines, and there is none. If this and the ridge were both counted, the bar would be missed by one.
+- Between lands **without** places there are more differences: who runs Kinburn, Bukit Jeli and Međurječje; whether the owner of Baikonur stands under claims.
+- 13 of the 23 lands carry no claim of another side in either answer, 11 of them a country or its rest; agreement there is easy.
+- Finder two opened the index of saved pages in group C and saw some addresses that others had opened; by its own report it used none of them.
+
+**Against our edition, open**
+
+| Land | Edition | Both finders | What stands against what |
+|---|---|---|---|
+| Pechory (one place) and Ivangorod (none) | claimed by Estonia | no claim: words of one year only (the speaker of parliament, 2019), a denial by the foreign minister in 2020 | Both missed what [our table of steps](../claim-activity/inputs/steps.csv) has: the interior minister in May 2019 (5.2% of Estonia's territory under Russian control) and the foreign minister in November 2019. For the second year it has the president in February 2020: the treaty is in force, and borders should not be changed. By the short page those words do not say whose the land is; the edition counts them |
+| Western Sabah (four places) | the whole of Sabah is claimed, though the territory is named "Eastern Sabah" | only the land of the grant of 1878, from the Pandasan River along the east coast | The foreign ministry says "a portion" (2025) and "certain parts" (2026) of North Borneo. [Our register](../../data/disputed-areas/pages/sabah.md) has the Philippine law of 1968, kept in force by one of 2024, on "the territory of Sabah". Neither finder quotes the law |
+
+So agreement is not correctness: on both lands two people agreed and both overlooked evidence that we hold.
+
 ## Conclusion
 
 Part 1: if the set is asked who holds and who claims, the runs that we have already agree on the lands where the consumer has places.
@@ -144,8 +175,10 @@ It does not show that the answers are right where both finders read the same enc
 
 **Proposed, not decided:** put the five points above into the short page, take the places from outlines, and try the page again on other countries, half of them without a known dispute. Whether agreement by places may stand for agreement on the list of territories (D094, D100) is for the owner.
 
-**The page mended, 2026-12-31:** [page-2.md](page-2.md) answers the five points; [page.md](page.md) stays as the trial used it. Taken over from the long page: who runs land under divided control, words about a wider land. New readings, to be tried: a claim before a court is narrower than a map and wins; land that a state's own map marks as disputed is not claimed by that map; one year goes into the remark; places are assigned by a script from outlines. By the requirements page a group that wants to govern the whole country is not named (D104). Nobody has tried the page yet.
+**The page mended, 2026-12-31:** [page-2.md](page-2.md) answers the five points; [page.md](page.md) stays as the trial used it. Taken over from the long page: who runs land under divided control, words about a wider land. New readings, to be tried: a claim before a court is narrower than a map and wins; land that a state's own map marks as disputed is not claimed by that map; one year goes into the remark; places are assigned by a script from outlines. By the requirements page a group that wants to govern the whole country is not named (D104).
+
+**Part 3, 2026-12-31:** two people with the mended page give the same answer on all 23 lands with places, in 11 other countries. The bar set before the start is passed. It shows that the page is reproducible for land with places where the finders are the same model with the same encyclopaedia; it does not show that nothing is overlooked. **Proposed, not decided:** ask for a law of the claimant by name in the searches (both open lands turn on it or on a minister's words), and settle Pechory and western Sabah before the release.
 
 ## Status
 
-Part 1 and part 2 concluded, 2026-12-30. Part 3 started 2026-12-31.
+Part 1 and part 2 concluded, 2026-12-30. Part 3 concluded 2026-12-31; its bar is passed.

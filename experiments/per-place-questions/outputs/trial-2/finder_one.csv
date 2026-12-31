@@ -1,0 +1,55 @@
+country,land,runs,claims,sure
+MY,Malaysia (the whole),MY,MY,yes
+MY,Sabah east of the Pandasan River (land of the 1878 grant),MY,MY PH,yes
+MY,Sabah west of the Pandasan River,MY,MY,no
+MY,Limbang District (Sarawak),MY,MY,no
+MY,"Spratly features held by Malaysia (Swallow Reef, Ardasier, Mariveles, Erica, Dallas, Investigator)",MY,MY CN TW VN,no
+MY,"Amboyna Cay (Malaysia claims it, outside)",VN,VN CN MY PH TW,no
+MY,Louisa Reef,unknown,BN CN TW VN,no
+MY,Luconia Shoals and James Shoal,MY,MY CN TW,no
+MY,"Bukit Jeli, 42 hectares on the border with Thailand",unknown,MY TH,no
+MY,"Undecided pieces of the border with Indonesia (Sebatik, Sarawak-West Kalimantan)",unknown,MY ID,no
+MY,South Ledge (low-tide rock by Pedra Branca),unknown,MY SG,no
+MD,Moldova (the whole),MD,MD,yes
+MD,"Transnistria with Bender and the villages on the right bank (Chițcani, Cremenciug, Gîsca)",Transnistria,MD Transnistria,yes
+MD,"Villages under Moldova by the Dniester that Transnistria counts as its own (Cocieri, Molovata Nouă, Pîrîta, Coșnița, Doroțcaia, Vasilievca, Varnița, Copanca)",MD,MD Transnistria,no
+MD,Corjova (divided),none,MD Transnistria,no
+GM,Gambia (the whole),GM,GM,yes
+GM,"Strips on the border with Senegal (Bulock military post, Darsilami and others)",GM,GM,no
+AL,Albania (the whole),AL,AL,yes
+AL,Italian migrant centres at Gjadër and in the port of Shëngjin,IT,AL,no
+GE,Georgia,GE,GE,yes
+GE,Abkhazia,Abkhazia,GE Abkhazia,yes
+GE,South_Ossetia,South_Ossetia,GE South_Ossetia,yes
+GE,Udabno_ridge_of_David_Gareji,AZ,-,no
+GE,Truso_Kobi_Ghuda,GE,GE,yes
+GE,Chorchana_near_Tsnelisi,GE,GE,yes
+RS,Serbia,RS,RS,yes
+RS,Kosovo,Kosovo,RS Kosovo,yes
+RS,Danube_left_bank_pockets_incl_Vukovar_and_Sarengrad_islands,RS,RS HR,no
+RS,Danube_right_bank_pockets_incl_Gornja_Siga,HR,-,yes
+RS,Land_given_by_Kosovo_to_Montenegro_2015,ME,ME,no
+RS,Medjurecje_near_Sastavci,none,BA,no
+RO,Romania,RO,RO,yes
+RO,Maican_Island,UA,UA,yes
+RO,Snake_Island,UA,UA,yes
+HU,Hungary,HU,HU,yes
+RU,Russia (all but the parts below),RU,RU,yes
+RU,Crimea with Sevastopol,RU,RU UA,yes
+RU,"Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts: the part behind the Russian front",RU,RU UA,yes
+RU,"Donetsk, Zaporizhzhia and Kherson oblasts: the part that Ukraine holds",UA,RU UA,yes
+RU,Pechory district and Ivangorod (east of the border of the 1920 Tartu treaty),RU,RU,yes
+RU,"Russian-held strips of Kharkiv, Sumy and Dnipropetrovsk oblasts",RU,UA,yes
+RU,Kinburn Spit and Peninsula (Mykolaiv oblast),unknown,RU UA,no
+RU,"Southern Kuril Islands (Iturup, Kunashir, Shikotan, Habomai)",RU,JP RU,yes
+RU,"Baikonur, town and cosmodrome (in Kazakhstan)",RU,KZ,no
+RU,Eastern half of Bolshoy Ussuriysky Island,RU,RU,yes
+RU,Noktundo (mouth of the Tumen),RU,RU,no
+AR,Argentina (all but the parts below),AR,AR,yes
+AR,Falkland Islands (Malvinas),GB,AR GB,yes
+AR,South Georgia and the South Sandwich Islands,GB,AR GB,yes
+AR,"Southern Patagonian Ice Field between Mount Fitz Roy and Cerro Murallón (section B, no agreed border)",none,AR CL,no
+AR,Argentine Antarctica between 25° and 53° W (with the South Orkney Islands),none,AR GB,no
+AR,Argentine Antarctica between 53° and 74° W (with the Antarctic Peninsula),none,AR CL GB,no
+MZ,Mozambique (the whole country),MZ,MZ,yes
+MZ,Border strip at Makanjira (Malawi) and Chala (Mozambique),MZ,MZ,no

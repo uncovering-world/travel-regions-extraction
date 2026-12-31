@@ -1,0 +1,25 @@
+country,land,places,finder_one,sure_one,finder_two,sure_two,same
+MY,Malaysia without the lands below,84,MY / -,yes,MY / -,yes,yes
+MY,Sabah west of the Pandasan River,4,MY / -,no,MY / -,yes,yes
+MY,Sabah from the Pandasan River along the east coast,3 to 5,MY / PH,yes,MY / PH,yes,yes
+MD,Moldova without the lands below,19,MD / -,yes,MD / -,yes,yes
+MD,Transnistria with Bender,3,Transnistria / MD,yes,Transnistria / MD,yes,yes
+GM,Gambia,13,GM / -,yes,GM / -,yes,yes
+AL,Albania,51,AL / -,yes,AL / -,yes,yes
+GE,Georgia without the lands below,119,GE / -,yes,GE / -,yes,yes
+GE,Abkhazia,11,Abkhazia / GE,yes,Abkhazia / GE,yes,yes
+GE,South Ossetia,1,South_Ossetia / GE,yes,South_Ossetia / GE,yes,yes
+RS,Serbia without Kosovo,84,RS / -,yes,RS / -,yes,yes
+RS,Kosovo,22,Kosovo / RS,yes,Kosovo / RS,yes,yes
+RO,Romania,491,RO / -,yes,RO / -,yes,yes
+HU,Hungary,153,HU / -,yes,HU / -,yes,yes
+RU,Russia without the lands below,1014,RU / -,yes,RU / -,yes,yes
+RU,Crimea with Sevastopol,59,RU / UA,yes,RU / UA,yes,yes
+RU,"Donetsk, Zaporizhzhia and Kherson oblasts, held by Russia",7,RU / UA,yes,RU / UA,yes,yes
+RU,"Donetsk, Zaporizhzhia and Kherson oblasts, held by Ukraine",4,UA / RU,yes,UA / RU,yes,yes
+RU,Pechory district (Petserimaa),1,RU / -,yes,RU / -,yes,yes
+AR,Argentina without the lands below,114,AR / -,yes,AR / -,yes,yes
+AR,Falkland Islands,3,GB / AR,yes,GB / AR,yes,yes
+AR,South Georgia and the South Sandwich Islands,1,GB / AR,yes,GB / AR,yes,yes
+MZ,Mozambique,10,MZ / -,yes,MZ / -,yes,yes
+GE,"David Gareja, the ridge with Udabno (no outline; the place stands below it)",,AZ / -,no,none / -,no,no
