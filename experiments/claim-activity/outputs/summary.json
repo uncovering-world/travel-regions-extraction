@@ -5,7 +5,7 @@
   "libya-algeria-claim",
   "libya-niger-tummo"
  ],
- "steps": 824,
+ "steps": 827,
  "by_N": {
   "3": {
    "regions_at_2025": 27,
@@ -820,6 +820,6 @@
   }
  },
  "inputs_sha256": {
-  "inputs/steps.csv": "9ecdcf865396bc2508aca91f8a1ee50c67fe88f48f70a69e69eb1044f1fcc542"
+  "inputs/steps.csv": "4e90c90d35bfd5bf398cee5ca03b9390050dc767070b94d2f95cccfacd7fad28"
  }
 }

@@ -56,6 +56,7 @@ def register() -> tuple[dict, dict]:
     drawn |= {r["land"] for r in read("experiments/claimed-land/inputs/outlines.csv") if r["source"] != "none"}
     drawn -= {r["area_id"] for r in read(inputs + "no_outline.csv")}
     at_places = {r["land"] for r in read("experiments/claimed-land/outputs/places.csv") if any(r[k] not in ("", "0") for k in ("places_2_km", "expected_2_km"))}
+    at_places -= {r["area_id"] for r in read(inputs + "places_outside.csv")}      # near the land, but not on it
     acts = defaultdict(list)
     for r in read("experiments/claim-activity/inputs/steps.csv"):
         if r["use"] == "yes":

@@ -61,4 +61,4 @@ By land: [by_land.csv](outputs/trial-4/by_land.csv); quotes: [quotes.csv](output
 
 **Beside the count.** Gibraltar: both see Spain's claim to the whole, as the page now says. Hatay: both see Syria's claim, and none to the three northern districts (one place), as in the third trial; the edition draws the whole province.
 
-Nothing of this is mended yet: neither the page nor the edition.
+**Afterwards, 2027-01-01.** The Korean zone and the ridge of David Gareja are corrected in the edition's tables: North Korea is no claimant of the zone (the zone stays one, R052), Georgia's claim to the ridge is kept up. South Korea's claim to the North stands: Article 3 of its constitution is unchanged, and its ministry said in May 2026 that speaking of two states "does not at all mean recognizing North Korea as a legal state". The page is not changed: it waits for the owner's answer on Kashmir.

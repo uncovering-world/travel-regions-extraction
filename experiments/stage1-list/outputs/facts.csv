@@ -564,13 +564,16 @@ area/cyprus-buffer-zone,act,CY 2026-07-15
 area/cyprus-buffer-zone,act,Northern_Cyprus 2025-12-30
 area/cyprus-buffer-zone,act,Northern_Cyprus 2026-04
 area/david-gareja,civilians,unknown
-area/david-gareja,holder,unknown
+area/david-gareja,holder,AZ
 area/david-gareja,claimants,AZ GE
 area/david-gareja,drawn,no
-area/david-gareja,places,yes
+area/david-gareja,places,no
 area/david-gareja,zone,no
 area/david-gareja,owner,-
 area/david-gareja,act,AZ 2019-07-16
+area/david-gareja,act,AZ 2026-11-24
+area/david-gareja,act,GE 2019-07-30
+area/david-gareja,act,GE 2026-09-07
 area/demchok,civilians,yes
 area/demchok,holder,IN
 area/demchok,claimants,CN IN
@@ -1259,7 +1262,7 @@ area/kokkina,zone,no
 area/kokkina,owner,-
 area/korean-dmz,civilians,yes
 area/korean-dmz,holder,unknown
-area/korean-dmz,claimants,KP KR
+area/korean-dmz,claimants,KR
 area/korean-dmz,drawn,yes
 area/korean-dmz,places,no
 area/korean-dmz,zone,yes
