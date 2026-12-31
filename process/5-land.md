@@ -54,6 +54,8 @@ Before you take an outline, compare it with a source on the place: its area, and
 
 Save each as `outlines/<file>.geojson`, one feature, unchanged except that parts of one place are joined, and that a piece of the base map thinner than the difference between the two maps, which the outline leaves over along its own edge, is joined to it (say so in `doubt`). If an agreement gives the edge as a width along a line, reckon it from that line.
 
+**The border near a place.** Where a place of Track Your Regions stands within 1 km of a border between two countries that neither disputes, on the base map or by World Polygons, compare the two in a square of 1 km each way around it. If they differ, the polygon of the country that World Polygons names, cut to the square, is an outline like the others: `to` = that country, `from` = its neighbours, `adds` = `yes`. A script does it for all places at once. Where this puts a place into another country, a second source says whose the place is; if the point is wrong and not the line, leave the square out and say so. Elsewhere the border of the base map is good enough.
+
 If the parties agree that only a part of an area named in a treaty is open, the place is that part, not the whole area.
 
 `land.csv`: `file,place,to,from,adds,source,url,version,whose_line,doubt`

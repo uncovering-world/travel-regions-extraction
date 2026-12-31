@@ -28,6 +28,9 @@ import shapely
 from pyproj import Geod
 from shapely.geometry import shape
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from clusters import clusters  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
 DATA = REPO / "tools" / "map-viewer" / "public" / "data" / "regions.geojson"
@@ -202,7 +205,7 @@ def main() -> None:
     # as render_map.py draws them at full precision); elsewhere the display is simplified on purpose
     own = json.loads((DATA.parent / "own_geometries.geojson").read_text(encoding="utf-8"))["features"]
     boxes = [shapely.box(*regions[r].bounds).buffer(MARGIN, join_style="mitre") for r in ids if r.startswith("area/")]
-    boxes += [shapely.box(*shape(f["geometry"]).bounds).buffer(MARGIN, join_style="mitre") for f in own]
+    boxes += [shapely.box(*c.bounds).buffer(MARGIN, join_style="mitre") for f in own for c in clusters(shape(f["geometry"]))]
     zones = shapely.union_all(boxes)
     zone_list = list(getattr(zones, "geoms", [zones]))
     log(f"{len(zone_list)} detail zones")

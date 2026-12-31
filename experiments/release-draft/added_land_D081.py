@@ -28,6 +28,7 @@ import math
 import os
 import pickle
 import sqlite3
+import sys
 import time
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
@@ -38,6 +39,9 @@ import shapely
 from pyproj import Geod
 from shapely.geometry import box, mapping, shape
 from shapely.ops import split as split_by_line
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from clusters import clusters  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
@@ -145,7 +149,7 @@ def own_geometries(db, region_of):
             if len(side) != 1:
                 raise SystemExit(f"{p.name}: {len(side)} parts of the donors hold the point")
             g = side[0]
-        outlines.append((g, rows[p.name]["region"]))
+        outlines += [(c, rows[p.name]["region"]) for c in clusters(g)]
     for p in sorted((ROOT / "release" / "geometry" / "land").glob("*.geojson")):
         own_land += [shapely.make_valid(shape(f["geometry"])) for f in json.loads(p.read_text())["features"]]
     return outlines, own_land

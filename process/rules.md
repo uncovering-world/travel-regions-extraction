@@ -44,7 +44,7 @@ The numbers 14 to 18 and 29 are not used any more; they told which entry rules c
 ## The land
 
 24. An outline is a line that the parties state: a claim, a ceasefire or armistice line, a treaty or lease line, a unit of administration that they name, or a shore. The front of a war that goes on is none. Where the holder is known but publishes no line, the best line of actual control that has held since a ceasefire, or since the fighting there ended, decides. (R047, D061, D066)
-25. Where two outlines overlap or leave a gap, [5-land.md](5-land.md) says who gets the land.
+25. Where two outlines overlap or leave a gap, [5-land.md](5-land.md) says who gets the land. Within about 1 km of a place of Track Your Regions the border between two countries follows a source that draws that border itself, and the release names it; elsewhere it may be rough. (R060)
 
 ## From one edition to the next
 

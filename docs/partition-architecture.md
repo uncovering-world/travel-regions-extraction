@@ -18,9 +18,9 @@ Absence of a CR-W certificate is not compatibility. Production completeness cove
 
 ### Stage 1 as decided on 2026-10-03 (D038–D106)
 
-> The set has to meet the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104): land with a claim that is kept up is a territory, however small and also where nobody lives (R076). Near a place the border between two countries follows a source that draws it, named in the release (R060 as amended by D106; not carried out yet). A lease makes no territory: the land stays with its owner, and who runs it is stated beside the set (R053 as amended by D105).
+> The set has to meet the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104): land with a claim that is kept up is a territory, however small and also where nobody lives (R076). Near a place the border between two countries follows a source that draws it, named in the release (R060 as amended by D106). A lease makes no territory: the land stays with its owner, and who runs it is stated beside the set (R053 as amended by D105).
 >
-> Since D101 (2026-12-30) an entry rule makes no political territory (R075): item 3 below, CR-W, no longer draws a boundary of this set and is kept for the travel canon. The present candidate, built on 2026-12-31, follows all of this but D106.
+> Since D101 (2026-12-30) an entry rule makes no political territory (R075): item 3 below, CR-W, no longer draws a boundary of this set and is kept for the travel canon. The present candidate, built on 2026-12-31, follows all of this.
 
 Stage 1 boundaries come from three sources, and a release is built from them under the product profile `S1-product-v1` (R057):
 

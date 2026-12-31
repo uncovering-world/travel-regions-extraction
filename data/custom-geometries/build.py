@@ -255,7 +255,10 @@ def read_gpkg(path: Path, sel: dict) -> list:
         row = db.execute(f'select * from "{sel["layer"]}" where fid=?', (fid,)).fetchone()
         rec = dict(zip(cols, row))
         attrs = {k: rec[k] for k in sel["attributes"]}
-        out.append((f"{sel['layer']} fid {fid}", attrs, gpkg_geometry(rec["geom"]), None))
+        g = gpkg_geometry(rec["geom"])
+        if "squares" in sel:                # cut at once: a whole country is slow to carry through every step
+            g = polygons_of(unary_union([make_valid(clip_by_rect(g, *q)) for q in sel["squares"]]))
+        out.append((f"{sel['layer']} fid {fid}", attrs, g, None))
     return out
 
 
@@ -412,7 +415,12 @@ def river_ring(path: Path, sel: dict) -> tuple[dict, str]:
                            f"its last segment, closed beyond the border through {sel['river_ring']['close_through']}; clip to the donors")
 
 
-def build_place(place: dict, inputs: dict, paths: dict) -> bytes:
+def polygons_of(g):
+    """The polygons of a geometry, without the lines and points that a cut leaves."""
+    return unary_union([p for p in getattr(g, "geoms", [g]) if p.geom_type in ("Polygon", "MultiPolygon")])
+
+
+def build_place(place: dict, inputs: dict, paths: dict, built: list = ()) -> bytes:
     sel = place["select"]
     path = paths[place["input"]]
     kind = inputs[place["input"]]["kind"]
@@ -466,6 +474,14 @@ def build_place(place: dict, inputs: dict, paths: dict) -> bytes:
         # only the part of the source feature inside a box: a stretch of a country beside another outline of ours
         geometry = mapping(shape(geometry).intersection(shapely_box(*sel["box"])))
         operation += f"; only the part inside the box {sel['box']}"
+    if "squares" in sel:
+        operation += f"; only the parts inside {len(sel['squares'])} squares"
+    if "without_other_outlines" in sel:
+        # an outline of another territory that somebody looked at comes first
+        x0, y0, x1, y1 = shape(geometry).bounds
+        others = [g for r, g in built if r != place["region"] and g.intersects(shapely_box(x0, y0, x1, y1))]
+        geometry = mapping(polygons_of(shape(geometry).difference(unary_union(others))))
+        operation += "; without the outlines of other territories"
     if "without_box" in sel:
         # the source feature without its part inside a box: a corner that belongs to another outline of ours
         geometry = mapping(shape(geometry).difference(shapely_box(*sel["without_box"])))
@@ -513,7 +529,8 @@ def land_part(geometry: dict, path: Path) -> dict:
 
 def land_file(place: dict, built: bytes, path: Path) -> bytes:
     doc = json.loads(built)
-    geometry = land_part(doc["features"][0]["geometry"], path)
+    # squares of World Polygons are land already
+    geometry = doc["features"][0]["geometry"] if "squares" in place["select"] else land_part(doc["features"][0]["geometry"], path)
     if geometry is None:
         return None
     props = {"place": place["place"], "region": place["region"],
@@ -521,6 +538,29 @@ def land_file(place: dict, built: bytes, path: Path) -> bytes:
              "outline_sha256": hashlib.sha256(built).hexdigest()}
     out = {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": props, "geometry": geometry}]}
     return (json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
+
+
+def near_places(spec: dict) -> list:
+    """The outlines that make a border exact near a place (D106): per country, its World Polygons polygon in the squares that
+    near_places.py listed. No file of that name: none."""
+    path = HERE / "near_places.json"
+    if not path.exists():
+        return []
+    dos = spec["inputs"][LAND_INPUT]
+    version = next(p["version_or_date"].split(";")[0] for p in spec["places"] if p["input"] == LAND_INPUT)
+    out = []
+    for c in json.loads(path.read_text(encoding="utf-8"))["countries"]:
+        name = f"near-places-{c['region'].lower()}"
+        out.append({
+            "place": name, "region": c["region"], "donors": ";".join(c["donors"]), "remnants_to": "", "rank": 2,
+            "whose_line": "the uncontested border as drawn by the US Department of State",
+            "publisher": dos["publisher"], "source_url": dos["url"], "version_or_date": version,
+            "feature_id": f"DoS_WP_11_4 fid {c['fid']}", "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+            "file": name + ".geojson", "input": LAND_INPUT,
+            "notes": f"The border within 1 km of the consumer's places, in {len(c['squares'])} squares (D106).",
+            "select": {"layer": "DoS_WP_11_4", "fids": [c["fid"]], "attributes": ["WP_Name", "GENC_3"],
+                       "squares": c["squares"], "without_other_outlines": True}})
+    return out
 
 
 def sources_csv(places: list) -> bytes:
@@ -537,7 +577,7 @@ def main():
     ap.add_argument("--check", action="store_true", help="compare with the files on disk instead of writing")
     args = ap.parse_args()
     spec = json.loads((HERE / "sources.json").read_text())
-    inputs, places = spec["inputs"], spec["places"]
+    inputs, places = spec["inputs"], spec["places"] + near_places(spec)
     needed = {p["input"] for p in places if p["input"] in inputs}
     needed |= {p["select"]["river"]["input"] for p in places if "river" in p["select"]}
     needed |= {o["input"] for p in places for k in ("intersect_with", "without") if k in p["select"]
@@ -545,19 +585,26 @@ def main():
     needed.add(LAND_INPUT)
     paths = {k: ensure_input(k, inputs[k]) for k in sorted(needed)}
     outputs = {"sources.csv": sources_csv(places)}
-    failures = []
+    failures, built = [], []       # built: (territory, outline) of the places so far, for those that give way to all others
     for p in places:
         if p["select"].get("kind") == "kept":
             digest = sha256_file(HERE / p["file"])
             if digest != p["select"]["sha256"]:
                 failures.append(f"{p['file']}: sha256 {digest}, pinned {p['select']['sha256']}")
-            continue
-        outputs[p["file"]] = build_place(p, inputs, paths)
+        else:
+            outputs[p["file"]] = build_place(p, inputs, paths, built)
+        g = shape(json.loads(outputs.get(p["file"]) or (HERE / p["file"]).read_bytes())["features"][0]["geometry"])
+        if g.geom_type in ("Polygon", "MultiPolygon"):
+            built.append((p["region"], make_valid(g)))
     for p in places:
         # the land of every outline, kept or built: the consumer adds only this where no substrate unit lies
         land = land_file(p, outputs.get(p["file"]) or (HERE / p["file"]).read_bytes(), paths[LAND_INPUT])
         if land is not None:
             outputs["land/" + p["file"]] = land
+    if not args.check:             # a country that needs no square any more leaves its file behind
+        for old in [*HERE.glob("near-places-*.geojson"), *(HERE / "land").glob("near-places-*.geojson")]:
+            if str(old.relative_to(HERE)) not in outputs:
+                old.unlink()
     for name, data in outputs.items():
         target = HERE / name
         if args.check:

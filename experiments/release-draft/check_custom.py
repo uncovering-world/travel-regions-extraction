@@ -13,12 +13,16 @@ import csv
 import json
 import os
 import sqlite3
+import sys
 from pathlib import Path
 
 from pyproj import Transformer
 from shapely import wkb
 from shapely.geometry import Point, shape
 from shapely.ops import split, transform, unary_union
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from clusters import clusters  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
@@ -113,10 +117,9 @@ def main():
             report.append({"region": region, "source": source, "unit": unit, "note": "geometry not available locally"})
             continue
         c = geom.representative_point()
-        minx, miny, maxx, maxy = geom.bounds
         taken, land = {}, []
-        for fid, in db.execute("select id from rtree_gadm_410_geom where maxx>=? and minx<=? and maxy>=? and miny<=?",
-                               (minx, maxx, miny, maxy)):
+        for fid in sorted({fid for minx, miny, maxx, maxy in (g.bounds for g in clusters(geom)) for fid, in db.execute(
+                "select id from rtree_gadm_410_geom where maxx>=? and minx<=? and maxy>=? and miny<=?", (minx, maxx, miny, maxy))}):
             blob, *gids = db.execute("select geom, GID_0, GID_1, GID_2, GID_3, GID_4, GID_5 from gadm_410 where fid=?",
                                      (fid,)).fetchone()
             g = gpkg_geometry(blob)

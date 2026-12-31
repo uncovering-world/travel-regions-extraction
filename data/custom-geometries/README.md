@@ -20,6 +20,7 @@ A place takes the highest-ranked source that has a polygon of it. The files are 
 - `sources.json` — the maintained input: pinned inputs (URL, sha256, version, licence, date read) and, per place, the input and features used, the rank, whose line it is, and notes.
 - `sources.csv` — the same per-place table, readable; written by `build.py`.
 - `<place>.geojson` — one per place; properties repeat the row and add the sha256 of the input, the operation applied and the source features' own attributes.
+- `near_places.py` → `near_places.json` — the squares near places of the consumer in which the border between two countries follows World Polygons (D106); `build.py` makes one file `near-places-<country>.geojson` of them for each country that gains land. An outline of another territory, looked at by somebody, comes first; the squares are applied last, and nothing outside them moves. `near_places_left_out.csv` names the places left out, with the reason. Run it again when the consumer has new places near a border; it needs the consumer's list of points, which is not here.
 - `build.py` — rebuilds the GeoJSON files and `sources.csv` from the pinned inputs. Inputs are downloaded into `cache/` (gitignored) and checked against their sha256; a changed upstream file stops the build. OpenStreetMap is read by an Overpass attic query at 2026-10-04T06:57:51Z and cached in a canonical form (elements sorted, the server's run-time header dropped), so a fresh download hashes the same. The State Department's 3.5 GB `WorldPolygons11_4.gpkg` is extracted from its 2.4 GB zip by HTTP range requests, or taken from `CTR_WORLDPOLYGONS_GPKG` after its sha256 is checked. `koalou.geojson` is kept as accepted (D061) and only its sha256 is checked.
 
 ```bash
@@ -47,6 +48,7 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 2 | land GADM files under the wrong country: `big-diomede`, `victoria-island-arctic` → RU; `saint-martins-island` → BD; `surin-islands` → TH; `preparis` → MM, `mm-coco-islands` → rule/mm-coco-islands; `nukumanu`, `bougainville-islets` → PG; `reitoru` → PF; `petit-saint-vincent` → VC; `juncal-islands` → UY; `turtle-islands` → PH; `northwestern-hawaiian-islands` → US; `kuril-islets` → its area; `kinmen-matsu-islets` → TW (Kinmen and Matsu are no territory of their own since D098) | the coastline, US DoS | US government work |
 | 2 | towns and exclaves GADM never cut out: `campione-ditalia` → IT; `dhekelia-enclaves` (Ormidhia, Xylotymbou) → CY; `sankovo-medvezhye` → RU; `baarle-belgian-parcels` → BE, `baarle-dutch-parcels` → NL; `macao-bridge-port` → MO | the border nobody contests, US DoS | US government work |
 | 2 | stretches where GADM's coarse border puts a town or a catalogue point in the next country (R060): `tornio` → FI; `gorizia-slovenian-side` → SI; `solinka-polish-side` → PL; `rozok-slovak-side` → SK; `jolfa-iranian-bank` → IR; `hamat-gader` → IL | the border as drawn by US DoS, inside a box | US government work |
+| 2 | `near-places-…` → the country of that code: the border within 1 km of every place of the consumer (D106), 78 files | the uncontested border, US DoS, inside squares | US government work |
 | 2 | `west-bank` → area/west-bank, `west-bank-israeli-side` → IL; `dan-israeli-side` → IL; `snezka-polish-side` → PL, `pojejena-romanian-side` → RO, `yalu-broken-bridge-chinese-side` → CN: GADM's line puts a catalogue place on the wrong side (R060) | the 1949 armistice line and the uncontested borders, US DoS | US government work |
 | 3 | `ghajar` → area/ghajar | the village, OSM, north of the Lebanon–Israel line, US DoS | ODbL 1.0; US government work |
 | 1 | `east-jerusalem` → area/east-jerusalem | the land both lines include: Israel's municipal boundary (OSM) and the 1949 line (US DoS) | ODbL 1.0; US government work |
@@ -78,7 +80,7 @@ Each row of `sources.csv` gives the publisher, URL, version, feature ids and not
 ### Licences
 
 - **ODbL 1.0** (OpenStreetMap contributors; share-alike — a database made from these files must stay under ODbL): `bajo-nuevo`, `bhutan-china-north`, `bird-island`, `cyprus-buffer-zone`, `demchok`, `gornja-siga`, `kalapani`, `kuril-islands`, `penon-de-alhucemas`, `rockall`, `serranilla`, `siachen`, `south-ossetia`, `somaliland`; the river edges of `baikonur`.
-- **US government work**, not subject to US copyright (17 U.S.C. § 105; World Polygons metadata): the 21 rank-2 files.
+- **US government work**, not subject to US copyright (17 U.S.C. § 105; World Polygons metadata): the files of rank 2, unless their row in `sources.csv` names another licence beside it.
 - **CC BY-IGO** (HDX COD-AB; attribution required): `kafia-kingi`, `koalou`.
 - **Official treaty text**, no licence stated: the boundary points of `baikonur`.
 - **Public domain** (Natural Earth): `east-jerusalem`, `shebaa-farms`, `western-sahara-moroccan-controlled`.

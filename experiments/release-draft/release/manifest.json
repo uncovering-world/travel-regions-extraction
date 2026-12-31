@@ -29,15 +29,15 @@
     "overlaps_wider_than_snap": "overlaps_D078.csv",
     "compare_within_deg": 1e-07
   },
-  "membership": "a region is the union of its include rows minus its exclude rows; precedence 1 (own geometry) wins over precedence 2 (GADM units). An own geometry takes the part of its outline on the GADM units of the regions in clip_to, plus the part of geometry/land/<file> on no GADM unit (land GADM lacks; never sea). Where two own geometries still overlap after this clipping, the one whose clip_to names the other's region wins (the no-man's-lands over East Jerusalem). A file whose geometry is a LineString is a line of control (D066; siachen.geojson): split the land of the clip_to regions by the line; the side that holds the point holder_point.lonlat in the file's properties goes to the row's region, the other side stays; precedence 3 (added land, R064): the pieces of added_land_D081.geojson whose region_id is the region; then cut_off_D073.csv applies",
+  "membership": "a region is the union of its include rows minus its exclude rows; precedence 1 (own geometry) wins over precedence 2 (GADM units). An own geometry takes the part of its outline on the GADM units of the regions in clip_to, plus the part of geometry/land/<file> on no GADM unit (land GADM lacks; never sea). Where two own geometries still overlap after this clipping, the one whose clip_to names the other's region wins (the no-man's-lands over East Jerusalem). A file whose geometry is a LineString is a line of control (D066; siachen.geojson): split the land of the clip_to regions by the line; the side that holds the point holder_point.lonlat in the file's properties goes to the row's region, the other side stays; precedence 3 (added land, R064): the pieces of added_land_D081.geojson whose region_id is the region; then cut_off_D073.csv applies; last come the own geometries near-places-*.geojson (D106: the border near a place), and nothing outside them moves",
   "added_land": {
     "file": "added_land_D081.geojson",
     "table": "added_land_D081.csv",
     "summary": "added_land_D081.json",
-    "bytes": 1074214440,
-    "sha256": "69c4474c842669b4443530c1992d9defa3056da4d724a3b1573ad614a966d202",
-    "table_sha256": "9e3a6690d713574cc36e94f1e5f7143f35bb9c78e301f0d7579dd53b0b76b3fe",
-    "pieces": 554619,
+    "bytes": 1074194237,
+    "sha256": "35ad61fe5ce4ebfb593ddb8b036144b72f35741869873b6c2f879a2f8e0ea28a",
+    "table_sha256": "01107b793d310b109aaa8f3210f0e3aec17654f3cd9dd95417f12cce351a44e3",
+    "pieces": 554613,
     "undecided_pieces": 4
   },
   "views": "views.csv: whose a disputed region (one with claimants in regions.csv) is under each state's view, with its basis; a pair not listed is unknown for a disputed region, never the controller, and the region's own country (or none, if unclaimed) for every other region",
@@ -116,7 +116,7 @@
   "counts": {
     "regions": 317,
     "countries_in_tree": 256,
-    "membership_rows": 642,
+    "membership_rows": 719,
     "gaps": 4
   },
   "inputs": {
@@ -132,7 +132,7 @@
     "data/state-positions/recognition.csv": "e9092aaa9eeabeaf1b907700b08f19f3c5a21c6ba05601bf1f8f9fd019d37636",
     "data/state-positions/votes.csv": "f67fb9ad888d2d24ce16392fb821e96ce2c7c651461c059cc432b20bc7b14fea",
     "data/state-positions/positions.csv": "a5b6c2aadfd0c7b8ad5151cb1995b65569db79819af27e1b158f4c5761b01475",
-    "data/custom-geometries/sources.csv": "e9620b33ae02570bc2b2b3a83bf77f3fdf52f867ed748e97b0dd8f48757ab1b2",
+    "data/custom-geometries/sources.csv": "5be5975c655ea9ca2fe5bc9b0eb592589e561a4c2f638a29157ba8703f2e91e7",
     "experiments/stage1-list/inputs/claims.csv": "c5dacad0a0bac8cfce42f68fdd8303cf195a5e4b44283ab45fe4ffd5b98eaa8d",
     "experiments/stage1-list/inputs/parts.csv": "2995e9186d9efa672caacc9662241d783df2265eb0079dcfbe16293450a52f31",
     "data/custom-geometries/sources.json": "1593f1ee584b61db2f6245d0fb4ee6e1c2f4e2314fd70f5e2bcdbcfd1c85f1e8",

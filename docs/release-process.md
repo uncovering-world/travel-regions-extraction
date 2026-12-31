@@ -103,6 +103,8 @@ For every claimed area in the register, those with places of the consumer first:
 
 Compare the candidate with the register: its area against `area_km2`, two or three places that must lie inside or outside. Then add a place, and an input if it is new, to `data/custom-geometries/sources.json`; copy a similar entry and change it. `whose_line` says whose line it is, `donors` whose units it may take land from. Run `python3 data/custom-geometries/build.py`.
 
+**The border near a place** (D106). `python3 data/custom-geometries/near_places.py <points.tsv>` with the consumer's places (id, name, longitude, latitude) lists the squares in which the border follows the State Department; then `build.py`. It prints the places that change country by this: look at each. A bridge or a crossing on the line may stand on either side; for any other place a second source has to say whose it is. If the point is wrong and not the line, the place goes into `near_places_left_out.csv` with the reason.
+
 A territory without an ISO code also needs its Wikidata item: `experiments/outline-sources/inputs/name_ties.csv` (or `item_overrides.csv` when Natural Earth's own link is wrong). Open the item: it must be the land, not the dispute about it. No such item: leave `item` empty and say so in `label`.
 
 ### 9. Names, countries, leases, points

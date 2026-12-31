@@ -1,6 +1,100 @@
 {
  "custom_geometries": [
   {
+   "region": "AE",
+   "source": "custom geometry",
+   "unit": "near-places-ae.geojson",
+   "polygon_km2": 8.44,
+   "on_gadm_land_km2": 8.44,
+   "donors": [
+    "OM"
+   ],
+   "taken_from": {
+    "already its own": 8.44,
+    "OM": 0.0
+   }
+  },
+  {
+   "region": "AF",
+   "source": "custom geometry",
+   "unit": "near-places-af.geojson",
+   "polygon_km2": 11.62,
+   "on_gadm_land_km2": 11.62,
+   "donors": [
+    "TJ"
+   ],
+   "taken_from": {
+    "already its own": 10.3,
+    "TJ": 1.32
+   }
+  },
+  {
+   "region": "AL",
+   "source": "custom geometry",
+   "unit": "near-places-al.geojson",
+   "polygon_km2": 4.7,
+   "on_gadm_land_km2": 4.7,
+   "donors": [
+    "MK"
+   ],
+   "taken_from": {
+    "already its own": 4.49,
+    "MK": 0.21
+   }
+  },
+  {
+   "region": "AM",
+   "source": "custom geometry",
+   "unit": "near-places-am.geojson",
+   "polygon_km2": 17.91,
+   "on_gadm_land_km2": 17.91,
+   "donors": [
+    "TR"
+   ],
+   "taken_from": {
+    "already its own": 15.46,
+    "TR": 2.45
+   }
+  },
+  {
+   "region": "AR",
+   "source": "custom geometry",
+   "unit": "near-places-ar.geojson",
+   "polygon_km2": 21.41,
+   "on_gadm_land_km2": 21.41,
+   "donors": [
+    "BR",
+    "CL",
+    "PY",
+    "UY"
+   ],
+   "taken_from": {
+    "already its own": 17.86,
+    "PY": 2.63,
+    "BR": 0.56,
+    "UY": 0.34,
+    "CL": 0.02
+   }
+  },
+  {
+   "region": "AT",
+   "source": "custom geometry",
+   "unit": "near-places-at.geojson",
+   "polygon_km2": 28.09,
+   "on_gadm_land_km2": 28.09,
+   "donors": [
+    "DE",
+    "HU",
+    "SI"
+   ],
+   "taken_from": {
+    "already its own": 27.19,
+    "DE": 0.43,
+    "HU": 0.31,
+    "SI": 0.16
+   }
+  },
+  {
    "region": "AZ",
    "source": "custom geometry",
    "unit": "gazakh-exclaves.geojson",
@@ -26,6 +120,52 @@
    ],
    "taken_from": {
     "AM": 8.23
+   }
+  },
+  {
+   "region": "AZ",
+   "source": "custom geometry",
+   "unit": "near-places-az.geojson",
+   "polygon_km2": 7.69,
+   "on_gadm_land_km2": 7.69,
+   "donors": [
+    "GE"
+   ],
+   "taken_from": {
+    "GE": 4.16,
+    "already its own": 3.53
+   }
+  },
+  {
+   "region": "BA",
+   "source": "custom geometry",
+   "unit": "near-places-ba.geojson",
+   "polygon_km2": 13.42,
+   "on_gadm_land_km2": 13.42,
+   "donors": [
+    "HR",
+    "ME",
+    "RS"
+   ],
+   "taken_from": {
+    "already its own": 5.86,
+    "RS": 3.19,
+    "ME": 2.91,
+    "HR": 1.47
+   }
+  },
+  {
+   "region": "BD",
+   "source": "custom geometry",
+   "unit": "near-places-bd.geojson",
+   "polygon_km2": 11.08,
+   "on_gadm_land_km2": 11.08,
+   "donors": [
+    "IN"
+   ],
+   "taken_from": {
+    "already its own": 10.48,
+    "IN": 0.6
    }
   },
   {
@@ -56,6 +196,60 @@
    }
   },
   {
+   "region": "BE",
+   "source": "custom geometry",
+   "unit": "near-places-be.geojson",
+   "polygon_km2": 21.61,
+   "on_gadm_land_km2": 21.61,
+   "donors": [
+    "DE",
+    "FR",
+    "NL"
+   ],
+   "taken_from": {
+    "already its own": 19.74,
+    "NL": 1.14,
+    "FR": 0.65,
+    "DE": 0.08
+   }
+  },
+  {
+   "region": "BG",
+   "source": "custom geometry",
+   "unit": "near-places-bg.geojson",
+   "polygon_km2": 28.93,
+   "on_gadm_land_km2": 28.93,
+   "donors": [
+    "RO",
+    "TR"
+   ],
+   "taken_from": {
+    "already its own": 26.41,
+    "RO": 1.96,
+    "TR": 0.56
+   }
+  },
+  {
+   "region": "BR",
+   "source": "custom geometry",
+   "unit": "near-places-br.geojson",
+   "polygon_km2": 27.79,
+   "on_gadm_land_km2": 27.79,
+   "donors": [
+    "AR",
+    "GF",
+    "PY",
+    "UY"
+   ],
+   "taken_from": {
+    "already its own": 25.97,
+    "PY": 0.98,
+    "GF": 0.58,
+    "AR": 0.23,
+    "UY": 0.03
+   }
+  },
+  {
    "region": "BT",
    "source": "custom geometry",
    "unit": "bhutan-china-north.geojson",
@@ -66,6 +260,130 @@
    ],
    "taken_from": {
     "already its own": 52.62
+   }
+  },
+  {
+   "region": "BW",
+   "source": "custom geometry",
+   "unit": "near-places-bw.geojson",
+   "polygon_km2": 3.26,
+   "on_gadm_land_km2": 3.04,
+   "donors": [
+    "NA",
+    "ZA",
+    "ZW"
+   ],
+   "taken_from": {
+    "already its own": 3.04,
+    "ZW": 0.0,
+    "NA": 0.0,
+    "ZA": 0.0
+   }
+  },
+  {
+   "region": "BY",
+   "source": "custom geometry",
+   "unit": "near-places-by.geojson",
+   "polygon_km2": 5.34,
+   "on_gadm_land_km2": 5.34,
+   "donors": [
+    "PL",
+    "UA"
+   ],
+   "taken_from": {
+    "already its own": 5.28,
+    "UA": 0.05,
+    "PL": 0.01
+   }
+  },
+  {
+   "region": "BZ",
+   "source": "custom geometry",
+   "unit": "near-places-bz.geojson",
+   "polygon_km2": 3.73,
+   "on_gadm_land_km2": 3.73,
+   "donors": [
+    "GT"
+   ],
+   "taken_from": {
+    "already its own": 2.32,
+    "GT": 1.41
+   }
+  },
+  {
+   "region": "CA",
+   "source": "custom geometry",
+   "unit": "near-places-ca.geojson",
+   "polygon_km2": 55.31,
+   "on_gadm_land_km2": 55.04,
+   "donors": [
+    "US"
+   ],
+   "taken_from": {
+    "already its own": 49.05,
+    "US": 5.99
+   }
+  },
+  {
+   "region": "CH",
+   "source": "custom geometry",
+   "unit": "near-places-ch.geojson",
+   "polygon_km2": 71.99,
+   "on_gadm_land_km2": 72.0,
+   "donors": [
+    "DE",
+    "FR",
+    "IT"
+   ],
+   "taken_from": {
+    "already its own": 69.17,
+    "IT": 1.91,
+    "DE": 0.7,
+    "FR": 0.22
+   }
+  },
+  {
+   "region": "CI",
+   "source": "custom geometry",
+   "unit": "near-places-ci.geojson",
+   "polygon_km2": 10.27,
+   "on_gadm_land_km2": 10.27,
+   "donors": [
+    "GN"
+   ],
+   "taken_from": {
+    "already its own": 6.74,
+    "GN": 3.53
+   }
+  },
+  {
+   "region": "CL",
+   "source": "custom geometry",
+   "unit": "near-places-cl.geojson",
+   "polygon_km2": 12.37,
+   "on_gadm_land_km2": 12.37,
+   "donors": [
+    "AR"
+   ],
+   "taken_from": {
+    "already its own": 12.18,
+    "AR": 0.2
+   }
+  },
+  {
+   "region": "CN",
+   "source": "custom geometry",
+   "unit": "near-places-cn.geojson",
+   "polygon_km2": 25.46,
+   "on_gadm_land_km2": 25.46,
+   "donors": [
+    "KP",
+    "RU"
+   ],
+   "taken_from": {
+    "already its own": 21.84,
+    "KP": 2.12,
+    "RU": 1.5
    }
   },
   {
@@ -94,6 +412,22 @@
   {
    "region": "CO",
    "source": "custom geometry",
+   "unit": "near-places-co.geojson",
+   "polygon_km2": 16.45,
+   "on_gadm_land_km2": 16.45,
+   "donors": [
+    "EC",
+    "VE"
+   ],
+   "taken_from": {
+    "already its own": 15.03,
+    "EC": 1.1,
+    "VE": 0.31
+   }
+  },
+  {
+   "region": "CO",
+   "source": "custom geometry",
    "unit": "serranilla.geojson",
    "polygon_km2": 0.14,
    "on_gadm_land_km2": 0.01,
@@ -113,6 +447,80 @@
    ],
    "taken_from": {
     "area/akrotiri-dhekelia": 3.67
+   }
+  },
+  {
+   "region": "CZ",
+   "source": "custom geometry",
+   "unit": "near-places-cz.geojson",
+   "polygon_km2": 19.66,
+   "on_gadm_land_km2": 19.66,
+   "donors": [
+    "AT",
+    "DE",
+    "PL",
+    "SK"
+   ],
+   "taken_from": {
+    "already its own": 17.39,
+    "SK": 2.19,
+    "AT": 0.05,
+    "DE": 0.02,
+    "PL": 0.0
+   }
+  },
+  {
+   "region": "DE",
+   "source": "custom geometry",
+   "unit": "near-places-de.geojson",
+   "polygon_km2": 119.16,
+   "on_gadm_land_km2": 119.16,
+   "donors": [
+    "AT",
+    "BE",
+    "CH",
+    "CZ",
+    "FR",
+    "NL",
+    "PL"
+   ],
+   "taken_from": {
+    "already its own": 118.13,
+    "CH": 0.54,
+    "AT": 0.43,
+    "NL": 0.03,
+    "BE": 0.02,
+    "CZ": 0.01,
+    "PL": 0.0,
+    "FR": 0.0
+   }
+  },
+  {
+   "region": "EC",
+   "source": "custom geometry",
+   "unit": "near-places-ec.geojson",
+   "polygon_km2": 4.65,
+   "on_gadm_land_km2": 4.65,
+   "donors": [
+    "CO"
+   ],
+   "taken_from": {
+    "already its own": 4.49,
+    "CO": 0.16
+   }
+  },
+  {
+   "region": "EG",
+   "source": "custom geometry",
+   "unit": "near-places-eg.geojson",
+   "polygon_km2": 4.27,
+   "on_gadm_land_km2": 4.27,
+   "donors": [
+    "IL"
+   ],
+   "taken_from": {
+    "already its own": 3.6,
+    "IL": 0.67
    }
   },
   {
@@ -141,11 +549,45 @@
   {
    "region": "ES",
    "source": "custom geometry",
+   "unit": "near-places-es.geojson",
+   "polygon_km2": 30.76,
+   "on_gadm_land_km2": 30.24,
+   "donors": [
+    "FR",
+    "GI",
+    "PT"
+   ],
+   "taken_from": {
+    "already its own": 29.68,
+    "FR": 0.35,
+    "GI": 0.18,
+    "PT": 0.03
+   }
+  },
+  {
+   "region": "ES",
+   "source": "custom geometry",
    "unit": "penon-de-alhucemas.geojson",
    "polygon_km2": 0.01,
    "on_gadm_land_km2": 0.0,
    "donors": [],
    "taken_from": {}
+  },
+  {
+   "region": "FI",
+   "source": "custom geometry",
+   "unit": "near-places-fi.geojson",
+   "polygon_km2": 6.31,
+   "on_gadm_land_km2": 6.3,
+   "donors": [
+    "NO",
+    "SE"
+   ],
+   "taken_from": {
+    "already its own": 5.84,
+    "NO": 0.28,
+    "SE": 0.18
+   }
   },
   {
    "region": "FI",
@@ -162,6 +604,30 @@
    }
   },
   {
+   "region": "FR",
+   "source": "custom geometry",
+   "unit": "near-places-fr.geojson",
+   "polygon_km2": 49.8,
+   "on_gadm_land_km2": 49.79,
+   "donors": [
+    "BE",
+    "CH",
+    "DE",
+    "ES",
+    "IT",
+    "MC"
+   ],
+   "taken_from": {
+    "already its own": 48.78,
+    "BE": 0.32,
+    "ES": 0.2,
+    "IT": 0.14,
+    "CH": 0.14,
+    "MC": 0.13,
+    "DE": 0.07
+   }
+  },
+  {
    "region": "GB",
    "source": "custom geometry",
    "unit": "rockall.geojson",
@@ -169,6 +635,20 @@
    "on_gadm_land_km2": 0.0,
    "donors": [],
    "taken_from": {}
+  },
+  {
+   "region": "GE",
+   "source": "custom geometry",
+   "unit": "near-places-ge.geojson",
+   "polygon_km2": 1.51,
+   "on_gadm_land_km2": 1.51,
+   "donors": [
+    "AZ"
+   ],
+   "taken_from": {
+    "already its own": 1.51,
+    "AZ": 0.0
+   }
   },
   {
    "region": "GF",
@@ -186,6 +666,20 @@
    }
   },
   {
+   "region": "GF",
+   "source": "custom geometry",
+   "unit": "near-places-gf.geojson",
+   "polygon_km2": 3.59,
+   "on_gadm_land_km2": 3.59,
+   "donors": [
+    "BR"
+   ],
+   "taken_from": {
+    "already its own": 3.53,
+    "BR": 0.06
+   }
+  },
+  {
    "region": "GL",
    "source": "custom geometry",
    "unit": "hans-island.geojson",
@@ -194,6 +688,20 @@
    "donors": [],
    "taken_from": {
     "already its own": 1.26
+   }
+  },
+  {
+   "region": "GN",
+   "source": "custom geometry",
+   "unit": "near-places-gn.geojson",
+   "polygon_km2": 0.71,
+   "on_gadm_land_km2": 0.71,
+   "donors": [
+    "CI"
+   ],
+   "taken_from": {
+    "already its own": 0.54,
+    "CI": 0.18
    }
   },
   {
@@ -207,6 +715,36 @@
    ],
    "taken_from": {
     "already its own": 0.0
+   }
+  },
+  {
+   "region": "GR",
+   "source": "custom geometry",
+   "unit": "near-places-gr.geojson",
+   "polygon_km2": 5.41,
+   "on_gadm_land_km2": 5.41,
+   "donors": [
+    "AL"
+   ],
+   "taken_from": {
+    "already its own": 4.88,
+    "AL": 0.53
+   }
+  },
+  {
+   "region": "HU",
+   "source": "custom geometry",
+   "unit": "near-places-hu.geojson",
+   "polygon_km2": 19.87,
+   "on_gadm_land_km2": 19.87,
+   "donors": [
+    "AT",
+    "SK"
+   ],
+   "taken_from": {
+    "already its own": 19.76,
+    "AT": 0.07,
+    "SK": 0.03
    }
   },
   {
@@ -243,6 +781,20 @@
   {
    "region": "IL",
    "source": "custom geometry",
+   "unit": "near-places-il.geojson",
+   "polygon_km2": 6.4,
+   "on_gadm_land_km2": 6.4,
+   "donors": [
+    "JO"
+   ],
+   "taken_from": {
+    "already its own": 5.72,
+    "JO": 0.67
+   }
+  },
+  {
+   "region": "IL",
+   "source": "custom geometry",
    "unit": "west-bank-israeli-side.geojson",
    "polygon_km2": 3803.56,
    "on_gadm_land_km2": 3802.73,
@@ -270,6 +822,20 @@
    }
   },
   {
+   "region": "IN",
+   "source": "custom geometry",
+   "unit": "near-places-in.geojson",
+   "polygon_km2": 6.84,
+   "on_gadm_land_km2": 6.84,
+   "donors": [
+    "BD"
+   ],
+   "taken_from": {
+    "already its own": 6.83,
+    "BD": 0.01
+   }
+  },
+  {
    "region": "IO",
    "source": "custom geometry",
    "unit": "biot.geojson",
@@ -278,6 +844,20 @@
    "donors": [],
    "taken_from": {
     "already its own": 20.81
+   }
+  },
+  {
+   "region": "IQ",
+   "source": "custom geometry",
+   "unit": "near-places-iq.geojson",
+   "polygon_km2": 6.32,
+   "on_gadm_land_km2": 6.32,
+   "donors": [
+    "SY"
+   ],
+   "taken_from": {
+    "already its own": 6.15,
+    "SY": 0.18
    }
   },
   {
@@ -295,6 +875,20 @@
    }
   },
   {
+   "region": "IR",
+   "source": "custom geometry",
+   "unit": "near-places-ir.geojson",
+   "polygon_km2": 19.24,
+   "on_gadm_land_km2": 19.24,
+   "donors": [
+    "AZ"
+   ],
+   "taken_from": {
+    "already its own": 10.63,
+    "AZ": 8.62
+   }
+  },
+  {
    "region": "IT",
    "source": "custom geometry",
    "unit": "campione-ditalia.geojson",
@@ -305,6 +899,38 @@
    ],
    "taken_from": {
     "CH": 2.64
+   }
+  },
+  {
+   "region": "IT",
+   "source": "custom geometry",
+   "unit": "near-places-it.geojson",
+   "polygon_km2": 35.92,
+   "on_gadm_land_km2": 35.92,
+   "donors": [
+    "CH",
+    "FR",
+    "VA"
+   ],
+   "taken_from": {
+    "already its own": 31.26,
+    "CH": 3.29,
+    "FR": 1.34,
+    "VA": 0.03
+   }
+  },
+  {
+   "region": "JO",
+   "source": "custom geometry",
+   "unit": "near-places-jo.geojson",
+   "polygon_km2": 5.42,
+   "on_gadm_land_km2": 5.42,
+   "donors": [
+    "IL"
+   ],
+   "taken_from": {
+    "already its own": 5.23,
+    "IL": 0.18
    }
   },
   {
@@ -319,6 +945,120 @@
    "taken_from": {
     "already its own": 2.85,
     "UZ": 1.35
+   }
+  },
+  {
+   "region": "KP",
+   "source": "custom geometry",
+   "unit": "near-places-kp.geojson",
+   "polygon_km2": 12.46,
+   "on_gadm_land_km2": 12.46,
+   "donors": [
+    "CN",
+    "RU"
+   ],
+   "taken_from": {
+    "already its own": 8.34,
+    "RU": 2.15,
+    "CN": 1.97
+   }
+  },
+  {
+   "region": "LA",
+   "source": "custom geometry",
+   "unit": "near-places-la.geojson",
+   "polygon_km2": 5.15,
+   "on_gadm_land_km2": 5.15,
+   "donors": [
+    "TH"
+   ],
+   "taken_from": {
+    "already its own": 4.08,
+    "TH": 1.07
+   }
+  },
+  {
+   "region": "LI",
+   "source": "custom geometry",
+   "unit": "near-places-li.geojson",
+   "polygon_km2": 7.69,
+   "on_gadm_land_km2": 7.69,
+   "donors": [
+    "CH"
+   ],
+   "taken_from": {
+    "already its own": 7.07,
+    "CH": 0.62
+   }
+  },
+  {
+   "region": "LT",
+   "source": "custom geometry",
+   "unit": "near-places-lt.geojson",
+   "polygon_km2": 5.41,
+   "on_gadm_land_km2": 5.41,
+   "donors": [
+    "RU"
+   ],
+   "taken_from": {
+    "already its own": 4.89,
+    "RU": 0.53
+   }
+  },
+  {
+   "region": "LU",
+   "source": "custom geometry",
+   "unit": "near-places-lu.geojson",
+   "polygon_km2": 10.79,
+   "on_gadm_land_km2": 10.79,
+   "donors": [
+    "DE"
+   ],
+   "taken_from": {
+    "already its own": 10.78,
+    "DE": 0.0
+   }
+  },
+  {
+   "region": "MC",
+   "source": "custom geometry",
+   "unit": "near-places-mc.geojson",
+   "polygon_km2": 2.29,
+   "on_gadm_land_km2": 2.19,
+   "donors": [
+    "FR"
+   ],
+   "taken_from": {
+    "already its own": 2.08,
+    "FR": 0.12
+   }
+  },
+  {
+   "region": "MD",
+   "source": "custom geometry",
+   "unit": "near-places-md.geojson",
+   "polygon_km2": 4.1,
+   "on_gadm_land_km2": 4.1,
+   "donors": [
+    "RO"
+   ],
+   "taken_from": {
+    "already its own": 3.76,
+    "RO": 0.34
+   }
+  },
+  {
+   "region": "MK",
+   "source": "custom geometry",
+   "unit": "near-places-mk.geojson",
+   "polygon_km2": 6.53,
+   "on_gadm_land_km2": 6.53,
+   "donors": [
+    "AL"
+   ],
+   "taken_from": {
+    "already its own": 5.5,
+    "AL": 1.02
    }
   },
   {
@@ -361,6 +1101,36 @@
    }
   },
   {
+   "region": "MX",
+   "source": "custom geometry",
+   "unit": "near-places-mx.geojson",
+   "polygon_km2": 20.74,
+   "on_gadm_land_km2": 20.74,
+   "donors": [
+    "GT",
+    "US"
+   ],
+   "taken_from": {
+    "already its own": 19.49,
+    "GT": 1.09,
+    "US": 0.16
+   }
+  },
+  {
+   "region": "NA",
+   "source": "custom geometry",
+   "unit": "near-places-na.geojson",
+   "polygon_km2": 0.91,
+   "on_gadm_land_km2": 0.91,
+   "donors": [
+    "BW"
+   ],
+   "taken_from": {
+    "BW": 0.49,
+    "already its own": 0.42
+   }
+  },
+  {
    "region": "NC",
    "source": "custom geometry",
    "unit": "matthew-hunter.geojson",
@@ -383,6 +1153,64 @@
    "taken_from": {
     "already its own": 29.27,
     "BE": 3.33
+   }
+  },
+  {
+   "region": "NL",
+   "source": "custom geometry",
+   "unit": "near-places-nl.geojson",
+   "polygon_km2": 14.07,
+   "on_gadm_land_km2": 14.07,
+   "donors": [
+    "DE"
+   ],
+   "taken_from": {
+    "already its own": 14.04,
+    "DE": 0.02
+   }
+  },
+  {
+   "region": "NO",
+   "source": "custom geometry",
+   "unit": "near-places-no.geojson",
+   "polygon_km2": 10.37,
+   "on_gadm_land_km2": 10.37,
+   "donors": [
+    "FI",
+    "SE"
+   ],
+   "taken_from": {
+    "already its own": 9.84,
+    "SE": 0.42,
+    "FI": 0.11
+   }
+  },
+  {
+   "region": "OM",
+   "source": "custom geometry",
+   "unit": "near-places-om.geojson",
+   "polygon_km2": 2.37,
+   "on_gadm_land_km2": 2.37,
+   "donors": [
+    "AE"
+   ],
+   "taken_from": {
+    "already its own": 2.37,
+    "AE": 0.0
+   }
+  },
+  {
+   "region": "PA",
+   "source": "custom geometry",
+   "unit": "near-places-pa.geojson",
+   "polygon_km2": 5.87,
+   "on_gadm_land_km2": 5.87,
+   "donors": [
+    "CR"
+   ],
+   "taken_from": {
+    "already its own": 5.17,
+    "CR": 0.7
    }
   },
   {
@@ -439,6 +1267,41 @@
    }
   },
   {
+   "region": "PK",
+   "source": "custom geometry",
+   "unit": "near-places-pk.geojson",
+   "polygon_km2": 2.9,
+   "on_gadm_land_km2": 2.9,
+   "donors": [
+    "IN"
+   ],
+   "taken_from": {
+    "IN": 1.75,
+    "already its own": 1.15
+   }
+  },
+  {
+   "region": "PL",
+   "source": "custom geometry",
+   "unit": "near-places-pl.geojson",
+   "polygon_km2": 52.47,
+   "on_gadm_land_km2": 52.47,
+   "donors": [
+    "BY",
+    "CZ",
+    "DE",
+    "SK"
+   ],
+   "taken_from": {
+    "already its own": 48.72,
+    "CZ": 1.99,
+    "SK": 1.76,
+    "BY": 0.01,
+    "DE": 0.0,
+    "clipped away: UA": 0.0
+   }
+  },
+  {
    "region": "PL",
    "source": "custom geometry",
    "unit": "snezka-polish-side.geojson",
@@ -468,6 +1331,56 @@
    }
   },
   {
+   "region": "PT",
+   "source": "custom geometry",
+   "unit": "near-places-pt.geojson",
+   "polygon_km2": 6.98,
+   "on_gadm_land_km2": 6.98,
+   "donors": [
+    "ES"
+   ],
+   "taken_from": {
+    "already its own": 6.98,
+    "ES": 0.01
+   }
+  },
+  {
+   "region": "PY",
+   "source": "custom geometry",
+   "unit": "near-places-py.geojson",
+   "polygon_km2": 9.56,
+   "on_gadm_land_km2": 9.56,
+   "donors": [
+    "AR",
+    "BR"
+   ],
+   "taken_from": {
+    "already its own": 8.55,
+    "BR": 0.85,
+    "AR": 0.16
+   }
+  },
+  {
+   "region": "RO",
+   "source": "custom geometry",
+   "unit": "near-places-ro.geojson",
+   "polygon_km2": 40.02,
+   "on_gadm_land_km2": 40.02,
+   "donors": [
+    "BG",
+    "MD",
+    "RS",
+    "UA"
+   ],
+   "taken_from": {
+    "already its own": 38.52,
+    "RS": 1.24,
+    "BG": 0.12,
+    "UA": 0.1,
+    "MD": 0.05
+   }
+  },
+  {
    "region": "RO",
    "source": "custom geometry",
    "unit": "pojejena-romanian-side.geojson",
@@ -482,6 +1395,20 @@
    }
   },
   {
+   "region": "RS",
+   "source": "custom geometry",
+   "unit": "near-places-rs.geojson",
+   "polygon_km2": 12.42,
+   "on_gadm_land_km2": 12.42,
+   "donors": [
+    "RO"
+   ],
+   "taken_from": {
+    "already its own": 11.58,
+    "RO": 0.84
+   }
+  },
+  {
    "region": "RU",
    "source": "custom geometry",
    "unit": "big-diomede.geojson",
@@ -492,6 +1419,26 @@
    ],
    "taken_from": {
     "US": 27.61
+   }
+  },
+  {
+   "region": "RU",
+   "source": "custom geometry",
+   "unit": "near-places-ru.geojson",
+   "polygon_km2": 13.46,
+   "on_gadm_land_km2": 13.34,
+   "donors": [
+    "BY",
+    "FI",
+    "LT",
+    "UA"
+   ],
+   "taken_from": {
+    "already its own": 10.06,
+    "BY": 1.3,
+    "LT": 0.95,
+    "FI": 0.84,
+    "UA": 0.18
    }
   },
   {
@@ -521,6 +1468,20 @@
    }
   },
   {
+   "region": "SE",
+   "source": "custom geometry",
+   "unit": "near-places-se.geojson",
+   "polygon_km2": 5.93,
+   "on_gadm_land_km2": 5.93,
+   "donors": [
+    "NO"
+   ],
+   "taken_from": {
+    "already its own": 5.71,
+    "NO": 0.21
+   }
+  },
+  {
    "region": "SI",
    "source": "custom geometry",
    "unit": "gorizia-slovenian-side.geojson",
@@ -532,6 +1493,41 @@
    "taken_from": {
     "already its own": 36.67,
     "IT": 10.32
+   }
+  },
+  {
+   "region": "SI",
+   "source": "custom geometry",
+   "unit": "near-places-si.geojson",
+   "polygon_km2": 15.92,
+   "on_gadm_land_km2": 15.92,
+   "donors": [
+    "AT",
+    "IT"
+   ],
+   "taken_from": {
+    "already its own": 10.71,
+    "IT": 5.19,
+    "AT": 0.01
+   }
+  },
+  {
+   "region": "SK",
+   "source": "custom geometry",
+   "unit": "near-places-sk.geojson",
+   "polygon_km2": 35.1,
+   "on_gadm_land_km2": 35.1,
+   "donors": [
+    "CZ",
+    "HU",
+    "UA"
+   ],
+   "taken_from": {
+    "already its own": 31.81,
+    "UA": 1.83,
+    "HU": 1.43,
+    "CZ": 0.03,
+    "clipped away: PL": 0.0
    }
   },
   {
@@ -560,6 +1556,22 @@
    "taken_from": {
     "already its own": 3588.75,
     "SD": 295.88
+   }
+  },
+  {
+   "region": "SY",
+   "source": "custom geometry",
+   "unit": "near-places-sy.geojson",
+   "polygon_km2": 19.1,
+   "on_gadm_land_km2": 19.1,
+   "donors": [
+    "IQ",
+    "TR"
+   ],
+   "taken_from": {
+    "already its own": 16.15,
+    "TR": 2.06,
+    "IQ": 0.89
    }
   },
   {
@@ -607,6 +1619,22 @@
   {
    "region": "TH",
    "source": "custom geometry",
+   "unit": "near-places-th.geojson",
+   "polygon_km2": 24.32,
+   "on_gadm_land_km2": 24.32,
+   "donors": [
+    "KH",
+    "LA"
+   ],
+   "taken_from": {
+    "already its own": 21.85,
+    "LA": 2.22,
+    "KH": 0.25
+   }
+  },
+  {
+   "region": "TH",
+   "source": "custom geometry",
    "unit": "surin-islands.geojson",
    "polygon_km2": 24.17,
    "on_gadm_land_km2": 24.01,
@@ -615,6 +1643,54 @@
    ],
    "taken_from": {
     "MM": 24.01
+   }
+  },
+  {
+   "region": "TJ",
+   "source": "custom geometry",
+   "unit": "near-places-tj.geojson",
+   "polygon_km2": 2.52,
+   "on_gadm_land_km2": 2.52,
+   "donors": [
+    "AF"
+   ],
+   "taken_from": {
+    "already its own": 2.06,
+    "AF": 0.46
+   }
+  },
+  {
+   "region": "TM",
+   "source": "custom geometry",
+   "unit": "near-places-tm.geojson",
+   "polygon_km2": 8.9,
+   "on_gadm_land_km2": 8.9,
+   "donors": [
+    "UZ"
+   ],
+   "taken_from": {
+    "already its own": 8.89,
+    "UZ": 0.01
+   }
+  },
+  {
+   "region": "TR",
+   "source": "custom geometry",
+   "unit": "near-places-tr.geojson",
+   "polygon_km2": 34.58,
+   "on_gadm_land_km2": 34.58,
+   "donors": [
+    "AM",
+    "BG",
+    "GR",
+    "SY"
+   ],
+   "taken_from": {
+    "already its own": 30.69,
+    "SY": 2.04,
+    "GR": 1.5,
+    "AM": 0.35,
+    "BG": 0.0
    }
   },
   {
@@ -631,6 +1707,42 @@
    }
   },
   {
+   "region": "TZ",
+   "source": "custom geometry",
+   "unit": "near-places-tz.geojson",
+   "polygon_km2": 3.54,
+   "on_gadm_land_km2": 3.54,
+   "donors": [
+    "ZM"
+   ],
+   "taken_from": {
+    "ZM": 3.43,
+    "already its own": 0.11
+   }
+  },
+  {
+   "region": "UA",
+   "source": "custom geometry",
+   "unit": "near-places-ua.geojson",
+   "polygon_km2": 10.54,
+   "on_gadm_land_km2": 10.54,
+   "donors": [
+    "BY",
+    "PL",
+    "RO",
+    "RU",
+    "SK"
+   ],
+   "taken_from": {
+    "already its own": 9.93,
+    "BY": 0.42,
+    "RO": 0.12,
+    "SK": 0.05,
+    "RU": 0.03,
+    "PL": 0.0
+   }
+  },
+  {
    "region": "UM",
    "source": "custom geometry",
    "unit": "wake.geojson",
@@ -639,6 +1751,22 @@
    "donors": [],
    "taken_from": {
     "already its own": 7.13
+   }
+  },
+  {
+   "region": "US",
+   "source": "custom geometry",
+   "unit": "near-places-us.geojson",
+   "polygon_km2": 58.62,
+   "on_gadm_land_km2": 58.59,
+   "donors": [
+    "CA",
+    "MX"
+   ],
+   "taken_from": {
+    "already its own": 57.44,
+    "CA": 1.11,
+    "MX": 0.04
    }
   },
   {
@@ -665,6 +1793,50 @@
    ],
    "taken_from": {
     "AR": 8.32
+   }
+  },
+  {
+   "region": "UY",
+   "source": "custom geometry",
+   "unit": "near-places-uy.geojson",
+   "polygon_km2": 1.39,
+   "on_gadm_land_km2": 1.39,
+   "donors": [
+    "BR"
+   ],
+   "taken_from": {
+    "already its own": 1.35,
+    "BR": 0.03
+   }
+  },
+  {
+   "region": "UZ",
+   "source": "custom geometry",
+   "unit": "near-places-uz.geojson",
+   "polygon_km2": 5.6,
+   "on_gadm_land_km2": 5.6,
+   "donors": [
+    "AF",
+    "TM"
+   ],
+   "taken_from": {
+    "already its own": 4.52,
+    "TM": 0.98,
+    "AF": 0.1
+   }
+  },
+  {
+   "region": "VA",
+   "source": "custom geometry",
+   "unit": "near-places-va.geojson",
+   "polygon_km2": 0.5,
+   "on_gadm_land_km2": 0.5,
+   "donors": [
+    "IT"
+   ],
+   "taken_from": {
+    "already its own": 0.49,
+    "IT": 0.0
    }
   },
   {
@@ -703,6 +1875,68 @@
    "donors": [],
    "taken_from": {
     "already its own": 0.04
+   }
+  },
+  {
+   "region": "VE",
+   "source": "custom geometry",
+   "unit": "near-places-ve.geojson",
+   "polygon_km2": 4.68,
+   "on_gadm_land_km2": 4.68,
+   "donors": [
+    "CO"
+   ],
+   "taken_from": {
+    "already its own": 4.66,
+    "CO": 0.02
+   }
+  },
+  {
+   "region": "ZA",
+   "source": "custom geometry",
+   "unit": "near-places-za.geojson",
+   "polygon_km2": 9.55,
+   "on_gadm_land_km2": 9.55,
+   "donors": [
+    "BW"
+   ],
+   "taken_from": {
+    "already its own": 9.5,
+    "BW": 0.05
+   }
+  },
+  {
+   "region": "ZM",
+   "source": "custom geometry",
+   "unit": "near-places-zm.geojson",
+   "polygon_km2": 10.3,
+   "on_gadm_land_km2": 10.3,
+   "donors": [
+    "BW",
+    "NA",
+    "ZW"
+   ],
+   "taken_from": {
+    "already its own": 6.21,
+    "ZW": 2.15,
+    "NA": 1.55,
+    "BW": 0.4
+   }
+  },
+  {
+   "region": "ZW",
+   "source": "custom geometry",
+   "unit": "near-places-zw.geojson",
+   "polygon_km2": 14.32,
+   "on_gadm_land_km2": 14.27,
+   "donors": [
+    "BW",
+    "ZM"
+   ],
+   "taken_from": {
+    "ZM": 7.64,
+    "already its own": 6.16,
+    "BW": 0.46
    }
   },
   {

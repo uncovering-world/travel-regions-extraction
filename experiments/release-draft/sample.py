@@ -47,13 +47,18 @@ def write(name: str, columns: list[str], rows: list[dict]) -> None:
 
 def main() -> None:
     columns, membership = read("membership.csv")
-    own = [m for m in membership if m["source"] == "custom geometry"]
+    # the squares near places (D106) tie a country to all its neighbours: they do not pull these in, and only those with
+    # every donor in the sample are kept
+    squares = [m for m in membership if m["unit"].startswith("near-places-")]
+    own = [m for m in membership if m["source"] == "custom geometry" and m not in squares]
     keep = set(SEEDS)
     while True:                                                # every donor and receiver of a kept outline comes too
         more = {d for m in own if m["region_id"] in keep for d in [*m["clip_to"].split(), *filter(None, m["remnants_to"].split(">"))]}
         if more <= keep:
             break
         keep |= more
+
+    membership = [m for m in membership if m not in squares or set(m["clip_to"].split()) <= keep]
 
     if SAMPLE.exists():
         shutil.rmtree(SAMPLE)

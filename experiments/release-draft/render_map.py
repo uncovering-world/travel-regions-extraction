@@ -31,6 +31,7 @@ from shapely.ops import split
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import release_views  # noqa: E402
+from clusters import clusters  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[1]
@@ -49,8 +50,11 @@ def gpkg_geometry(blob):
 
 
 def rounded(geom):
-    """Coordinates rounded to 1e-5 degrees, about a metre (display only; validity is not re-checked)."""
-    return shapely.transform(geom, lambda xy: xy.round(5))
+    """Coordinates rounded to 1e-5 degrees, about a metre (display only)."""
+    out = shapely.transform(geom, lambda xy: xy.round(5))
+    # a hole that rounding pushes against the edge (a square of a neighbour on the border) makes a polygon that programs
+    # read differently: such a geometry is rounded again by the slower way that keeps it valid
+    return out if out.is_valid else shapely.set_precision(geom, 1e-5)
 
 
 def log(message):
@@ -94,7 +98,7 @@ def main():
     own_files = sorted((REPO / "data" / "custom-geometries").glob("*.geojson")) + sorted((REPO / "data" / "custom-geometries" / "land").glob("*.geojson"))
     # the cache holds the result of apply_own, so it also depends on that function's code
     import inspect
-    key2 = key + hashlib.sha256(b"".join(f.read_bytes() for f in own_files) + (inspect.getsource(apply_own) + inspect.getsource(cut_off) + inspect.getsource(clip) + inspect.getsource(inner_radius_m) + inspect.getsource(inner_point)
+    key2 = key + hashlib.sha256(b"".join(f.read_bytes() for f in own_files) + (inspect.getsource(apply_own) + inspect.getsource(minus) + inspect.getsource(take) + inspect.getsource(cut_off) + inspect.getsource(clip) + inspect.getsource(inner_radius_m) + inspect.getsource(inner_point)
                                                                   + repr(RIM_MAX_RADIUS_M)).encode()).hexdigest()
     cached = pickle.loads(final.read_bytes()) if final.exists() else {}
     if cached.get("key") == key2:
@@ -140,7 +144,7 @@ def detail_zones(geoms, pieces, margin):
             boxes.append(shapely.box(*g.bounds).buffer(margin, join_style="mitre"))
     for g in pieces.values():
         if not g.is_empty:
-            boxes.append(shapely.box(*g.bounds).buffer(margin, join_style="mitre"))
+            boxes += [shapely.box(*c.bounds).buffer(margin, join_style="mitre") for c in clusters(g)]
     zones = shapely.union_all(boxes)
     log(f"detail zones: {len(boxes)} boxes")
     return zones
@@ -224,23 +228,74 @@ def unite(tolerance, inc, exc):
     return geoms
 
 
+def minus(geom, piece):
+    """geom without piece. Only the polygons that piece touches are cut: a border near a place must not cost a pass over
+    all the islands of its country."""
+    parts = shapely.get_parts(shapely.get_parts([geom]))      # a clipped country may carry a stray line: only land is kept
+    shapely.prepare(piece)
+    hit = shapely.intersects(parts, piece)
+    if not hit.any():
+        return geom
+    # the difference of valid polygons is valid; cleaning a whole country after every cut took most of the time
+    rest = [q for q in shapely.get_parts(shapely.difference(parts[hit], piece)) if q.geom_type == "Polygon" and not q.is_empty]
+    return shapely.MultiPolygon([*(p for p in parts[~hit] if p.geom_type == "Polygon"), *rest])
+
+
 def apply_own(geoms, membership, mains=None):
     """The canon's own geometries, clipped to their donors (plus land no GADM unit covers), moved to their region; then
     what they cut off from a donor goes on by D073. mains: each donor's main land, from the full map, for a layer that
-    holds only part of it (the detail zones); by default the largest part of the donor in geoms."""
+    holds only part of it (the detail zones); by default the largest part of the donor in geoms.
+    The squares near places (D106) come after that, and nothing beyond them moves: a square across a spit divides it, and
+    the land on either side is still its country's."""
+    squares = [m for m in membership if m["unit"].startswith("near-places-")]
+    start = dict(geoms)          # before any cut: to tell a part the outlines cut from one they left whole
+    pieces, outlines = take(geoms, [m for m in membership if m not in squares])
+    log("own geometries applied")
+    with CUT_OFF_HAND.open(encoding="utf-8", newline="") as handle:
+        hand = [(shapely.Point(float(r["lon"]), float(r["lat"])), r["region"]) for r in csv.DictReader(handle)]
+    moves, kept = cut_off(geoms, start, outlines, mains, hand)
+    # the list for the consumer comes from the full-precision detail layer (mains given), which covers every own
+    # geometry; the simplified full map can detach a strip that stays joined to its donor at full precision
+    name = "cut_off_D073.csv" if mains is not None else "cut_off_D073_simplified.csv"
+    OUT.mkdir(parents=True, exist_ok=True)
+    with (OUT / name).open("w", encoding="utf-8", newline="") as handle:
+        out = csv.writer(handle, lineterminator="\n")
+        out.writerow(["donor", "receiver", "lon", "lat", "area_km2", "radius_m", "outcome"])
+        rows = [(d, to, p, r, "moved") for d, to, p, r in moves] + [(d, d, p, r, "kept: wider than a rim")
+                                                                    for d, p, r in kept]
+        for d, to, p, r, outcome in sorted(rows, key=lambda x: (x[0], x[1], -x[2].area)):
+            out.writerow([d, to, *inner_point(p), f"{km2(p):.4g}", round(r), outcome])
+    pieces.update(take(geoms, squares)[0])
+    return pieces
+
+
+def take(geoms, membership):
+    """Gives each outline of membership the land it covers; returns the pieces taken and the outlines."""
     own = defaultdict(list)
     pieces = {}
-    start = dict(geoms)          # before any cut: to tell a part the outlines cut from one they left whole
     outlines = []                # (region, outline) of every polygon own geometry, for D073
     ids = sorted(geoms)
     tree = shapely.STRtree([geoms[i] for i in ids])
+    waiting = defaultdict(list)  # what the outlines took from a donor and is not cut out of it yet: a pass over a whole
+                                 # country for every square on its border would take most of the time
+
+    def settle():
+        for d, taken_from in waiting.items():
+            geoms[d] = minus(geoms[d], shapely.union_all(taken_from))
+        waiting.clear()
+
+    jobs = []                    # (row, its outline's features, one cluster of its polygons)
     for m in membership:
-        if m["source"] != "custom geometry":
-            continue
-        data = json.loads((REPO / "data" / "custom-geometries" / m["unit"]).read_text())
+        if m["source"] == "custom geometry":
+            data = json.loads((REPO / "data" / "custom-geometries" / m["unit"]).read_text())
+            line = data["features"][0]["geometry"]["type"] == "LineString"
+            whole = None if line else shapely.make_valid(shapely.union_all([shape(f["geometry"]) for f in data["features"]]))
+            jobs += [(m, data, c) for c in ([None] if line else clusters(whole))]
+    for m, data, geom in jobs:
         donors = [d for d in m.get("clip_to", "").split() if d in geoms]
         if data["features"][0]["geometry"]["type"] == "LineString":
             # a line of control (D066): split the donors by it and keep the side with the holder's point
+            settle()
             line = shape(data["features"][0]["geometry"])
             point = shapely.Point(data["features"][0]["properties"]["holder_point"]["lonlat"])
             land = shapely.union_all([geoms[d] for d in donors])   # whole donors: a box could cut off land on the far side
@@ -251,31 +306,42 @@ def apply_own(geoms, membership, mains=None):
             pieces[m["unit"]] = piece
             log(f"own geometry {m['unit']} -> {m['region_id']} (line of control, donors: {' '.join(donors)})")
             continue
-        geom = shapely.make_valid(shapely.union_all([shape(f["geometry"]) for f in data["features"]]))
         # only the neighbourhood of the piece matters: clip whole countries to its box before any union
         x0, y0, x1, y1 = geom.bounds
         local = lambda g: shapely.make_valid(clip(g, x0 - 0.1, y0 - 0.1, x1 + 0.1, y1 + 0.1))
-        donors = [d for d in m.get("clip_to", "").split() if d in geoms]
+        if m.get("remnants_to"):
+            settle()
+
+        def now(d):
+            """The land of d in the box, without what earlier outlines took."""
+            g = local(geoms[d])
+            gone = [p for p in waiting.get(d, []) if p.intersects(g)]
+            return shapely.make_valid(shapely.difference(g, shapely.union_all(gone))) if gone else g
+
         # what earlier outlines took: a donor's gives way like the donor's own land, anybody else's stays
         mine = [local(p) for d in donors for p in own.get(d, [])]
         theirs = [local(p) for r, parts in own.items() for p in parts if r not in donors]
-        taken = (shapely.intersection(geom, shapely.union_all([local(geoms[d]) for d in donors] + mine)) if donors
+        taken = (shapely.intersection(geom, shapely.union_all([now(d) for d in donors] + mine)) if donors
                  else shapely.Polygon())
-        near = [local(geoms[ids[i]]) for i in tree.query(geom)] + theirs
+        near = [now(ids[i]) for i in tree.query(geom)] + theirs
         # D074 (4): only land the substrate lacks is added; an administrative outline's sea is not (land/<file>: the
         # outline's land under World Polygons 11.4)
         land_path = REPO / "data" / "custom-geometries" / "land" / m["unit"]
         land = (shapely.make_valid(shapely.union_all([shape(f["geometry"]) for f in json.loads(land_path.read_text())["features"]]))
                 if land_path.exists() else shapely.Polygon())
+        land = shapely.make_valid(clip(land, x0, y0, x1, y1))         # the land of this cluster
         uncovered = shapely.difference(land, shapely.union_all(near)) if near else land
         piece = shapely.make_valid(shapely.union_all([taken, uncovered]))
         before = {d: geoms[d] for d in donors}
         for d in donors:
-            geoms[d] = shapely.make_valid(shapely.difference(geoms[d], piece))
+            if not piece.is_empty:
+                waiting[d].append(piece)
             own[d] = [shapely.make_valid(shapely.difference(p, piece)) if p.intersects(piece) else p for p in own.get(d, [])]
         # D072: the rest of the substrate's copy of a detached part that this outline overlaps goes to the region the
         # outline's source puts there ("AZ>AM": Azerbaijan's leftovers to Armenia); never the donor's main land, never
         # land of a register area (condition 3, the source's own assignment, is checked by check_custom.py)
+        if m.get("remnants_to"):
+            settle()
         for pair in m.get("remnants_to", "").split():
             src, _, dst = pair.partition(">")
             if src not in before or dst not in geoms:
@@ -297,27 +363,13 @@ def apply_own(geoms, membership, mains=None):
                 geoms[dst] = shapely.make_valid(shapely.union_all([geoms[dst], rest]))
                 log(f"  {len(moved)} leftover part(s) of {src}'s copy near {m['unit']} moved to {dst} (D072)")
         own[m["region_id"]].append(piece)
-        pieces[m["unit"]] = piece
+        pieces[m["unit"]] = shapely.union_all([pieces[m["unit"]], piece]) if m["unit"] in pieces else piece
         outlines.append((m["region_id"], geom, donors))
         log(f"own geometry {m['unit']} -> {m['region_id']} (donors: {' '.join(donors) or 'none'})")
+    settle()
     for rid, parts in own.items():
         geoms[rid] = shapely.make_valid(shapely.union_all(parts + ([geoms[rid]] if rid in geoms else [])))
-    log("own geometries applied")
-    with CUT_OFF_HAND.open(encoding="utf-8", newline="") as handle:
-        hand = [(shapely.Point(float(r["lon"]), float(r["lat"])), r["region"]) for r in csv.DictReader(handle)]
-    moves, kept = cut_off(geoms, start, outlines, mains, hand)
-    # the list for the consumer comes from the full-precision detail layer (mains given), which covers every own
-    # geometry; the simplified full map can detach a strip that stays joined to its donor at full precision
-    name = "cut_off_D073.csv" if mains is not None else "cut_off_D073_simplified.csv"
-    OUT.mkdir(parents=True, exist_ok=True)
-    with (OUT / name).open("w", encoding="utf-8", newline="") as handle:
-        out = csv.writer(handle, lineterminator="\n")
-        out.writerow(["donor", "receiver", "lon", "lat", "area_km2", "radius_m", "outcome"])
-        rows = [(d, to, p, r, "moved") for d, to, p, r in moves] + [(d, d, p, r, "kept: wider than a rim")
-                                                                    for d, p, r in kept]
-        for d, to, p, r, outcome in sorted(rows, key=lambda x: (x[0], x[1], -x[2].area)):
-            out.writerow([d, to, *inner_point(p), f"{km2(p):.4g}", round(r), outcome])
-    return pieces
+    return pieces, outlines
 
 
 def inner_point(g) -> tuple[float, float]:

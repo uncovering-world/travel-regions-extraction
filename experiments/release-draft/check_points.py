@@ -10,12 +10,17 @@ from TYR's development database, read only:
       from experiences where coalesce(pin, location) is not null and not coalesce(gone, false) and merged_into_id is null) t
 
 Writes release/points_check.csv. Run from the repository root (about 10 seconds; needs shapely, pyproj):
-    python experiments/release-draft/check_points.py <points.tsv>
+    python experiments/release-draft/check_points.py <points.tsv> [placed.csv]
+With a second file it also writes there which territory every place stands in, at full precision: GADM's units, the own
+outlines and the added land, not the simplified map. That list is the consumer's and stays outside the repository. "how" is
+"nearest" for a point on no land at all (a bridge, a wreck, an islet below the floor of D083): the nearest territory within
+5 km; empty: none is that near.
 """
 from __future__ import annotations
 
 import csv
 import json
+import math
 import sqlite3
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -42,6 +47,48 @@ def rows_over_points(span: tuple[int, int]) -> list:
     return out
 
 
+def added_land(held: dict, how: dict, points) -> None:
+    """The points on land GADM lacks: the own land files, then the pieces of D081, one feature on each line."""
+    free = [i for i in range(len(points)) if not held.get(i)]
+    tree = shapely.STRtree(points[free])
+    sources = {r["file"]: r["region"] for r in csv.DictReader((ROOT / "release" / "geometry" / "sources.csv").open(encoding="utf-8"))}
+    for path in sorted((ROOT / "release" / "geometry" / "land").glob("*.geojson")):
+        for f in json.loads(path.read_text(encoding="utf-8"))["features"]:
+            for k in tree.query(shapely.from_geojson(json.dumps(f["geometry"])), predicate="covers"):
+                held[free[k]], how[free[k]] = sources[path.name], "land"
+    with (ROOT / "release" / "added_land_D081.geojson").open(encoding="utf-8") as lines:
+        for line in lines:
+            line = line.strip().strip(",")
+            if line.startswith('{"type":"Feature"'):
+                g = shapely.from_geojson(line)
+                hits = tree.query(g, predicate="covers")
+                if len(hits):
+                    region = json.loads(line)["properties"]["region_id"]
+                    for k in hits:
+                        held[free[k]], how[free[k]] = region, "land"
+
+
+def nearest(held: dict, how: dict, points) -> None:
+    gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
+    region_of, *_ = regions_of_rows(gadm)
+    for i in range(len(points)):
+        if held.get(i):
+            continue
+        x, y = points[i].x, points[i].y
+        kx = max(math.cos(math.radians(y)), 0.05)
+        best = (5.0, "")
+        for fid, blob in gadm.execute(
+                "select f.fid, f.geom from gadm_410 f join rtree_gadm_410_geom r on f.fid = r.id where r.minx <= ? and r.maxx >= ? "
+                "and r.miny <= ? and r.maxy >= ?", (x + 0.05 / kx, x - 0.05 / kx, y + 0.05, y - 0.05)):
+            if region_of.get(fid):
+                g = shapely.transform(shapely.clip_by_rect(gpkg_geometry(blob), x - 0.06 / kx, y - 0.06, x + 0.06 / kx, y + 0.06),
+                                      lambda c: (c - (x, y)) * (111.32 * kx, 110.57))
+                if not g.is_empty:
+                    best = min(best, (shapely.distance(g, shapely.Point(0, 0)), region_of[fid]))
+        if best[1]:
+            held[i], how[i] = best[1], "nearest"
+
+
 def main() -> int:
     global TREE
     rows = [r for r in csv.reader(open(sys.argv[1], encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE) if len(r) == 4]
@@ -62,6 +109,15 @@ def main() -> int:
         for i in TREE.query(outline, predicate="contains"):
             if held.get(int(i), "") in clip.get(region, set()) | {""}:
                 held[int(i)] = region
+    how = {i: "land" for i in held}
+    if len(sys.argv) > 2:
+        added_land(held, how, points)
+        nearest(held, how, points)
+        with open(sys.argv[2], "w", encoding="utf-8", newline="") as handle:
+            w = csv.writer(handle, lineterminator="\n")
+            w.writerow(["place_id", "territory", "how"])
+            w.writerows([r[0], held.get(i, ""), how.get(i, "")] for i, r in enumerate(rows))
+        held = {i: t for i, t in held.items() if how[i] == "land"}
     alpha2 = {c["alpha_3"]: c["alpha_2"] for c in
               lists.iso()}
     country = {r["region_id"]: {r["controller"], r["country_code"], r["region_id"], *r["claimants"].split()}
