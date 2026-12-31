@@ -34,6 +34,12 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 2. The owner reviews the rules ([process/rules.md](../process/rules.md)); a person from outside reads five to ten places by them; release.
 3. The rest of the unchecked claims, those with an outline first; lower than the above, since nobody goes there.
 
+Work that needs no decision, in this order:
+
+1. St. Paul's Church in Diu is drawn in Junagadh: the outline of Junagadh leaves Diu out, but the rule for cut-off rims (D073) hands it over. Mend the outline and draw the map again.
+2. The daily summary of 31 December, once the day is over, and the 12 archive copies of sources that failed.
+3. What third states say about Taiwan and Kashmir ([data/state-positions](../data/state-positions), skill `ctr-positions`): many places of the consumer stand there, and little beyond the parties' own views is recorded.
+
 Also:
 
 1. News before the cutoff, read on 2026-12-31 at 00:40: the daily summaries of the English Wikipedia ([Portal:Current events](https://en.wikipedia.org/wiki/Portal:Current_events/December_2026)) for 20 to 30 December name no annexation, no border treaty in force, no new recognition and no land handed over. The war in Ukraine goes on (a Christmas ceasefire of a few days expired; Ukraine reports three villages retaken on 21 December), and so do the fighting in Yemen, Sudan and eastern Congo. Nothing was found on Kafia Kingi or on a further reading of the Israeli bills; the searches brought only older pages. The summary of 31 December is to be read after that day.
