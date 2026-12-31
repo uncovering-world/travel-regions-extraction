@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.25-draft. Date: 2026-12-30. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.27-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -424,6 +424,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R050; R046.
 - Counterarguments: a declared perspective that shows the strip as another country's is not honoured by the region boundary there (R045, qualification 2; Q018).
 - Status: accepted.
+- Amended by D104: size, residents, a stated edge and a front are no reasons any more to leave claimed land without a territory.
 - Basis: owner decision, 2026-10-03; [register of disputed areas](../data/disputed-areas/README.md).
 
 ### D045 — Islets and paper claims: regions only where civilians live
@@ -433,6 +434,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R051; R045, R046, R055.
 - Counterarguments: the test turns on one register fact and on which perspectives are declared. A group held in parts by several parties with no line between the parts has no single country in the default view; how that is handled was left to be settled when the rule is recorded and is open (Q016). When the last residents leave, the region follows the exit rule of D049.
 - Status: accepted.
+- Amended by D104: size, residents, a stated edge and a front are no reasons any more to leave claimed land without a territory.
 - Basis: owner decision, 2026-10-03; [Stage 1 as a list](../experiments/stage1-list/README.md).
 
 ### D046 — Zones with no single holder
@@ -451,6 +453,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R053; R046, R056.
 - Counterarguments: whether a leased area has its own entry rule is often poorly documented; four leased sites still lack that fact in the list build.
 - Status: accepted.
+- Amended by D105: leased land is no territory of its own any more; that it belongs to the lessor's country stands.
 - Basis: owner decision, 2026-10-03; [Stage 1 as a list](../experiments/stage1-list/README.md).
 
 ### D048 — Recently resolved disputes need no rule of their own
@@ -549,6 +552,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R053 (amended).
 - Counterarguments: uninhabited military sites held by another state become regions too (expected for the Russian ranges in Kazakhstan); the holder of each lease has to be sourced.
 - Status: accepted.
+- Superseded by D105: leased land is no territory of its own.
 - Basis: owner decision, 2026-10-04; [Stage 1 as a list](../experiments/stage1-list/README.md).
 
 ### D058 — A leased area held by the lessee is a region only if civilians live there
@@ -558,6 +562,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R053 (amended).
 - Counterarguments: an uninhabited site that travellers do visit in its own right is a curiosity, not a region; the result depends on the register's `inhabited` facts, which are missing for many small sites (missing means special place).
 - Status: accepted.
+- Superseded by D105: leased land is no territory of its own.
 - Basis: owner decision, 2026-10-04; [Stage 1 as a list](../experiments/stage1-list/README.md).
 
 ### D059 — Custom geometries: Natural Earth first, more detailed sources place by place
@@ -603,6 +608,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R050 (amended).
 - Counterarguments: uninhabited strips such as glaciers stay special places, so a user choosing such a party's point of view does not see them as that party's.
 - Status: accepted.
+- Amended by D104: size, residents, a stated edge and a front are no reasons any more to leave claimed land without a territory.
 - Basis: owner decision, 2026-10-04.
 
 ### D064 — Every party to a dispute has its own point of view
@@ -840,6 +846,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R069; R050, R051 amended; Q024 item 7 answered for the political territory set.
 - Counterarguments: today the rule selects one place, Shaksgam. One number cannot fit every country: on the maps of small claimants much smaller places are legible (Doklam, 269 km², for Bhutan), and they stay out. On a phone not even Shaksgam reaches the published legible size.
 - Status: accepted.
+- Amended by D104: size, residents, a stated edge and a front are no reasons any more to leave claimed land without a territory.
 - Basis: the rule is the owner's proposal of 2026-12-22 ("если … там никто не живет, но территория очень большая, то все-таки выделять ее, если граница известна"); on 2026-12-23 the owner told the agent to stop asking whether to adopt it and to find the best value and prove it. The number comes from the [experiment](../experiments/uninhabited-size/README.md), which explains it step by step; the owner confirmed the decision after seeing the calculation, 2026-12-23 ("теперь зафиксируй это решение и объясни его на этом исследовании"). How such territories relate to travel regions is left for later (owner, 2026-12-22).
 
 ### D090 — Small uninhabited disputed land is a special place however it was taken, and one rule says whose land it is drawn with
@@ -850,6 +857,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Result: Ankoko Island is drawn with Venezuela, the Shebaa Farms with the Golan Heights, La Güera with Western Sahara, the Gazakh exclaves with Azerbaijan.
 - Counterarguments: a point of view no longer recolours these places; Lebanon's shows the Shebaa Farms as part of the Golan Heights, which Lebanon does not claim. The special place says so instead. One news page of November 2025 calls one of the three Gazakh villages inhabited, against several that call it abandoned.
 - Status: accepted.
+- Amended by D104: size, residents, a stated edge and a front are no reasons any more to leave claimed land without a territory.
 - Basis: owner decision, 2026-12-23: special places must stay visible as curiosities and "надо чтобы было чёткое правило, которому будет следовать следующий составитель"; after the rule and its four results were laid out: "ну давай попробуем с этим правилом ок". Worked cases: [rule agreement](../experiments/rule-agreement/README.md), round 3.
 
 ### D091 — Land where nobody lives does not become a political territory by its entry rule
@@ -1006,3 +1014,33 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: places are not spread evenly, so a mistake on land without places can stay unseen until places are added there. Two people who read the same encyclopaedia can agree and both be wrong; therefore the quotes are opened again and differences from the edition are settled by a source.
 - Status: accepted.
 - Basis: owner decision, 2026-12-30: "Новые критерии ок", to the question whether this measure replaces the 95% of the list of territories as the condition of the release.
+
+### D104 — The requirements of Track Your Regions are adopted; every disputed piece of land is a political territory
+
+- Decision: [What the political territory set must do](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md), in the repository of Track Your Regions, is what this set has to meet. It is linked and not copied. The owner adopts it to try it and to see how it works out; what does not is brought back to the owner.
+- Read at commit [1dce1370](https://github.com/uncovering-world/track-your-regions/blob/1dce1370c8110a7e740385dd2f9ae59f8c1a8ed1/docs/vision/political-territory-set.md) on 2026-12-31. A later change of that page that alters what is asked here is recorded here again.
+- What is new for our rules: land that another state claims is a political territory however small, whether or not anybody lives there, whether or not its edge is stated by the parties, and also where a front runs through it. There are two exceptions: Antarctica (R026), and disputed land that holds no place of the consumer, none expected, and of which no known source has an outline. That land stays with whoever runs it and is marked with its claimants; nobody searches for or draws an outline for it.
+- Rationale: otherwise a point of view cannot be shown whole. Under the claimant's view the land would count in the wrong country.
+- Rules: R076 added; R050, R051, R069, R070, R074 amended. The register of rules, the script and the package follow with the next build.
+- How it is read (not from the owner; agreed with the session that worked the page out):
+  - "No known source" means a short list of sources, with their versions, fixed on the page of the process: GADM, Natural Earth, OpenStreetMap, the World Polygons of the US State Department and the outlines that we already have.
+  - The land of a territory is what is claimed, whole. A front is not its border: who holds which part stands beside the set (`control.csv`). So Russia's claim is to four whole oblasts.
+  - The order of work: first whether a piece of land holds a place, then whether the list has an outline; only if one of the two is so, whether the claim is kept up. The rest takes its claimants from the register, marked as not checked.
+- The first count, on the 120 special places of the list of 305: 101 have a claimant other than the holder; for 11 of them our tables show the claim kept up, for 90 not, mostly because it was never asked; an outline is at hand for 21.
+- Not touched: leased land (R053). The page does not name it; it was asked of the owner separately (D105).
+- Replaces: the draft in [consumer-contract.md](proposals/consumer-contract.md) ([#27](https://github.com/uncovering-world/travel-regions-extraction/issues/27)). Its C1, C2, C6 and C7 are adopted by the page, C3 is refused (it belongs to the travel canon), C4 comes later, C5 is changed to the package.
+- Counterarguments: many small territories where nobody goes. For the traveller they do not become regions to tick (ADR-0356 of Track Your Regions). A rough outline can lie wrong by kilometres; where a place stands near it, that is checked with care.
+- Status: accepted.
+- Basis: owner decision, 2026-12-31: "Ну давай сейчас примем. Попробуем, проэкспериментируем с ней."
+
+### D105 — A lease makes no political territory
+
+- Decision: land that a state runs under a lease or a treaty, while both sides say that it belongs to the other, is not a political territory for that reason alone. It stays in the territory of its owner. Beside the set it is stated who runs it.
+- Rationale: nobody disputes whose land it is, so under every point of view it counts in the owner's country, and the requirements (D104) need no territory for it. They do need a right answer to "who runs this place" where the consumer has a place; that answer may stand beside the territories.
+- Which ones: the three that stand on nothing else in the present set, Guantanamo Bay (Cuba; run by the United States), Baikonur (Kazakhstan; run by Russia) and the leased islands of Kwajalein (Marshall Islands; run by the United States). Of the 305 territories that D101 and D102 leave, 302 remain, before the disputed land of D104 is added.
+- What does not change: land whose owner is itself disputed is claimed land (R076), leased or not. That Cuba calls the American presence illegal is no dispute about whose land it is.
+- Rules: R053 amended. The set, the register of rules and the script follow with the next build.
+- How it is carried out (not from the owner): the outlines that we have of the three are kept and serve the table of who holds which part (`control.csv`), which gets a row for each. The three are special places (R046) with their owner, the state that runs them and the end of the lease.
+- Counterarguments: a visitor to Guantanamo Bay or Baikonur meets the rules of another state than the one whose land it is. That is a matter of travel and belongs to the travel canon, for which the facts are kept.
+- Status: accepted. Supersedes D057 and D058, amends D047.
+- Basis: owner decision, 2026-12-31, in answer to the question whether the three territories that exist only because of a lease leave the set: "Да".

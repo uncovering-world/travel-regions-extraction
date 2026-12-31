@@ -12,6 +12,8 @@ The rules have no exceptions. No rule names a place, and none may be left aside 
 
 ## Whose land
 
+> **Decided on 2026-12-31 (D104, R076): land with a claim that is kept up is always a territory**, however small, also where nobody lives, where the parties state no edge, and where a front runs through it. Only land without a place of Track Your Regions and without an outline in the sources on our list stays out. **A lease makes no territory** (D105): leased land stays with its owner, and who runs it is stated beside the set. The rules 4, 7, 8 and 9 are rewritten with the next build; they stand here because the present candidate was made by them.
+
 The first that applies decides. Somebody lives there (`civilians` = `yes`) if anybody has a home there through the year and is not kept away from it; the families of people who work there count, people who are there alone for their work do not. `unknown` counts as nobody.
 
 4. **No edge, no territory.** A place has an edge if somebody states every stretch of it (`stated` = `yes`), no moving front is part of it (`front` is not `yes`), and the two governments do not both say that nothing has been agreed there (`unsettled` is not `yes`; for a `zone` this is not asked, because there the two have agreed about the land itself). A place without an edge, or of which no source has an outline (`drawn` = `no`), is no territory. The project draws no line of its own. (R047, R049, R058)

@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.30-draft. Date: 2026-12-30. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.32-draft. Date: 2026-12-31. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.30-draft: R074 amended (D103). Changes in 0.4.29-draft: R075 added, notes on R044, R056, R071, R073, R074 (D101). Changes in 0.4.28-draft: R074 added (D100). Changes in 0.4.26-draft: pointer to the register of rules (D096). Changes in 0.4.25-draft: R044, R056 amended (D097, D098). Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.32-draft: R053 amended (D105). Changes in 0.4.31-draft: R076 added, R050, R051, R069, R070, R074 amended (D104). Changes in 0.4.30-draft: R074 amended (D103). Changes in 0.4.29-draft: R075 added, notes on R044, R056, R071, R073, R074 (D101). Changes in 0.4.28-draft: R074 added (D100). Changes in 0.4.26-draft: pointer to the register of rules (D096). Changes in 0.4.25-draft: R044, R056 amended (D097, D098). Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -457,6 +457,8 @@ Amended by D063: such an area is a political territory of its own when a support
 
 Amended by D089: without residents, a large area is a political territory under R069.
 
+Amended by D104: such an area is a political territory whenever another party keeps up a claim to it; residents and size are not asked (R076).
+
 ### R051 — Islets and paper claims: the residents test [accepted; D045]
 
 *Resident civilians* means the register's `inhabited` = `yes`; `garrison_only` and `no` do not count.
@@ -479,13 +481,17 @@ Amended by D089: without residents, a large claimed area is a political territor
 
 Amended by D090: whose land a special place is drawn with is R070 (2), which replaces "its land goes with its holder" where the holder does not claim the land itself.
 
+Amended by D104: residents are not asked any more of claimed land (R076). That the claim is kept up (D071, D095) still is.
+
 ### R052 — Zones with no single holder [accepted; D046]
 
 An area of kind `own_regime` (a buffer, separation or demilitarised zone, a condominium) is a political territory attributed to no country in the project's attribution if civilians live there and the parties state its outline (R047). Otherwise it is a special place. The zone is never split between the neighbouring parties. Which political territory takes the land of such a special place is Q016.
 
-### R053 — Leased areas and bases [accepted; D047]
+### R053 — Leased areas and bases [accepted; D047; amended by D105]
 
 An area of kind `lease_or_base` is attributed to the lessor's country, since the parties agree whose land it is; the lessee is recorded on it. It is a political territory when its holder (R048) is a state other than the lessor and civilians live there; otherwise it stays in the lessor's political territory as a special place (amended by D057, which replaced the test "entry follows rules of its own", and D058, which added the residents test).
+
+Amended by D105: a lease makes no political territory, whoever holds the area and whether or not civilians live there. The area stays in the lessor's political territory as a special place, and who runs it is stated beside the set. This holds from the next build on.
 
 ### R054 — Recently resolved disputes [accepted; D048]
 
@@ -648,6 +654,8 @@ An area of kind `line_position` or `paper_claim` without resident civilians (`in
 
 Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not covered; none known today reaches this size.
 
+Amended by D104: the size of 2,500 km² has no effect any more (R076).
+
 ### R070 — Small uninhabited disputed land [accepted; D090]
 
 1. *No territory.* A disputed area is not a political territory when it has no known resident civilians (the register's `inhabited` is not `yes`) and its outline measures less than 2,500 km² (R069), however its holder came to hold it. It is a special place (R046) and is always listed, with holder, claimants and sources. An area with an ISO 3166-1 entry of its own is not concerned.
@@ -657,6 +665,8 @@ Otherwise R050 and R051 apply. A stretch where no line is agreed (R058) is not c
    3. the holder itself does not claim it, and several others do: the neighbouring political territory that the same parties claim.
 
    That the holder does not claim the land is a fact with a source and a quoted passage. Leased land follows R053; an area with no single holder is Q016.
+
+Amended by D104: item 1 has no effect any more; item 2 still says whose land a special place is drawn with (R076).
 
 ### R071 — Entry rules of land where nobody lives [accepted; D091]
 
@@ -704,9 +714,20 @@ Note, 2026-12-30 (D101): the second group leaves the set (R075). Items 1 and 2 h
 
 Amended by D103: "reproducible" in item 2 is judged by the answers to "who runs it" and "who claims it" for the land where the consumer has places, as two people find them independently. How many differences are allowed is written down before the check; every difference is traced to its cause. On land without places the lists may differ.
 
+Amended by D104: a release has to meet the requirements that R076 names, all three.
+
 ### R075 — An entry rule makes no political territory [accepted; D101]
 
 1. A place is no political territory on the ground of an entry rule of its own (R044, R056). Its land is drawn with the territory it lies in.
 2. A place that has an entry rule and also another ground (R045, R047 to R053, R058, R069, R070, R072) is a territory by that other ground.
 3. The facts about entry rules are kept in [data/entry-rules](../data/entry-rules/README.md) as material for the travel canon. Whether such a place becomes a travel region is decided there.
 4. The set follows this item from its next build on.
+
+### R076 — What the consumer requires; claimed land is always a territory [accepted; D104]
+
+1. A release of the political territory set meets the requirements of Track Your Regions: [What the political territory set must do](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md). They are not repeated here.
+2. Land that a party other than its holder claims, with a claim that is kept up (R051 as amended by D071, D095), is a political territory of its own if its holder and claimants differ from those of the land around it (R045). Its size, whether anybody lives there, whether the parties state its edge, and a front inside it are not asked.
+3. Two exceptions: Antarctica (R026); and land in which the consumer has no place, none is expected, and of which none of the sources on the list of the process has an outline. That land is a special place (R046), drawn with its holder's (R070, item 2), and names its claimants.
+4. The outline is that of a source on the list, however rough; no finer one is searched for unless a place lies in or near the land.
+5. Who holds which part of a territory is stated beside it. It draws no border inside land that has the same claimants under every view.
+6. The set follows this item from its next build on.
