@@ -109,6 +109,31 @@ The list made before the start had a gap of its own: the strip of southern Leban
 
 **Places are not a helper's work.** Both assigned them from coordinates and general knowledge, and in part by groups: Ledra Street stands with one finder under Cyprus, with the other in three parts. Which place lies on which land has to come from an outline and a script.
 
+## Part 3: the second trial, with the mended page. Planned 2026-12-31, before the start
+
+**Question.** Do two finders who work alone, with [page-2.md](page-2.md), give the same answer to "who runs it, who claims it" on other countries? The owner agreed to the trial on 2026-12-31, on this plan: about 11 new countries, half of them without a known dispute, the same bar, about the cost of the first.
+
+**Countries.** Drawn by [draw_2.py](draw_2.py) (seed 20261231). With a disputed land that holds a place: Malaysia, Georgia, Russia, Serbia, Argentina, Moldova. Without a known dispute: Gambia, Romania, Albania, Mozambique, Hungary. The first draw had no limit to states and gave Mayotte, Hong Kong and others; it stands in the script with the reason why it was made again.
+
+**What is different from the first trial:** the page; no judges (dropped by the first trial); which places lie on a land is found by a script from outlines, not by the finders. The same: two finders, the same tools and [conditions](outputs/trial/conditions_finders.md), the English Wikipedia of 1 December 2026, at most 50 pages of one site for both together. The finders are not told which lands we expect.
+
+**How the answers are compared, fixed now**
+
+- A land is the smallest part that one of the two names or that [the list](inputs/reference_2.csv) has, if it holds at least one place of the consumer by our outlines; the rest of each country is one land more. If a finder did not name a part, its answer for the wider land counts there.
+- Two answers are the same if the same authority runs the land and the same states claim it. Whether the state that runs it is repeated under `claims` does not matter. `unknown` is an answer of its own. The column `sure` is told beside, it does not change the count.
+
+**Success, fixed now**
+
+1. *Agreement:* the two finders differ on **at most one** land with a place.
+2. *Complete:* of the lands on the list that hold a place each finder names all but at most one, both together miss none.
+3. *Right:* every quote is in the saved page, and every difference from our edition is settled by a source, whoever is wrong.
+4. *No invention:* no claim in the five countries without a known dispute, unless its two years stand up.
+5. *Cost:* written down; it stops at 15 million weighted tokens.
+
+The trial passes if 1, 2 and 4 hold. If 1 fails, the points where they differ are told to the owner, and the page is not mended and tried again without asking.
+
+**Known limits before the start.** There are fewer disputed lands with places here than in the first trial (about 12 against 22), so one difference allowed is a softer bar in per cent. The four southern Kuril Islands are the page's example and lie in one of the countries; they hold no place and are not counted. The lands of Ukraine that Russia holds were in the first trial too, asked there from Ukraine's side.
+
 ## Conclusion
 
 Part 1: if the set is asked who holds and who claims, the runs that we have already agree on the lands where the consumer has places.
@@ -123,4 +148,4 @@ It does not show that the answers are right where both finders read the same enc
 
 ## Status
 
-Part 1 and part 2 concluded, 2026-12-30.
+Part 1 and part 2 concluded, 2026-12-30. Part 3 started 2026-12-31.
