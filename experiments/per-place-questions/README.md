@@ -119,6 +119,8 @@ It does not show that the answers are right where both finders read the same enc
 
 **Proposed, not decided:** put the five points above into the short page, take the places from outlines, and try the page again on other countries, half of them without a known dispute. Whether agreement by places may stand for agreement on the list of territories (D094, D100) is for the owner.
 
+**The page mended, 2026-12-31:** [page-2.md](page-2.md) answers the five points; [page.md](page.md) stays as the trial used it. Taken over from the long page: who runs land under divided control, words about a wider land. New readings, to be tried: a claim before a court is narrower than a map and wins; land that a state's own map marks as disputed is not claimed by that map; one year goes into the remark; places are assigned by a script from outlines. By the requirements page a group that wants to govern the whole country is not named (D104). Nobody has tried the page yet.
+
 ## Status
 
 Part 1 and part 2 concluded, 2026-12-30.
