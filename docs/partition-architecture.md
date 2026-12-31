@@ -1,6 +1,6 @@
 # Partition architecture
 
-The normative requirements are in [spec.md](spec.md), especially R009, R039–R044 and R045–R072. This document is a short implementation-oriented map of those rules.
+The normative requirements are in [spec.md](spec.md), especially R009, R039–R044 and R045–R077. This document is a short implementation-oriented map of those rules.
 
 The project builds two partitions of the world, each exhaustive, mutually exclusive and single-level (names: R068). Stage 1 gives the **political territory set**, made of political territories: whose land it is (until D101 also: where entry rules differ). Stage 2 divides them into the **travel canon**, made of travel regions: where people travel. Both are assembled from the **base substrate**. A separate political territory does not mean a separate country. Only the political territory set exists so far.
 
@@ -16,9 +16,9 @@ The positive compatibility outcome is `hard_compatible`. It means both units hav
 
 Absence of a CR-W certificate is not compatibility. Production completeness covers all accepted hard decision dimensions at the same versioned traveller scope and time, excluding CR-J/identity. Q001 is narrowed, not all Stage 1 semantics complete. See the [adoption record](../experiments/q001/stage1-core-adoption.md).
 
-### Stage 1 as decided on 2026-10-03 (D038–D106)
+### Stage 1 as decided on 2026-10-03 (D038–D108)
 
-> The set has to meet the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104): land with a claim that is kept up is a territory, however small and also where nobody lives (R076). Near a place the border between two countries follows a source that draws it, named in the release (R060 as amended by D106). A lease makes no territory: the land stays with its owner, and who runs it is stated beside the set (R053 as amended by D105).
+> The set has to meet the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104): land with a claim that is kept up is a territory, however small and also where nobody lives (R076). Near a place the border between two countries follows a source that draws it, named in the release (R060 as amended by D106). A lease makes no territory: the land stays with its owner, and who runs it is stated beside the set (R053 as amended by D105). The base substrate has a page of its own there, [What the base substrate must do](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/base-substrate.md) (R077, D108).
 >
 > Since D101 (2026-12-30) an entry rule makes no political territory (R075): item 3 below, CR-W, no longer draws a boundary of this set and is kept for the travel canon. The present candidate, built on 2026-12-31, follows all of this.
 

@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.29-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.30-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -1068,3 +1068,15 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the vote is 46 years old and older than the state of Belize. Governments that cast it have fallen since; a statement of a fallen regime does not count under R066, a vote is not tested for that (so already with Mayotte, 1994). Czechoslovakia, the German Democratic Republic, Democratic Yemen and Yugoslavia voted for it too and give no view, since no state continued their membership. A later statement of a state goes before its vote.
 - Status: accepted. Amends D085.
 - Basis: made by the agent on 2026-12-31 under the owner's delegation of 2026-12-22, recorded in D085, to settle how such votes are read by common sense and published practice. The owner's own answer that day was that a vote for counts ("Да, засчитываем"); the title stood in the agent's example. The owner has not seen this decision yet and may overrule it.
+
+### D108 — The requirements of Track Your Regions for the base substrate are adopted
+
+- Decision: [What the base substrate must do](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/base-substrate.md), in the repository of Track Your Regions, binds this project too, all five requirements. It is linked and not copied. Requirements 1 to 3 (all land covered without overlaps; territories made of whole units, cut where needed along a cited source; a source named for every outline) hold for the political territory set. Requirement 3 and requirement 2 hold for the travel canon as well. Requirements 4 (a travel region can be divided into named parts) and 5 (a new edition says what became of each part) are for the travel canon, the fifth from its second edition on.
+- Read at commit [fa0fc1fc2](https://github.com/uncovering-world/track-your-regions/blob/fa0fc1fc2/docs/vision/base-substrate.md) on 2026-12-31. A later change of that page that alters what is asked here is recorded here again.
+- Rationale: both sets are assembled from the substrate. What it lacks (a piece of land, a source, a unit that can be cut) no rule of the sets can mend later.
+- Rules: R077 added. R041, R047, R060, R063 and R064 stay as they are; they are how the first three are met today.
+- How the build of 2026-12-31 stands to them (a finding, not part of the decision): every row of `membership.csv` names its source, and all 182 own outlines have one in `geometry/sources.csv`; `overlaps_D078.csv` is empty; four pieces of land, Minerva Reefs and Imia/Kardak, have no territory yet (`gaps.csv`). A cut unit has no name of its own: `membership.csv` lists it with the outline that cuts it (`clip_to`).
+- Not touched: the release. Requirements 4 and 5 ask nothing of the 2026 edition.
+- Counterarguments: requirement 4 depends on sources that have named parts, and not every region will have them; the page allows for that ("where a source has such parts").
+- Status: accepted.
+- Basis: owner decision, 2026-12-31, in answer to the question, with the five requirements listed, whether to record them as binding for this project too: "Да".
