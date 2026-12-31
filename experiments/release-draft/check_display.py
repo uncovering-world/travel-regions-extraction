@@ -40,6 +40,7 @@ SLIVER_SHAPE = 0.2         # ... with a compactness (4πA/P²) below this are sl
 OVERLAP_KM2 = 0.001
 MARGIN = 0.2              # the detail zones of render_map.py
 SLIT_WIDTH_M = 2          # a hole narrower than this is a cut, not a river or a lake
+MUST_FIX_KM2 = 1           # an overlap of this size in the detail zones stops the build
 VISIBLE_KM2 = 0.05        # smaller fragments, overlaps and slivers are counted, not shown first
 
 
@@ -224,6 +225,10 @@ def main() -> None:
     for f in sorted(findings, key=lambda f: -f.get("km2", 1)):
         if f["visible"] and not f.get("explained"):
             print({k: v for k, v in f.items() if k not in ("box", "visible")})
+    # requirement 1: no land in two territories. Up to MUST_FIX_KM2 it is one line drawn twice, coarser and finer
+    double = [f for f in findings if f["check"] == "overlap" and f["km2"] >= MUST_FIX_KM2]
+    if double:
+        raise SystemExit("land in two territories at once: " + "; ".join(f"{f['region']} and {f['other']} {f['km2']} km²" for f in double))
 
 
 if __name__ == "__main__":

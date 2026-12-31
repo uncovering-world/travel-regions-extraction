@@ -256,8 +256,12 @@ def apply_own(geoms, membership, mains=None):
         x0, y0, x1, y1 = geom.bounds
         local = lambda g: shapely.make_valid(clip(g, x0 - 0.1, y0 - 0.1, x1 + 0.1, y1 + 0.1))
         donors = [d for d in m.get("clip_to", "").split() if d in geoms]
-        taken = shapely.intersection(geom, shapely.union_all([local(geoms[d]) for d in donors])) if donors else shapely.Polygon()
-        near = [local(geoms[ids[i]]) for i in tree.query(geom)]
+        # what earlier outlines took: a donor's gives way like the donor's own land, anybody else's stays
+        mine = [local(p) for d in donors for p in own.get(d, [])]
+        theirs = [local(p) for r, parts in own.items() for p in parts if r not in donors]
+        taken = (shapely.intersection(geom, shapely.union_all([local(geoms[d]) for d in donors] + mine)) if donors
+                 else shapely.Polygon())
+        near = [local(geoms[ids[i]]) for i in tree.query(geom)] + theirs
         # D074 (4): only land the substrate lacks is added; an administrative outline's sea is not (land/<file>: the
         # outline's land under World Polygons 11.4)
         land_path = REPO / "data" / "custom-geometries" / "land" / m["unit"]
@@ -268,6 +272,7 @@ def apply_own(geoms, membership, mains=None):
         before = {d: geoms[d] for d in donors}
         for d in donors:
             geoms[d] = shapely.make_valid(shapely.difference(geoms[d], piece))
+            own[d] = [shapely.make_valid(shapely.difference(p, piece)) if p.intersects(piece) else p for p in own.get(d, [])]
         # D072: the rest of the substrate's copy of a detached part that this outline overlaps goes to the region the
         # outline's source puts there ("AZ>AM": Azerbaijan's leftovers to Armenia); never the donor's main land, never
         # land of a register area (condition 3, the source's own assignment, is checked by check_custom.py)

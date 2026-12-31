@@ -32,8 +32,8 @@ LOOK = {"view": ("States disagree whose it is", "#257de0", "o"),
         "none": ("A zone of its own, or unclaimed", "#00b894", "s")}
 LABELS = {      # region -> offset of its label from the dot, in points
     "area/crimea": (8, 5), "area/kosovo": (-8, -9), "area/western-sahara-moroccan-controlled": (-8, 0),
-    "area/essequibo": (8, 3), "area/kuril-islands": (8, 0), "area/paracel-islands": (8, 0), "area/bir-tawil": (-8, 0),
-    "area/somaliland": (8, -8), "area/korean-dmz": (8, -2), "area/sabah": (8, 0)}
+    "area/essequibo": (8, 3), "area/kuril-islands": (8, 0), "area/paracel-islands": (-8, 0), "area/bir-tawil": (-8, 0),
+    "area/somaliland": (8, -8), "area/korean-dmz": (-8, 0), "area/sabah": (8, 0)}
 to_map = Transformer.from_crs(4326, "+proj=eqearth +lon_0=11", always_xy=True)
 
 

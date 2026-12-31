@@ -96,6 +96,16 @@ def main():
         pt = Point(point)
         return unary_union([p for p in split(unary_union(land), line).geoms if p.intersects(pt.buffer(1e-6))])
 
+    def on_land_of(regions, geom):
+        """The part of geom on the GADM land of these territories."""
+        x0, y0, x1, y1 = geom.bounds
+        land = []
+        for fid, in db.execute("select id from rtree_gadm_410_geom where maxx>=? and minx<=? and maxy>=? and miny<=?", (x0, x1, y0, y1)):
+            blob, *gids = db.execute("select geom, GID_0, GID_1, GID_2, GID_3, GID_4, GID_5 from gadm_410 where fid=?", (fid,)).fetchone()
+            if region_of([x for x in gids if x]) in regions:
+                land.append(gpkg_geometry(blob).intersection(geom))
+        return unary_union(land)
+
     custom = [(r, s, u, split_side(g[1], g[2], d) if isinstance(g, tuple) else g, d) for r, s, u, g, d in custom]
     report = []
     for region, source, unit, geom, donors in custom:
@@ -159,17 +169,20 @@ def main():
                                    "share_in_receiver_per_source": round(share, 3)})
 
     overlaps = []
-    donors_of = {r: d for r, _, _, _, d in custom}
-    shapes = [(r, u, g) for r, s, u, g, _ in custom if g is not None]
-    for i, (r1, u1, g1) in enumerate(shapes):
-        for r2, u2, g2 in shapes[i + 1:]:
+    shapes = [(r, u, g, d) for r, s, u, g, d in custom if g is not None]
+    for i, (r1, u1, g1, d1) in enumerate(shapes):
+        for r2, u2, g2, d2 in shapes[i + 1:]:
             if r1 != r2 and g1.intersects(g2):
                 inter = g1.intersection(g2)
                 if not inter.is_empty and inter.area > 0:
                     c = inter.representative_point()
-                    taker = r1 if r2 in donors_of.get(r1, set()) else r2 if r1 in donors_of.get(r2, set()) else ""
+                    taker = r1 if r2 in d1 else r2 if r1 in d2 else ""
                     overlaps.append({"a": f"{r1} ({u1})", "b": f"{r2} ({u2})", "km2": round(km2(inter, c.x, c.y), 3),
                                      "resolved": f"{taker} takes it (the other is its donor)" if taker else "no: neither is the other's donor"})
+                    # both may take the same donor's land: whoever comes first would get it, and nothing says who
+                    shared = d1 & d2
+                    if not taker and shared:
+                        overlaps[-1]["taken_twice_km2"] = round(km2(on_land_of(shared, inter), c.x, c.y), 3)
     out = {"custom_geometries": report, "overlaps_between_regions": overlaps, "leftover_copies_D072": remnant_checks}
     (ROOT / "release" / "custom_check.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     for r in report:
@@ -178,6 +191,9 @@ def main():
     print("leftover copies (D072):", remnant_checks)
     # an outline may lose land when a new territory takes over its donor's unit: name the new one as the donor
     lost = swallowed(report)
+    twice = [f"{o['a']} and {o['b']}: {o['taken_twice_km2']} km²" for o in overlaps if o.get("taken_twice_km2", 0) >= 0.01]
+    if twice:
+        raise SystemExit("two outlines take the same land of one donor:\n" + "\n".join(twice))
     if lost:
         raise SystemExit("outlines that lose land to a territory cut out of one of their donors:\n" + "\n".join(lost))
 

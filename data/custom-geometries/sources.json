@@ -2720,15 +2720,15 @@
   {
    "place": "dan-israeli-side",
    "region": "IL",
-   "donors": "LB",
+   "donors": "LB;area/golan-heights",
    "rank": 2,
-   "whose_line": "the uncontested border as drawn by the US Department of State",
-   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "whose_line": "the uncontested border as drawn by the US Department of State, without the Golan Subdistrict as OSM mappers draw it and without Natural Earth's outline of the Shebaa Farms",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4); OpenStreetMap contributors; Natural Earth",
    "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
    "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2026-12-31",
-   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105); ODbL 1.0; public domain",
    "input": "dos-worldpolygons-11.4",
-   "feature_id": "DoS_WP_11_4 fid 143",
+   "feature_id": "DoS_WP_11_4 fid 143; relation 11585174; NE_ID 1159320907",
    "select": {
     "layer": "DoS_WP_11_4",
     "fids": [
@@ -2748,10 +2748,41 @@
      33.05,
      35.7,
      33.3
+    ],
+    "without": [
+     {
+      "input": "osm-2026-12-26-israel",
+      "elements": [
+       [
+        "relation",
+        11585174,
+        20
+       ]
+      ],
+      "attributes": [
+       "name",
+       "name:en"
+      ]
+     },
+     {
+      "input": "ne-5.1.2-disputed-areas",
+      "property": "NE_ID",
+      "values": [
+       1159320907
+      ],
+      "attributes": [
+       "NE_ID",
+       "NAME",
+       "BRK_NAME",
+       "NOTE_BRK",
+       "TYPE",
+       "ADMIN"
+      ]
+     }
     ]
    },
    "file": "dan-israeli-side.geojson",
-   "notes": "Israel's land west of the Golan Heights that GADM files in Lebanon's Hasbaya (catalogue point: Tel Dan).",
+   "notes": "Israel's land west of the Golan Heights that GADM files in Lebanon's Hasbaya and in its coarse unit Golan (catalogue point: Tel Dan). The State Department draws the Golan Heights inside Israel, so they are taken out; so is what the Shebaa Farms take, whose rough outline reaches 0.7 km² beyond them.",
    "remnants_to": ""
   },
   {

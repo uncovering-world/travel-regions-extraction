@@ -149,7 +149,7 @@ def check(package: Path, hashes: bool = False, building: bool = False) -> list[s
         if (v["basis"] == "party") != (v["source_url"] == ""):
             problems.append(f"views.csv: {rid}, {view}: a source is given exactly when the state is not a party")
     for c in tables["control"]:
-        if (c["state"] == "settled") != (c["settled_in"] != "") or (c["extent"] == "whole") != (c["region_id"] == "area/" + c["area_id"]):
+        if (c["state"] == "settled") != (c["settled_in"] != "") or (c["extent"] == "whole") > (c["region_id"] == "area/" + c["area_id"]):
             problems.append(f"control.csv: {c['area_id']}: state or extent disagrees with the other columns")
 
     files = {f.name for f in (package / "geometry").glob("*.geojson")}

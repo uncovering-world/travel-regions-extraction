@@ -440,14 +440,14 @@ def build_place(place: dict, inputs: dict, paths: dict) -> bytes:
         # or the land of the first without that of the second: a claimed state without the neighbour's town in it
         if how not in sel:
             continue
-        other = sel[how]
-        kind2 = inputs[other["input"]]["kind"]
-        feats2 = (read_gpkg if kind2 == "worldpolygons-gpkg" else read_osm if kind2 in ("osm-overpass", "osm-pbf-extract") else read_geojson)(
-            paths[other["input"]], other)
-        cutter = unary_union([f[2] for f in feats2])
-        geometry = mapping(shape(geometry).intersection(cutter) if how == "intersect_with" else shape(geometry).difference(cutter))
-        operation += f"; {'intersected with' if how == 'intersect_with' else 'without'} {other['input']} " + ", ".join(f[0] for f in feats2)
-        feats = feats + feats2
+        for other in sel[how] if isinstance(sel[how], list) else [sel[how]]:
+            kind2 = inputs[other["input"]]["kind"]
+            feats2 = (read_gpkg if kind2 == "worldpolygons-gpkg" else read_osm if kind2 in ("osm-overpass", "osm-pbf-extract") else read_geojson)(
+                paths[other["input"]], other)
+            cutter = unary_union([f[2] for f in feats2])
+            geometry = mapping(shape(geometry).intersection(cutter) if how == "intersect_with" else shape(geometry).difference(cutter))
+            operation += f"; {'intersected with' if how == 'intersect_with' else 'without'} {other['input']} " + ", ".join(f[0] for f in feats2)
+            feats = feats + feats2
     if "part_at" in sel:
         # only the polygon parts of the source feature that contain the given points (an exclave of a country)
         whole = shape(geometry)
@@ -540,7 +540,8 @@ def main():
     inputs, places = spec["inputs"], spec["places"]
     needed = {p["input"] for p in places if p["input"] in inputs}
     needed |= {p["select"]["river"]["input"] for p in places if "river" in p["select"]}
-    needed |= {p["select"][k]["input"] for p in places for k in ("intersect_with", "without") if k in p["select"]}
+    needed |= {o["input"] for p in places for k in ("intersect_with", "without") if k in p["select"]
+               for o in (p["select"][k] if isinstance(p["select"][k], list) else [p["select"][k]])}
     needed.add(LAND_INPUT)
     paths = {k: ensure_input(k, inputs[k]) for k in sorted(needed)}
     outputs = {"sources.csv": sources_csv(places)}

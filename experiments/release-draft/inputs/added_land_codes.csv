@@ -5,3 +5,4 @@ wp_fid,wp_name,genc_3,region_id,evidence
 273,Spain,,ES,"World Polygons 11.4 feature 273 'Spain' has no GENC_3 value; ISO 3166-1 ES 'Spain'"
 279,Svalbard,XSV,SJ,"World Polygons 11.4 feature 279 'Svalbard'; ISO 3166-1 SJ 'Svalbard and Jan Mayen' (iso-codes 4.20.1); Jan Mayen belongs to the same entry (R071)"
 69,Coral Sea Islands,XCS,AU,"World Polygons 11.4 feature 69 'Coral Sea Islands' (DOS_Long 'Coral Sea Islands Territory', US_Recog 'Dependency or Area of Special Sovereignty'), WP_PAR_ID 1f959630-f4f3-446e-8aeb-28c0fb371d52 = feature 'Australia' (AUS); GADM 4.1 files 'Coral Sea Islands Territory' as AUS.3_1 under AUS, the canon's region AU"
+300,U.S. Naval Base Guantanamo Bay,AX2,CU,"World Polygons 11.4 feature 300 'U.S. Naval Base Guantanamo Bay', WP_PAR_ID e1081793-4fc5-44ac-8ff8-3f9cf10c87f2 = feature 'Cuba' (CUB); leased land stays with its owner (R053, D105)"
