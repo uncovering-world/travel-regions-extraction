@@ -36,9 +36,9 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 Work that needs no decision, in this order:
 
-1. St. Paul's Church in Diu is drawn in Junagadh: the outline of Junagadh leaves Diu out, but the rule for cut-off rims (D073) hands it over. Mend the outline and draw the map again.
-2. The daily summary of 31 December, once the day is over, and the 12 archive copies of sources that failed.
-3. What third states say about Taiwan and Kashmir ([data/state-positions](../data/state-positions), skill `ctr-positions`): many places of the consumer stand there, and little beyond the parties' own views is recorded.
+1. The daily summary of 31 December, once the day is over. The archive copies that failed are being asked for again.
+2. What third states say about Kashmir ([data/state-positions](../data/state-positions), skill `ctr-positions`): no complete list of states exists, so 18 of them are read one by one. Taiwan is done: [LISTS.md](../data/state-positions/LISTS.md).
+3. After that the price of the other disputed territories with places and no third state's view: Gibraltar 10, Hatay 9, Sabah 9, and 14 more with one to four places each.
 
 Also:
 
