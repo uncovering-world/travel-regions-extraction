@@ -37,8 +37,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 Work that needs no decision, in this order:
 
 1. The daily summary of 31 December, once the day is over. The archive copies that failed are being asked for again.
-2. What third states say about Kashmir ([data/state-positions](../data/state-positions), skill `ctr-positions`): no complete list of states exists, so 18 of them are read one by one. Taiwan is done: [LISTS.md](../data/state-positions/LISTS.md).
-3. After that the price of the other disputed territories with places and no third state's view: Gibraltar 10, Hatay 9, Sabah 9, and 14 more with one to four places each.
+2. Third states' views on the other disputed territories with places and no such view: Gibraltar 10 places, Hatay 9, Sabah 9, and 14 more with one to four each. Taiwan ([LISTS.md](../data/state-positions/LISTS.md)) and Kashmir are done; on Kashmir 18 states were read and none says whose the whole land is. How far to go is agreed with TYR's Syncer session first.
 
 Also:
 
