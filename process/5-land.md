@@ -24,28 +24,29 @@ Go through every row of `places.csv`:
 |---|---|
 | is all the land of an entry of `countries.csv` | a row in `land.csv` with `source` = `entry` and the code in `to`; no outline |
 | is a territory by `decided.csv` | an outline; `to` = the place's name |
-| is not, "claimed, but nobody is known to live there; not measured yet" | an outline, to measure it; `to` = the place's name |
+| is not, "… a place of the consumer lies there: it needs an outline" | look for an outline beyond the list too; `to` = the place's name |
 | is not, for another reason, and the base map gives its land to somebody else than `drawn_with` in `decided.csv` says | an outline; `to` = that code |
 | any other | nothing |
 
-Whose land is a place that is no territory? `drawn_with` names a holder or claimant. If that party has a territory of its own beside the place (Ladakh beside Siachen), the land goes to that territory and not to the entry: `to` is the name of the territory of that party with the longest common border. The same holds for land of a dependency that has an entry of its own. If `drawn_with` is empty, or if no source has a line around the place, the land stays as the base map has it; a place that is only to be measured then gets no row. Name these places in the report.
+Whose land is a place that is no territory? `drawn_with` names a holder or claimant. If that party has a territory of its own beside the place (Ladakh beside Siachen), the land goes to that territory and not to the entry: `to` is the name of the territory of that party with the longest common border. The same holds for land of a dependency that has an entry of its own. If `drawn_with` is empty, or if no source has a line around the place, the land stays as the base map has it. Name these places in the report.
 
-If no source has a polygon of a place that step 4 calls a territory, add a row `drawn` = `no` for it to `facts.csv`, write "no outline found" and where you looked in `doubt`, and run step 4 again. Leave the answers of step 3 as they are: that somebody states the edge stays true. A place without a row `drawn` counts as drawn. List these places in the report: they are missing for want of a map, not by a rule.
+If no source on the list below has a polygon of a place that step 4 calls a territory, add two rows for it to `facts.csv` and run step 4 again: `drawn` = `no`, with "no outline found" in `doubt`; and `places` = `yes` if a place of the catalogue or of the expected ones lies within 2 km of the point in `places.csv`, or if the claim is known to cover one, otherwise `no`. A place without a row `drawn` counts as drawn. List these places in the report.
 
-- *For `no` (invented):* a treaty between Ruritania and Graustark describes the edge of the Orsa valley by streams and hilltops. No dataset and no open map has the valley as a polygon, and the treaty gives no coordinates.
-- *Against (invented):* no official dataset has the Orsa valley, but an open map has it as a polygon. Take that one; no row is needed.
+- *For `no` (invented):* a treaty between Ruritania and Graustark describes the edge of the Orsa valley by streams and hilltops. No source on the list has the valley as a polygon, and nobody expects a traveller there: `drawn` = `no`, `places` = `no`. The valley stays with its holder.
+- *Against (invented):* the ruins of Karsk, which the catalogue has, stand in the same valley: `places` = `yes`. An outline has to be found.
 
-**It must be the line that is stated, and the homes must lie in it.** A river, a shore or a ridge may be taken from an open map of nature where a party states that very line ("up to the river"). A flood mark or a high-water mark is not the bank that a map of rivers shows. If the place is a territory because people live there, the place where they live has to lie inside the outline; if it does not, you have drawn other land: write `drawn` = `no`.
+**It must be the land that is claimed.** A river, a shore or a ridge may be taken from an open map of nature where a party states that very line ("up to the river"). A feature that only bears the same name is not it: compare as told below.
 
-- *For `no` (invented):* Graustark claims the bank of the Orsa up to the mark of the highest flood. The only known homes stand between the water and that mark, and no map has the mark. The river's own area on an open map does not hold them.
-- *Against (invented):* Ruritania claims everything as far as the Orsa itself. The river on an open map is the line, and the villages lie on this side of it.
+Take the outline from the first of these that has a polygon of the place. This is the whole list: do not look further, unless a place of Track Your Regions lies in the land. Name the version of each source in the report. A rough outline is enough where no such place lies in or near the land.
 
-Take the outline from the first of these that has a polygon of the place:
+1. the outlines of the edition before, if there is one;
+2. the base map;
+3. the World Polygons of the US State Department: they draw the land between two claimed lines as polygons of its own;
+4. the disputed areas of Natural Earth at 1:10 million;
+5. GADM: its units, where the claim names them;
+6. OpenStreetMap, as it was at a stated moment. Take it from a copy that is offered for download by programs and names the version of its objects (Overture Maps does), not from its public query servers, which refuse programs. An island is its coast there.
 
-1. a line that one of the parties published: an official dataset of boundaries, or a list of points in a treaty or law;
-2. the base map, or another dataset whose publisher is not a party, if it has a feature for this place;
-3. an open map that everybody can edit, as it was at a stated moment; if the claimant invokes a border of the past, also an open map of history (OpenHistoricalMap). Take OpenStreetMap from a copy that is offered for download by programs and names the version of its objects (Overture Maps does), not from its public query servers, which refuse programs;
-4. for an island: its coast in the most detailed dataset you have.
+If a place lies in the land, a line that one of the parties published goes before all of these: an official dataset of boundaries, or a list of points in a treaty or law.
 
 If the parties state two lines, the place is the land between them. If the holders have a line of control that has not moved since a ceasefire, the land is divided along it.
 
@@ -63,7 +64,7 @@ If the parties agree that only a part of an area named in a treaty is open, the 
 
 ## 3. Measure
 
-`python3 process/8-build.py measure` writes `areas.csv`: for each outline, and each entry that has a row in `land.csv`, the area of its largest unbroken piece (rule 9). For each place that `decided.csv` calls not measured, add its area to `facts.csv` as a row with the field `area_km2` (if it has several outlines, the largest number), and run step 4 again. A place that is all the land of an entry stands in `areas.csv` too, without a file. If a place is not a territory now, set `to` in `land.csv` to what `drawn_with` says.
+`python3 process/8-build.py measure` writes `areas.csv`: for each outline, and each entry that has a row in `land.csv`, the area of its largest unbroken piece. It decides nothing; compare it with a published area.
 
 ## Check
 

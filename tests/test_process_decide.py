@@ -7,7 +7,7 @@ import pytest
 SPEC = importlib.util.spec_from_file_location("decide", Path(__file__).resolve().parents[1] / "process" / "4-decide.py")
 step = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(step)
-CLAIMED = {"civilians": "yes", "holder": "XA", "claimants": "XA XB", "line": "yes", "zone": "no", "owner": "-",
+CLAIMED = {"holder": "XA", "claimants": "XA XB", "zone": "no", "owner": "-",
            "act": ["XB 2029-03-01", "XB 2024"]}
 CHECK = importlib.util.spec_from_file_location("check", SPEC.origin.replace("4-decide", "3-check"))
 check = importlib.util.module_from_spec(CHECK)
@@ -21,26 +21,35 @@ def answer(base, **change):
 
 
 @pytest.mark.parametrize("change, expected", [
-    ({}, "territory"),
-    ({"civilians": "no"}, "no"),
-    ({"civilians": "unknown"}, "no"),
-    ({"civilians": "no", "area_km2": "2500"}, "territory"),
-    ({"line": "no"}, "no"),
+    ({}, "territory"),                                         # neither its size nor its people are asked
+    ({"drawn": "yes"}, "territory"),
+    ({"drawn": "no"}, "no"),
     ({"act": ["XB 2029-03-01", "XB 2029-08-01"]}, "no"),       # two acts in one year
     ({"act": ["XB 2029", "XB 2020"]}, "no"),                   # the older one is out of the ten years
     ({"act": ["XB 2029", "XB 2021"]}, "territory"),
     ({"act": ["XB 2029", "XC 2024"], "claimants": "XA XB XC"}, "no"),   # each claimant for itself
     ({"claimants": "XA", "act": []}, "no"),
-    ({"claimants": "none", "holder": "none", "civilians": "no", "act": []}, "territory"),
-    ({"zone": "yes", "holder": "none", "act": []}, "territory"),
-    ({"zone": "yes", "holder": "none", "civilians": "no"}, "no"),
-    ({"holder": "split", "act": ["XA 2028", "XA 2029", "XB 2028", "XB 2029"]}, "no"),    # no line between the parts is known
-    ({"holder": "split", "zone": "yes", "act": []}, "territory"),
-    ({"owner": "XC", "claimants": "XC", "act": []}, "territory"),
-    ({"owner": "XC", "claimants": "XC", "act": [], "civilians": "no"}, "no"),
+    ({"claimants": "XB"}, "no"),                               # the holder does not claim it: nobody disputes whose it is
+    ({"claimants": "XB XC"}, "territory"),                     # nor here, but two others do
+    ({"claimants": "none", "holder": "none", "act": []}, "territory"),
+    ({"zone": "yes", "holder": "none", "act": [], "civilians": "yes"}, "territory"),
+    ({"zone": "yes", "holder": "none", "act": [], "civilians": "no"}, "no"),
+    ({"zone": "yes", "holder": "none", "civilians": "no"}, "territory"),        # claimed by both
+    ({"zone": "yes", "holder": "none", "act": [], "civilians": "yes", "drawn": "no"}, "no"),
+    ({"holder": "split"}, "territory"),                        # a front inside it is no border of a territory
+    ({"holder": "split", "claimants": "XB"}, "no"),
+    ({"owner": "XC", "claimants": "XC", "act": []}, "no"),     # leased
+    ({"owner": "XC", "claimants": "XC", "act": ["XC 2028", "XC 2029"]}, "no"),
+    ({"owner": "XC", "claimants": "XB XC"}, "territory"),      # leased, and its owner is disputed
 ])
 def test_whose(change, expected):
     assert answer(CLAIMED, **change) == expected
+
+
+def test_a_place_of_the_consumer_without_an_outline_is_told_apart():
+    f = {k: v if isinstance(v, list) else [v] for k, v in {**CLAIMED, "drawn": "no", "places": "yes"}.items()}
+    assert step.decide(f, 2030) == ("no", step.TO_FIND)
+    assert step.decide({**f, "places": ["no"]}, 2030) == ("no", step.NO_OUTLINE)
 
 
 def test_an_entry_rule_makes_no_territory():
@@ -49,45 +58,17 @@ def test_an_entry_rule_makes_no_territory():
     assert answer({**CLAIMED, **RULE}) == "territory"          # by the claim
 
 
-SPLIT = {**{k: v for k, v in CLAIMED.items() if k != "line"}, "front": "no", "unsettled": "no", "stated": "yes"}
-
-
-@pytest.mark.parametrize("change, expected", [
-    ({}, "territory"),
-    ({"front": "yes"}, "no"),
-    ({"unsettled": "yes"}, "no"),
-    ({"stated": "no"}, "no"),
-    ({"stated": "unknown"}, "no"),
-    ({"front": "unknown", "unsettled": "unknown"}, "territory"),               # only a "yes" takes the edge away
-    ({"zone": "yes", "unsettled": "yes", "act": []}, "territory"),             # the two have agreed about the land itself
-    ({"zone": "yes", "front": "yes", "act": []}, "no"),
-    ({"zone": "yes", "unsettled": "yes", "stated": "no", "act": []}, "no"),
-    ({"drawn": "no"}, "no"),
-    ({"drawn": "yes"}, "territory"),
-])
-def test_the_edge_follows_from_three_questions_and_the_search_for_an_outline(change, expected):
-    assert answer(SPLIT, **change) == expected
-
-
-def test_a_place_without_an_edge_has_the_same_reason_whichever_question_took_it():
-    told = {step.decide({k: v if isinstance(v, list) else [v] for k, v in f.items()}, 2030) for f in (
-        {**CLAIMED, "line": "no"}, {**CLAIMED, "drawn": "no"}, {**SPLIT, "front": "yes"}, {**SPLIT, "unsettled": "yes"},
-        {**SPLIT, "stated": "no"}, {**SPLIT, "drawn": "no"})}
-    assert told == {("no", "nobody can draw its edge; the land stays with its holder")}
-
-
 def table(tmp_path, facts):
     path = tmp_path / "facts.csv"
     path.write_text("place,field,value\n" + "".join(f"P,{k},{v}\n" for k, vs in facts.items() for v in (vs if isinstance(vs, list) else [vs])))
     return check.load(str(path))[1]
 
 
-def test_the_check_takes_the_three_questions_or_the_one_of_old_tables(tmp_path):
-    assert table(tmp_path, CLAIMED) == table(tmp_path, SPLIT) == table(tmp_path, {**SPLIT, "drawn": "no"}) == []
-    assert table(tmp_path, {k: v for k, v in SPLIT.items() if k != "unsettled"}) == ["P: unsettled is missing"]
-    assert table(tmp_path, {k: v for k, v in CLAIMED.items() if k != "line"}) == [f"P: {k} is missing" for k in ("front", "unsettled", "stated")]
-    assert table(tmp_path, {**SPLIT, "line": "yes"}) == ["P: line is there beside front, unsettled, stated"]
-    assert table(tmp_path, {**SPLIT, "stated": "maybe"}) == ["P: stated = 'maybe'"]
+def test_the_check_wants_every_fact_and_residents_of_a_zone_only(tmp_path):
+    assert table(tmp_path, CLAIMED) == table(tmp_path, {**CLAIMED, "drawn": "no", "places": "no"}) == []
+    assert table(tmp_path, {k: v for k, v in CLAIMED.items() if k != "owner"}) == ["P: owner is missing"]
+    assert table(tmp_path, {**CLAIMED, "zone": "yes"}) == ["P: civilians is missing, and it is a zone"]
+    assert table(tmp_path, {**CLAIMED, "zone": "maybe"}) == ["P: zone = 'maybe'"]
 
 
 @pytest.mark.parametrize("holder,claimants,owner,expected", [
@@ -118,18 +99,3 @@ def test_unknown_residents_need_two_searches(tmp_path, answer, made, missing):
     table = tmp_path / "searches.csv"
     table.write_text("place,who,query,made\n" + "".join(f"P,civilians,query {i},yes\n" for i in range(made)))
     assert len(check.unsearched({"P": {"holder": ["XA"], "claimants": ["XA"], "civilians": [answer]}}, str(table))) == missing
-
-
-def test_the_check_names_rows_of_one_holder_with_different_answers():
-    valley = {"holder": ["XA"], "claimants": ["XA XB"], "civilians": ["yes"], "line": ["yes"]}
-    glacier = {**valley, "civilians": ["no"]}
-    other = {**glacier, "claimants": ["XA XC"]}
-    assert check.one_piece({"Valley": valley, "Glacier": glacier, "Other": other}) == [
-        "held by XA, claimed by XA XB, `civilians` differs. no: Glacier; yes: Valley"]
-    assert check.one_piece({"Valley": valley, "Other": other}) == []
-
-
-def test_the_check_names_a_front_that_only_one_row_of_a_piece_has():
-    east = {"holder": ["XA"], "claimants": ["XA XB"], "civilians": ["yes"], "front": ["yes"], "unsettled": ["no"], "stated": ["yes"]}
-    assert check.one_piece({"East": east, "West": {**east, "front": ["no"]}}) == [
-        "held by XA, claimed by XA XB, `front` differs. no: West; yes: East"]

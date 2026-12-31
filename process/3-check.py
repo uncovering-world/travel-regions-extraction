@@ -13,10 +13,9 @@ from collections import defaultdict
 
 ACTS = 2                  # acts of a claimant in this many different years: no more searches are needed
 SEARCHES = 5              # for the acts of a claimant, before "not found" is an answer
-UNKNOWN = {"civilians": 2}     # for people who live there: before `unknown` is an answer
-EDGE = ("front", "unsettled", "stated")     # tables from before the split have one field `line` in their place
-A = {"civilians": {"yes", "no", "unknown"}, **{k: {"yes", "no", "unknown"} for k in EDGE}, "zone": {"yes", "no", "unknown"},
-     "holder": None, "claimants": None, "owner": None}
+UNKNOWN = {"civilians": 2}     # for people who live in a zone: before `unknown` is an answer
+A = {"zone": {"yes", "no", "unknown"}, "holder": None, "claimants": None, "owner": None}
+LATER = {"civilians": {"yes", "no", "unknown"}, "drawn": {"yes", "no"}, "places": {"yes", "no"}}     # asked of zones; written by step 5
 
 
 def load(path: str) -> tuple[dict, list[str]]:
@@ -25,16 +24,15 @@ def load(path: str) -> tuple[dict, list[str]]:
         for r in csv.DictReader(handle):
             field, value = r["field"].strip(), r["value"].strip()
             facts[r["place"]][field].append(value)
-            allowed = {**A, "line": A["stated"], "drawn": {"yes", "no"}}.get(field, set() if field not in ("act", "area_km2") else None)
+            allowed = {**A, **LATER}.get(field, set() if field != "act" else None)
             if allowed is not None and value not in allowed:
                 errors.append(f"{r['place']}: {field} = {value!r}")
             if field == "act" and not re.fullmatch(r"\S.* \d{4}(-\d\d){0,2}", value):
                 errors.append(f"{r['place']}: act = {value!r}")
     for place, f in facts.items():
-        old = "line" in f
-        if old and any(k in f for k in EDGE):
-            errors.append(f"{place}: line is there beside {', '.join(k for k in EDGE if k in f)}")
-        errors += [f"{place}: {k} is missing" for k in A if k not in f and not (old and k in EDGE)]
+        errors += [f"{place}: {k} is missing" for k in A if k not in f]
+        if f.get("zone") == ["yes"] and "civilians" not in f:
+            errors.append(f"{place}: civilians is missing, and it is a zone")
         errors += [f"{place}: {k} is there {len(v)} times" for k, v in f.items() if k != "act" and len(v) > 1]
     return facts, errors
 
@@ -59,24 +57,6 @@ def unsearched(facts: dict, path: str) -> list[str]:
     return out
 
 
-def one_piece(facts: dict) -> list[str]:
-    """Rows with the same holder, claimants, zone and owner but other answers: if their land hangs together, one of them is wrong."""
-    groups, out = defaultdict(list), []
-    for place, f in facts.items():
-        holder, claimants = (f.get("holder") or [""])[0], (f.get("claimants") or [""])[0]
-        if holder not in ("", "none", "split", "unknown") and set(claimants.split()) - {holder, "none", "unknown"}:
-            groups[holder, claimants, *((f.get(k) or [""])[0] for k in ("zone", "owner"))].append(place)
-    for (holder, claimants, *_), places in groups.items():
-        for field in ("civilians", "line", *EDGE):
-            answers = defaultdict(list)
-            for p in places:
-                answers[(facts[p].get(field) or [""])[0]].append(p)
-            if len(answers) > 1:
-                told = "; ".join(f"{v}: {', '.join(ps)}" for v, ps in sorted(answers.items()))
-                out.append(f"held by {holder}, claimed by {claimants}, `{field}` differs. {told}")
-    return out
-
-
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("facts")
@@ -87,8 +67,6 @@ def main() -> int:
         errors += unsearched(facts, args.searches)
     for e in errors:
         print(e, file=sys.stderr)
-    for note in one_piece(facts):
-        print(f"look: does land of these hang together? {note}", file=sys.stderr)
     print(f"{len(facts)} places, {len(errors)} errors", file=sys.stderr)
     return 1 if errors else 0
 

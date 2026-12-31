@@ -729,5 +729,6 @@ Amended by D104: a release has to meet the requirements that R076 names, all thr
 2. Land that a party other than its holder claims, with a claim that is kept up (R051 as amended by D071, D095), is a political territory of its own if its holder and claimants differ from those of the land around it (R045). Its size, whether anybody lives there, whether the parties state its edge, and a front inside it are not asked.
 3. Two exceptions: Antarctica (R026); and land in which the consumer has no place, none is expected, and of which none of the sources on the list of the process has an outline. That land is a special place (R046), drawn with its holder's (R070, item 2), and names its claimants.
 4. The outline is that of a source on the list, however rough; no finer one is searched for unless a place lies in or near the land.
-5. Who holds which part of a territory is stated beside it. It draws no border inside land that has the same claimants under every view.
-6. The set follows this item from its next build on.
+5. Where a line that stands still (a ceasefire line, a treaty line, islands named one by one) divides the holders of claimed land, each part is a territory of its own (R048), as before. Where a front divides them, or nobody can say where the parts end, the land is one territory, `split`, and who holds which part is stated beside it.
+6. Land whose holder does not claim it, and which only one other party claims, is not disputed: it stays with that party (R070, item 2), and who runs it is stated beside the set.
+7. The set follows this item from its next build on.

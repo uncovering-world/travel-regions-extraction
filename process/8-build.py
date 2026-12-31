@@ -305,11 +305,7 @@ def main() -> int:
         wanted = {p for p, d in decided.items() if d[0] == "territory" and p not in entry}
         errors += [f"{p} is a territory and has no land" for p in sorted(wanted - set(result))]
         errors += [f"{p} has land but is not a territory" for p in sorted(set(result) - wanted - set(countries))]
-        for p in sorted(p for p, d in decided.items() if step4.UNMEASURED in d[1]):
-            if any(r["place"] == p for r in land):
-                errors.append(f"{p} is not measured: add its area_km2 (step 5)")
-            else:
-                print(f"{p} is not measured and has no outline: name it in the report", file=sys.stderr)
+        errors += [f"{p}: {d[1]}" for p, d in sorted(decided.items()) if d[1] == step4.TO_FIND]
         errors += overlaps(result)
         names = {r["territory"]: r for r in rows(here / "names.csv")}
         errors += [no_name(t, result[t], countries) for t in result if t not in names]
@@ -339,7 +335,7 @@ def main() -> int:
             owner = (f.get("owner") or [""])[0]
             leased = owner in countries and owner != holder
             entry_code = t if t in countries else ""
-            silent = bool(entry_code) and decided.get(place, ("", ""))[1] in (step4.SILENT, step4.EMPTY_ZONE)
+            silent = bool(entry_code) and decided.get(place, ("", ""))[1] in (step4.SILENT, step4.EMPTY_ZONE, step4.LEASED, step4.ONE_CLAIMS)
             disputed = bool(set(claimants) - {holder}) and not leased and not silent
             if disputed and names.get(t, {}).get("country", "none") != "none" and not entry_code:
                 errors.append(f"names.csv, {t}: it is disputed, so its country is none")

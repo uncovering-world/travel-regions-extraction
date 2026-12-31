@@ -35,9 +35,9 @@ def world(d: Path):
           ["islet", "Islet", "BB", "", "yes", "s", "", "", "", ""])
     fact = lambda place, **kv: [[place, k, v, "", "", ""] for k, v in kv.items()]
     table(d / "facts.csv", "place,field,value,source_url,quote,doubt",
-          *fact("Strip", civilians="yes", holder="AA", claimants="AA BB", line="yes", owner="-", zone="no"),
+          *fact("Strip", holder="AA", claimants="AA BB", owner="-", zone="no"),
           ["Strip", "act", "BB 2028", "", "", ""], ["Strip", "act", "BB 2029", "", "", ""],
-          *fact("Town", civilians="yes", holder="CC", claimants="AA", line="yes", owner="AA", zone="no"))       # leased
+          *fact("Town", holder="AA", claimants="AA", owner="-", zone="yes", civilians="yes"))
     table(d / "names.csv", "territory,name,country,source_url,doubt", ["AA", "A", "AA", "", ""], ["BB", "B", "BB", "", ""],
           ["Strip", "Strip", "none", "", ""], ["Town", "Town", "AA", "", ""])
     table(d / "votes.csv", "place,resolution,date,owner,state,vote,source_url", ["Strip", "1", "2020-01-01", "BB", "CC", "yes", ""],
@@ -64,12 +64,12 @@ def test_small_world(tmp_path):
     assert land["BB"].area == pytest.approx(101)                                             # not cut: it is not in `from`; the islet is added
 
 
-def test_a_claim_to_a_whole_country_leaves_its_leased_land_alone(tmp_path):
+def test_a_claim_to_a_whole_country_leaves_an_undisputed_zone_alone(tmp_path):
     world(tmp_path)
     with (tmp_path / "facts.csv").open("a", newline="") as f:
         csv.writer(f).writerows([["AA", k, v, "", "", ""] for k, v in {
-            "civilians": "yes", "holder": "AA", "claimants": "AA BB", "stated": "yes", "drawn": "yes", "front": "no",
-            "unsettled": "no", "zone": "no", "owner": "-", "act": "BB 2028"}.items()] + [["AA", "act", "BB 2029", "", "", ""]])
+            "holder": "AA", "claimants": "AA BB", "drawn": "yes",
+            "zone": "no", "owner": "-", "act": "BB 2028"}.items()] + [["AA", "act", "BB 2029", "", "", ""]])
     with (tmp_path / "recognition.csv").open("a", newline="") as f:
         csv.writer(f).writerow(["AA", "CC", "recognises", "", "", "", ""])
     r = run(tmp_path, "build", "--day", "2030-01-01")
@@ -79,7 +79,7 @@ def test_a_claim_to_a_whole_country_leaves_its_leased_land_alone(tmp_path):
     for v in csv.DictReader((tmp_path / "set" / "views.csv").open()):
         views.setdefault(v["territory"], {})[v["state"]] = v["belongs_to"]
     assert views["AA"] == {"AA": "AA", "BB": "BB", "CC": "AA"} and "Town" not in views
-    assert (rows["Town"]["country"], rows["Town"]["holder"]) == ("AA", "CC")
+    assert (rows["Town"]["country"], rows["Town"]["holder"]) == ("AA", "AA")
 
 
 def test_a_part_like_the_whole_is_no_place_of_its_own():
@@ -143,24 +143,13 @@ def test_recognising_a_member_of_the_united_nations_says_nothing_about_its_borde
     assert view("CC", "DD", args[0], "DD", *args[1:]) == ("DD", "recognises")          # the whole entry is claimed
 
 
-def test_leased_land_has_its_owner_s_country(tmp_path):
-    world(tmp_path)
-    edit = lambda file, *pairs: [(tmp_path / file).write_text((tmp_path / file).read_text().replace(a, b)) for a, b in pairs]
-    edit("facts.csv", ("Strip,owner,-", "Strip,owner,BB"), ("Strip,claimants,AA BB", "Strip,claimants,BB"))
-    edit("names.csv", ("Strip,Strip,none", "Strip,Strip,BB"))
-    r = run(tmp_path, "build", "--day", "2030-01-01")
-    assert r.returncode == 0, r.stderr
-    rows = {x["territory"]: x for x in csv.DictReader((tmp_path / "set" / "territories.csv").open())}
-    assert rows["Strip"]["country"] == "BB" and rows["Strip"]["holder"] == "AA" and rows["Strip"]["claimants"] == ""
-
-
 def test_an_entry_whose_claim_is_not_kept_up_is_not_disputed(tmp_path):
     world(tmp_path)
     with (tmp_path / "land.csv").open("a", newline="") as f:
         csv.writer(f).writerow(["", "All of B", "BB", "", "", "entry", "", "", "", ""])
     with (tmp_path / "facts.csv").open("a", newline="") as f:
         csv.writer(f).writerows([["All of B", k, v, "", "", ""] for k, v in
-                                 dict(civilians="yes", holder="BB", claimants="AA BB", line="yes", owner="-", zone="no").items()])
+                                 dict(holder="BB", claimants="AA BB", owner="-", zone="no").items()])
     r = run(tmp_path, "build", "--day", "2030-01-01")
     assert r.returncode == 0, r.stderr
     rows = {x["territory"]: x for x in csv.DictReader((tmp_path / "set" / "territories.csv").open())}
@@ -223,24 +212,6 @@ def test_an_island_that_the_outlines_leave_is_named_with_its_place(tmp_path):
     assert ", 0.5000: name the entry" in r.stderr and "1 errors" in r.stderr
 
 
-def test_a_large_empty_entry_must_be_measured_before_the_build(tmp_path):
-    world(tmp_path)
-    with (tmp_path / "land.csv").open("a", newline="") as f:
-        csv.writer(f).writerow(["", "All of B", "BB", "", "", "entry", "", "", "", ""])
-    with (tmp_path / "facts.csv").open("a", newline="") as f:
-        csv.writer(f).writerows([["All of B", k, v, "", "", ""] for k, v in (
-            ("civilians", "no"), ("holder", "BB"), ("claimants", "AA BB"), ("line", "yes"), ("owner", "-"), ("zone", "no"),
-            ("act", "AA 2028"), ("act", "AA 2029"))])
-    r = run(tmp_path, "build", "--day", "2030-01-01")
-    assert "All of B is not measured" in r.stderr
-    assert run(tmp_path, "measure").returncode == 0
-    area = {x["place"]: float(x["area_km2"]) for x in csv.DictReader((tmp_path / "areas.csv").open())}["All of B"]
-    assert area > 1_000_000
-    with (tmp_path / "facts.csv").open("a", newline="") as f:
-        csv.writer(f).writerow(["All of B", "area_km2", area, "", "", ""])
-    assert "is not measured" not in run(tmp_path, "build", "--day", "2030-01-01").stderr
-
-
 def put(d, name, geometry, row):
     (d / "outlines" / f"{name}.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": [
         {"type": "Feature", "properties": {}, "geometry": geometry}]}))
@@ -287,14 +258,12 @@ def test_an_entry_missing_on_the_base_map_may_come_from_an_outline(tmp_path):
     assert areas_of(tmp_path)["CC"] == pytest.approx(2)
 
 
-@pytest.mark.parametrize("drawn", [False, True])
-def test_a_place_that_no_source_draws_does_not_stop_the_build(tmp_path, drawn):
+@pytest.mark.parametrize("places, stops", [("no", False), ("yes", True)])
+def test_a_place_that_no_source_draws_stops_the_build_only_if_a_place_of_the_consumer_lies_there(tmp_path, places, stops):
     world(tmp_path)
     with (tmp_path / "facts.csv").open("a") as f:
-        for field, value in dict(civilians="no", holder="AA", claimants="AA BB", line="yes", owner="-", zone="no").items():
+        for field, value in dict(holder="AA", claimants="AA BB", owner="-", zone="no", drawn="no", places=places).items():
             f.write(f"Rock,{field},{value},,,\n")
         f.write("Rock,act,BB 2028,,,\nRock,act,BB 2029,,,\n")
-    if drawn:
-        put(tmp_path, "rock", box(1, 1, 1.1, 1.1), ["Rock", "AA", "AA", "no"])
     r = run(tmp_path, "build", "--day", "2030-01-01")
-    assert "Rock is not measured" in r.stderr and r.returncode == int(drawn), r.stderr       # drawn, but its area not entered: an error
+    assert r.returncode == int(stops) and ("Rock: " in r.stderr) == stops, r.stderr

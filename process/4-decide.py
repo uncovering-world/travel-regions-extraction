@@ -17,12 +17,14 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-LARGE_KM2 = 2500          # an uninhabited piece of claimed land becomes a territory from this size
 YEARS, ACTS = 10, 2       # a claim counts if its claimant acted in this many different years of the last ten
 SILENT = "the claim is not kept up"                       # 8-build.py asks for these two
 EMPTY_ZONE = "a zone where nobody is known to live"
 UNDISPUTED = "nobody disputes whose land it is; an entry rule makes no territory"
-UNMEASURED = "claimed, but nobody is known to live there; not measured yet"      # step 5 measures it; 8-build.py stops at these
+LEASED = "run by another state than its owner; nobody disputes whose land it is"
+ONE_CLAIMS = "its holder does not claim it, and only one state does"
+NO_OUTLINE = "a territory by whose land it is, but no source on the list has its outline"
+TO_FIND = "a territory by whose land it is, and a place of the consumer lies there: it needs an outline"      # 8-build.py stops at these
 
 
 def load(path: str) -> tuple[dict, list[str]]:
@@ -51,58 +53,33 @@ def drawn_with(f: dict) -> str:
     return claimants[0] if len(claimants) == 1 else "the neighbour claimed by " + " ".join(sorted(claimants))
 
 
-def has_edge(f: dict) -> bool:
-    """Rule 4. Only a `yes` to `front` or `unsettled` takes the edge away; `stated` must be `yes`. A table from before the split
-    has one answer, `line`, in place of the three."""
-    one = lambda k: (f.get(k) or [""])[0]
-    if one("drawn") == "no":
-        return False
-    if "line" in f:
-        return one("line") == "yes"
-    return one("front") != "yes" and (one("unsettled") != "yes" or one("zone") == "yes") and one("stated") == "yes"
-
-
 def decide(f: dict, year: int) -> tuple[str, str]:
-    """(`territory` or `no`, the reason), by the rules 4 to 12. An entry rule makes no territory (rule 13)."""
+    """(`territory` or `no`, the reason), by the rules 4 to 11. An entry rule makes no territory (rule 13)."""
     if "holder" not in f:
         return "no", UNDISPUTED
-    return whose(f, year)
-
-
-def whose(f: dict, year: int) -> tuple[str, str]:
-    """The rules 4 to 12."""
     one = lambda k: (f.get(k) or [""])[0]
-    lives = one("civilians") == "yes"
-    others = set(one("claimants").split()) - {"none", "unknown", one("holder")}
+    holder, claimants = one("holder"), set(one("claimants").split()) - {"none", "unknown"}
+    others = claimants - {holder, one("owner")}
     acted = defaultdict(set)
     for a in f.get("act", []):
         who, day = a.rsplit(" ", 1)
         if year - YEARS < int(day[:4]) <= year:
             acted[who].add(day[:4])
     pressed = sorted(c for c in others if len(acted[c]) >= ACTS)
-    if not has_edge(f):
-        place = ("no", "nobody can draw its edge; the land stays with its holder")
-    elif one("zone") == "yes":
-        place = ("territory", "a zone of its own, and people live there") if lives else ("no", EMPTY_ZONE)
-    elif one("claimants") == "none":
-        place = ("territory", "no state claims it")
-    elif one("owner") not in ("", "-", "unknown", one("holder")):
-        place = ("territory", "run by another state than its owner, and people live there") if lives else ("no", "leased, and nobody is known to live there")
-    elif one("holder") == "split":
-        place = ("no", "each side holds a part, and no line between the parts is known")
-    elif pressed and lives:
-        place = ("territory", "claimed by " + " ".join(pressed) + ", and people live there")
-    elif pressed and float(one("area_km2") or 0) >= LARGE_KM2:
-        place = ("territory", "claimed by " + " ".join(pressed) + ", uninhabited but large")
-    elif pressed and not one("area_km2"):
-        place = ("no", UNMEASURED)
-    elif pressed:
-        place = ("no", "claimed, but nobody is known to live there and it is small")
-    elif others:
-        place = ("no", SILENT)
-    else:
-        place = ("no", "nobody but the holder claims it")
-    return place
+    if one("claimants") == "none":
+        return "territory", "no state claims it"
+    zone = one("zone") == "yes" and one("civilians") == "yes"
+    if zone or pressed and len(claimants) > 1:
+        if one("drawn") == "no":
+            return "no", TO_FIND if one("places") == "yes" else NO_OUTLINE
+        return "territory", "a zone of its own, and people live there" if zone else "claimed by " + " ".join(pressed)
+    if one("zone") == "yes":
+        return "no", EMPTY_ZONE
+    if one("owner") not in ("", "-", "unknown", holder):
+        return "no", LEASED
+    if len(claimants) == 1 and holder not in claimants:
+        return "no", ONE_CLAIMS
+    return "no", SILENT if others else "nobody but the holder claims it"
 
 
 def main() -> int:
