@@ -1,0 +1,11 @@
+asked,land,finder_one,sure_one,finder_two,sure_two,same,edition
+jammu-kashmir,"Jammu and Kashmir, the union territory",IN / IN PK,no,IN / IN,no,no,IN / PK
+ladakh,"Ladakh, the part that India runs",IN / IN PK,no,IN / IN,no,no,IN / PK
+british-bases,"Akrotiri and Dhekelia, the British base areas in Cyprus",GB / GB,yes,GB / GB; its one place: CY / GB,yes,no,GB / -
+sabah-west,Sabah west of the Pandasan River,MY / MY,yes,MY / MY,no,yes,MY / -
+pechory,Pechory district (Petserimaa),RU / RU,no,RU / RU,yes,yes,RU / -
+armenia,"Armenia, the land inside its borders of 1991",AM / AM,yes,AM / AM,no,yes,AM / -
+belize-north,"Belize, the mainland north of the Sibun River",BZ / BZ,yes,BZ / BZ,yes,yes,BZ / -
+west-bank-ab,"West Bank, the Areas A and B",PS / IL PS,no,PS / IL PS,no,yes,PS / IL PS
+gibraltar,Gibraltar,GB / ES GB,yes,GB / ES GB,yes,yes,GB / ES
+hatay,Hatay,TR / SY TR,no,TR / SY TR,no,yes,TR / SY
