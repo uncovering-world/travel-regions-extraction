@@ -327,9 +327,40 @@ Matched by hand, by one judge who knows both lists. How many of the 226 become t
 
 Agreed with the owner on 2027-01-01. The same lead goes on with the steps 3 and 4. Of the two readers of each run of rows one is Claude Opus 5.6 and one is Claude Sonnet; the third, who settles, is Opus. At most three helpers at a time. Nobody is told of stage A's comparison. Stage B stops when the run has cost 105 million weighted tokens in all, so that stage C can end below 120. How often the two readers agree is counted from their own tables, apart from the comparison with the edition.
 
+### Stage B, 2027-01-01: passed by its condition, with two findings that the condition did not ask about
+
+226 rows became 252 places (25 parts were cut off in step 3, one was added by the lead on a helper's finding), 132 of them territories, 120 none. 76 million weighted tokens, about two and a half hours; the run has cost 78.3 in all. `3-check.py` finds no error, and the run's script found all 1,095 quotes in the saved pages. Tables: [facts.csv](outputs/run5/facts.csv), [decided.csv](outputs/run5/decided.csv).
+
+**The 34 disputed territories that hold places:** who runs it and who claims it is the same on 33, one differs. Matched by hand, by one judge who knows both lists.
+
+| Differs | Edition | Run | Who is right |
+|---|---|---|---|
+| West Bank | one territory, several holders, claimed by IL and PS | two: Area C held by IL, the rest by PS; the same claimants | the edition, by D092. The page is at fault: its words "running it as a state of its own" can be read to cover the authority that the agreement itself set up. The two readers disagreed here too |
+
+The no-man's-lands of 1949 are no territory of their own in the run; they lie within neighbours with the same holder and claimant, so the answer for their two places is the same. Whether the edition should join them (rule 12) is still to be looked at.
+
+**Lands with places that the edition does not call disputed.** The condition of stage B looks from the edition's list only, so it does not count these. Had it looked both ways, there would be three differences, one more than it allows.
+
+| Land | Edition | Run | What the sources show |
+|---|---|---|---|
+| Nagorno-Karabakh and the districts around it (about 15 places) | Azerbaijan, no claim | held by AZ, claimed by AM | By the rules as they stand the run is right. We had found one year of Armenian claims (2019); there is a second: the prime minister in October 2020 ([AA, on a BBC interview](https://aa.com.tr/en/azerbaijan-front-line/armenian-pm-struggles-to-defend-karabakh-occupation/2000607)). The same prime minister said in [May 2023](https://armenpress.am/en/article/1111461) that Azerbaijan's territory includes it, and in [May 2026](https://euronews.com/2026/05/11/pashinyan-says-karabakh-was-not-ours-as-armenia-and-azerbaijan-look-to-future) "It was not ours". The page lets only an act in force end a claim, and no signed treaty was found. **For the owner to decide** |
+| Gaza Strip (7 places) | part of Palestine | a zone of its own | The page is at fault, as far as found. Resolution 2803 sets up a transitional administration, and both readers noted that it had not taken over on the ground. A search summary of 2026-12 says the same; the article behind it could not be read. The page does not say whether a zone must be at work or only on paper |
+
+Near some other small lands of the run there are places too (for instance one in the north of Tigray); whether any lies inside is known only after step 5.
+
+**The two readers** gave the same answer, on the 230 places that both have, for the holder in 92%, the claimants in 93%, the acts in 83%, owner and zone in all but one each, civilians in 10 of 12. 215 answers went to the third. Places that only one of them cut off are not in these shares.
+
+**Breaches of the conditions**
+
+- The lead printed `rules.md` and `4-decide.py` at the start of step 3, which the README of `process/` forbids. By its own log it answered and settled no fact afterwards and told the helpers nothing of them.
+- Several helpers listed or searched the common folder of saved pages, so a reader may have met pages that the other had opened. Checked afterwards: 66 of 724 longer quotes are equal in both tables (0 to 16% by run of rows), and no search of the one is among the searches of the other. That does not look like copying, but it is not proof.
+- One helper used the search mode `extended` twice; one ran `git status` in the project's folder.
+
+**Words to be mended after the run:** which part keeps the name when a place is cut, and that old rows then stand for less than their name; "running it as a state of its own"; whether a zone must be at work; "soldiers of another state who guard the land"; "official talks about whose the land is"; whether a claim can end by what the government itself says. The pages stay as they are until the run has ended, and mended words need a new trial on the lands they touch.
+
 ## Status
 
-Run 5 started on 2027-01-01. Stage A has passed; stage B is at work.
+Run 5 started on 2027-01-01. Stages A and B have passed; the claim to Karabakh and the start of stage C wait for the owner.
 
 Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 
