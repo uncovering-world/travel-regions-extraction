@@ -367,9 +367,15 @@ Near some other small lands of the run there are places too (for instance one in
 
 **Words to be mended after the run:** which part keeps the name when a place is cut, and that old rows then stand for less than their name; "running it as a state of its own"; whether a zone must be at work; "soldiers of another state who guard the land"; "official talks about whose the land is"; whether a claim can end by what the government itself says. The pages stay as they are until the run has ended, and mended words need a new trial on the lands they touch.
 
+### Between B and C: the mended words on the lands they touch
+
+Written on 2027-01-01, before it starts. D112 and D113 changed words of step 3: what ends a claim, a zone on paper, land that its holders treat as one unit, which piece keeps the name. Two new readers, one Opus and one Sonnet, do step 3 for nine lands by the mended page, in a new folder with no answer of the run in it. Three lands are those the words were mended for (Nagorno-Karabakh, Gaza, the West Bank); six are controls on which the new words should change nothing (Hatay, Junagadh, Hong Kong, the Pechory district, and two zones that are at work: the UNDOF zone and the buffer zone in Cyprus). The readers are not told which is which.
+
+**Passed if** both give the three lands as the edition has them (no claim of Armenia; Gaza no zone; the West Bank one place), and they give the same holder, claimants and zone on at least eight of the nine. Then stage C starts from the run's facts with the answers for these nine lands put in place of the old ones. At most 6 million weighted tokens.
+
 ## Status
 
-Run 5 started on 2027-01-01. Stages A and B have passed; the claim to Karabakh and the start of stage C wait for the owner.
+Run 5 started on 2027-01-01. Stages A and B have passed; the mended words are being tried, then stage C.
 
 Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 

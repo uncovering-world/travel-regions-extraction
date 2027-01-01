@@ -16,7 +16,7 @@ The positive compatibility outcome is `hard_compatible`. It means both units hav
 
 Absence of a CR-W certificate is not compatibility. Production completeness covers all accepted hard decision dimensions at the same versioned traveller scope and time, excluding CR-J/identity. Q001 is narrowed, not all Stage 1 semantics complete. See the [adoption record](../experiments/q001/stage1-core-adoption.md).
 
-### Stage 1 as decided on 2026-10-03 (D038–D109)
+### Stage 1 as decided on 2026-10-03 (D038–D113)
 
 > The set has to meet the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104): land with a claim that is kept up is a territory, however small and also where nobody lives (R076). Near a place the border between two countries follows a source that draws it, named in the release (R060 as amended by D106). A lease makes no territory: the land stays with its owner, and who runs it is stated beside the set (R053 as amended by D105). To claim land is to say that it is one's own, or that it should by right become so and that the holder has no right to keep it (R078, D109). The base substrate has a page of its own there, [What the base substrate must do](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/base-substrate.md) (R077, D108).
 >

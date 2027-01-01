@@ -6,7 +6,7 @@ The owner and the agent work on the political territory set and the travel canon
 
 Questions differ, so the path differs. Pick what the question needs, and switch when it turns out to need something else:
 
-- **Owner's decision** — the question is a product or modelling preference and the options are already clear.
+- **Decision by the criteria** — [deciding.md](deciding.md): the agent tries the change, scores it and decides. What stays with the owner stands there too.
 - **Discussion** — options, generic predicates and counterexamples need to be laid out first.
 - **Desk research** — facts or outside practice are missing (`ctr-research`).
 - **Experiment** — the answer depends on how a rule behaves over many cases or on data (`ctr-experiment`).
@@ -18,7 +18,7 @@ None of these is a mandatory step before another. A decision can follow a single
 
 | Result | Place | Marking |
 |---|---|---|
-| Adopted rule, decision or question closure | `docs/spec.md` (R), `docs/decisions.md` (D), `docs/open-questions.md` (Q) | Only after the owner's explicit decision; next free ID; never renumbered (`ctr-decide`) |
+| Adopted rule, decision or question closure | `docs/spec.md` (R), `docs/decisions.md` (D), `docs/open-questions.md` (Q) | Only after a decision by the criteria ([deciding.md](deciding.md)) or by the owner; next free ID; never renumbered (`ctr-decide`) |
 | Proposal awaiting a decision | the conversation; if long or worth keeping, `docs/proposals/<slug>.md` or a comment on the related issue | "Proposal, not adopted"; after the decision, marked adopted (with its D ID) or rejected |
 | Research note worth keeping | `docs/research/YYYY-MM-DD-<slug>.md` | Sources with dates; fact vs inference; unverified marked |
 | Experiment | `experiments/<slug>/` with a `README.md` | Question, what would change our mind, method, result, conclusion, status |

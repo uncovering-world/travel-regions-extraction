@@ -44,7 +44,7 @@ make from-scratch   # downloads the sources, runs every step, compares the resul
 
 ## Working toward the travel canon
 
-The owner and coding agents work in conversation: each question gets the means it needs — a decision, a discussion, desk research, an experiment or code. Results land in fixed places with fixed markings; see [docs/workflow.md](docs/workflow.md). Normative documents change only through an explicit owner decision. Stage 2 design and experiments are allowed; no Stage 2 rule is adopted yet. Start from [docs/status.md](docs/status.md).
+The owner and coding agents work in conversation: each question gets the means it needs — a decision, a discussion, desk research, an experiment or code. Results land in fixed places with fixed markings; see [docs/workflow.md](docs/workflow.md). Normative documents change by decisions under the criteria of [docs/deciding.md](docs/deciding.md), or by the owner's word. Stage 2 design and experiments are allowed; no Stage 2 rule is adopted yet. Start from [docs/status.md](docs/status.md).
 
 ## Current Stage 1 core
 

@@ -15,7 +15,7 @@ description: Use when a session on the Canonical Travel Regions repository start
 4. Read board Status only when the status lists active work or something may be In progress (`ctr-issue`, `references/project.graphql`).
 5. Answer briefly: current focus; what waits for the owner's decision; active experiments; **one** recommended next step and why. Name at most the three most consequential mismatches between status, repository and tracker, and offer the rest.
 
-A recommendation is not a start signal — wait for the owner to pick. Uncommitted or unpushed work that this session did not create: report it and ask before committing it.
+At the start of a session the owner picks what comes next, unless the status names work that is already agreed: go on with that. Single questions of rules are yours ([docs/deciding.md](../../../docs/deciding.md)). Uncommitted or unpushed work that this session did not create: report it and ask before committing it.
 
 ## Save progress
 

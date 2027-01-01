@@ -20,7 +20,7 @@ description: Use when a Canonical Travel Regions question needs facts or outside
 - Answer in the owner's language, in the conversation, ending with what the finding means for the model (a rule, proposal, review row or experiment input), marked as inference.
 - Write a note — `docs/research/YYYY-MM-DD-<slug>.md`, in English, with the question, findings with sources, failed retrievals and open points — when the finding supports a pending decision, a review row or an experiment input. Say that you wrote it; commit and push.
 - Machine-readable evidence belongs in a separately versioned evidence set — an experiment's `inputs/` — not in a note.
-- Findings never go straight into `docs/spec.md` or `docs/decisions.md` — that happens through `ctr-decide` after the owner decides.
+- Findings never go straight into `docs/spec.md` or `docs/decisions.md` — that happens through `ctr-decide`, by the criteria of `docs/deciding.md`.
 
 ## Red flags
 

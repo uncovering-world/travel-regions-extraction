@@ -1,6 +1,6 @@
 # Step 3: who runs each place, and who claims it
 
-**Put together from two pages on 2027-01-01, not tried as a whole since.**
+**Put together from two pages on 2027-01-01 and tried as a whole by run 5; what it found unclear about land with places was mended the same day.**
 
 What the answers are used for stands in [rules.md](rules.md). Do not open it, nor `4-decide.py`, while you do this step: answer without knowing the result.
 
@@ -12,13 +12,13 @@ Write one row for each place and field. The words of a source that speak against
 
 ## Which land
 
-The place is the land that the claimants' own words describe, not what its short name in `places.csv` happens to mean elsewhere. If a claimant told a court or the United Nations that it claims a part, or showed that part on a map there, the claim is to that part, also where a law of its own names the whole without drawing a line. If its words say where the land begins and no source says how far it reaches, the place is the land that the words surely cover; name the open edge in `doubt`. If their words name it only as a town or a district inside a wider claim, the place is the land of the wider claim, and all questions are about that land; say in `doubt` what land you answered for. Where a name fits several pieces of land, the point given in `places.csv` decides which is meant. If one row names several pieces that do not hang together, give each piece a row of its own.
+The place is the land that the claimants' own words describe, not what its short name in `places.csv` happens to mean elsewhere. If a claimant told a court or the United Nations that it claims a part, or showed that part on a map there, the claim is to that part, also where a law of its own names the whole without drawing a line. If its words say where the land begins and no source says how far it reaches, the place is the land that the words surely cover; name the open edge in `doubt`. If their words name it only as a town or a district inside a wider claim, the place is the land of the wider claim, and all questions are about that land; say in `doubt` what land you answered for. Where a name fits several pieces of land, the point given in `places.csv` decides which is meant. If one row names several pieces that do not hang together, give each piece a row of its own. The piece with the point of the old row keeps its name, and the name says now what it stands for ("Doklam (held by China)").
 
 **Is the answer the same for every part?** Look for parts that another government runs and parts that another state claims: in the encyclopaedia's articles on the place, the dispute and the borders, and by one search for news of this year. A part that differs is a place of its own: give it a row in `places.csv`, and answer for it. Stop when the answers are the same everywhere inside.
 
 - Two authorities, each in a part of its own, and a line that stands still divides the parts (a line of control since a ceasefire, a river, a treaty line, islands named one by one): two places. Write the holder in brackets behind the name of each.
 - A front that still moves divides them, or nobody can say where the one part ends: one place. Write `split` as its `holder`, and name each holder and its part in `doubt`, with the day of the source.
-- The holders have an agreement, which none of them has ended, that the land is one territorial unit or that sharing its administration does not divide it, and none of them has made its part its own, by a law or decree in force or by running it as a state of its own: one place. Its `holder` is the party whose country the rest of the land belongs to; quote the agreement, and name the other holders in `doubt`. Look for a newer law or an end of the agreement before you use this.
+- The holders have an agreement, which none of them has ended, that the land is one territorial unit or that sharing its administration does not divide it, and none of them has made its part its own, by a law or decree in force or by running it as a state of its own: one place. An authority that runs its part because the agreement gives it that part has not made it its own by that, whatever it calls itself. Its `holder` is the party whose country the rest of the land belongs to; quote the agreement, and name the other holders in `doubt`. Look for a newer law or an end of the agreement before you use this.
 
 ## `holder`: who runs it
 
@@ -45,12 +45,14 @@ A state claims land if its government said officially one of two things: "this l
 - **Whoever runs the land** stands here too if it says that the land is its own: some states run land that they do not claim. If it says that the land is not its own, quote that in `doubt`, with its address; it decides whose land the place is drawn with.
 - **Whom you leave out.** Before you leave out a state that `places.csv` or your source names as a claimant, now or earlier, look for the act that ended its claim. If you find none, it is a claimant, and its acts are asked for like those of every other.
 
-**What ends a claim.** Only an act in force: a treaty that itself says whose the land is or where the border runs there, a judgment about whose the land is that the state accepts, or a change of its own constitution or law.
+**What ends a claim.** One of two things. *An act in force:* a treaty that itself says whose the land is or where the border runs there, a judgment about whose the land is that the state accepts, or a change of its own constitution or law. *The word of its own government:* its head of state, head of government or foreign minister in office, or a text that the government or the foreign ministry issued in its own name, says that the land is the other's, is not its own, or that it gives the claim up.
 
-- If a treaty in force divides the land, each side claims its own part only.
-- An act ends the claim that was there before it, not a later one. If the government says after it, as of right, that the land has to come back under its own sovereignty (it asks for the restitution of the territory, says that it upholds its claim to sovereignty, or that the other side's rule there breaks its territorial integrity), this is a claim like any other, though the state itself says that it once gave the land up by a treaty. Only what it said after the act counts then under `act`. To ask that bases or troops leave, that the status be talked over or that a colonial past end is none, as long as the state does not ask for the land under its own sovereignty.
+- The words name the land, or a wider land that plainly takes it in, and carry no condition ("we are ready to recognise, if ..." is none). "We have no plans to claim it", respect for the other's territorial integrity without the name of the land, and talks are not enough; nor are the words of any other minister, a member of parliament or the other side.
+- Look for such words once for each claimant other than a sole holder, in the newest news about the land. If you leave a state out for them, quote them in `doubt` of `claimants`.
+- If a treaty divides the land, each side has given up the other's part, not its own.
+- An act or such words end the claim that was there before, not a later one. If the government says after it, as of right, that the land has to come back under its own sovereignty (it asks for the restitution of the territory, says that it upholds its claim to sovereignty, or that the other side's rule there breaks its territorial integrity), this is a claim like any other, though the state itself says that it once gave the land up by a treaty. Only what it said after that counts then under `act`, and this too in two different years. To ask that bases or troops leave, that the status be talked over or that a colonial past end is none, as long as the state does not ask for the land under its own sovereignty.
 - A state accepts a judgment if its government says so, signs an agreement to carry it out, or has carried it out. As long as it rejects the judgment or has said nothing, it stays a claimant; quote in `doubt` what it said.
-- Nothing else ends it: no joint statement, no treaty that is signed or initialled and not yet in force, no rules by which a border commission works, no new map, logo or school book without the land, no silence, and no word of a politician or the government that the land is the other's (such a word is no `act` either).
+- Nothing else ends it: no joint statement, no treaty that is signed or initialled and not yet in force, no rules by which a border commission works, no new map, logo or school book without the land, and no silence.
 - A judgment or treaty of the last months may not be in reference works yet: look for the newest news on the dispute before you answer.
 
 ## `act`: is the claim kept up
@@ -80,7 +82,7 @@ For each claimant except a sole holder (if `holder` is `split`, `none` or `unkno
 
 **`owner`**: only if the holder runs the land under a lease or a treaty and says itself that it belongs to another state: the code of that state. Otherwise `-`. Land leased together with a town is one place with the town.
 
-**`zone`**: `yes` if an agreement or a resolution of the United Nations, in force today, makes this land a zone in which neither side's ordinary rule applies: it has an administration of its own or of both, together or in turns, or peacekeepers or an agreement decide who may enter. Otherwise `no`. Land from which only soldiers or arms are kept out, while one state's officials, police and laws stay, is `no`, also if it is called demilitarised or a buffer zone.
+**`zone`**: `yes` if an agreement or a resolution of the United Nations, in force today and carried out on the ground, makes this land a zone in which neither side's ordinary rule applies: it has an administration of its own or of both, together or in turns, or peacekeepers or an agreement decide who may enter. Otherwise `no`; so too if an administration was set up on paper and has not begun to run the land. Land from which only soldiers or arms are kept out, while one state's officials, police and laws stay, is `no`, also if it is called demilitarised or a buffer zone.
 
 `owner` and `zone` with the answer that there is nothing (`-`, `no`) need no quote: write in `doubt` where you looked.
 

@@ -1,10 +1,10 @@
 # Canonical Travel Regions — working specification
 
-Version: 0.4.36-draft. Date: 2027-01-01. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
+Version: 0.4.37-draft. Date: 2027-01-01. Status: CR-W is accepted as the current production Stage 1 core, amended on 2026-10-03 (R056); Stage 1 also refines a reference registry of countries (R045) and applies rules for disputed and special-status areas (R046–R054); releases are yearly and built under the product profile `S1-product-v1` (R055, R057). The full Stage 1 semantics and the world classification are not complete.
 
 Changes in 0.4.0-draft: R045–R059 added from the owner's decisions of 2026-10-03 and 2026-10-04 (D038–D064); R009, R014, R016, R026, R039 and, by D055, R048 amended in place; dated notes added to R007, R010, R013, R015, R017–R019, R022–R025, R027, R028, R030–R032, R038, R044; check V011 added. The evaluator's `SPEC_VERSION` stays `0.3.0-draft`: its input contract and checks are unchanged (see the note under R044).
 
-Changes in 0.4.36-draft: R078 added, note on R072 (D109). Changes in 0.4.35-draft: R077 added (D108). Changes in 0.4.34-draft: R066 amended (D107). Changes in 0.4.33-draft: R060 amended (D106). Changes in 0.4.32-draft: R053 amended (D105). Changes in 0.4.31-draft: R076 added, R050, R051, R069, R070, R074 amended (D104). Changes in 0.4.30-draft: R074 amended (D103). Changes in 0.4.29-draft: R075 added, notes on R044, R056, R071, R073, R074 (D101). Changes in 0.4.28-draft: R074 added (D100). Changes in 0.4.26-draft: pointer to the register of rules (D096). Changes in 0.4.25-draft: R044, R056 amended (D097, D098). Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
+Changes in 0.4.37-draft: R079 added, notes on R045, R051, R052, R072, R078 (D112, D113). Changes in 0.4.36-draft: R078 added, note on R072 (D109). Changes in 0.4.35-draft: R077 added (D108). Changes in 0.4.34-draft: R066 amended (D107). Changes in 0.4.33-draft: R060 amended (D106). Changes in 0.4.32-draft: R053 amended (D105). Changes in 0.4.31-draft: R076 added, R050, R051, R069, R070, R074 amended (D104). Changes in 0.4.30-draft: R074 amended (D103). Changes in 0.4.29-draft: R075 added, notes on R044, R056, R071, R073, R074 (D101). Changes in 0.4.28-draft: R074 added (D100). Changes in 0.4.26-draft: pointer to the register of rules (D096). Changes in 0.4.25-draft: R044, R056 amended (D097, D098). Changes in 0.4.24-draft: R051 amended (D095). Changes in 0.4.23-draft: note on R051 (D093). Changes in 0.4.22-draft: R072 added, notes on R048, R049 (D092). Changes in 0.4.21-draft: R071 added, R056 amended (D091). Changes in 0.4.20-draft: R070 added, R045, R049, R051 amended (D090). Changes in 0.4.18-draft: R059 amended, file name in R068 (D088). Changes in 0.4.17-draft: R068 added, wording brought to its terms, notes on R003, R032, R046, R055, R059, R061, R062 (D087). Changes in 0.4.16-draft: R067 clarified (how to read the files). Changes in 0.4.15-draft: R066, R067 added, R045, R059 amended (D085, D086). Changes in 0.4.14-draft: R065 added, R045 amended (D084). Changes in 0.4.13-draft: R064 amended (D083). Changes in 0.4.12-draft: R063 amended (D082). Changes in 0.4.11-draft: R064 added (D081). Changes in 0.4.10-draft: R062 amended (D080). Changes in 0.4.9-draft: R063 amended (D079). Changes in 0.4.8-draft: R063 added (D078). Changes in 0.4.7-draft: R062 amended (D077). Changes in 0.4.6-draft: R062 added (D076). Changes in 0.4.5-draft: R061 added (D075). Changes in 0.4.4-draft: R060 added (D074); note on R029.
 
 ## Basis and limits of reliability
 
@@ -384,6 +384,8 @@ Amended by D067: a claim may rest on a reliable secondary source that reports it
 
 Amended by D068: a claim counts until the claimant renounces it by an explicit act in force (a treaty in force, a ruling it accepts, an amendment of its constitution or law); a claim called dormant or formal still counts, and a treaty not in force does not end it.
 
+Amended by D112: the claimant's own government can end it by its word too (R079).
+
 Amended by D069: a party the project already treats as a country (a political territory attributed to itself under R049) has a point of view like an ISO 3166-1 country.
 
 Amended by D084: a state that is not a party to a dispute may have a view of it too, built from its sourced position; the rules are R065 and R066 (D085).
@@ -475,6 +477,8 @@ Amended by D071: the claim is pressed at a release if the claimant took such ste
 
 Note, 2026-12-24 (D093): official maps on which the claimant itself draws the land as another country's neither end the claim (D068) nor take earlier steps out of the count; the claim leaves when its steps are out of the ten years.
 
+Note, 2027-01-01 (D112): a statement of the claimant's government that the land is not its own is no map and does end the claim (R079).
+
 Amended by D095: the two years of D071 are asked of every claim to land that somebody else holds, not only of the kind `paper_claim`.
 
 Amended by D089: without residents, a large claimed area is a political territory under R069.
@@ -486,6 +490,8 @@ Amended by D104: residents are not asked any more of claimed land (R076). That t
 ### R052 — Zones with no single holder [accepted; D046]
 
 An area of kind `own_regime` (a buffer, separation or demilitarised zone, a condominium) is a political territory attributed to no country in the project's attribution if civilians live there and the parties state its outline (R047). Otherwise it is a special place. The zone is never split between the neighbouring parties. Which political territory takes the land of such a special place is Q016.
+
+Note, 2027-01-01 (D113): a zone is one only when its administration, its peacekeepers or its agreement work on the ground; one that exists on paper is none yet.
 
 ### R053 — Leased areas and bases [accepted; D047; amended by D105]
 
@@ -698,6 +704,8 @@ Note, 2026-12-30 (D101): without effect on the political territory set (R075).
 
 Note, 2027-01-01 (D109): the reason given in item 2, that the land is said not to be one's own yet, no longer decides by itself. A plan or a call to annex land is no claim because it does not say that the land should by right become the state's own (R078).
 
+Note, 2027-01-01 (D113): an authority that runs its part because the agreement gives it that part has not made it its own by that (item 1).
+
 ### R073 — Entry rules with little information [accepted; D099]
 
 1. An entry rule (R056) makes a political territory only if it is shown to be in force: by the law as it stands, by the page of the authority or a government's travel advice as read for the edition, or by another source that holds, written in the year of the edition or one of the three calendar years before.
@@ -749,3 +757,10 @@ The base substrate meets the requirements of Track Your Regions: [What the base 
 2. A proposal to settle the dispute by a vote or in court does not take the claim away.
 3. A wish to have the land, support for the self-determination of its people, a call on the other side to leave, and the word "disputed" alone are no claim.
 4. Whether a claim is kept up is asked by R051 as amended by D071 and D095. The claimant's own view shows the claimant (R076, item 1), also if it says itself that the status is open.
+
+### R079 — A claim ends by an act in force or by the word of the claimant's government [accepted; D068, D112]
+
+1. A claim ends by an act in force: a treaty that says whose the land is or where the border runs there, a judgment that the claimant accepts, or a change of its constitution or law.
+2. It also ends when the claimant's head of state, head of government or foreign minister in office, or a text issued by its government or foreign ministry, says that the land is not its own, is the other's, or that the claim is given up. The words name the land, or a wider land that plainly takes it in, and carry no condition.
+3. Maps, school books, silence, a treaty not yet in force and the words of anybody else end nothing.
+4. Only claims made after that count, and R051 (D071) asks two different years of them.

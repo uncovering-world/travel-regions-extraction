@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.32-draft. Date: 2027-01-01. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.33-draft. Date: 2027-01-01. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -1104,3 +1104,35 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: a full build costs more than a trial on a part, so it can be done less often. The joined page is long and has not been tried as a whole.
 - Status: accepted.
 - Basis: owner, 2027-01-01: "порядок-то должен быть такой, чтобы мы с нуля могли собрать и полностью все. … Я не хочу делать документы двух разных версий для проверки условно и основные."
+
+### D111 — The agent decides on rules by written criteria that come from Track Your Regions
+
+- Decision: whether a rule or a page of the process changes is decided by the agent. It judges each change by criteria that follow from the requirements of Track Your Regions, tries it before deciding, and tells the owner afterwards. The criteria and what stays with the owner stand in [deciding.md](deciding.md).
+- Rationale: within one day the owner was asked five times about the end of one claim, in proposals that had not been tried and that moved two lands. Such a question has an answer that can be measured, and the measure is what the product needs.
+- Rules: no R item changes. The instructions of the repository (`AGENTS.md`, `ctr-decide`) say so from now on; earlier texts that ask for the owner's explicit decision are read with this one.
+- How it is read (not from the owner): the eight criteria and their order; what stays with the owner (the word of release, the product's requirements, money, licences, other repositories, what cannot be undone). D094 stands: before the release the owner gets the rules on one page.
+- Counterarguments: the one who proposes a rule also judges it. Against this: the number is written down before the trial, readers are independent, and every decision is recorded with its score.
+- Status: accepted.
+- Basis: owner, 2027-01-01: "У нас должны быть критерии, согласно которым мы должны принимать решения, которые соответствуют нашему оригинальному проекту Track Your Regions. А дальше ты уже должен принимать какие-то решения по поводу каких-то правил и оценивать их каждый раз, а не каждые 5 минут меня спрашивать."
+
+### D112 — A claim also ends when the claimant's own government says that the land is not its own
+
+- Decision: beside an act in force (D068), a claim ends when the head of state, the head of government or the foreign minister of the claimant, or a text issued by its government or foreign ministry, says officially and without a condition that the land is not its own, is the other's, or that the claim is given up. Only claims made after that count, and D071 asks two different years of them too.
+- Rationale: run 5 found two years of Armenian claims to Nagorno-Karabakh (2019, 2020), so by the rules in force it became disputed, although the prime minister who made them has said since that it is part of Azerbaijan. The coding manual of ICOW also lets a claim end when it is officially renounced ([terrcode.pdf](https://www.paulhensel.org/Data/terrcode.pdf), as read by an independent adviser on 2027-01-01).
+- Score ([trial](../experiments/claim-waiver/README.md), 78 claims, two readers each): 1 one answer changes, and its source was read: about 15 places of Karabakh stay Azerbaijan; 2 and 3 untouched, no boundary of the edition changes; 4 no difference in 78; 5 no waiver that was taken back; 6 1.75 million weighted tokens; 7 the claimant says so itself; 8 one sentence in rule 11.
+- Considered and dropped: to take "settled" from Wikipedia's list (it gives no criterion, and calls Hatay settled for new logos); one statement in ten years instead of two (may bring in Olivenza); a statement within the last five years (settles Hatay by the choice of a number); to look for statements only on land with places (before outlines exist nobody knows which that is, and 84 lands would become territories unchecked); new maps and school books as the end of a claim (D093 stands).
+- Rules: R079 added; notes on R051 and R078; rule 11 of [process/rules.md](../process/rules.md).
+- Counterarguments: a careless remark of a prime minister could end a claim; the next government would have to claim the land in two years before it is disputed again. The trial holds one case only in which the rule does something.
+- Status: accepted.
+- Open: the consumer's page still says that only an act in force ends a claim. The session that keeps it agrees with the change and asks the owner there; until then the two pages differ on this point.
+- Basis: decided by the agent (D111), 2027-01-01. It changes D068, which was the owner's.
+
+### D113 — Small readings after run 5, and four choices that stay as they are
+
+- Decision, readings: (a) a zone (R052) is one only when its administration works on the ground, not when it exists on paper; (b) an authority that runs its part because the agreement gives it that part has not made it its own in the sense of R072, item 1; (c) when a place is cut, the piece with the old point keeps the name.
+- Decision, four choices that were prepared for the review of the rules and now go by the criteria. None changes: (1) the Korean demilitarised zone is not cut along its middle (2 places; only North Korea's view would gain an answer, and R052 would need an exception); (2) statements of a fallen government go on counting (Hatay, 9 places; the product's page says "its government said" and the claim leaves by itself with the edition of 2028); (3) a state whose position was not found has no view, and never that of the holder (Crimea, 59 places; requirement 2 allows "none", and a guess would be a wrong answer); (4) overseas lands with an ISO entry stay territories (Martinique and others; no place would count for another country).
+- Rationale: (a) Gaza (7 places) came out as a zone of its own because of Resolution 2803, whose administration had not taken over by the sources found; (b) the West Bank (36 places) came out as two, against D092.
+- Rules: notes on R052 and R072; no boundary of the edition changes.
+- Counterarguments: on (2), the view of a third state does not count words of a fallen regime (R066), so the two rules differ.
+- Status: accepted.
+- Basis: decided by the agent (D111), 2027-01-01. The mended words are to be tried on the lands they touch before run 5 goes on.
