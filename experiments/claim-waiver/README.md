@@ -10,7 +10,7 @@ Written on 2027-01-01, before the trial. Two changes of the rules on claims came
 
 Counted on the 252 places of run 5 and the consumer's catalogue, without new reading.
 
-- **It saves less than was thought.** Before outlines exist, only the distance from a land's point to the nearest place is known. Within 30 km there are 97 of the 252 lands, within 100 km 172. But of our 34 disputed territories with places eight have all of theirs more than 30 km from any such point, Western Sahara 241 km. So a cut by distance either misses land that counts or keeps most of the work. The "40 to 50 lands" said before held only if one knew beforehand which land holds a place.
+- **It saves less than was thought.** Before outlines exist, only the distance from a land's point to the nearest place is known. Within 30 km there are 97 of the 252 lands, within 100 km 172. But of our 34 disputed territories with places eleven have all of theirs more than 30 km from any such point, Western Sahara 241 km. So a cut by distance either misses land that counts or keeps most of the work. The "40 to 50 lands" said before held only if one knew beforehand which land holds a place.
 - **It adds work elsewhere.** 84 lands that the list has as ongoing come out as undisputed by the rule in force. Most would become territories without having been looked at, and each needs an outline in step 5 or a reason for having none.
 - **The saving is not needed.** The consumer allows a yearly edition a tenth of a week's limit. Stage B from nothing cost 76 million weighted tokens, by our own rate about 6% of a week, by that of the session that keeps the limits about 2%.
 
