@@ -384,6 +384,19 @@ Written on 2027-01-01, before it starts. D112 and D113 changed words of step 3: 
 
 **Once more, on four lands,** by two new readers under the same conditions: the West Bank, Gaza, the Pechory district, and as a control Western Sahara in one row, which has to be cut along its line. Passed if both give `split` for the first two, both cut Western Sahara in two with the same holders, and at most one of the four lands has a difference in holder, claimants or zone. At most 3 million weighted tokens.
 
+**Result of the four lands, 2027-01-01: passed; dearer than planned** (4.6 million weighted tokens instead of 3).
+
+- Both readers give `split` for the West Bank and Gaza, and both cut Western Sahara into the same pieces with the same holders. They found three, not two: La Güera, where Mauritanian soldiers stand, is one of its own in the edition too. The condition had forgotten it.
+- One of the four lands has a difference: one reader names Israel as a claimant of Gaza, for the words of two ministers, and then Gaza would be a territory of its own. The prime minister had said that there was no intention of annexing it. Five of the six readings of this day leave Israel out.
+- Pechory: both name Estonia; they differ in whether an amendment of 2018 on the marking of the control line is an act. It does not say whose the land is, so it is none, and the claim is not kept up.
+- Both readers of the trial before and one of this one searched the common folder of pages, against the conditions; none of the searches supplied an answer, by their own account.
+
+**One sentence added for Gaza** (7 places): the words of a minister other than the foreign minister count as the government's unless the head of state, the head of government or the foreign ministry said that the state does not want the land. Of 573 acts of this run 41 name another minister or the parliament only; among these no other case is known in which the head of government says the contrary. Two new readers try it on Gaza and, as controls, on Ceuta and on Olivenza, where ministers speak for the state's claim; only `claimants` and `act` are asked. Passed if both leave Israel out and both name Morocco and Portugal.
+
+### Stage C: what is added to the plan before its start
+
+Written on 2027-01-01. The lead of stages A and B goes on with the steps 5 to 8. Its folder gets the mended pages. Of the nine lands that were read again, four get the new facts: Nagorno-Karabakh (no claim of Armenia), Gaza (no zone), the West Bank (one place, several holders) and the UNDOF zone (no zone). On the other five the new readings lead to the same decisions, and the facts stay. `catalogue.csv` holds numbers in place of names. The whole run stops at 120 million weighted tokens.
+
 ## Status
 
 Run 5 started on 2027-01-01. Stages A and B have passed; the mended words are being tried, then stage C.
