@@ -283,7 +283,33 @@ Steps 1 to 6 were done between 18:12 and about 02:00: 262 places, 66 territories
 
 **Limits.** Votes came from a copy of the UN library's file to the end of 2025, because the library refuses programs; 14 UN documents could not be opened. Areas were not compared.
 
+## Run 5, the whole set, stage by stage
+
+Written on 2027-01-01, before it starts. The owner wants the whole set made from nothing by one version of the pages (D110), and agreed on the same day to do it in stages, with a stop after each, and to take the places from ready lists instead of a free search.
+
+**What is new in the pages:** step 2 names its lists and a script fetches them as they stood on the day of the edition (`process/2-lists.py`); step 3 is one page again. Rules as of D109.
+
+**Method.** One new lead, an empty folder outside the repository, the pages of `process/` at the commit that adds this paragraph. It is told which steps to do and how to behave on this computer, nothing about the subject, and not what is compared. After each stage it stops; the result is compared before the next, dearer stage starts. If a stage fails, its page is mended and only this stage is done again, by somebody new, from the same input. A stage whose page was mended counts as shown only after it was done again with the mended page.
+
+| Stage | Steps | Passed if |
+|---|---|---|
+| A | 1, 2 | of the edition's 34 disputed territories that hold places of the consumer, at most one is missing in `places.csv`. A territory is there if a row names it, or names the wider land it is a part of |
+| B | 3, 4 | on these lands the answers "who runs it, who claims it" differ from the edition on at most two; every difference is settled by a source, whoever is wrong |
+| C | 5 to 8 | at least 98% of the answers "whose is it for this state" are equal where both have one; the build ends without an error |
+
+The whole list is compared too, and the share told, as before; the release does not hang on it (D103).
+
+**Cost:** stage A stops at 15 million weighted tokens, the whole run at 120 million.
+
+**Known limits before the start**
+
+- The edition itself grew from the same two world lists, so a good result of stage A shows that the page leads to them, not that the lists are complete. Looked up before the start: the list of territorial disputes has 32 of the 34, Natural Earth 29, both together all 34.
+- The lead runs in a session that shows it the name of the project, its rules of work and the titles of its last commits; it is told to leave them aside. It is a Claude model, like those that made the edition.
+- The encyclopaedia's articles are read from its copy of 1 December 2026, its lists as of 31 December.
+
 ## Status
+
+Run 5 started on 2027-01-01 with stage A.
 
 Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 

@@ -1,6 +1,6 @@
 # Step 2: find the places whose status is not ordinary
 
-**Under test** (`experiments/rule-agreement` in the project): the wording changes where two people who followed it came to different results.
+**Changed on 2027-01-01 (the lists are named now and fetched by a script), not tried since.**
 
 You start from `countries.csv` alone. The result is a list of all places in the world, on land, for which "whose is it, and who lets you in?" has no ordinary answer on the day of the edition.
 
@@ -34,19 +34,23 @@ Of an entry of `countries.csv`, list the parts for which something above is true
 
 ## How to search
 
-1. Find lists made by others: at least two that cover the whole world and come from different publishers, one of them a dataset with map features; and one more for each of 2, 3 and 4 alone. Take lists that name their sources. Prefer one changed within the last two years; an older one may serve as the dataset, if you check each of its rows for what happened since.
-2. Go through every row of every list. A row that names several places, each with its own location, gives several places; a row that names none ("several islands in the river") gives one. Each row ends either in `places.csv` or in `left_out.csv` with the reason. Let a script count that no row is lost; judge the rows yourself.
+You do not look for disputes yourself: others keep lists of them. You take these lists, always the same ones, and judge each of their rows.
+
+1. `python3 process/2-lists.py --day <the day>` fetches the lists as they stood on the day of the edition and writes `lists.csv` and `rows.csv`, one row for each entry: the encyclopaedia's lists of territorial disputes, of military occupations, of states with limited recognition, of leases, of demilitarized zones, of condominia and of unclaimed land, and the disputed areas of Natural Earth. If it says that a page has been rebuilt, take the entries of that page by hand, and say so in the report. Add no list of your own.
+2. Go through every row of `rows.csv`. A row that names several places, each with its own location, gives several places; a row that names none ("several islands in the river") gives one. The same place in several lists is one place. Each row ends either in `places.csv` or in `left_out.csv` with the reason. Many rows are old or settled long ago, and a list may be wrong: a row is no proof that the land is disputed today, only the order to look.
 3. For every place that you now have, open one page about it and look whether parts of it have another holder or other claimants, and whether it names similar places nearby that you do not have.
 
-Stop when every row of every list is accounted for.
+4. A dispute of the last months may be missing in every list. Make three searches for the year of the edition: for land that a state annexed or occupied, for a border treaty or judgment that came into force, and for a land that declared itself a state or was recognised as one. A place found so has `news` in `found_in`.
+
+Stop when every row is accounted for: `python3 process/2-lists.py --check` counts them.
 
 ## Result
 
-- `places.csv`: `name,lat,lon,questions,parties,status,found_in,source_url,doubt`. `name` is the usual English name; `lat`, `lon` a point inside, from a source; if no source gives one, the nearest place that has one, and say so in `doubt`; never leave it empty; `questions` the numbers above that are true, separated by spaces; `parties` the states or authorities concerned, ISO 3166-1 alpha-2 codes where they have one, the holder first, separated by spaces; `status` is `now` or `settled`; `found_in` the lists that have it.
+- `places.csv`: `name,lat,lon,questions,parties,status,found_in,source_url,doubt`. `name` is the usual English name; `lat`, `lon` a point inside, from a source; if no source gives one, the nearest place that has one, and say so in `doubt`; never leave it empty; `questions` the numbers above that are true, separated by spaces; `parties` the states or authorities concerned, ISO 3166-1 alpha-2 codes where they have one, the holder first, separated by spaces; `status` is `now` or `settled`; `found_in` the rows that it comes from, as `list:row`, separated by spaces (`disputes:42 natural_earth:72`); `parts` for a place that you found under 3, `news` under 4.
 - `left_out.csv`: `list,row,reason`.
-- `lists.csv`: `list,url,version,rows,why_chosen`.
+- `lists.csv` and `rows.csv`, as the script wrote them.
 
 ## Check
 
-- For every list: rows in `lists.csv` = its rows used in `places.csv` + its rows in `left_out.csv`.
+- `python3 process/2-lists.py --check` ends without an error: every row of every list is used in `places.csv` or stands in `left_out.csv`.
 - No two places have the same name, or lie within one kilometre of each other, unless you can say how they differ.
