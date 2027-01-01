@@ -21,13 +21,14 @@ If two states run the land together or in turns by an agreement in force, write 
 
 ## Who claims it
 
-A state claims land if its government said officially that the land is its own, in **at least two different years from 2017 to 2026**. Its president, government, foreign ministry, parliament by a law, its constitution and its official map count.
+A state claims land if its government said officially, in **at least two different years from 2017 to 2026**, one of two things: "this land is ours"; or "it should by right become ours, and whoever holds it has no right to keep it". Its president, government, foreign ministry, parliament by a law, its constitution and its official map count.
 
-- It must say whose the land is. A call to leave, "colonial" or "disputed" alone does not say it.
+- It must say whose the land is, or by right should be. A call to leave, "colonial" or "disputed" alone does not say it. Nor does a wish to have the land, to unite with it if its people agree, or support for their self-determination.
+- A proposal to let a vote or a court decide does not take the claim away. The two halves of "it should become ours, and the other has no right to keep it" may stand in different statements; quote both. Once both are shown, a year in which the state upheld either of them counts.
 - It must reach the land: the words name it, or they name a wider land and the state's law, official map or an earlier statement shows that this land lies in it; give that address too. Words said about one part do not reach another.
-- An official map counts for the land that it shows inside the state's border as its own. Land that it marks as disputed or undecided it does not claim. If the state's claim before a court is narrower than its map, the claim before the court is the claim.
+- An official map counts for the land that it shows inside the state's border as its own. If it marks the land as disputed or undecided, the map alone does not say that the land is the state's: look at what the government says of it. If the state's claim before a court is narrower than its map, the claim before the court is the claim.
 - "Ancestral" or "historical" land is no claim if the speaker does not say that it is the state's today, nor if he says in the same speech or statement that no claim is made.
-- "Occupied" counts only from a state whose own law or official map shows the land as its own; give that address too.
+- "Occupied" counts only from a state whose own law or official map shows the land as its own, or which said officially that the land should by right become its own; give that address too.
 - A law, a constitution or a map counts for the year in which it was issued, not for every year in which it stands. A statement of a later year that upholds it counts for that year.
 - A bill, a plan to annex and the words of a single deputy do not count. Nor does a remark that the government itself called personal, nor words that a newspaper gives without telling who said them, nor words about the sea beside the land.
 - A statement that the border runs along a line which leaves the land on the speaker's side counts. So do official talks about whose the land is, for both sides, in the year in which they were held.

@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.30-draft. Date: 2026-12-31. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.31-draft. Date: 2027-01-01. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -1080,3 +1080,17 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: requirement 4 depends on sources that have named parts, and not every region will have them; the page allows for that ("where a source has such parts").
 - Status: accepted.
 - Basis: owner decision, 2026-12-31, in answer to the question, with the five requirements listed, whether to record them as binding for this project too: "Да".
+
+### D109 — What it is to claim land
+
+- Decision: a state claims land if its government officially says one of two things: (1) "this land is ours"; (2) "it should by right become ours, and whoever holds it has no right to keep it". A proposal to settle the dispute by a vote or in court does not take the claim away.
+- Rationale: until now the rules asked for words that the land is the state's own, and left open what holds for a state that disputes the other's rule, wants the land, and leaves the last word to a vote. Both finders of the [fourth trial](../experiments/per-place-questions/trial-4.md) read that as no claim of Pakistan to the part of Kashmir that India runs. The coding manual of an academic data set of territorial claims asks that the state "desires control over the territory for itself" and does not ask that the claim be taken to "third party arbitration or adjudication" ([ICOW](https://www.paulhensel.org/Data/terrcode.pdf)). An adviser without knowledge of the project came to the same view (80%).
+- Wordings that were tried and dropped: "says that the land is its own today" loses Kashmir. "Denies the other's valid right, and says that the land is, should be or will be its own" loses the Rock of Gibraltar, which Spain itself says it ceded and asks back, and comes near to making the United States a claimant of Greenland, of which an official said in January 2026 that it should be part of the United States ([AP](https://www.adn.com/nation-world/2026/01/06/white-house-says-military-force-is-always-an-option-in-greenland-as-european-leaders-reject-idea-of-a-us-takeover/)).
+- Tried on the edition: 97 pairs of a territory and a claimant, on 71 territories. For 69 there are words or acts of the claimant, or reports of them; none of these claims falls away, though the evidence for a few (Kafia Kingi, Abyei) is weak. For 28, mostly in the Spratly Islands, we have only reference works, so the rule is not tried on them. Rests on (2): Pakistan on Kashmir, Spain on the Rock. No claim: the United States on Greenland (a wish, not a right), Ireland on Northern Ireland (unity only by consent of a majority, [Article 3](https://www.constituteproject.org/constitution/Ireland_2019?lang=en)), Cyprus on the British bases (asks that they go, does not ask for the land).
+- Rules: R078 added; note on R072. Q026 added.
+- How it is read (not from the owner): the two halves of (2) may stand in different official statements; once both are shown, a year in which the state upholds either of them counts towards the two years of D071. A wish to have land, for security or otherwise, is not a right to it. A claim that names no land that can be found on a map (Bolivia's constitution, Article 267: a right to "the territory that gives access to the Pacific Ocean") gives no place.
+- Consequence: none in the edition. The pages of `process/` say it from now on. The answer of the trial on Kashmir would be another by the new page; the page was not tried again.
+- Not decided: what the view of a claimant shows that itself says that the status is open (Q026).
+- Counterarguments: the line between "we want it" and "we have a right to it" is thin where officials speak loosely, as on Greenland. Pakistan's foreign ministry said in 2006 that it had "never claimed Kashmir to be an integral part of Pakistan" ([Dawn](https://www.dawn.com/news/223058)); by (2) that does not matter, by a stricter reading it would.
+- Status: accepted.
+- Basis: owner decision, 2027-01-01, in answer to the question whether to record the rule with its two parts, the sentence on votes and courts, and a table of six cases: "Да".

@@ -1,6 +1,6 @@
 # Canonical Travel Regions — open questions of the model
 
-Version: 0.4.10-draft. Date: 2026-12-30. Changes in 0.4.10-draft: Q025 closed (D102). Changes in 0.4.9-draft: Q025 added (D101). Changes in 0.4.8-draft: Q015 narrowed by D097. Changes in 0.4.7-draft: Q024 item 7 narrowed by D089. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
+Version: 0.4.11-draft. Date: 2027-01-01. Changes in 0.4.11-draft: Q026 added (D109). Changes in 0.4.10-draft: Q025 closed (D102). Changes in 0.4.9-draft: Q025 added (D101). Changes in 0.4.8-draft: Q015 narrowed by D097. Changes in 0.4.7-draft: Q024 item 7 narrowed by D089. Changes in 0.4.6-draft: Q024 added by D087, wording of R068. Changes in 0.4.5-draft: Q023 narrowed by D085. Changes in 0.4.4-draft: Q023 added by D084. Changes in 0.4.3-draft: Q022 added by D075. Changes in 0.4.2-draft: Q021 added by D070. Changes in 0.4.1-draft: Q014 narrowed and Q020 added by D065. Changes in 0.4.0-draft: Q006 closed; Q001–Q005 and Q007–Q012 annotated or narrowed by the owner's decisions of 2026-10-03 (D038–D053); Q013–Q019 added; Q017 closed and Q016 narrowed by D054–D055.
 
 The order reflects the potential scale of change to the world map: from a change in the definition of almost all regions to changes in individual classes and in history. These are model questions. "Which document is required now?" and "Where does the line run on date t?" are data tasks, not separate items of this list.
 
@@ -279,3 +279,11 @@ The owner decided that Palestine is two political territories and asked for a ru
 A candidate, not checked: a part without a land connection that the government of its country does not run. Before it is proposed it is tried on all lands of the register.
 
 **Closure criterion:** a rule without a name in it that keeps the strip apart, tried over all lands, and adopted by the owner.
+
+## Q026 — What does the view of a claimant show that itself says that the status is open?
+
+**Impact: the country shown for 31 catalogue places in the parts of Kashmir that India runs, and perhaps for the parts that Pakistan runs.** R045, R067, R078; D109.
+
+By rule 22 of [process/rules.md](../process/rules.md) each party's view shows its own claim as right. Pakistan claims Kashmir (R078, item 1.2), but its official map calls the land disputed, with a final status still "to be decided". Shown today: Pakistan. The adviser of 2027-01-01 would show no country, with the note that Pakistan claims the land and wants a vote.
+
+**Closure criterion:** the claims that rest on item 1.2 of R078 are listed with what each claimant says of today, the consequences for views and places are counted, and the owner decides.
