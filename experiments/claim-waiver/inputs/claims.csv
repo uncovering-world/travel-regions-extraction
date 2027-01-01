@@ -1,0 +1,79 @@
+lot,land,claimant,holder,last_claim_known
+1,Abkhazia,GE,Abkhazia,2026-08
+1,Arunachal Pradesh,CN,IN,2026-08-10
+1,Belize,GT,BZ,2026-09-18
+1,Ceuta,MA,ES,2026-08-21
+1,Crimea,UA,RU,2026-08-15
+1,David Gareja,GE,AZ,2020-10-18
+1,"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",RU,split,2026-12-24
+1,"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",UA,split,2026-12-05
+1,East Jerusalem,PS,IL,2026-02-08
+1,Eastern Sabah,PH,MY,2026-12-23
+1,Emerald Triangle (Chong Bok),KH,TH,2026-07-04
+1,Falkland Islands,AR,GB,2026-01-03
+1,Gibraltar,ES,GB,2026-07-14
+1,Golan Heights,SY,IL,2026-08-11
+1,Hatay,SY,TR,2021-11-29
+1,Hong Kong,TW,CN,
+1,Junagadh and Manavadar,PK,IN,2024-09-05
+1,"Kashmir held by India (Jammu and Kashmir, Ladakh, Siachen)",PK,IN,2026-09-07
+1,Kashmir held by Pakistan (Azad Kashmir and Gilgit-Baltistan),IN,PK,2026-09
+1,Korean Demilitarized Zone (north),KR,KP,2026-03-02
+1,Kosovo,RS,Kosovo,2026-07-28
+1,Macau,TW,CN,
+1,Mainland China,TW,CN,
+1,Mayotte,KM,FR,2026-09-24
+1,Melilla,MA,ES,2026-08-21
+1,Nagorno-Karabakh and the districts around it,AM,AZ,2020-10
+1,North Korea,KR,KP,2026-03-02
+1,Northern Cyprus,CY,Northern_Cyprus,2026-07-10
+1,Olivenza and Táliga,PT,ES,2024-10-29
+1,Pechorsky District,EE,RU,2019-11
+1,Sapodilla Cayes,GT,BZ,2026-06-19
+1,Sapodilla Cayes,HN,BZ,2026-03-19
+1,Somaliland,SO,Somaliland,2026-11
+1,South Georgia and the South Sandwich Islands,AR,GB,2026-01-03
+1,South Ossetia,GE,South_Ossetia,2026-08
+1,Ta Krabey (Ta Khwai),KH,TH,2026-02-08
+1,Ta Muen Thom,KH,TH,2026-02-04
+1,Taiwan,CN,TW,2026-08-05
+1,Transnistria,MD,Transnistria,2026-05-21
+1,West Bank without East Jerusalem,PS,IL,2026-09-24
+1,West Bank without East Jerusalem (PS),IL,PS,2025-07-23
+1,Western Sahara (held by Morocco),EH,MA,2026-02-27
+1,Western Sahara (held by the Polisario Front),MA,EH,2026-09-22
+2,14-Mile Area,SD,SS,2021-10-19
+2,Abyei Area,SD,none,2022-10-24
+2,Al-Fashaga,ET,SD,2022-06-27
+2,Antarctica,AR,none,2024-02-22
+2,Antarctica,NO,none,2021-06-10
+2,Antarctica,NZ,none,2023
+2,Border area near Pajok,SS,split,2022-10
+2,Border area near Pajok,UG,split,2022-10
+2,Col du Géant (Torino hut),FR,IT,2021-05-06
+2,Doklam south of the Torsa nala (Bhutan),CN,BT,2018-03-26
+2,"Doumeira (mountain, cape and islands)",DJ,ER,2018-08
+2,Dôme du Goûter summit,FR,none,2020-02-20
+2,Dôme du Goûter summit,IT,none,2021-02-02
+2,East bank of the Danube near Apatin,HR,RS,2019-02-21
+2,"Eastern shore and islands of Lake Nyasa (Lundo, Mbamba)",MW,TZ,2024-02-02
+2,"Eritrean-held parts of Tigray (Irob, Gulomakeda)",ER,split,2024-02-28
+2,Hans Island,CA,none,2022-06-14
+2,Hans Island,GL,none,2022-06-14
+2,Island of Vukovar,HR,RS,2019-02-21
+2,Island of Šarengrad,HR,RS,2019-02-21
+2,Jebel Megeinis,SS,SD,2021-10-19
+2,Jodha (Joda) area,SD,SS,2021-10-19
+2,Kafia Kingi,SS,SD,2021-10-19
+2,Kaka,SD,SS,2021-10-19
+2,Land along the Drina,BA,none,2024-03-14
+2,Lunkinda River area near Pweto and Chiengi,ZM,CD,2021-08
+2,Mont Blanc summit,FR,none,2020-10-01
+2,Mont Blanc summit,IT,none,2021-02-02
+2,Oyster Pond border stretch (Saint Martin),MF,none,2023-05-26
+2,Oyster Pond border stretch (Saint Martin),SX,none,2019-07-24
+2,Pheasant Island,FR,none,2022-08-01
+2,"River islands of the German–Luxembourg condominium (Moselle, Sauer, Our)",LU,none,2024-08-28
+2,Senkaku Islands,TW,JP,2022-07-05
+2,Southern Beyul Khenpajong (Bhutan),CN,BT,2024-11-05
+2,Southern Patagonian Ice Field,AR,none,2023-06
