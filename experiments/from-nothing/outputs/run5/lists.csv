@@ -1,0 +1,9 @@
+list,url,version,rows,why_chosen,sha256
+disputes,https://en.wikipedia.org/w/index.php?oldid=1393714568,"1393714568, saved 2026-12-28T17:35:56Z",343,"question 1: the world, open and settled",2a809ac57b0a9b141ee1d7fee480d180261e1c167e949db309797a53f6045b4e
+occupations,https://en.wikipedia.org/w/index.php?oldid=1392405686,"1392405686, saved 2026-12-19T17:35:28Z",18,question 1: land held by force,532b610970cc85217a775ed6f6ea8f32d0649872248f062b1a5c9c19028808ec
+recognition,https://en.wikipedia.org/w/index.php?oldid=1394114486,"1394114486, saved 2026-12-30T21:00:22Z",10,question 1: authorities that call themselves states,32d9c2eff335ead38ee633bca13422ebe5fc913f51e69b8b50f343680514ecbe
+leases,https://en.wikipedia.org/w/index.php?oldid=1360903884,"1360903884, saved 2026-06-24T11:11:54Z",66,"question 2: leases, also ended ones",3701488917c6384a5a91cd4079ac94f6396b29c6321915df438bc7612677bbdb
+zones,https://en.wikipedia.org/w/index.php?oldid=1394168247,"1394168247, saved 2026-12-31T03:48:39Z",12,question 3: zones by agreement,102b9825b7e9a4c626679e10fa250de03aad500cb0ee75cfcfc196f9fec5bce6
+condominia,https://en.wikipedia.org/w/index.php?oldid=1389950825,"1389950825, saved 2026-12-06T17:55:42Z",16,question 3: land run together,09b6189ab3a9539d5c5b65aed4addc8da9b2e38017cde35244c400816c88989c
+unclaimed,https://en.wikipedia.org/w/index.php?oldid=1394252805,"1394252805, saved 2026-12-31T17:51:52Z",3,question 4: land that nobody claims,99c2f1e57324fbd0cd01d66d893863bedb0f3aa2f6734e7f61bcd2bcbbdfebe8
+natural_earth,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_disputed_areas.geojson,v5.1.2,99,"question 1: a dataset with shapes, another publisher",

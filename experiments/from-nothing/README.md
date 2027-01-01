@@ -307,9 +307,25 @@ The whole list is compared too, and the share told, as before; the release does 
 - The lead runs in a session that shows it the name of the project, its rules of work and the titles of its last commits; it is told to leave them aside. It is a Claude model, like those that made the edition.
 - The encyclopaedia's articles are read from its copy of 1 December 2026, its lists as of 31 December.
 
+### Stage A, 2027-01-01: passed
+
+567 rows became 226 places (211 open, 15 settled) and 269 rows left out with a reason; the script finds no row without an account. 2.4 million weighted tokens, 20 minutes, no helper. Tables: [places.csv](outputs/run5/places.csv), [left_out.csv](outputs/run5/left_out.csv), [lists.csv](outputs/run5/lists.csv).
+
+| Against the edition | Result |
+|---|---|
+| The 34 disputed territories that hold places of the consumer | all 34 are there: 33 by name or within a wider land with the same holder and claimants; the 34th, the no-man's-lands of 1949, only as rows counted into East Jerusalem and the West Bank |
+| All 73 territories that are disputed, a zone or unclaimed | 72 by name or within a wider land, and the same one inside its neighbours |
+| News of the year | no place that the lists lack |
+
+Matched by hand, by one judge who knows both lists. How many of the 226 become territories is not known before stage B: most rows are small or old claims, for which step 3 asks whether they are kept up.
+
+**To be settled in stage B:** whether the no-man's-lands are a territory of their own. Israel holds them and Palestine claims them, as with East Jerusalem beside them, and by rule 12 a part with the same holder and the same claimants as the wider place is none. So the edition may be wrong here, not the run.
+
+**What the lead found unclear** (the pages stay as they are until the run has ended, for none of it changed the result): `2-places.md` still names a question 6 that is gone; the rule that a moving front makes one place stands only in step 3; places without a point of their own share one; small islands in a river that two states run together. iso.org refuses programs, so the number of entries came from an encyclopaedia that quotes it.
+
 ## Status
 
-Run 5 started on 2027-01-01 with stage A.
+Run 5 started on 2027-01-01. Stage A has passed; stage B waits for the owner.
 
 Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 
