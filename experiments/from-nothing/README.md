@@ -393,6 +393,8 @@ Written on 2027-01-01, before it starts. D112 and D113 changed words of step 3: 
 
 **One sentence added for Gaza** (7 places): the words of a minister other than the foreign minister count as the government's unless the head of state, the head of government or the foreign ministry said that the state does not want the land. Of 573 acts of this run 41 name another minister or the parliament only; among these no other case is known in which the head of government says the contrary. Two new readers try it on Gaza and, as controls, on Ceuta and on Olivenza, where ministers speak for the state's claim; only `claimants` and `act` are asked. Passed if both leave Israel out and both name Morocco and Portugal.
 
+**Result, 2027-01-01: passed.** Both readers leave Israel out of the claimants of Gaza for the prime minister's words, and both name Morocco for Ceuta and Portugal for Olivenza. Their acts fall in the same years for these two (Morocco 2020 and 2026; Portugal 2024 only, so Olivenza is no territory). One reader asks whether the words of a prime minister still hold after a change of government (December 2026): as with claims, those of an earlier government count like those of the present one.
+
 ### Stage C: what is added to the plan before its start
 
 Written on 2027-01-01. The lead of stages A and B goes on with the steps 5 to 8. Its folder gets the mended pages. Of the nine lands that were read again, four get the new facts: Nagorno-Karabakh (no claim of Armenia), Gaza (no zone), the West Bank (one place, several holders) and the UNDOF zone (no zone). On the other five the new readings lead to the same decisions, and the facts stay. `catalogue.csv` holds numbers in place of names. The whole run stops at 120 million weighted tokens.
