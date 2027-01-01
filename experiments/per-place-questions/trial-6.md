@@ -34,3 +34,21 @@ The plan down to "Known limits before the start" is committed before the start. 
 - Seven lands are few. With one difference allowed, a way of collecting that agrees on 80% of such lands passes in 58 of 100 cases, one that agrees on 90% in 85, one that agrees on 95% in 96.
 - The page was mended with the answer for Kashmir known, and Northern Ireland and Greenland were examples when D109 was made. Agreement shows that the words are clear, not that they cover every case.
 - A finder's session may show the names of this project's files and the titles of its last commits. The conditions tell it to leave them aside; the titles do not give an answer for these lands.
+
+## Result, 2027-01-01: passed
+
+By land: [by_land.csv](outputs/trial-6/by_land.csv); quotes on the four lands: [quotes.csv](outputs/trial-6/quotes.csv); all parts named: [finder_one.csv](outputs/trial-6/finder_one.csv), [finder_two.csv](outputs/trial-6/finder_two.csv). The quotes on the three sites name them and are left out.
+
+| Fixed before | Found | Held? |
+|---|---|---|
+| 1. Agreement: at most one of seven differs | **seven of seven the same**; on six both finders are sure, on Greenland one is not | **yes** |
+| 2. Right, told beside | All 125 quotes are in the saved copies, by the script. Both are as the edition on all seven | told |
+| 3. Cost | 3.30 million weighted tokens (Opus 1.43, Sonnet 1.87) | below the stop of 4 |
+
+**The mended places.** On Kashmir both are sure now and give the same ground: India's rule is called an "illegal occupation" (they quote 2024 and 2025), and "Kashmir will become a part of Pakistan" (2026); the plebiscite does not take that away. At the three sites both name whoever's laws and police apply, and put the keeper or the guard beside it. The British bases in Cyprus, where the fifth trial had found the second place, were not asked about again.
+
+**Parts without places:** the land that Pakistan runs (is it a claimant too?) and Hans Island (named by one finder only). By the rule of comparison they do not count.
+
+**Greenland is close to the line.** Both found that the president of the United States said in January 2026 "That's our territory" and asked by what right Denmark owns it; finder one also found "Greenland is now ours" of 15 December 2026, after a treaty that upholds the sovereignty of Denmark. That is one year. Words of the same kind in 2027 would make a second. To be looked at before the next edition.
+
+**What the trials say together.** With the page as it was, 20 of 20 hard lands (trial 4). With the new definition of a claim, 7 of 10 (trial 5). With its two unclear places mended, 7 of 7 (trial 6). The page of today has been tried on seven lands only. All finders are models of one maker, and no person was among them. Agreement is not correctness.

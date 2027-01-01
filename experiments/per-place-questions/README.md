@@ -183,6 +183,10 @@ It does not show that the answers are right where both finders read the same enc
 
 **The fourth trial, 2027-01-01:** [trial-4.md](trial-4.md), 20 hard lands drawn by a program, the page frozen, the second finder another model; 20 of 20 the same. Three of the common answers differ from the edition.
 
+**The fifth trial, 2027-01-01:** [trial-5.md](trial-5.md), ten lands, the page after D109; three differ, not passed.
+
+**The sixth trial, 2027-01-01, the last:** [trial-6.md](trial-6.md), seven lands, two unclear places of the page mended; seven of seven the same, passed.
+
 ## Status
 
 Part 1 and part 2 concluded, 2026-12-30. Part 3 concluded 2026-12-31; its bar is passed. Third trial concluded the same day.
