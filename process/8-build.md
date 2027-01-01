@@ -1,6 +1,6 @@
 # Step 8: build the set and check it
 
-**Changed on 2026-12-31, not tried since.**
+**Tried as a whole by run 5 on 2027-01-01.**
 
 `python3 process/8-build.py build --day <the day>` (needs Python 3.11 or later and the package shapely 2) reads the tables of steps 1 to 7 and writes the folder `set/`:
 
@@ -8,7 +8,7 @@
 - `views.csv`: for each disputed territory and each state that has a known view, whose it is and how that is known;
 - `territories.geojson`: the land.
 
-It cuts the outlines out of the base map, the largest first, so that a small place inside a large one stays whole. It takes land only from the countries in `from`. An entry of which the outlines leave nothing has no row. It stops with the list of what is wrong if a table lacks a row, a territory has no land or two territories overlap.
+It cuts the outlines out of the base map, the largest first, so that a small place inside a large one stays whole. It takes land only from the countries in `from`. An entry of which the outlines leave nothing has no row. If it says that a place is like the whole entry it is a part of (rule 12), take the rows of this place out of `facts.csv` and run step 4 again; that changes no answer of step 3. It stops with the list of what is wrong if a table lacks a row, a territory has no land or two territories overlap.
 
 ## Check
 

@@ -399,9 +399,35 @@ Written on 2027-01-01, before it starts. D112 and D113 changed words of step 3: 
 
 Written on 2027-01-01. The lead of stages A and B goes on with the steps 5 to 8. Its folder gets the mended pages. Of the nine lands that were read again, four get the new facts: Nagorno-Karabakh (no claim of Armenia), Gaza (no zone), the West Bank (one place, several holders) and the UNDOF zone (no zone). On the other five the new readings lead to the same decisions, and the facts stay. `catalogue.csv` holds numbers in place of names. The whole run stops at 120 million weighted tokens.
 
+### Stage C, 2027-01-01: passed by its condition; two kinds of mistakes in the land, ten places and nine places
+
+6.6 million weighted tokens, 70 minutes; the run has cost 97.9 million with all trials. The set has 335 territories, 90 of them disputed.
+
+**The condition.** Of the answers "whose is it for this state", over the 34 pairs of disputed territories that both sets have and that hold places, 2,354 are known to both and 2,348 are equal (99.75%; 98 was asked). The six: Kosovo for two states, and overseas lands written with their own code or the state's. The build ended without an error, but only after the rows of one place had been taken out as the script itself demanded: the northern half of the Korean zone has the holder and the claimants of North Korea (rule 12).
+
+**Every place of the consumer on both maps** (25,294 places; not asked by the condition). In all but 27 they lie in the same land with the same claimants.
+
+| Places | What | Who is right |
+|---|---|---|
+| 9 | Belize north of the Sibun is disputed in the run | The edition. The readers of step 3 wrote that their answers hold for the south only, but wrote it in `doubt`; step 5 drew what the name said |
+| 5 | places on the southern side of the line in Cyprus lie in Northern Cyprus or the buffer zone | The edition. The run took Natural Earth's line |
+| 2 | places in Israel beside the line lie in the Golan Heights | The edition; the same cause |
+| 1 | a place outside Junagadh lies in it | The edition; the same cause |
+| 2 | places in the south of Arunachal Pradesh | The edition has the land that China claims, the run the whole Indian state, which its sources say is larger than the claim. To be looked at again below |
+| 2 | the no-man's-lands of 1949 | Same holder and claimants in both. They stay as they are in the edition: what third states say about East Jerusalem and the West Bank does not name them, so joining them would put a guess in the place of "unknown" |
+| 6 | points on or beside an undisputed border | the border itself or a point of the catalogue that is a little off |
+
+**Breaches:** the lead printed passages of other workers' output files once and did not use them; it opened one page more of a UN site than allowed.
+
+**Mended:** in step 3 the row gets the name of the part for which the answers hold; in step 5 a place within 5 km of a line of Natural Earth asks for a finer line, and each place within 1 km of a disputed line for a source that says on which side it stands; step 8 says that taking out the rows by rule 12 is part of the work.
+
+### The mended words of stage C on the lands they touch
+
+Written before it starts. Two readers do step 3 for the row "Belize" alone. One new worker draws the six lands (Northern Cyprus, the buffer zone, the Golan Heights, Junagadh, Arunachal Pradesh, southern Belize) by the mended step 5, without knowing what went wrong; it gets the downloads of the run. **Passed if** both readers name the southern part in the row, and if of all places of the consumer at most two lie on another side of these six outlines than in the edition, each of them settled by a source. At most 5 million weighted tokens.
+
 ## Status
 
-Run 5 started on 2027-01-01. Stages A and B have passed; the mended words are being tried, then stage C.
+Run 5 started on 2027-01-01. Stages A and B have passed; stage C has passed by its condition; the words mended after it are being tried on six lands.
 
 Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 

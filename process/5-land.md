@@ -1,6 +1,6 @@
 # Step 5: find the land of each territory
 
-**Changed on 2026-12-31, not tried since.**
+**Tried as a whole by run 5 on 2027-01-01; the line near a place was mended after it.**
 
 You start from `catalogue.csv`, `countries.csv`, `places.csv`, `facts.csv` and `decided.csv`. The result is a map of the world's countries, and an outline for each place that this map does not draw as you need it. You never draw a line yourself: every line comes from a source.
 
@@ -50,7 +50,9 @@ If a place lies in the land, a line that one of the parties published goes befor
 
 If the parties state two lines, the place is the land between them. If the holders have a line of control that has not moved since a ceasefire, the land is divided along it.
 
-Before you take an outline, compare it with a source on the place: its area, and two or three towns, hills or islets that must be inside or outside. If the area differs by more than a tenth, find out why, or take the next source. If several areas are published, the one of whoever published the line counts, then the one of the holder. If none is published, or none is meant for the same land, the towns, hills and islets decide alone; say so in `doubt`.
+Before you take an outline, compare it with a source on the place: its area, and two or three towns, hills or islets that must be inside or outside. If the area differs by more than a tenth, find out why, or take the next source. If several areas are published, the one of whoever published the line counts, then the one of the holder. If none is published, or none is meant for the same land, the towns, hills and islets decide alone; say so in `doubt`. Compare with the land that is claimed, not with a province of the same name: if the claim reaches only a part of the province, a smaller outline is the right one.
+
+**A place near a disputed line.** Natural Earth's lines may be some kilometres off. If a place of `catalogue.csv` lies within 5 km of an outline taken from there, take the outline of this land from OpenStreetMap, if it has one of the same land. Then look at each place of `catalogue.csv` within 1 km of any disputed outline, also one from another source: a source on the place says on which side it stands. If the outline puts it on the other side, take the next source that has it right. If none has, cut a square of 1 km each way around the place out of the outline, or add it, and say so in `doubt`. If the place is the border itself (a bridge, a tunnel, a pass), leave it.
 
 Save each as `outlines/<file>.geojson`, one feature, unchanged except that parts of one place are joined, and that a piece of the base map thinner than the difference between the two maps, which the outline leaves over along its own edge, is joined to it (say so in `doubt`). If an agreement gives the edge as a width along a line, reckon it from that line.
 

@@ -1,0 +1,3780 @@
+territory,state,belongs_to,how
+AQ,AR,AR,party
+AQ,AU,AU,party
+AQ,CL,CL,party
+AQ,FR,FR,party
+AQ,GB,GB,party
+AQ,NO,NO,party
+AQ,NZ,NZ,party
+Abkhazia,AD,GE,not recognised
+Abkhazia,AE,GE,not recognised
+Abkhazia,AF,GE,not recognised
+Abkhazia,AG,GE,not recognised
+Abkhazia,AL,GE,not recognised
+Abkhazia,AM,GE,not recognised
+Abkhazia,AO,GE,not recognised
+Abkhazia,AR,GE,not recognised
+Abkhazia,AT,GE,not recognised
+Abkhazia,AU,GE,not recognised
+Abkhazia,AZ,GE,not recognised
+Abkhazia,BA,GE,not recognised
+Abkhazia,BB,GE,not recognised
+Abkhazia,BD,GE,not recognised
+Abkhazia,BE,GE,not recognised
+Abkhazia,BF,GE,not recognised
+Abkhazia,BG,GE,not recognised
+Abkhazia,BH,GE,not recognised
+Abkhazia,BI,GE,not recognised
+Abkhazia,BJ,GE,not recognised
+Abkhazia,BN,GE,not recognised
+Abkhazia,BO,GE,not recognised
+Abkhazia,BR,GE,not recognised
+Abkhazia,BS,GE,not recognised
+Abkhazia,BT,GE,not recognised
+Abkhazia,BW,GE,not recognised
+Abkhazia,BY,GE,not recognised
+Abkhazia,BZ,GE,not recognised
+Abkhazia,CA,GE,not recognised
+Abkhazia,CD,GE,not recognised
+Abkhazia,CF,GE,not recognised
+Abkhazia,CG,GE,not recognised
+Abkhazia,CH,GE,not recognised
+Abkhazia,CI,GE,not recognised
+Abkhazia,CL,GE,not recognised
+Abkhazia,CM,GE,not recognised
+Abkhazia,CN,GE,not recognised
+Abkhazia,CO,GE,not recognised
+Abkhazia,CR,GE,not recognised
+Abkhazia,CU,GE,not recognised
+Abkhazia,CV,GE,not recognised
+Abkhazia,CY,GE,not recognised
+Abkhazia,CZ,GE,not recognised
+Abkhazia,DE,GE,not recognised
+Abkhazia,DJ,GE,not recognised
+Abkhazia,DK,GE,not recognised
+Abkhazia,DM,GE,not recognised
+Abkhazia,DO,GE,not recognised
+Abkhazia,DZ,GE,not recognised
+Abkhazia,EC,GE,not recognised
+Abkhazia,EE,GE,not recognised
+Abkhazia,EG,GE,not recognised
+Abkhazia,ER,GE,not recognised
+Abkhazia,ES,GE,not recognised
+Abkhazia,ET,GE,not recognised
+Abkhazia,FI,GE,not recognised
+Abkhazia,FJ,GE,not recognised
+Abkhazia,FM,GE,not recognised
+Abkhazia,FR,GE,not recognised
+Abkhazia,GA,GE,not recognised
+Abkhazia,GB,GE,not recognised
+Abkhazia,GD,GE,not recognised
+Abkhazia,GE,GE,party
+Abkhazia,GH,GE,not recognised
+Abkhazia,GM,GE,not recognised
+Abkhazia,GN,GE,not recognised
+Abkhazia,GQ,GE,not recognised
+Abkhazia,GR,GE,not recognised
+Abkhazia,GT,GE,not recognised
+Abkhazia,GW,GE,not recognised
+Abkhazia,GY,GE,not recognised
+Abkhazia,HN,GE,not recognised
+Abkhazia,HR,GE,not recognised
+Abkhazia,HT,GE,not recognised
+Abkhazia,HU,GE,not recognised
+Abkhazia,ID,GE,not recognised
+Abkhazia,IE,GE,not recognised
+Abkhazia,IL,GE,not recognised
+Abkhazia,IN,GE,not recognised
+Abkhazia,IQ,GE,not recognised
+Abkhazia,IR,GE,not recognised
+Abkhazia,IS,GE,not recognised
+Abkhazia,IT,GE,not recognised
+Abkhazia,JM,GE,not recognised
+Abkhazia,JO,GE,not recognised
+Abkhazia,JP,GE,not recognised
+Abkhazia,KE,GE,not recognised
+Abkhazia,KG,GE,not recognised
+Abkhazia,KH,GE,not recognised
+Abkhazia,KI,GE,not recognised
+Abkhazia,KM,GE,not recognised
+Abkhazia,KN,GE,not recognised
+Abkhazia,KP,GE,not recognised
+Abkhazia,KR,GE,not recognised
+Abkhazia,KW,GE,not recognised
+Abkhazia,KZ,GE,not recognised
+Abkhazia,LA,GE,not recognised
+Abkhazia,LB,GE,not recognised
+Abkhazia,LC,GE,not recognised
+Abkhazia,LI,GE,not recognised
+Abkhazia,LK,GE,not recognised
+Abkhazia,LR,GE,not recognised
+Abkhazia,LS,GE,not recognised
+Abkhazia,LT,GE,not recognised
+Abkhazia,LU,GE,not recognised
+Abkhazia,LV,GE,not recognised
+Abkhazia,LY,GE,not recognised
+Abkhazia,MA,GE,not recognised
+Abkhazia,MC,GE,not recognised
+Abkhazia,MD,GE,not recognised
+Abkhazia,ME,GE,not recognised
+Abkhazia,MG,GE,not recognised
+Abkhazia,MH,GE,not recognised
+Abkhazia,MK,GE,not recognised
+Abkhazia,ML,GE,not recognised
+Abkhazia,MM,GE,not recognised
+Abkhazia,MN,GE,not recognised
+Abkhazia,MR,GE,not recognised
+Abkhazia,MT,GE,not recognised
+Abkhazia,MU,GE,not recognised
+Abkhazia,MV,GE,not recognised
+Abkhazia,MW,GE,not recognised
+Abkhazia,MX,GE,not recognised
+Abkhazia,MY,GE,not recognised
+Abkhazia,MZ,GE,not recognised
+Abkhazia,NA,GE,not recognised
+Abkhazia,NE,GE,not recognised
+Abkhazia,NG,GE,not recognised
+Abkhazia,NI,Abkhazia,recognises
+Abkhazia,NL,GE,not recognised
+Abkhazia,NO,GE,not recognised
+Abkhazia,NP,GE,not recognised
+Abkhazia,NR,GE,not recognised
+Abkhazia,NZ,GE,not recognised
+Abkhazia,OM,GE,not recognised
+Abkhazia,PA,GE,not recognised
+Abkhazia,PE,GE,not recognised
+Abkhazia,PG,GE,not recognised
+Abkhazia,PH,GE,not recognised
+Abkhazia,PK,GE,not recognised
+Abkhazia,PL,GE,not recognised
+Abkhazia,PT,GE,not recognised
+Abkhazia,PW,GE,not recognised
+Abkhazia,PY,GE,not recognised
+Abkhazia,QA,GE,not recognised
+Abkhazia,RO,GE,not recognised
+Abkhazia,RS,GE,not recognised
+Abkhazia,RU,Abkhazia,recognises
+Abkhazia,RW,GE,not recognised
+Abkhazia,SA,GE,not recognised
+Abkhazia,SB,GE,not recognised
+Abkhazia,SC,GE,not recognised
+Abkhazia,SD,GE,not recognised
+Abkhazia,SE,GE,not recognised
+Abkhazia,SG,GE,not recognised
+Abkhazia,SI,GE,not recognised
+Abkhazia,SK,GE,not recognised
+Abkhazia,SL,GE,not recognised
+Abkhazia,SM,GE,not recognised
+Abkhazia,SN,GE,not recognised
+Abkhazia,SO,GE,not recognised
+Abkhazia,SR,GE,not recognised
+Abkhazia,SS,GE,not recognised
+Abkhazia,ST,GE,not recognised
+Abkhazia,SV,GE,not recognised
+Abkhazia,SY,Abkhazia,recognises
+Abkhazia,SZ,GE,not recognised
+Abkhazia,TD,GE,not recognised
+Abkhazia,TG,GE,not recognised
+Abkhazia,TH,GE,not recognised
+Abkhazia,TJ,GE,not recognised
+Abkhazia,TL,GE,not recognised
+Abkhazia,TM,GE,not recognised
+Abkhazia,TN,GE,not recognised
+Abkhazia,TO,GE,not recognised
+Abkhazia,TR,GE,not recognised
+Abkhazia,TT,GE,not recognised
+Abkhazia,TV,GE,not recognised
+Abkhazia,TZ,GE,not recognised
+Abkhazia,UA,GE,not recognised
+Abkhazia,UG,GE,not recognised
+Abkhazia,US,GE,not recognised
+Abkhazia,UY,GE,not recognised
+Abkhazia,UZ,GE,not recognised
+Abkhazia,VC,GE,not recognised
+Abkhazia,VE,Abkhazia,recognises
+Abkhazia,VN,GE,not recognised
+Abkhazia,VU,GE,not recognised
+Abkhazia,WS,GE,not recognised
+Abkhazia,YE,GE,not recognised
+Abkhazia,ZA,GE,not recognised
+Abkhazia,ZM,GE,not recognised
+Abkhazia,ZW,GE,not recognised
+Abu Musa,AE,AE,party
+Abu Musa,IR,IR,party
+Abyei Area,SD,SD,party
+Abyei Area,SS,SS,party
+Aksai Chin,CN,CN,party
+Aksai Chin,IN,IN,party
+Aksai Chin,TW,TW,party
+Ankoko Island,GY,GY,party
+Ankoko Island,VE,VE,party
+Arunachal Pradesh,CN,CN,party
+Arunachal Pradesh,IN,IN,party
+BZ,AE,BZ,vote
+BZ,AF,BZ,vote
+BZ,AL,BZ,vote
+BZ,AO,BZ,vote
+BZ,AR,BZ,vote
+BZ,AT,BZ,vote
+BZ,AU,BZ,vote
+BZ,BB,BZ,vote
+BZ,BD,BZ,vote
+BZ,BE,BZ,vote
+BZ,BF,BZ,vote
+BZ,BG,BZ,vote
+BZ,BH,BZ,vote
+BZ,BI,BZ,vote
+BZ,BJ,BZ,vote
+BZ,BR,BZ,vote
+BZ,BS,BZ,vote
+BZ,BT,BZ,vote
+BZ,BW,BZ,vote
+BZ,BY,BZ,vote
+BZ,BZ,BZ,party
+BZ,CA,BZ,vote
+BZ,CD,BZ,vote
+BZ,CF,BZ,vote
+BZ,CG,BZ,vote
+BZ,CI,BZ,vote
+BZ,CM,BZ,vote
+BZ,CN,BZ,vote
+BZ,CO,BZ,vote
+BZ,CR,BZ,vote
+BZ,CU,BZ,vote
+BZ,CV,BZ,vote
+BZ,CY,BZ,vote
+BZ,DE,BZ,vote
+BZ,DJ,BZ,vote
+BZ,DK,BZ,vote
+BZ,DO,BZ,vote
+BZ,DZ,BZ,vote
+BZ,EC,BZ,vote
+BZ,EG,BZ,vote
+BZ,ET,BZ,vote
+BZ,FI,BZ,vote
+BZ,FJ,BZ,vote
+BZ,FR,BZ,vote
+BZ,GA,BZ,vote
+BZ,GB,BZ,vote
+BZ,GD,BZ,vote
+BZ,GH,BZ,vote
+BZ,GM,BZ,vote
+BZ,GN,BZ,vote
+BZ,GQ,BZ,vote
+BZ,GR,BZ,vote
+BZ,GT,GT,party
+BZ,GW,BZ,vote
+BZ,GY,BZ,vote
+BZ,HT,BZ,vote
+BZ,HU,BZ,vote
+BZ,ID,BZ,vote
+BZ,IE,BZ,vote
+BZ,IN,BZ,vote
+BZ,IQ,BZ,vote
+BZ,IR,BZ,vote
+BZ,IS,BZ,vote
+BZ,IT,BZ,vote
+BZ,JM,BZ,vote
+BZ,JO,BZ,vote
+BZ,JP,BZ,vote
+BZ,KE,BZ,vote
+BZ,KM,BZ,vote
+BZ,KW,BZ,vote
+BZ,LA,BZ,vote
+BZ,LB,BZ,vote
+BZ,LC,BZ,vote
+BZ,LK,BZ,vote
+BZ,LR,BZ,vote
+BZ,LS,BZ,vote
+BZ,LU,BZ,vote
+BZ,LY,BZ,vote
+BZ,MG,BZ,vote
+BZ,ML,BZ,vote
+BZ,MM,BZ,vote
+BZ,MN,BZ,vote
+BZ,MR,BZ,vote
+BZ,MT,BZ,vote
+BZ,MU,BZ,vote
+BZ,MV,BZ,vote
+BZ,MW,BZ,vote
+BZ,MX,BZ,vote
+BZ,MY,BZ,vote
+BZ,MZ,BZ,vote
+BZ,NE,BZ,vote
+BZ,NG,BZ,vote
+BZ,NI,BZ,vote
+BZ,NL,BZ,vote
+BZ,NO,BZ,vote
+BZ,NP,BZ,vote
+BZ,NZ,BZ,vote
+BZ,OM,BZ,vote
+BZ,PA,BZ,vote
+BZ,PE,BZ,vote
+BZ,PG,BZ,vote
+BZ,PH,BZ,vote
+BZ,PK,BZ,vote
+BZ,PL,BZ,vote
+BZ,PT,BZ,vote
+BZ,QA,BZ,vote
+BZ,RO,BZ,vote
+BZ,RU,BZ,vote
+BZ,RW,BZ,vote
+BZ,SA,BZ,vote
+BZ,SC,BZ,vote
+BZ,SD,BZ,vote
+BZ,SE,BZ,vote
+BZ,SG,BZ,vote
+BZ,SL,BZ,vote
+BZ,SN,BZ,vote
+BZ,SO,BZ,vote
+BZ,SR,BZ,vote
+BZ,ST,BZ,vote
+BZ,SY,BZ,vote
+BZ,SZ,BZ,vote
+BZ,TD,BZ,vote
+BZ,TG,BZ,vote
+BZ,TH,BZ,vote
+BZ,TN,BZ,vote
+BZ,TR,BZ,vote
+BZ,TT,BZ,vote
+BZ,TZ,BZ,vote
+BZ,UA,BZ,vote
+BZ,UG,BZ,vote
+BZ,US,BZ,vote
+BZ,VE,BZ,vote
+BZ,VN,BZ,vote
+BZ,WS,BZ,vote
+BZ,YE,BZ,vote
+BZ,ZM,BZ,vote
+BZ,ZW,BZ,vote
+Ban Nong Chan and Ban Nong Ya Kaew,KH,KH,party
+Ban Nong Chan and Ban Nong Ya Kaew,TH,TH,party
+Ban Nong Ya Kaew (Prey Chan),KH,KH,party
+Ban Nong Ya Kaew (Prey Chan),TH,TH,party
+Bassas da India,AF,MG,vote
+Bassas da India,AL,MG,vote
+Bassas da India,AO,MG,vote
+Bassas da India,AR,MG,vote
+Bassas da India,BB,MG,vote
+Bassas da India,BD,MG,vote
+Bassas da India,BG,MG,vote
+Bassas da India,BI,MG,vote
+Bassas da India,BJ,MG,vote
+Bassas da India,BR,MG,vote
+Bassas da India,BS,MG,vote
+Bassas da India,BT,MG,vote
+Bassas da India,BW,MG,vote
+Bassas da India,BY,MG,vote
+Bassas da India,CG,MG,vote
+Bassas da India,CN,MG,vote
+Bassas da India,CU,MG,vote
+Bassas da India,CV,MG,vote
+Bassas da India,DZ,MG,vote
+Bassas da India,EC,MG,vote
+Bassas da India,EG,MG,vote
+Bassas da India,ET,MG,vote
+Bassas da India,FR,FR,party
+Bassas da India,GD,MG,vote
+Bassas da India,GH,MG,vote
+Bassas da India,GM,MG,vote
+Bassas da India,GN,MG,vote
+Bassas da India,GW,MG,vote
+Bassas da India,GY,MG,vote
+Bassas da India,HU,MG,vote
+Bassas da India,ID,MG,vote
+Bassas da India,IN,MG,vote
+Bassas da India,IQ,MG,vote
+Bassas da India,IR,MG,vote
+Bassas da India,KE,MG,vote
+Bassas da India,LA,MG,vote
+Bassas da India,LK,MG,vote
+Bassas da India,LR,MG,vote
+Bassas da India,LS,MG,vote
+Bassas da India,LY,MG,vote
+Bassas da India,MG,MG,party
+Bassas da India,ML,MG,vote
+Bassas da India,MN,MG,vote
+Bassas da India,MR,MG,vote
+Bassas da India,MT,MG,vote
+Bassas da India,MV,MG,vote
+Bassas da India,MW,MG,vote
+Bassas da India,MX,MG,vote
+Bassas da India,MZ,MG,vote
+Bassas da India,NG,MG,vote
+Bassas da India,NI,MG,vote
+Bassas da India,NP,MG,vote
+Bassas da India,OM,MG,vote
+Bassas da India,PA,MG,vote
+Bassas da India,PE,MG,vote
+Bassas da India,PG,MG,vote
+Bassas da India,PL,MG,vote
+Bassas da India,QA,MG,vote
+Bassas da India,RO,MG,vote
+Bassas da India,RU,MG,vote
+Bassas da India,RW,MG,vote
+Bassas da India,SC,MG,vote
+Bassas da India,SD,MG,vote
+Bassas da India,SL,MG,vote
+Bassas da India,ST,MG,vote
+Bassas da India,SY,MG,vote
+Bassas da India,SZ,MG,vote
+Bassas da India,TD,MG,vote
+Bassas da India,TG,MG,vote
+Bassas da India,TT,MG,vote
+Bassas da India,TZ,MG,vote
+Bassas da India,UA,MG,vote
+Bassas da India,UG,MG,vote
+Bassas da India,UY,MG,vote
+Bassas da India,VE,MG,vote
+Bassas da India,VN,MG,vote
+Bassas da India,ZM,MG,vote
+Bassas da India,ZW,MG,vote
+Ceuta,ES,ES,party
+Ceuta,MA,MA,party
+Chumar,CN,CN,party
+Chumar,IN,IN,party
+Chumar,PK,PK,party
+Col du Géant (Torino hut),FR,FR,party
+Col du Géant (Torino hut),IT,IT,party
+Crimea,AD,UA,vote
+Crimea,AL,UA,vote
+Crimea,AR,UA,vote
+Crimea,AT,UA,vote
+Crimea,AU,UA,vote
+Crimea,BA,UA,vote
+Crimea,BB,UA,vote
+Crimea,BE,UA,vote
+Crimea,BG,UA,vote
+Crimea,BS,UA,vote
+Crimea,BT,UA,vote
+Crimea,BZ,UA,vote
+Crimea,CA,UA,vote
+Crimea,CH,UA,vote
+Crimea,CL,UA,vote
+Crimea,CR,UA,vote
+Crimea,CV,UA,vote
+Crimea,CY,UA,vote
+Crimea,CZ,UA,vote
+Crimea,DE,UA,vote
+Crimea,DK,UA,vote
+Crimea,DO,UA,vote
+Crimea,EC,UA,vote
+Crimea,EE,UA,vote
+Crimea,ES,UA,vote
+Crimea,FI,UA,vote
+Crimea,FJ,UA,vote
+Crimea,FM,UA,vote
+Crimea,FR,UA,vote
+Crimea,GB,UA,vote
+Crimea,GE,UA,vote
+Crimea,GR,UA,vote
+Crimea,GT,UA,vote
+Crimea,GY,UA,vote
+Crimea,HR,UA,vote
+Crimea,HU,UA,vote
+Crimea,IE,UA,vote
+Crimea,IL,UA,vote
+Crimea,IS,UA,vote
+Crimea,IT,UA,vote
+Crimea,JM,UA,vote
+Crimea,JP,UA,vote
+Crimea,KR,UA,vote
+Crimea,LI,UA,vote
+Crimea,LR,UA,vote
+Crimea,LT,UA,vote
+Crimea,LU,UA,vote
+Crimea,LV,UA,vote
+Crimea,MC,UA,vote
+Crimea,MD,UA,vote
+Crimea,ME,UA,vote
+Crimea,MH,UA,vote
+Crimea,MK,UA,vote
+Crimea,MM,UA,vote
+Crimea,MT,UA,vote
+Crimea,MW,UA,vote
+Crimea,MX,UA,vote
+Crimea,NL,UA,vote
+Crimea,NO,UA,vote
+Crimea,NZ,UA,vote
+Crimea,PA,UA,vote
+Crimea,PG,UA,vote
+Crimea,PL,UA,vote
+Crimea,PT,UA,vote
+Crimea,PW,UA,vote
+Crimea,RO,UA,vote
+Crimea,RU,RU,party
+Crimea,SE,UA,vote
+Crimea,SI,UA,vote
+Crimea,SK,UA,vote
+Crimea,SM,UA,vote
+Crimea,SR,UA,vote
+Crimea,TL,UA,vote
+Crimea,TR,UA,vote
+Crimea,TV,UA,vote
+Crimea,UA,UA,party
+Crimea,US,UA,vote
+Crimea,UY,UA,vote
+Crimea,VU,UA,vote
+Crimea,WS,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",AD,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",AL,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",AR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",AT,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",AU,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",BA,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",BB,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",BE,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",BG,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",BS,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",BT,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",BZ,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",CA,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",CH,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",CL,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",CR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",CV,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",CY,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",CZ,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",DE,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",DK,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",DO,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",EC,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",EE,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",ES,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",FI,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",FJ,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",FM,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",FR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",GB,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",GE,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",GR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",GT,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",GY,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",HR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",HU,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",IE,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",IL,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",IS,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",IT,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",JM,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",JP,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",KR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",LI,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",LR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",LT,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",LU,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",LV,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MC,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MD,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",ME,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MH,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MK,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MM,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MT,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MW,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",MX,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",NL,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",NO,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",NZ,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",PA,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",PG,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",PL,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",PT,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",PW,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",RO,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",RU,RU,party
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",SE,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",SI,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",SK,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",SM,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",SR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",TL,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",TR,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",TV,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",UA,UA,party
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",US,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",UY,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",VU,UA,vote
+"Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts with Kinburn and Snihurivka",WS,UA,vote
+"Doumeira (mountain, cape and islands)",DJ,DJ,party
+"Doumeira (mountain, cape and islands)",ER,ER,party
+Dôme du Goûter summit,FR,FR,party
+Dôme du Goûter summit,IT,IT,party
+East Jerusalem,AD,PS,vote
+East Jerusalem,AE,PS,vote
+East Jerusalem,AG,PS,vote
+East Jerusalem,AL,PS,vote
+East Jerusalem,AM,PS,vote
+East Jerusalem,AO,PS,vote
+East Jerusalem,AT,PS,vote
+East Jerusalem,AU,PS,vote
+East Jerusalem,AZ,PS,vote
+East Jerusalem,BA,PS,vote
+East Jerusalem,BB,PS,vote
+East Jerusalem,BD,PS,vote
+East Jerusalem,BE,PS,vote
+East Jerusalem,BF,PS,vote
+East Jerusalem,BG,PS,vote
+East Jerusalem,BH,PS,vote
+East Jerusalem,BI,PS,vote
+East Jerusalem,BJ,PS,vote
+East Jerusalem,BN,PS,vote
+East Jerusalem,BR,PS,vote
+East Jerusalem,BS,PS,vote
+East Jerusalem,BT,PS,vote
+East Jerusalem,BW,PS,vote
+East Jerusalem,BY,PS,vote
+East Jerusalem,BZ,PS,vote
+East Jerusalem,CA,PS,vote
+East Jerusalem,CG,PS,vote
+East Jerusalem,CH,PS,vote
+East Jerusalem,CL,PS,vote
+East Jerusalem,CN,PS,vote
+East Jerusalem,CO,PS,vote
+East Jerusalem,CU,PS,vote
+East Jerusalem,CV,PS,vote
+East Jerusalem,CY,PS,vote
+East Jerusalem,CZ,PS,vote
+East Jerusalem,DE,PS,vote
+East Jerusalem,DJ,PS,vote
+East Jerusalem,DK,PS,vote
+East Jerusalem,DO,PS,vote
+East Jerusalem,DZ,PS,vote
+East Jerusalem,EE,PS,vote
+East Jerusalem,EG,PS,vote
+East Jerusalem,ER,PS,vote
+East Jerusalem,ES,PS,vote
+East Jerusalem,ET,PS,vote
+East Jerusalem,FI,PS,vote
+East Jerusalem,FR,PS,vote
+East Jerusalem,GA,PS,vote
+East Jerusalem,GB,PS,vote
+East Jerusalem,GD,PS,vote
+East Jerusalem,GH,PS,vote
+East Jerusalem,GM,PS,vote
+East Jerusalem,GN,PS,vote
+East Jerusalem,GR,PS,vote
+East Jerusalem,GT,PS,vote
+East Jerusalem,GW,PS,vote
+East Jerusalem,GY,PS,vote
+East Jerusalem,HN,PS,vote
+East Jerusalem,HR,PS,vote
+East Jerusalem,HT,PS,vote
+East Jerusalem,HU,PS,vote
+East Jerusalem,ID,PS,vote
+East Jerusalem,IE,PS,vote
+East Jerusalem,IL,IL,party
+East Jerusalem,IN,PS,vote
+East Jerusalem,IQ,PS,vote
+East Jerusalem,IR,PS,vote
+East Jerusalem,IS,PS,vote
+East Jerusalem,IT,PS,vote
+East Jerusalem,JM,PS,vote
+East Jerusalem,JO,PS,vote
+East Jerusalem,JP,PS,vote
+East Jerusalem,KE,PS,vote
+East Jerusalem,KH,PS,vote
+East Jerusalem,KM,PS,vote
+East Jerusalem,KN,PS,vote
+East Jerusalem,KP,PS,vote
+East Jerusalem,KR,PS,vote
+East Jerusalem,KW,PS,vote
+East Jerusalem,KZ,PS,vote
+East Jerusalem,LA,PS,vote
+East Jerusalem,LB,PS,vote
+East Jerusalem,LC,PS,vote
+East Jerusalem,LI,PS,vote
+East Jerusalem,LK,PS,vote
+East Jerusalem,LR,PS,vote
+East Jerusalem,LS,PS,vote
+East Jerusalem,LT,PS,vote
+East Jerusalem,LU,PS,vote
+East Jerusalem,LV,PS,vote
+East Jerusalem,LY,PS,vote
+East Jerusalem,MA,PS,vote
+East Jerusalem,MC,PS,vote
+East Jerusalem,MD,PS,vote
+East Jerusalem,ME,PS,vote
+East Jerusalem,MK,PS,vote
+East Jerusalem,ML,PS,vote
+East Jerusalem,MM,PS,vote
+East Jerusalem,MN,PS,vote
+East Jerusalem,MR,PS,vote
+East Jerusalem,MT,PS,vote
+East Jerusalem,MU,PS,vote
+East Jerusalem,MV,PS,vote
+East Jerusalem,MX,PS,vote
+East Jerusalem,MY,PS,vote
+East Jerusalem,MZ,PS,vote
+East Jerusalem,NA,PS,vote
+East Jerusalem,NE,PS,vote
+East Jerusalem,NG,PS,vote
+East Jerusalem,NI,PS,vote
+East Jerusalem,NL,PS,vote
+East Jerusalem,NO,PS,vote
+East Jerusalem,NP,PS,vote
+East Jerusalem,NZ,PS,vote
+East Jerusalem,OM,PS,vote
+East Jerusalem,PE,PS,vote
+East Jerusalem,PH,PS,vote
+East Jerusalem,PK,PS,vote
+East Jerusalem,PL,PS,vote
+East Jerusalem,PS,PS,party
+East Jerusalem,PT,PS,vote
+East Jerusalem,QA,PS,vote
+East Jerusalem,RO,PS,vote
+East Jerusalem,RS,PS,vote
+East Jerusalem,RU,PS,vote
+East Jerusalem,SA,PS,vote
+East Jerusalem,SB,PS,vote
+East Jerusalem,SC,PS,vote
+East Jerusalem,SD,PS,vote
+East Jerusalem,SE,PS,vote
+East Jerusalem,SG,PS,vote
+East Jerusalem,SI,PS,vote
+East Jerusalem,SK,PS,vote
+East Jerusalem,SL,PS,vote
+East Jerusalem,SM,PS,vote
+East Jerusalem,SN,PS,vote
+East Jerusalem,SO,PS,vote
+East Jerusalem,SR,PS,vote
+East Jerusalem,SV,PS,vote
+East Jerusalem,SY,PS,vote
+East Jerusalem,TD,PS,vote
+East Jerusalem,TH,PS,vote
+East Jerusalem,TJ,PS,vote
+East Jerusalem,TL,PS,vote
+East Jerusalem,TM,PS,vote
+East Jerusalem,TN,PS,vote
+East Jerusalem,TR,PS,vote
+East Jerusalem,TT,PS,vote
+East Jerusalem,TZ,PS,vote
+East Jerusalem,UA,PS,vote
+East Jerusalem,UG,PS,vote
+East Jerusalem,UY,PS,vote
+East Jerusalem,UZ,PS,vote
+East Jerusalem,VN,PS,vote
+East Jerusalem,VU,PS,vote
+East Jerusalem,YE,PS,vote
+East Jerusalem,ZA,PS,vote
+East Jerusalem,ZW,PS,vote
+East bank of the Danube near Apatin,HR,HR,party
+East bank of the Danube near Apatin,RS,RS,party
+Eastern Sabah,MY,MY,party
+Eastern Sabah,PH,PH,party
+"Eastern Sool, Sanaag and Cayn",AD,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AF,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AL,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AU,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",AZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BB,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BD,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BF,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BH,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BI,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BJ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BS,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BW,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",BZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CD,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CF,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CH,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CI,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CL,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CU,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CV,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",CZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",DE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",DJ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",DK,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",DM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",DO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",DZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",EC,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",EE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",EG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ER,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ES,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ET,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",FI,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",FJ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",FM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",FR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GB,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GD,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GH,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GQ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GW,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",GY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",HN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",HR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",HT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",HU,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ID,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",IE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",IN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",IQ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",IR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",IS,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",IT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",JM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",JO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",JP,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KH,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KI,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KP,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KW,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",KZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LB,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LC,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LI,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LK,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LS,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LU,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LV,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",LY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MC,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MD,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ME,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MH,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MK,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ML,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MU,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MV,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MW,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MX,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",MZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NI,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NL,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NP,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",NZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",OM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PH,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PK,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PL,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PW,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",PY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",QA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",RO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",RS,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",RU,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",RW,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SB,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SC,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SD,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SI,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SK,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SL,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SO,SO,party
+"Eastern Sool, Sanaag and Cayn",SR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SS,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ST,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SV,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",SZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TD,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TH,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TJ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TL,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TO,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TR,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TT,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TV,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",TZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",UA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",UG,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",US,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",UY,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",UZ,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",VC,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",VE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",VN,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",VU,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",WS,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",YE,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ZA,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ZM,SO,not recognised
+"Eastern Sool, Sanaag and Cayn",ZW,SO,not recognised
+Europa Island,AF,MG,vote
+Europa Island,AL,MG,vote
+Europa Island,AO,MG,vote
+Europa Island,AR,MG,vote
+Europa Island,BB,MG,vote
+Europa Island,BD,MG,vote
+Europa Island,BG,MG,vote
+Europa Island,BI,MG,vote
+Europa Island,BJ,MG,vote
+Europa Island,BR,MG,vote
+Europa Island,BS,MG,vote
+Europa Island,BT,MG,vote
+Europa Island,BW,MG,vote
+Europa Island,BY,MG,vote
+Europa Island,CG,MG,vote
+Europa Island,CN,MG,vote
+Europa Island,CU,MG,vote
+Europa Island,CV,MG,vote
+Europa Island,DZ,MG,vote
+Europa Island,EC,MG,vote
+Europa Island,EG,MG,vote
+Europa Island,ET,MG,vote
+Europa Island,FR,FR,party
+Europa Island,GD,MG,vote
+Europa Island,GH,MG,vote
+Europa Island,GM,MG,vote
+Europa Island,GN,MG,vote
+Europa Island,GW,MG,vote
+Europa Island,GY,MG,vote
+Europa Island,HU,MG,vote
+Europa Island,ID,MG,vote
+Europa Island,IN,MG,vote
+Europa Island,IQ,MG,vote
+Europa Island,IR,MG,vote
+Europa Island,KE,MG,vote
+Europa Island,LA,MG,vote
+Europa Island,LK,MG,vote
+Europa Island,LR,MG,vote
+Europa Island,LS,MG,vote
+Europa Island,LY,MG,vote
+Europa Island,MG,MG,party
+Europa Island,ML,MG,vote
+Europa Island,MN,MG,vote
+Europa Island,MR,MG,vote
+Europa Island,MT,MG,vote
+Europa Island,MV,MG,vote
+Europa Island,MW,MG,vote
+Europa Island,MX,MG,vote
+Europa Island,MZ,MG,vote
+Europa Island,NG,MG,vote
+Europa Island,NI,MG,vote
+Europa Island,NP,MG,vote
+Europa Island,OM,MG,vote
+Europa Island,PA,MG,vote
+Europa Island,PE,MG,vote
+Europa Island,PG,MG,vote
+Europa Island,PL,MG,vote
+Europa Island,QA,MG,vote
+Europa Island,RO,MG,vote
+Europa Island,RU,MG,vote
+Europa Island,RW,MG,vote
+Europa Island,SC,MG,vote
+Europa Island,SD,MG,vote
+Europa Island,SL,MG,vote
+Europa Island,ST,MG,vote
+Europa Island,SY,MG,vote
+Europa Island,SZ,MG,vote
+Europa Island,TD,MG,vote
+Europa Island,TG,MG,vote
+Europa Island,TT,MG,vote
+Europa Island,TZ,MG,vote
+Europa Island,UA,MG,vote
+Europa Island,UG,MG,vote
+Europa Island,UY,MG,vote
+Europa Island,VE,MG,vote
+Europa Island,VN,MG,vote
+Europa Island,ZM,MG,vote
+Europa Island,ZW,MG,vote
+FK,AR,AR,party
+FK,GB,GB,party
+GI,ES,ES,party
+GI,GB,GB,party
+GS,AR,AR,party
+GS,GB,GB,party
+Glorioso Islands,AF,MG,vote
+Glorioso Islands,AL,MG,vote
+Glorioso Islands,AO,MG,vote
+Glorioso Islands,AR,MG,vote
+Glorioso Islands,BB,MG,vote
+Glorioso Islands,BD,MG,vote
+Glorioso Islands,BG,MG,vote
+Glorioso Islands,BI,MG,vote
+Glorioso Islands,BJ,MG,vote
+Glorioso Islands,BR,MG,vote
+Glorioso Islands,BS,MG,vote
+Glorioso Islands,BT,MG,vote
+Glorioso Islands,BW,MG,vote
+Glorioso Islands,BY,MG,vote
+Glorioso Islands,CG,MG,vote
+Glorioso Islands,CN,MG,vote
+Glorioso Islands,CU,MG,vote
+Glorioso Islands,CV,MG,vote
+Glorioso Islands,DZ,MG,vote
+Glorioso Islands,EC,MG,vote
+Glorioso Islands,EG,MG,vote
+Glorioso Islands,ET,MG,vote
+Glorioso Islands,FR,FR,party
+Glorioso Islands,GD,MG,vote
+Glorioso Islands,GH,MG,vote
+Glorioso Islands,GM,MG,vote
+Glorioso Islands,GN,MG,vote
+Glorioso Islands,GW,MG,vote
+Glorioso Islands,GY,MG,vote
+Glorioso Islands,HU,MG,vote
+Glorioso Islands,ID,MG,vote
+Glorioso Islands,IN,MG,vote
+Glorioso Islands,IQ,MG,vote
+Glorioso Islands,IR,MG,vote
+Glorioso Islands,KE,MG,vote
+Glorioso Islands,KM,KM,party
+Glorioso Islands,LA,MG,vote
+Glorioso Islands,LK,MG,vote
+Glorioso Islands,LR,MG,vote
+Glorioso Islands,LS,MG,vote
+Glorioso Islands,LY,MG,vote
+Glorioso Islands,MG,MG,party
+Glorioso Islands,ML,MG,vote
+Glorioso Islands,MN,MG,vote
+Glorioso Islands,MR,MG,vote
+Glorioso Islands,MT,MG,vote
+Glorioso Islands,MV,MG,vote
+Glorioso Islands,MW,MG,vote
+Glorioso Islands,MX,MG,vote
+Glorioso Islands,MZ,MG,vote
+Glorioso Islands,NG,MG,vote
+Glorioso Islands,NI,MG,vote
+Glorioso Islands,NP,MG,vote
+Glorioso Islands,OM,MG,vote
+Glorioso Islands,PA,MG,vote
+Glorioso Islands,PE,MG,vote
+Glorioso Islands,PG,MG,vote
+Glorioso Islands,PL,MG,vote
+Glorioso Islands,QA,MG,vote
+Glorioso Islands,RO,MG,vote
+Glorioso Islands,RU,MG,vote
+Glorioso Islands,RW,MG,vote
+Glorioso Islands,SC,MG,vote
+Glorioso Islands,SD,MG,vote
+Glorioso Islands,SL,MG,vote
+Glorioso Islands,ST,MG,vote
+Glorioso Islands,SY,MG,vote
+Glorioso Islands,SZ,MG,vote
+Glorioso Islands,TD,MG,vote
+Glorioso Islands,TG,MG,vote
+Glorioso Islands,TT,MG,vote
+Glorioso Islands,TZ,MG,vote
+Glorioso Islands,UA,MG,vote
+Glorioso Islands,UG,MG,vote
+Glorioso Islands,UY,MG,vote
+Glorioso Islands,VE,MG,vote
+Glorioso Islands,VN,MG,vote
+Glorioso Islands,ZM,MG,vote
+Glorioso Islands,ZW,MG,vote
+Golan Heights,AD,SY,vote
+Golan Heights,AE,SY,vote
+Golan Heights,AG,SY,vote
+Golan Heights,AL,SY,vote
+Golan Heights,AM,SY,vote
+Golan Heights,AO,SY,vote
+Golan Heights,AT,SY,vote
+Golan Heights,AU,SY,vote
+Golan Heights,AZ,SY,vote
+Golan Heights,BA,SY,vote
+Golan Heights,BB,SY,vote
+Golan Heights,BD,SY,vote
+Golan Heights,BE,SY,vote
+Golan Heights,BF,SY,vote
+Golan Heights,BG,SY,vote
+Golan Heights,BH,SY,vote
+Golan Heights,BI,SY,vote
+Golan Heights,BJ,SY,vote
+Golan Heights,BN,SY,vote
+Golan Heights,BR,SY,vote
+Golan Heights,BS,SY,vote
+Golan Heights,BT,SY,vote
+Golan Heights,BW,SY,vote
+Golan Heights,BY,SY,vote
+Golan Heights,BZ,SY,vote
+Golan Heights,CA,SY,vote
+Golan Heights,CG,SY,vote
+Golan Heights,CH,SY,vote
+Golan Heights,CL,SY,vote
+Golan Heights,CN,SY,vote
+Golan Heights,CO,SY,vote
+Golan Heights,CU,SY,vote
+Golan Heights,CV,SY,vote
+Golan Heights,CY,SY,vote
+Golan Heights,CZ,SY,vote
+Golan Heights,DE,SY,vote
+Golan Heights,DJ,SY,vote
+Golan Heights,DK,SY,vote
+Golan Heights,DO,SY,vote
+Golan Heights,DZ,SY,vote
+Golan Heights,EE,SY,vote
+Golan Heights,EG,SY,vote
+Golan Heights,ER,SY,vote
+Golan Heights,ES,SY,vote
+Golan Heights,ET,SY,vote
+Golan Heights,FI,SY,vote
+Golan Heights,FR,SY,vote
+Golan Heights,GA,SY,vote
+Golan Heights,GB,SY,vote
+Golan Heights,GD,SY,vote
+Golan Heights,GH,SY,vote
+Golan Heights,GM,SY,vote
+Golan Heights,GN,SY,vote
+Golan Heights,GR,SY,vote
+Golan Heights,GT,SY,vote
+Golan Heights,GW,SY,vote
+Golan Heights,GY,SY,vote
+Golan Heights,HN,SY,vote
+Golan Heights,HR,SY,vote
+Golan Heights,HT,SY,vote
+Golan Heights,HU,SY,vote
+Golan Heights,ID,SY,vote
+Golan Heights,IE,SY,vote
+Golan Heights,IL,IL,party
+Golan Heights,IN,SY,vote
+Golan Heights,IQ,SY,vote
+Golan Heights,IR,SY,vote
+Golan Heights,IS,SY,vote
+Golan Heights,IT,SY,vote
+Golan Heights,JM,SY,vote
+Golan Heights,JO,SY,vote
+Golan Heights,JP,SY,vote
+Golan Heights,KE,SY,vote
+Golan Heights,KH,SY,vote
+Golan Heights,KM,SY,vote
+Golan Heights,KN,SY,vote
+Golan Heights,KP,SY,vote
+Golan Heights,KR,SY,vote
+Golan Heights,KW,SY,vote
+Golan Heights,KZ,SY,vote
+Golan Heights,LA,SY,vote
+Golan Heights,LB,SY,vote
+Golan Heights,LC,SY,vote
+Golan Heights,LI,SY,vote
+Golan Heights,LK,SY,vote
+Golan Heights,LR,SY,vote
+Golan Heights,LS,SY,vote
+Golan Heights,LT,SY,vote
+Golan Heights,LU,SY,vote
+Golan Heights,LV,SY,vote
+Golan Heights,LY,SY,vote
+Golan Heights,MA,SY,vote
+Golan Heights,MC,SY,vote
+Golan Heights,MD,SY,vote
+Golan Heights,ME,SY,vote
+Golan Heights,MK,SY,vote
+Golan Heights,ML,SY,vote
+Golan Heights,MM,SY,vote
+Golan Heights,MN,SY,vote
+Golan Heights,MR,SY,vote
+Golan Heights,MT,SY,vote
+Golan Heights,MU,SY,vote
+Golan Heights,MV,SY,vote
+Golan Heights,MX,SY,vote
+Golan Heights,MY,SY,vote
+Golan Heights,MZ,SY,vote
+Golan Heights,NA,SY,vote
+Golan Heights,NE,SY,vote
+Golan Heights,NG,SY,vote
+Golan Heights,NI,SY,vote
+Golan Heights,NL,SY,vote
+Golan Heights,NO,SY,vote
+Golan Heights,NP,SY,vote
+Golan Heights,NZ,SY,vote
+Golan Heights,OM,SY,vote
+Golan Heights,PE,SY,vote
+Golan Heights,PH,SY,vote
+Golan Heights,PK,SY,vote
+Golan Heights,PL,SY,vote
+Golan Heights,PT,SY,vote
+Golan Heights,QA,SY,vote
+Golan Heights,RO,SY,vote
+Golan Heights,RS,SY,vote
+Golan Heights,RU,SY,vote
+Golan Heights,SA,SY,vote
+Golan Heights,SB,SY,vote
+Golan Heights,SC,SY,vote
+Golan Heights,SD,SY,vote
+Golan Heights,SE,SY,vote
+Golan Heights,SG,SY,vote
+Golan Heights,SI,SY,vote
+Golan Heights,SK,SY,vote
+Golan Heights,SL,SY,vote
+Golan Heights,SM,SY,vote
+Golan Heights,SN,SY,vote
+Golan Heights,SO,SY,vote
+Golan Heights,SR,SY,vote
+Golan Heights,SV,SY,vote
+Golan Heights,SY,SY,party
+Golan Heights,TD,SY,vote
+Golan Heights,TH,SY,vote
+Golan Heights,TJ,SY,vote
+Golan Heights,TL,SY,vote
+Golan Heights,TM,SY,vote
+Golan Heights,TN,SY,vote
+Golan Heights,TR,SY,vote
+Golan Heights,TT,SY,vote
+Golan Heights,TZ,SY,vote
+Golan Heights,UA,SY,vote
+Golan Heights,UG,SY,vote
+Golan Heights,UY,SY,vote
+Golan Heights,UZ,SY,vote
+Golan Heights,VN,SY,vote
+Golan Heights,VU,SY,vote
+Golan Heights,YE,SY,vote
+Golan Heights,ZA,SY,vote
+Golan Heights,ZW,SY,vote
+Greater and Lesser Tunbs,AE,AE,party
+Greater and Lesser Tunbs,IR,IR,party
+Guyana west of the Essequibo,GY,GY,party
+Guyana west of the Essequibo,VE,VE,party
+Hala'ib Triangle,EG,EG,party
+Hala'ib Triangle,SD,SD,party
+Hans Island,CA,CA,party
+Hans Island,GL,GL,party
+Hatay,SY,SY,party
+Hatay,TR,TR,party
+Hunter Island,FR,FR,party
+Hunter Island,VU,VU,party
+IO,AE,MU,vote
+IO,AG,MU,vote
+IO,AO,MU,vote
+IO,AR,MU,vote
+IO,AT,MU,vote
+IO,AZ,MU,vote
+IO,BD,MU,vote
+IO,BF,MU,vote
+IO,BI,MU,vote
+IO,BJ,MU,vote
+IO,BO,MU,vote
+IO,BR,MU,vote
+IO,BS,MU,vote
+IO,BT,MU,vote
+IO,BW,MU,vote
+IO,BY,MU,vote
+IO,BZ,MU,vote
+IO,CD,MU,vote
+IO,CF,MU,vote
+IO,CG,MU,vote
+IO,CH,MU,vote
+IO,CI,MU,vote
+IO,CM,MU,vote
+IO,CN,MU,vote
+IO,CR,MU,vote
+IO,CU,MU,vote
+IO,CV,MU,vote
+IO,CY,MU,vote
+IO,DJ,MU,vote
+IO,DO,MU,vote
+IO,DZ,MU,vote
+IO,EC,MU,vote
+IO,EG,MU,vote
+IO,ER,MU,vote
+IO,ES,MU,vote
+IO,ET,MU,vote
+IO,FI,MU,vote
+IO,GA,MU,vote
+IO,GB,GB,party
+IO,GD,MU,vote
+IO,GH,MU,vote
+IO,GM,MU,vote
+IO,GN,MU,vote
+IO,GQ,MU,vote
+IO,GR,MU,vote
+IO,GT,MU,vote
+IO,GW,MU,vote
+IO,GY,MU,vote
+IO,ID,MU,vote
+IO,IE,MU,vote
+IO,IN,MU,vote
+IO,IS,MU,vote
+IO,JM,MU,vote
+IO,KE,MU,vote
+IO,KH,MU,vote
+IO,KM,MU,vote
+IO,KN,MU,vote
+IO,KP,MU,vote
+IO,KZ,MU,vote
+IO,LA,MU,vote
+IO,LI,MU,vote
+IO,LS,MU,vote
+IO,LY,MU,vote
+IO,MC,MU,vote
+IO,MG,MU,vote
+IO,MH,MU,vote
+IO,ML,MU,vote
+IO,MM,MU,vote
+IO,MR,MU,vote
+IO,MU,MU,party
+IO,MV,MV,party
+IO,MW,MU,vote
+IO,MX,MU,vote
+IO,MY,MU,vote
+IO,MZ,MU,vote
+IO,NA,MU,vote
+IO,NE,MU,vote
+IO,NG,MU,vote
+IO,NI,MU,vote
+IO,NO,MU,vote
+IO,NP,MU,vote
+IO,NR,MU,vote
+IO,PE,MU,vote
+IO,PK,MU,vote
+IO,PW,MU,vote
+IO,PY,MU,vote
+IO,RS,MU,vote
+IO,RU,MU,vote
+IO,RW,MU,vote
+IO,SA,MU,vote
+IO,SB,MU,vote
+IO,SC,MU,vote
+IO,SD,MU,vote
+IO,SE,MU,vote
+IO,SG,MU,vote
+IO,SL,MU,vote
+IO,SN,MU,vote
+IO,SO,MU,vote
+IO,SR,MU,vote
+IO,SS,MU,vote
+IO,ST,MU,vote
+IO,SY,MU,vote
+IO,SZ,MU,vote
+IO,TD,MU,vote
+IO,TG,MU,vote
+IO,TH,MU,vote
+IO,TN,MU,vote
+IO,TZ,MU,vote
+IO,UG,MU,vote
+IO,UY,MU,vote
+IO,VC,MU,vote
+IO,VE,MU,vote
+IO,VN,MU,vote
+IO,VU,MU,vote
+IO,YE,MU,vote
+IO,ZA,MU,vote
+IO,ZM,MU,vote
+IO,ZW,MU,vote
+Ilemi Triangle,KE,KE,party
+Ilemi Triangle,SS,SS,party
+Imia,GR,GR,party
+Imia,TR,TR,party
+Island of Vukovar,HR,HR,party
+Island of Vukovar,RS,RS,party
+Island of Šarengrad,HR,HR,party
+Island of Šarengrad,RS,RS,party
+Juan de Nova Island,AF,MG,vote
+Juan de Nova Island,AL,MG,vote
+Juan de Nova Island,AO,MG,vote
+Juan de Nova Island,AR,MG,vote
+Juan de Nova Island,BB,MG,vote
+Juan de Nova Island,BD,MG,vote
+Juan de Nova Island,BG,MG,vote
+Juan de Nova Island,BI,MG,vote
+Juan de Nova Island,BJ,MG,vote
+Juan de Nova Island,BR,MG,vote
+Juan de Nova Island,BS,MG,vote
+Juan de Nova Island,BT,MG,vote
+Juan de Nova Island,BW,MG,vote
+Juan de Nova Island,BY,MG,vote
+Juan de Nova Island,CG,MG,vote
+Juan de Nova Island,CN,MG,vote
+Juan de Nova Island,CU,MG,vote
+Juan de Nova Island,CV,MG,vote
+Juan de Nova Island,DZ,MG,vote
+Juan de Nova Island,EC,MG,vote
+Juan de Nova Island,EG,MG,vote
+Juan de Nova Island,ET,MG,vote
+Juan de Nova Island,FR,FR,party
+Juan de Nova Island,GD,MG,vote
+Juan de Nova Island,GH,MG,vote
+Juan de Nova Island,GM,MG,vote
+Juan de Nova Island,GN,MG,vote
+Juan de Nova Island,GW,MG,vote
+Juan de Nova Island,GY,MG,vote
+Juan de Nova Island,HU,MG,vote
+Juan de Nova Island,ID,MG,vote
+Juan de Nova Island,IN,MG,vote
+Juan de Nova Island,IQ,MG,vote
+Juan de Nova Island,IR,MG,vote
+Juan de Nova Island,KE,MG,vote
+Juan de Nova Island,LA,MG,vote
+Juan de Nova Island,LK,MG,vote
+Juan de Nova Island,LR,MG,vote
+Juan de Nova Island,LS,MG,vote
+Juan de Nova Island,LY,MG,vote
+Juan de Nova Island,MG,MG,party
+Juan de Nova Island,ML,MG,vote
+Juan de Nova Island,MN,MG,vote
+Juan de Nova Island,MR,MG,vote
+Juan de Nova Island,MT,MG,vote
+Juan de Nova Island,MV,MG,vote
+Juan de Nova Island,MW,MG,vote
+Juan de Nova Island,MX,MG,vote
+Juan de Nova Island,MZ,MG,vote
+Juan de Nova Island,NG,MG,vote
+Juan de Nova Island,NI,MG,vote
+Juan de Nova Island,NP,MG,vote
+Juan de Nova Island,OM,MG,vote
+Juan de Nova Island,PA,MG,vote
+Juan de Nova Island,PE,MG,vote
+Juan de Nova Island,PG,MG,vote
+Juan de Nova Island,PL,MG,vote
+Juan de Nova Island,QA,MG,vote
+Juan de Nova Island,RO,MG,vote
+Juan de Nova Island,RU,MG,vote
+Juan de Nova Island,RW,MG,vote
+Juan de Nova Island,SC,MG,vote
+Juan de Nova Island,SD,MG,vote
+Juan de Nova Island,SL,MG,vote
+Juan de Nova Island,ST,MG,vote
+Juan de Nova Island,SY,MG,vote
+Juan de Nova Island,SZ,MG,vote
+Juan de Nova Island,TD,MG,vote
+Juan de Nova Island,TG,MG,vote
+Juan de Nova Island,TT,MG,vote
+Juan de Nova Island,TZ,MG,vote
+Juan de Nova Island,UA,MG,vote
+Juan de Nova Island,UG,MG,vote
+Juan de Nova Island,UY,MG,vote
+Juan de Nova Island,VE,MG,vote
+Juan de Nova Island,VN,MG,vote
+Juan de Nova Island,ZM,MG,vote
+Juan de Nova Island,ZW,MG,vote
+Junagadh and Manavadar,IN,IN,party
+Junagadh and Manavadar,PK,PK,party
+KP,AD,KP,recognises
+KP,AE,KP,recognises
+KP,AF,KP,recognises
+KP,AG,KP,recognises
+KP,AL,KP,recognises
+KP,AM,KP,recognises
+KP,AO,KP,recognises
+KP,AR,KP,recognises
+KP,AT,KP,recognises
+KP,AU,KP,recognises
+KP,AZ,KP,recognises
+KP,BA,KP,recognises
+KP,BB,KP,recognises
+KP,BD,KP,recognises
+KP,BE,KP,recognises
+KP,BF,KP,recognises
+KP,BG,KP,recognises
+KP,BH,KP,recognises
+KP,BI,KP,recognises
+KP,BJ,KP,recognises
+KP,BN,KP,recognises
+KP,BO,KP,recognises
+KP,BR,KP,recognises
+KP,BS,KP,recognises
+KP,BT,KP,recognises
+KP,BW,KP,recognises
+KP,BY,KP,recognises
+KP,BZ,KP,recognises
+KP,CA,KP,recognises
+KP,CD,KP,recognises
+KP,CF,KP,recognises
+KP,CG,KP,recognises
+KP,CH,KP,recognises
+KP,CI,KP,recognises
+KP,CL,KP,recognises
+KP,CM,KP,recognises
+KP,CN,KP,recognises
+KP,CO,KP,recognises
+KP,CR,KP,recognises
+KP,CU,KP,recognises
+KP,CV,KP,recognises
+KP,CY,KP,recognises
+KP,CZ,KP,recognises
+KP,DE,KP,recognises
+KP,DJ,KP,recognises
+KP,DK,KP,recognises
+KP,DM,KP,recognises
+KP,DO,KP,recognises
+KP,DZ,KP,recognises
+KP,EC,KP,recognises
+KP,EE,KP,recognises
+KP,EG,KP,recognises
+KP,ER,KP,recognises
+KP,ES,KP,recognises
+KP,ET,KP,recognises
+KP,FI,KP,recognises
+KP,FJ,KP,recognises
+KP,FM,KP,recognises
+KP,FR,KP,recognises
+KP,GA,KP,recognises
+KP,GB,KP,recognises
+KP,GD,KP,recognises
+KP,GE,KP,recognises
+KP,GH,KP,recognises
+KP,GM,KP,recognises
+KP,GN,KP,recognises
+KP,GQ,KP,recognises
+KP,GR,KP,recognises
+KP,GT,KP,recognises
+KP,GW,KP,recognises
+KP,GY,KP,recognises
+KP,HN,KP,recognises
+KP,HR,KP,recognises
+KP,HT,KP,recognises
+KP,HU,KP,recognises
+KP,ID,KP,recognises
+KP,IE,KP,recognises
+KP,IL,KP,recognises
+KP,IN,KP,recognises
+KP,IQ,KP,recognises
+KP,IR,KP,recognises
+KP,IS,KP,recognises
+KP,IT,KP,recognises
+KP,JM,KP,recognises
+KP,JO,KP,recognises
+KP,KE,KP,recognises
+KP,KG,KP,recognises
+KP,KH,KP,recognises
+KP,KI,KP,recognises
+KP,KM,KP,recognises
+KP,KN,KP,recognises
+KP,KP,KP,party
+KP,KR,KR,party
+KP,KW,KP,recognises
+KP,KZ,KP,recognises
+KP,LA,KP,recognises
+KP,LB,KP,recognises
+KP,LC,KP,recognises
+KP,LI,KP,recognises
+KP,LK,KP,recognises
+KP,LR,KP,recognises
+KP,LS,KP,recognises
+KP,LT,KP,recognises
+KP,LU,KP,recognises
+KP,LV,KP,recognises
+KP,LY,KP,recognises
+KP,MA,KP,recognises
+KP,MC,KP,recognises
+KP,MD,KP,recognises
+KP,ME,KP,recognises
+KP,MG,KP,recognises
+KP,MH,KP,recognises
+KP,MK,KP,recognises
+KP,ML,KP,recognises
+KP,MM,KP,recognises
+KP,MN,KP,recognises
+KP,MR,KP,recognises
+KP,MT,KP,recognises
+KP,MU,KP,recognises
+KP,MV,KP,recognises
+KP,MW,KP,recognises
+KP,MX,KP,recognises
+KP,MY,KP,recognises
+KP,MZ,KP,recognises
+KP,NA,KP,recognises
+KP,NE,KP,recognises
+KP,NG,KP,recognises
+KP,NI,KP,recognises
+KP,NL,KP,recognises
+KP,NO,KP,recognises
+KP,NP,KP,recognises
+KP,NR,KP,recognises
+KP,NZ,KP,recognises
+KP,OM,KP,recognises
+KP,PA,KP,recognises
+KP,PE,KP,recognises
+KP,PG,KP,recognises
+KP,PH,KP,recognises
+KP,PK,KP,recognises
+KP,PL,KP,recognises
+KP,PT,KP,recognises
+KP,PW,KP,recognises
+KP,PY,KP,recognises
+KP,QA,KP,recognises
+KP,RO,KP,recognises
+KP,RS,KP,recognises
+KP,RU,KP,recognises
+KP,RW,KP,recognises
+KP,SA,KP,recognises
+KP,SB,KP,recognises
+KP,SC,KP,recognises
+KP,SD,KP,recognises
+KP,SE,KP,recognises
+KP,SG,KP,recognises
+KP,SI,KP,recognises
+KP,SK,KP,recognises
+KP,SL,KP,recognises
+KP,SM,KP,recognises
+KP,SN,KP,recognises
+KP,SO,KP,recognises
+KP,SR,KP,recognises
+KP,SS,KP,recognises
+KP,ST,KP,recognises
+KP,SV,KP,recognises
+KP,SY,KP,recognises
+KP,SZ,KP,recognises
+KP,TD,KP,recognises
+KP,TG,KP,recognises
+KP,TH,KP,recognises
+KP,TJ,KP,recognises
+KP,TL,KP,recognises
+KP,TM,KP,recognises
+KP,TN,KP,recognises
+KP,TO,KP,recognises
+KP,TR,KP,recognises
+KP,TT,KP,recognises
+KP,TV,KP,recognises
+KP,TZ,KP,recognises
+KP,UA,KP,recognises
+KP,UG,KP,recognises
+KP,US,KP,recognises
+KP,UY,KP,recognises
+KP,UZ,KP,recognises
+KP,VC,KP,recognises
+KP,VE,KP,recognises
+KP,VN,KP,recognises
+KP,VU,KP,recognises
+KP,WS,KP,recognises
+KP,YE,KP,recognises
+KP,ZA,KP,recognises
+KP,ZM,KP,recognises
+KP,ZW,KP,recognises
+Kafia Kingi,SD,SD,party
+Kafia Kingi,SS,SS,party
+"Kalapani, Lipulekh and Limpiyadhura",IN,IN,party
+"Kalapani, Lipulekh and Limpiyadhura",NP,NP,party
+"Kashmir held by India (Jammu and Kashmir, Ladakh, Siachen)",IN,IN,party
+"Kashmir held by India (Jammu and Kashmir, Ladakh, Siachen)",PK,PK,party
+Kashmir held by Pakistan (Azad Kashmir and Gilgit-Baltistan),IN,IN,party
+Kashmir held by Pakistan (Azad Kashmir and Gilgit-Baltistan),PK,PK,party
+Koalou (Kourou),BF,BF,party
+Koalou (Kourou),BJ,BJ,party
+Kokkina,AD,CY,not recognised
+Kokkina,AE,CY,not recognised
+Kokkina,AF,CY,not recognised
+Kokkina,AG,CY,not recognised
+Kokkina,AL,CY,not recognised
+Kokkina,AM,CY,not recognised
+Kokkina,AO,CY,not recognised
+Kokkina,AR,CY,not recognised
+Kokkina,AT,CY,not recognised
+Kokkina,AU,CY,not recognised
+Kokkina,AZ,CY,not recognised
+Kokkina,BA,CY,not recognised
+Kokkina,BB,CY,not recognised
+Kokkina,BD,CY,not recognised
+Kokkina,BE,CY,not recognised
+Kokkina,BF,CY,not recognised
+Kokkina,BG,CY,not recognised
+Kokkina,BH,CY,not recognised
+Kokkina,BI,CY,not recognised
+Kokkina,BJ,CY,not recognised
+Kokkina,BN,CY,not recognised
+Kokkina,BO,CY,not recognised
+Kokkina,BR,CY,not recognised
+Kokkina,BS,CY,not recognised
+Kokkina,BT,CY,not recognised
+Kokkina,BW,CY,not recognised
+Kokkina,BY,CY,not recognised
+Kokkina,BZ,CY,not recognised
+Kokkina,CA,CY,not recognised
+Kokkina,CD,CY,not recognised
+Kokkina,CF,CY,not recognised
+Kokkina,CG,CY,not recognised
+Kokkina,CH,CY,not recognised
+Kokkina,CI,CY,not recognised
+Kokkina,CL,CY,not recognised
+Kokkina,CM,CY,not recognised
+Kokkina,CN,CY,not recognised
+Kokkina,CO,CY,not recognised
+Kokkina,CR,CY,not recognised
+Kokkina,CU,CY,not recognised
+Kokkina,CV,CY,not recognised
+Kokkina,CY,CY,party
+Kokkina,CZ,CY,not recognised
+Kokkina,DE,CY,not recognised
+Kokkina,DJ,CY,not recognised
+Kokkina,DK,CY,not recognised
+Kokkina,DM,CY,not recognised
+Kokkina,DO,CY,not recognised
+Kokkina,DZ,CY,not recognised
+Kokkina,EC,CY,not recognised
+Kokkina,EE,CY,not recognised
+Kokkina,EG,CY,not recognised
+Kokkina,ER,CY,not recognised
+Kokkina,ES,CY,not recognised
+Kokkina,ET,CY,not recognised
+Kokkina,FI,CY,not recognised
+Kokkina,FJ,CY,not recognised
+Kokkina,FM,CY,not recognised
+Kokkina,FR,CY,not recognised
+Kokkina,GA,CY,not recognised
+Kokkina,GB,CY,not recognised
+Kokkina,GD,CY,not recognised
+Kokkina,GE,CY,not recognised
+Kokkina,GH,CY,not recognised
+Kokkina,GM,CY,not recognised
+Kokkina,GN,CY,not recognised
+Kokkina,GQ,CY,not recognised
+Kokkina,GR,CY,not recognised
+Kokkina,GT,CY,not recognised
+Kokkina,GW,CY,not recognised
+Kokkina,GY,CY,not recognised
+Kokkina,HN,CY,not recognised
+Kokkina,HR,CY,not recognised
+Kokkina,HT,CY,not recognised
+Kokkina,HU,CY,not recognised
+Kokkina,ID,CY,not recognised
+Kokkina,IE,CY,not recognised
+Kokkina,IL,CY,not recognised
+Kokkina,IN,CY,not recognised
+Kokkina,IQ,CY,not recognised
+Kokkina,IR,CY,not recognised
+Kokkina,IS,CY,not recognised
+Kokkina,IT,CY,not recognised
+Kokkina,JM,CY,not recognised
+Kokkina,JO,CY,not recognised
+Kokkina,JP,CY,not recognised
+Kokkina,KE,CY,not recognised
+Kokkina,KG,CY,not recognised
+Kokkina,KH,CY,not recognised
+Kokkina,KI,CY,not recognised
+Kokkina,KM,CY,not recognised
+Kokkina,KN,CY,not recognised
+Kokkina,KP,CY,not recognised
+Kokkina,KR,CY,not recognised
+Kokkina,KW,CY,not recognised
+Kokkina,KZ,CY,not recognised
+Kokkina,LA,CY,not recognised
+Kokkina,LB,CY,not recognised
+Kokkina,LC,CY,not recognised
+Kokkina,LI,CY,not recognised
+Kokkina,LK,CY,not recognised
+Kokkina,LR,CY,not recognised
+Kokkina,LS,CY,not recognised
+Kokkina,LT,CY,not recognised
+Kokkina,LU,CY,not recognised
+Kokkina,LV,CY,not recognised
+Kokkina,LY,CY,not recognised
+Kokkina,MA,CY,not recognised
+Kokkina,MC,CY,not recognised
+Kokkina,MD,CY,not recognised
+Kokkina,ME,CY,not recognised
+Kokkina,MG,CY,not recognised
+Kokkina,MH,CY,not recognised
+Kokkina,MK,CY,not recognised
+Kokkina,ML,CY,not recognised
+Kokkina,MM,CY,not recognised
+Kokkina,MN,CY,not recognised
+Kokkina,MR,CY,not recognised
+Kokkina,MT,CY,not recognised
+Kokkina,MU,CY,not recognised
+Kokkina,MV,CY,not recognised
+Kokkina,MW,CY,not recognised
+Kokkina,MX,CY,not recognised
+Kokkina,MY,CY,not recognised
+Kokkina,MZ,CY,not recognised
+Kokkina,NA,CY,not recognised
+Kokkina,NE,CY,not recognised
+Kokkina,NG,CY,not recognised
+Kokkina,NI,CY,not recognised
+Kokkina,NL,CY,not recognised
+Kokkina,NO,CY,not recognised
+Kokkina,NP,CY,not recognised
+Kokkina,NR,CY,not recognised
+Kokkina,NZ,CY,not recognised
+Kokkina,OM,CY,not recognised
+Kokkina,PA,CY,not recognised
+Kokkina,PE,CY,not recognised
+Kokkina,PG,CY,not recognised
+Kokkina,PH,CY,not recognised
+Kokkina,PK,CY,not recognised
+Kokkina,PL,CY,not recognised
+Kokkina,PT,CY,not recognised
+Kokkina,PW,CY,not recognised
+Kokkina,PY,CY,not recognised
+Kokkina,QA,CY,not recognised
+Kokkina,RO,CY,not recognised
+Kokkina,RS,CY,not recognised
+Kokkina,RU,CY,not recognised
+Kokkina,RW,CY,not recognised
+Kokkina,SA,CY,not recognised
+Kokkina,SB,CY,not recognised
+Kokkina,SC,CY,not recognised
+Kokkina,SD,CY,not recognised
+Kokkina,SE,CY,not recognised
+Kokkina,SG,CY,not recognised
+Kokkina,SI,CY,not recognised
+Kokkina,SK,CY,not recognised
+Kokkina,SL,CY,not recognised
+Kokkina,SM,CY,not recognised
+Kokkina,SN,CY,not recognised
+Kokkina,SO,CY,not recognised
+Kokkina,SR,CY,not recognised
+Kokkina,SS,CY,not recognised
+Kokkina,ST,CY,not recognised
+Kokkina,SV,CY,not recognised
+Kokkina,SY,CY,not recognised
+Kokkina,SZ,CY,not recognised
+Kokkina,TD,CY,not recognised
+Kokkina,TG,CY,not recognised
+Kokkina,TH,CY,not recognised
+Kokkina,TJ,CY,not recognised
+Kokkina,TL,CY,not recognised
+Kokkina,TM,CY,not recognised
+Kokkina,TN,CY,not recognised
+Kokkina,TO,CY,not recognised
+Kokkina,TR,Northern_Cyprus,recognises
+Kokkina,TT,CY,not recognised
+Kokkina,TV,CY,not recognised
+Kokkina,TZ,CY,not recognised
+Kokkina,UA,CY,not recognised
+Kokkina,UG,CY,not recognised
+Kokkina,US,CY,not recognised
+Kokkina,UY,CY,not recognised
+Kokkina,UZ,CY,not recognised
+Kokkina,VC,CY,not recognised
+Kokkina,VE,CY,not recognised
+Kokkina,VN,CY,not recognised
+Kokkina,VU,CY,not recognised
+Kokkina,WS,CY,not recognised
+Kokkina,YE,CY,not recognised
+Kokkina,ZA,CY,not recognised
+Kokkina,ZM,CY,not recognised
+Kokkina,ZW,CY,not recognised
+Korean Demilitarized Zone (south),KR,KR,party
+Kosovo,AD,Kosovo,recognises
+Kosovo,AE,Kosovo,recognises
+Kosovo,AF,Kosovo,recognises
+Kosovo,AG,Kosovo,recognises
+Kosovo,AL,Kosovo,recognises
+Kosovo,AM,RS,not recognised
+Kosovo,AO,RS,not recognised
+Kosovo,AR,RS,not recognised
+Kosovo,AT,Kosovo,recognises
+Kosovo,AU,Kosovo,recognises
+Kosovo,AZ,RS,not recognised
+Kosovo,BA,RS,not recognised
+Kosovo,BB,Kosovo,recognises
+Kosovo,BD,Kosovo,recognises
+Kosovo,BE,Kosovo,recognises
+Kosovo,BF,Kosovo,recognises
+Kosovo,BG,Kosovo,recognises
+Kosovo,BH,Kosovo,recognises
+Kosovo,BI,RS,not recognised
+Kosovo,BJ,Kosovo,recognises
+Kosovo,BN,Kosovo,recognises
+Kosovo,BO,RS,not recognised
+Kosovo,BR,RS,not recognised
+Kosovo,BS,Kosovo,recognises
+Kosovo,BT,RS,not recognised
+Kosovo,BW,RS,not recognised
+Kosovo,BY,RS,not recognised
+Kosovo,BZ,Kosovo,recognises
+Kosovo,CA,Kosovo,recognises
+Kosovo,CD,RS,not recognised
+Kosovo,CF,RS,not recognised
+Kosovo,CG,RS,not recognised
+Kosovo,CH,Kosovo,recognises
+Kosovo,CI,Kosovo,recognises
+Kosovo,CL,RS,not recognised
+Kosovo,CM,RS,not recognised
+Kosovo,CN,RS,not recognised
+Kosovo,CO,Kosovo,recognises
+Kosovo,CR,Kosovo,recognises
+Kosovo,CU,RS,not recognised
+Kosovo,CV,RS,not recognised
+Kosovo,CY,RS,not recognised
+Kosovo,CZ,Kosovo,recognises
+Kosovo,DE,Kosovo,recognises
+Kosovo,DJ,Kosovo,recognises
+Kosovo,DK,Kosovo,recognises
+Kosovo,DM,RS,not recognised
+Kosovo,DO,Kosovo,recognises
+Kosovo,DZ,RS,not recognised
+Kosovo,EC,RS,not recognised
+Kosovo,EE,Kosovo,recognises
+Kosovo,EG,Kosovo,recognises
+Kosovo,ER,RS,not recognised
+Kosovo,ES,RS,not recognised
+Kosovo,ET,RS,not recognised
+Kosovo,FI,Kosovo,recognises
+Kosovo,FJ,Kosovo,recognises
+Kosovo,FM,Kosovo,recognises
+Kosovo,FR,Kosovo,recognises
+Kosovo,GA,Kosovo,recognises
+Kosovo,GB,Kosovo,recognises
+Kosovo,GD,Kosovo,recognises
+Kosovo,GE,RS,not recognised
+Kosovo,GH,Kosovo,recognises
+Kosovo,GM,Kosovo,recognises
+Kosovo,GN,Kosovo,recognises
+Kosovo,GQ,RS,not recognised
+Kosovo,GR,RS,not recognised
+Kosovo,GT,RS,not recognised
+Kosovo,GW,Kosovo,recognises
+Kosovo,GY,Kosovo,recognises
+Kosovo,HN,Kosovo,recognises
+Kosovo,HR,Kosovo,recognises
+Kosovo,HT,Kosovo,recognises
+Kosovo,HU,Kosovo,recognises
+Kosovo,ID,RS,not recognised
+Kosovo,IE,Kosovo,recognises
+Kosovo,IL,Kosovo,recognises
+Kosovo,IN,RS,not recognised
+Kosovo,IQ,RS,not recognised
+Kosovo,IR,RS,not recognised
+Kosovo,IS,Kosovo,recognises
+Kosovo,IT,Kosovo,recognises
+Kosovo,JM,RS,not recognised
+Kosovo,JO,Kosovo,recognises
+Kosovo,JP,Kosovo,recognises
+Kosovo,KE,Kosovo,recognises
+Kosovo,KG,RS,not recognised
+Kosovo,KH,RS,not recognised
+Kosovo,KI,Kosovo,recognises
+Kosovo,KM,Kosovo,recognises
+Kosovo,KN,Kosovo,recognises
+Kosovo,KP,RS,not recognised
+Kosovo,KR,Kosovo,recognises
+Kosovo,KW,Kosovo,recognises
+Kosovo,KZ,RS,not recognised
+Kosovo,LA,RS,not recognised
+Kosovo,LB,RS,not recognised
+Kosovo,LC,Kosovo,recognises
+Kosovo,LI,Kosovo,recognises
+Kosovo,LK,RS,not recognised
+Kosovo,LR,Kosovo,recognises
+Kosovo,LS,Kosovo,recognises
+Kosovo,LT,Kosovo,recognises
+Kosovo,LU,Kosovo,recognises
+Kosovo,LV,Kosovo,recognises
+Kosovo,LY,Kosovo,recognises
+Kosovo,MA,RS,not recognised
+Kosovo,MC,Kosovo,recognises
+Kosovo,MD,RS,not recognised
+Kosovo,ME,Kosovo,recognises
+Kosovo,MG,RS,not recognised
+Kosovo,MH,Kosovo,recognises
+Kosovo,MK,Kosovo,recognises
+Kosovo,ML,RS,not recognised
+Kosovo,MM,RS,not recognised
+Kosovo,MN,RS,not recognised
+Kosovo,MR,Kosovo,recognises
+Kosovo,MT,Kosovo,recognises
+Kosovo,MU,RS,not recognised
+Kosovo,MV,Kosovo,recognises
+Kosovo,MW,Kosovo,recognises
+Kosovo,MX,RS,not recognised
+Kosovo,MY,Kosovo,recognises
+Kosovo,MZ,RS,not recognised
+Kosovo,NA,RS,not recognised
+Kosovo,NE,Kosovo,recognises
+Kosovo,NG,RS,not recognised
+Kosovo,NI,RS,not recognised
+Kosovo,NL,Kosovo,recognises
+Kosovo,NO,Kosovo,recognises
+Kosovo,NP,RS,not recognised
+Kosovo,NR,RS,not recognised
+Kosovo,NZ,Kosovo,recognises
+Kosovo,OM,Kosovo,recognises
+Kosovo,PA,Kosovo,recognises
+Kosovo,PE,Kosovo,recognises
+Kosovo,PG,RS,not recognised
+Kosovo,PH,RS,not recognised
+Kosovo,PK,Kosovo,recognises
+Kosovo,PL,Kosovo,recognises
+Kosovo,PT,Kosovo,recognises
+Kosovo,PW,Kosovo,recognises
+Kosovo,PY,RS,not recognised
+Kosovo,QA,Kosovo,recognises
+Kosovo,RO,RS,not recognised
+Kosovo,RS,RS,party
+Kosovo,RU,RS,not recognised
+Kosovo,RW,RS,not recognised
+Kosovo,SA,Kosovo,recognises
+Kosovo,SB,RS,not recognised
+Kosovo,SC,RS,not recognised
+Kosovo,SD,Kosovo,recognises
+Kosovo,SE,Kosovo,recognises
+Kosovo,SG,Kosovo,recognises
+Kosovo,SI,Kosovo,recognises
+Kosovo,SK,RS,not recognised
+Kosovo,SL,Kosovo,recognises
+Kosovo,SM,Kosovo,recognises
+Kosovo,SN,Kosovo,recognises
+Kosovo,SO,Kosovo,recognises
+Kosovo,SR,Kosovo,recognises
+Kosovo,SS,RS,not recognised
+Kosovo,ST,RS,not recognised
+Kosovo,SV,Kosovo,recognises
+Kosovo,SY,Kosovo,recognises
+Kosovo,SZ,Kosovo,recognises
+Kosovo,TD,Kosovo,recognises
+Kosovo,TG,RS,not recognised
+Kosovo,TH,Kosovo,recognises
+Kosovo,TJ,RS,not recognised
+Kosovo,TL,Kosovo,recognises
+Kosovo,TM,RS,not recognised
+Kosovo,TN,RS,not recognised
+Kosovo,TO,Kosovo,recognises
+Kosovo,TR,Kosovo,recognises
+Kosovo,TT,RS,not recognised
+Kosovo,TV,Kosovo,recognises
+Kosovo,TZ,Kosovo,recognises
+Kosovo,UA,RS,not recognised
+Kosovo,UG,RS,not recognised
+Kosovo,US,Kosovo,recognises
+Kosovo,UY,RS,not recognised
+Kosovo,UZ,RS,not recognised
+Kosovo,VC,RS,not recognised
+Kosovo,VE,RS,not recognised
+Kosovo,VN,RS,not recognised
+Kosovo,VU,Kosovo,recognises
+Kosovo,WS,Kosovo,recognises
+Kosovo,YE,Kosovo,recognises
+Kosovo,ZA,RS,not recognised
+Kosovo,ZM,RS,not recognised
+Kosovo,ZW,RS,not recognised
+La Güera (Lagouira),EH,EH,party
+La Güera (Lagouira),MA,MA,party
+Liancourt Rocks,JP,JP,party
+Liancourt Rocks,KR,KR,party
+Machias Seal Island,CA,CA,party
+Machias Seal Island,US,US,party
+Matthew and Hunter Islands,FR,FR,party
+Matthew and Hunter Islands,VU,VU,party
+Melilla,ES,ES,party
+Melilla,MA,MA,party
+Migingo Island,KE,KE,party
+Migingo Island,UG,UG,party
+Mont Blanc summit,FR,FR,party
+Mont Blanc summit,IT,IT,party
+Northern Cyprus,AD,CY,not recognised
+Northern Cyprus,AE,CY,not recognised
+Northern Cyprus,AF,CY,not recognised
+Northern Cyprus,AG,CY,not recognised
+Northern Cyprus,AL,CY,not recognised
+Northern Cyprus,AM,CY,not recognised
+Northern Cyprus,AO,CY,not recognised
+Northern Cyprus,AR,CY,not recognised
+Northern Cyprus,AT,CY,not recognised
+Northern Cyprus,AU,CY,not recognised
+Northern Cyprus,AZ,CY,not recognised
+Northern Cyprus,BA,CY,not recognised
+Northern Cyprus,BB,CY,not recognised
+Northern Cyprus,BD,CY,not recognised
+Northern Cyprus,BE,CY,not recognised
+Northern Cyprus,BF,CY,not recognised
+Northern Cyprus,BG,CY,not recognised
+Northern Cyprus,BH,CY,not recognised
+Northern Cyprus,BI,CY,not recognised
+Northern Cyprus,BJ,CY,not recognised
+Northern Cyprus,BN,CY,not recognised
+Northern Cyprus,BO,CY,not recognised
+Northern Cyprus,BR,CY,not recognised
+Northern Cyprus,BS,CY,not recognised
+Northern Cyprus,BT,CY,not recognised
+Northern Cyprus,BW,CY,not recognised
+Northern Cyprus,BY,CY,not recognised
+Northern Cyprus,BZ,CY,not recognised
+Northern Cyprus,CA,CY,not recognised
+Northern Cyprus,CD,CY,not recognised
+Northern Cyprus,CF,CY,not recognised
+Northern Cyprus,CG,CY,not recognised
+Northern Cyprus,CH,CY,not recognised
+Northern Cyprus,CI,CY,not recognised
+Northern Cyprus,CL,CY,not recognised
+Northern Cyprus,CM,CY,not recognised
+Northern Cyprus,CN,CY,not recognised
+Northern Cyprus,CO,CY,not recognised
+Northern Cyprus,CR,CY,not recognised
+Northern Cyprus,CU,CY,not recognised
+Northern Cyprus,CV,CY,not recognised
+Northern Cyprus,CY,CY,party
+Northern Cyprus,CZ,CY,not recognised
+Northern Cyprus,DE,CY,not recognised
+Northern Cyprus,DJ,CY,not recognised
+Northern Cyprus,DK,CY,not recognised
+Northern Cyprus,DM,CY,not recognised
+Northern Cyprus,DO,CY,not recognised
+Northern Cyprus,DZ,CY,not recognised
+Northern Cyprus,EC,CY,not recognised
+Northern Cyprus,EE,CY,not recognised
+Northern Cyprus,EG,CY,not recognised
+Northern Cyprus,ER,CY,not recognised
+Northern Cyprus,ES,CY,not recognised
+Northern Cyprus,ET,CY,not recognised
+Northern Cyprus,FI,CY,not recognised
+Northern Cyprus,FJ,CY,not recognised
+Northern Cyprus,FM,CY,not recognised
+Northern Cyprus,FR,CY,not recognised
+Northern Cyprus,GA,CY,not recognised
+Northern Cyprus,GB,CY,not recognised
+Northern Cyprus,GD,CY,not recognised
+Northern Cyprus,GE,CY,not recognised
+Northern Cyprus,GH,CY,not recognised
+Northern Cyprus,GM,CY,not recognised
+Northern Cyprus,GN,CY,not recognised
+Northern Cyprus,GQ,CY,not recognised
+Northern Cyprus,GR,CY,not recognised
+Northern Cyprus,GT,CY,not recognised
+Northern Cyprus,GW,CY,not recognised
+Northern Cyprus,GY,CY,not recognised
+Northern Cyprus,HN,CY,not recognised
+Northern Cyprus,HR,CY,not recognised
+Northern Cyprus,HT,CY,not recognised
+Northern Cyprus,HU,CY,not recognised
+Northern Cyprus,ID,CY,not recognised
+Northern Cyprus,IE,CY,not recognised
+Northern Cyprus,IL,CY,not recognised
+Northern Cyprus,IN,CY,not recognised
+Northern Cyprus,IQ,CY,not recognised
+Northern Cyprus,IR,CY,not recognised
+Northern Cyprus,IS,CY,not recognised
+Northern Cyprus,IT,CY,not recognised
+Northern Cyprus,JM,CY,not recognised
+Northern Cyprus,JO,CY,not recognised
+Northern Cyprus,JP,CY,not recognised
+Northern Cyprus,KE,CY,not recognised
+Northern Cyprus,KG,CY,not recognised
+Northern Cyprus,KH,CY,not recognised
+Northern Cyprus,KI,CY,not recognised
+Northern Cyprus,KM,CY,not recognised
+Northern Cyprus,KN,CY,not recognised
+Northern Cyprus,KP,CY,not recognised
+Northern Cyprus,KR,CY,not recognised
+Northern Cyprus,KW,CY,not recognised
+Northern Cyprus,KZ,CY,not recognised
+Northern Cyprus,LA,CY,not recognised
+Northern Cyprus,LB,CY,not recognised
+Northern Cyprus,LC,CY,not recognised
+Northern Cyprus,LI,CY,not recognised
+Northern Cyprus,LK,CY,not recognised
+Northern Cyprus,LR,CY,not recognised
+Northern Cyprus,LS,CY,not recognised
+Northern Cyprus,LT,CY,not recognised
+Northern Cyprus,LU,CY,not recognised
+Northern Cyprus,LV,CY,not recognised
+Northern Cyprus,LY,CY,not recognised
+Northern Cyprus,MA,CY,not recognised
+Northern Cyprus,MC,CY,not recognised
+Northern Cyprus,MD,CY,not recognised
+Northern Cyprus,ME,CY,not recognised
+Northern Cyprus,MG,CY,not recognised
+Northern Cyprus,MH,CY,not recognised
+Northern Cyprus,MK,CY,not recognised
+Northern Cyprus,ML,CY,not recognised
+Northern Cyprus,MM,CY,not recognised
+Northern Cyprus,MN,CY,not recognised
+Northern Cyprus,MR,CY,not recognised
+Northern Cyprus,MT,CY,not recognised
+Northern Cyprus,MU,CY,not recognised
+Northern Cyprus,MV,CY,not recognised
+Northern Cyprus,MW,CY,not recognised
+Northern Cyprus,MX,CY,not recognised
+Northern Cyprus,MY,CY,not recognised
+Northern Cyprus,MZ,CY,not recognised
+Northern Cyprus,NA,CY,not recognised
+Northern Cyprus,NE,CY,not recognised
+Northern Cyprus,NG,CY,not recognised
+Northern Cyprus,NI,CY,not recognised
+Northern Cyprus,NL,CY,not recognised
+Northern Cyprus,NO,CY,not recognised
+Northern Cyprus,NP,CY,not recognised
+Northern Cyprus,NR,CY,not recognised
+Northern Cyprus,NZ,CY,not recognised
+Northern Cyprus,OM,CY,not recognised
+Northern Cyprus,PA,CY,not recognised
+Northern Cyprus,PE,CY,not recognised
+Northern Cyprus,PG,CY,not recognised
+Northern Cyprus,PH,CY,not recognised
+Northern Cyprus,PK,CY,not recognised
+Northern Cyprus,PL,CY,not recognised
+Northern Cyprus,PT,CY,not recognised
+Northern Cyprus,PW,CY,not recognised
+Northern Cyprus,PY,CY,not recognised
+Northern Cyprus,QA,CY,not recognised
+Northern Cyprus,RO,CY,not recognised
+Northern Cyprus,RS,CY,not recognised
+Northern Cyprus,RU,CY,not recognised
+Northern Cyprus,RW,CY,not recognised
+Northern Cyprus,SA,CY,not recognised
+Northern Cyprus,SB,CY,not recognised
+Northern Cyprus,SC,CY,not recognised
+Northern Cyprus,SD,CY,not recognised
+Northern Cyprus,SE,CY,not recognised
+Northern Cyprus,SG,CY,not recognised
+Northern Cyprus,SI,CY,not recognised
+Northern Cyprus,SK,CY,not recognised
+Northern Cyprus,SL,CY,not recognised
+Northern Cyprus,SM,CY,not recognised
+Northern Cyprus,SN,CY,not recognised
+Northern Cyprus,SO,CY,not recognised
+Northern Cyprus,SR,CY,not recognised
+Northern Cyprus,SS,CY,not recognised
+Northern Cyprus,ST,CY,not recognised
+Northern Cyprus,SV,CY,not recognised
+Northern Cyprus,SY,CY,not recognised
+Northern Cyprus,SZ,CY,not recognised
+Northern Cyprus,TD,CY,not recognised
+Northern Cyprus,TG,CY,not recognised
+Northern Cyprus,TH,CY,not recognised
+Northern Cyprus,TJ,CY,not recognised
+Northern Cyprus,TL,CY,not recognised
+Northern Cyprus,TM,CY,not recognised
+Northern Cyprus,TN,CY,not recognised
+Northern Cyprus,TO,CY,not recognised
+Northern Cyprus,TR,Northern_Cyprus,recognises
+Northern Cyprus,TT,CY,not recognised
+Northern Cyprus,TV,CY,not recognised
+Northern Cyprus,TZ,CY,not recognised
+Northern Cyprus,UA,CY,not recognised
+Northern Cyprus,UG,CY,not recognised
+Northern Cyprus,US,CY,not recognised
+Northern Cyprus,UY,CY,not recognised
+Northern Cyprus,UZ,CY,not recognised
+Northern Cyprus,VC,CY,not recognised
+Northern Cyprus,VE,CY,not recognised
+Northern Cyprus,VN,CY,not recognised
+Northern Cyprus,VU,CY,not recognised
+Northern Cyprus,WS,CY,not recognised
+Northern Cyprus,YE,CY,not recognised
+Northern Cyprus,ZA,CY,not recognised
+Northern Cyprus,ZM,CY,not recognised
+Northern Cyprus,ZW,CY,not recognised
+Paracel Islands,CN,CN,party
+Paracel Islands,TW,TW,party
+Paracel Islands,VN,VN,party
+Pheasant Island,ES,ES,party
+Pheasant Island,FR,FR,party
+"River islands of the German–Luxembourg condominium (Moselle, Sauer, Our)",DE,DE,party
+"River islands of the German–Luxembourg condominium (Moselle, Sauer, Our)",LU,LU,party
+Sapodilla Cayes,AE,BZ,vote
+Sapodilla Cayes,AF,BZ,vote
+Sapodilla Cayes,AL,BZ,vote
+Sapodilla Cayes,AO,BZ,vote
+Sapodilla Cayes,AR,BZ,vote
+Sapodilla Cayes,AT,BZ,vote
+Sapodilla Cayes,AU,BZ,vote
+Sapodilla Cayes,BB,BZ,vote
+Sapodilla Cayes,BD,BZ,vote
+Sapodilla Cayes,BE,BZ,vote
+Sapodilla Cayes,BF,BZ,vote
+Sapodilla Cayes,BG,BZ,vote
+Sapodilla Cayes,BH,BZ,vote
+Sapodilla Cayes,BI,BZ,vote
+Sapodilla Cayes,BJ,BZ,vote
+Sapodilla Cayes,BR,BZ,vote
+Sapodilla Cayes,BS,BZ,vote
+Sapodilla Cayes,BT,BZ,vote
+Sapodilla Cayes,BW,BZ,vote
+Sapodilla Cayes,BY,BZ,vote
+Sapodilla Cayes,BZ,BZ,party
+Sapodilla Cayes,CA,BZ,vote
+Sapodilla Cayes,CD,BZ,vote
+Sapodilla Cayes,CF,BZ,vote
+Sapodilla Cayes,CG,BZ,vote
+Sapodilla Cayes,CI,BZ,vote
+Sapodilla Cayes,CM,BZ,vote
+Sapodilla Cayes,CN,BZ,vote
+Sapodilla Cayes,CO,BZ,vote
+Sapodilla Cayes,CR,BZ,vote
+Sapodilla Cayes,CU,BZ,vote
+Sapodilla Cayes,CV,BZ,vote
+Sapodilla Cayes,CY,BZ,vote
+Sapodilla Cayes,DE,BZ,vote
+Sapodilla Cayes,DJ,BZ,vote
+Sapodilla Cayes,DK,BZ,vote
+Sapodilla Cayes,DO,BZ,vote
+Sapodilla Cayes,DZ,BZ,vote
+Sapodilla Cayes,EC,BZ,vote
+Sapodilla Cayes,EG,BZ,vote
+Sapodilla Cayes,ET,BZ,vote
+Sapodilla Cayes,FI,BZ,vote
+Sapodilla Cayes,FJ,BZ,vote
+Sapodilla Cayes,FR,BZ,vote
+Sapodilla Cayes,GA,BZ,vote
+Sapodilla Cayes,GB,BZ,vote
+Sapodilla Cayes,GD,BZ,vote
+Sapodilla Cayes,GH,BZ,vote
+Sapodilla Cayes,GM,BZ,vote
+Sapodilla Cayes,GN,BZ,vote
+Sapodilla Cayes,GQ,BZ,vote
+Sapodilla Cayes,GR,BZ,vote
+Sapodilla Cayes,GT,GT,party
+Sapodilla Cayes,GW,BZ,vote
+Sapodilla Cayes,GY,BZ,vote
+Sapodilla Cayes,HN,HN,party
+Sapodilla Cayes,HT,BZ,vote
+Sapodilla Cayes,HU,BZ,vote
+Sapodilla Cayes,ID,BZ,vote
+Sapodilla Cayes,IE,BZ,vote
+Sapodilla Cayes,IN,BZ,vote
+Sapodilla Cayes,IQ,BZ,vote
+Sapodilla Cayes,IR,BZ,vote
+Sapodilla Cayes,IS,BZ,vote
+Sapodilla Cayes,IT,BZ,vote
+Sapodilla Cayes,JM,BZ,vote
+Sapodilla Cayes,JO,BZ,vote
+Sapodilla Cayes,JP,BZ,vote
+Sapodilla Cayes,KE,BZ,vote
+Sapodilla Cayes,KM,BZ,vote
+Sapodilla Cayes,KW,BZ,vote
+Sapodilla Cayes,LA,BZ,vote
+Sapodilla Cayes,LB,BZ,vote
+Sapodilla Cayes,LC,BZ,vote
+Sapodilla Cayes,LK,BZ,vote
+Sapodilla Cayes,LR,BZ,vote
+Sapodilla Cayes,LS,BZ,vote
+Sapodilla Cayes,LU,BZ,vote
+Sapodilla Cayes,LY,BZ,vote
+Sapodilla Cayes,MG,BZ,vote
+Sapodilla Cayes,ML,BZ,vote
+Sapodilla Cayes,MM,BZ,vote
+Sapodilla Cayes,MN,BZ,vote
+Sapodilla Cayes,MR,BZ,vote
+Sapodilla Cayes,MT,BZ,vote
+Sapodilla Cayes,MU,BZ,vote
+Sapodilla Cayes,MV,BZ,vote
+Sapodilla Cayes,MW,BZ,vote
+Sapodilla Cayes,MX,BZ,vote
+Sapodilla Cayes,MY,BZ,vote
+Sapodilla Cayes,MZ,BZ,vote
+Sapodilla Cayes,NE,BZ,vote
+Sapodilla Cayes,NG,BZ,vote
+Sapodilla Cayes,NI,BZ,vote
+Sapodilla Cayes,NL,BZ,vote
+Sapodilla Cayes,NO,BZ,vote
+Sapodilla Cayes,NP,BZ,vote
+Sapodilla Cayes,NZ,BZ,vote
+Sapodilla Cayes,OM,BZ,vote
+Sapodilla Cayes,PA,BZ,vote
+Sapodilla Cayes,PE,BZ,vote
+Sapodilla Cayes,PG,BZ,vote
+Sapodilla Cayes,PH,BZ,vote
+Sapodilla Cayes,PK,BZ,vote
+Sapodilla Cayes,PL,BZ,vote
+Sapodilla Cayes,PT,BZ,vote
+Sapodilla Cayes,QA,BZ,vote
+Sapodilla Cayes,RO,BZ,vote
+Sapodilla Cayes,RU,BZ,vote
+Sapodilla Cayes,RW,BZ,vote
+Sapodilla Cayes,SA,BZ,vote
+Sapodilla Cayes,SC,BZ,vote
+Sapodilla Cayes,SD,BZ,vote
+Sapodilla Cayes,SE,BZ,vote
+Sapodilla Cayes,SG,BZ,vote
+Sapodilla Cayes,SL,BZ,vote
+Sapodilla Cayes,SN,BZ,vote
+Sapodilla Cayes,SO,BZ,vote
+Sapodilla Cayes,SR,BZ,vote
+Sapodilla Cayes,ST,BZ,vote
+Sapodilla Cayes,SY,BZ,vote
+Sapodilla Cayes,SZ,BZ,vote
+Sapodilla Cayes,TD,BZ,vote
+Sapodilla Cayes,TG,BZ,vote
+Sapodilla Cayes,TH,BZ,vote
+Sapodilla Cayes,TN,BZ,vote
+Sapodilla Cayes,TR,BZ,vote
+Sapodilla Cayes,TT,BZ,vote
+Sapodilla Cayes,TZ,BZ,vote
+Sapodilla Cayes,UA,BZ,vote
+Sapodilla Cayes,UG,BZ,vote
+Sapodilla Cayes,US,BZ,vote
+Sapodilla Cayes,VE,BZ,vote
+Sapodilla Cayes,VN,BZ,vote
+Sapodilla Cayes,WS,BZ,vote
+Sapodilla Cayes,YE,BZ,vote
+Sapodilla Cayes,ZM,BZ,vote
+Sapodilla Cayes,ZW,BZ,vote
+Scarborough Shoal,CN,CN,party
+Scarborough Shoal,PH,PH,party
+Scarborough Shoal,TW,TW,party
+Senkaku Islands,CN,CN,party
+Senkaku Islands,JP,JP,party
+Senkaku Islands,TW,TW,party
+Shaksgam Valley (Trans-Karakoram Tract),CN,CN,party
+Shaksgam Valley (Trans-Karakoram Tract),IN,IN,party
+Shaksgam Valley (Trans-Karakoram Tract),TW,TW,party
+Shebaa Farms,AD,SY,vote
+Shebaa Farms,AE,SY,vote
+Shebaa Farms,AG,SY,vote
+Shebaa Farms,AL,SY,vote
+Shebaa Farms,AM,SY,vote
+Shebaa Farms,AO,SY,vote
+Shebaa Farms,AT,SY,vote
+Shebaa Farms,AU,SY,vote
+Shebaa Farms,AZ,SY,vote
+Shebaa Farms,BA,SY,vote
+Shebaa Farms,BB,SY,vote
+Shebaa Farms,BD,SY,vote
+Shebaa Farms,BE,SY,vote
+Shebaa Farms,BF,SY,vote
+Shebaa Farms,BG,SY,vote
+Shebaa Farms,BH,SY,vote
+Shebaa Farms,BI,SY,vote
+Shebaa Farms,BJ,SY,vote
+Shebaa Farms,BN,SY,vote
+Shebaa Farms,BR,SY,vote
+Shebaa Farms,BS,SY,vote
+Shebaa Farms,BT,SY,vote
+Shebaa Farms,BW,SY,vote
+Shebaa Farms,BY,SY,vote
+Shebaa Farms,BZ,SY,vote
+Shebaa Farms,CA,SY,vote
+Shebaa Farms,CG,SY,vote
+Shebaa Farms,CH,SY,vote
+Shebaa Farms,CL,SY,vote
+Shebaa Farms,CN,SY,vote
+Shebaa Farms,CO,SY,vote
+Shebaa Farms,CU,SY,vote
+Shebaa Farms,CV,SY,vote
+Shebaa Farms,CY,SY,vote
+Shebaa Farms,CZ,SY,vote
+Shebaa Farms,DE,SY,vote
+Shebaa Farms,DJ,SY,vote
+Shebaa Farms,DK,SY,vote
+Shebaa Farms,DO,SY,vote
+Shebaa Farms,DZ,SY,vote
+Shebaa Farms,EE,SY,vote
+Shebaa Farms,EG,SY,vote
+Shebaa Farms,ER,SY,vote
+Shebaa Farms,ES,SY,vote
+Shebaa Farms,ET,SY,vote
+Shebaa Farms,FI,SY,vote
+Shebaa Farms,FR,SY,vote
+Shebaa Farms,GA,SY,vote
+Shebaa Farms,GB,SY,vote
+Shebaa Farms,GD,SY,vote
+Shebaa Farms,GH,SY,vote
+Shebaa Farms,GM,SY,vote
+Shebaa Farms,GN,SY,vote
+Shebaa Farms,GR,SY,vote
+Shebaa Farms,GT,SY,vote
+Shebaa Farms,GW,SY,vote
+Shebaa Farms,GY,SY,vote
+Shebaa Farms,HN,SY,vote
+Shebaa Farms,HR,SY,vote
+Shebaa Farms,HT,SY,vote
+Shebaa Farms,HU,SY,vote
+Shebaa Farms,ID,SY,vote
+Shebaa Farms,IE,SY,vote
+Shebaa Farms,IL,IL,party
+Shebaa Farms,IN,SY,vote
+Shebaa Farms,IQ,SY,vote
+Shebaa Farms,IR,SY,vote
+Shebaa Farms,IS,SY,vote
+Shebaa Farms,IT,SY,vote
+Shebaa Farms,JM,SY,vote
+Shebaa Farms,JO,SY,vote
+Shebaa Farms,JP,SY,vote
+Shebaa Farms,KE,SY,vote
+Shebaa Farms,KH,SY,vote
+Shebaa Farms,KM,SY,vote
+Shebaa Farms,KN,SY,vote
+Shebaa Farms,KP,SY,vote
+Shebaa Farms,KR,SY,vote
+Shebaa Farms,KW,SY,vote
+Shebaa Farms,KZ,SY,vote
+Shebaa Farms,LA,SY,vote
+Shebaa Farms,LB,LB,party
+Shebaa Farms,LC,SY,vote
+Shebaa Farms,LI,SY,vote
+Shebaa Farms,LK,SY,vote
+Shebaa Farms,LR,SY,vote
+Shebaa Farms,LS,SY,vote
+Shebaa Farms,LT,SY,vote
+Shebaa Farms,LU,SY,vote
+Shebaa Farms,LV,SY,vote
+Shebaa Farms,LY,SY,vote
+Shebaa Farms,MA,SY,vote
+Shebaa Farms,MC,SY,vote
+Shebaa Farms,MD,SY,vote
+Shebaa Farms,ME,SY,vote
+Shebaa Farms,MK,SY,vote
+Shebaa Farms,ML,SY,vote
+Shebaa Farms,MM,SY,vote
+Shebaa Farms,MN,SY,vote
+Shebaa Farms,MR,SY,vote
+Shebaa Farms,MT,SY,vote
+Shebaa Farms,MU,SY,vote
+Shebaa Farms,MV,SY,vote
+Shebaa Farms,MX,SY,vote
+Shebaa Farms,MY,SY,vote
+Shebaa Farms,MZ,SY,vote
+Shebaa Farms,NA,SY,vote
+Shebaa Farms,NE,SY,vote
+Shebaa Farms,NG,SY,vote
+Shebaa Farms,NI,SY,vote
+Shebaa Farms,NL,SY,vote
+Shebaa Farms,NO,SY,vote
+Shebaa Farms,NP,SY,vote
+Shebaa Farms,NZ,SY,vote
+Shebaa Farms,OM,SY,vote
+Shebaa Farms,PE,SY,vote
+Shebaa Farms,PH,SY,vote
+Shebaa Farms,PK,SY,vote
+Shebaa Farms,PL,SY,vote
+Shebaa Farms,PT,SY,vote
+Shebaa Farms,QA,SY,vote
+Shebaa Farms,RO,SY,vote
+Shebaa Farms,RS,SY,vote
+Shebaa Farms,RU,SY,vote
+Shebaa Farms,SA,SY,vote
+Shebaa Farms,SB,SY,vote
+Shebaa Farms,SC,SY,vote
+Shebaa Farms,SD,SY,vote
+Shebaa Farms,SE,SY,vote
+Shebaa Farms,SG,SY,vote
+Shebaa Farms,SI,SY,vote
+Shebaa Farms,SK,SY,vote
+Shebaa Farms,SL,SY,vote
+Shebaa Farms,SM,SY,vote
+Shebaa Farms,SN,SY,vote
+Shebaa Farms,SO,SY,vote
+Shebaa Farms,SR,SY,vote
+Shebaa Farms,SV,SY,vote
+Shebaa Farms,SY,SY,party
+Shebaa Farms,TD,SY,vote
+Shebaa Farms,TH,SY,vote
+Shebaa Farms,TJ,SY,vote
+Shebaa Farms,TL,SY,vote
+Shebaa Farms,TM,SY,vote
+Shebaa Farms,TN,SY,vote
+Shebaa Farms,TR,SY,vote
+Shebaa Farms,TT,SY,vote
+Shebaa Farms,TZ,SY,vote
+Shebaa Farms,UA,SY,vote
+Shebaa Farms,UG,SY,vote
+Shebaa Farms,UY,SY,vote
+Shebaa Farms,UZ,SY,vote
+Shebaa Farms,VN,SY,vote
+Shebaa Farms,VU,SY,vote
+Shebaa Farms,YE,SY,vote
+Shebaa Farms,ZA,SY,vote
+Shebaa Farms,ZW,SY,vote
+Somaliland,AD,SO,not recognised
+Somaliland,AE,SO,not recognised
+Somaliland,AF,SO,not recognised
+Somaliland,AG,SO,not recognised
+Somaliland,AL,SO,not recognised
+Somaliland,AM,SO,not recognised
+Somaliland,AO,SO,not recognised
+Somaliland,AR,SO,not recognised
+Somaliland,AT,SO,not recognised
+Somaliland,AU,SO,not recognised
+Somaliland,AZ,SO,not recognised
+Somaliland,BA,SO,not recognised
+Somaliland,BB,SO,not recognised
+Somaliland,BD,SO,not recognised
+Somaliland,BE,SO,not recognised
+Somaliland,BF,SO,not recognised
+Somaliland,BG,SO,not recognised
+Somaliland,BH,SO,not recognised
+Somaliland,BI,SO,not recognised
+Somaliland,BJ,SO,not recognised
+Somaliland,BN,SO,not recognised
+Somaliland,BO,SO,not recognised
+Somaliland,BR,SO,not recognised
+Somaliland,BS,SO,not recognised
+Somaliland,BT,SO,not recognised
+Somaliland,BW,SO,not recognised
+Somaliland,BY,SO,not recognised
+Somaliland,BZ,SO,not recognised
+Somaliland,CA,SO,not recognised
+Somaliland,CD,SO,not recognised
+Somaliland,CF,SO,not recognised
+Somaliland,CG,SO,not recognised
+Somaliland,CH,SO,not recognised
+Somaliland,CI,SO,not recognised
+Somaliland,CL,SO,not recognised
+Somaliland,CM,SO,not recognised
+Somaliland,CN,SO,not recognised
+Somaliland,CO,SO,not recognised
+Somaliland,CR,SO,not recognised
+Somaliland,CU,SO,not recognised
+Somaliland,CV,SO,not recognised
+Somaliland,CY,SO,not recognised
+Somaliland,CZ,SO,not recognised
+Somaliland,DE,SO,not recognised
+Somaliland,DJ,SO,not recognised
+Somaliland,DK,SO,not recognised
+Somaliland,DM,SO,not recognised
+Somaliland,DO,SO,not recognised
+Somaliland,DZ,SO,not recognised
+Somaliland,EC,SO,not recognised
+Somaliland,EE,SO,not recognised
+Somaliland,EG,SO,not recognised
+Somaliland,ER,SO,not recognised
+Somaliland,ES,SO,not recognised
+Somaliland,ET,SO,not recognised
+Somaliland,FI,SO,not recognised
+Somaliland,FJ,SO,not recognised
+Somaliland,FM,SO,not recognised
+Somaliland,FR,SO,not recognised
+Somaliland,GA,SO,not recognised
+Somaliland,GB,SO,not recognised
+Somaliland,GD,SO,not recognised
+Somaliland,GE,SO,not recognised
+Somaliland,GH,SO,not recognised
+Somaliland,GM,SO,not recognised
+Somaliland,GN,SO,not recognised
+Somaliland,GQ,SO,not recognised
+Somaliland,GR,SO,not recognised
+Somaliland,GT,SO,not recognised
+Somaliland,GW,SO,not recognised
+Somaliland,GY,SO,not recognised
+Somaliland,HN,SO,not recognised
+Somaliland,HR,SO,not recognised
+Somaliland,HT,SO,not recognised
+Somaliland,HU,SO,not recognised
+Somaliland,ID,SO,not recognised
+Somaliland,IE,SO,not recognised
+Somaliland,IL,Somaliland,recognises
+Somaliland,IN,SO,not recognised
+Somaliland,IQ,SO,not recognised
+Somaliland,IR,SO,not recognised
+Somaliland,IS,SO,not recognised
+Somaliland,IT,SO,not recognised
+Somaliland,JM,SO,not recognised
+Somaliland,JO,SO,not recognised
+Somaliland,JP,SO,not recognised
+Somaliland,KE,SO,not recognised
+Somaliland,KG,SO,not recognised
+Somaliland,KH,SO,not recognised
+Somaliland,KI,SO,not recognised
+Somaliland,KM,SO,not recognised
+Somaliland,KN,SO,not recognised
+Somaliland,KP,SO,not recognised
+Somaliland,KR,SO,not recognised
+Somaliland,KW,SO,not recognised
+Somaliland,KZ,SO,not recognised
+Somaliland,LA,SO,not recognised
+Somaliland,LB,SO,not recognised
+Somaliland,LC,SO,not recognised
+Somaliland,LI,SO,not recognised
+Somaliland,LK,SO,not recognised
+Somaliland,LR,SO,not recognised
+Somaliland,LS,SO,not recognised
+Somaliland,LT,SO,not recognised
+Somaliland,LU,SO,not recognised
+Somaliland,LV,SO,not recognised
+Somaliland,LY,SO,not recognised
+Somaliland,MA,SO,not recognised
+Somaliland,MC,SO,not recognised
+Somaliland,MD,SO,not recognised
+Somaliland,ME,SO,not recognised
+Somaliland,MG,SO,not recognised
+Somaliland,MH,SO,not recognised
+Somaliland,MK,SO,not recognised
+Somaliland,ML,SO,not recognised
+Somaliland,MM,SO,not recognised
+Somaliland,MN,SO,not recognised
+Somaliland,MR,SO,not recognised
+Somaliland,MT,SO,not recognised
+Somaliland,MU,SO,not recognised
+Somaliland,MV,SO,not recognised
+Somaliland,MW,SO,not recognised
+Somaliland,MX,SO,not recognised
+Somaliland,MY,SO,not recognised
+Somaliland,MZ,SO,not recognised
+Somaliland,NA,SO,not recognised
+Somaliland,NE,SO,not recognised
+Somaliland,NG,SO,not recognised
+Somaliland,NI,SO,not recognised
+Somaliland,NL,SO,not recognised
+Somaliland,NO,SO,not recognised
+Somaliland,NP,SO,not recognised
+Somaliland,NR,SO,not recognised
+Somaliland,NZ,SO,not recognised
+Somaliland,OM,SO,not recognised
+Somaliland,PA,SO,not recognised
+Somaliland,PE,SO,not recognised
+Somaliland,PG,SO,not recognised
+Somaliland,PH,SO,not recognised
+Somaliland,PK,SO,not recognised
+Somaliland,PL,SO,not recognised
+Somaliland,PT,SO,not recognised
+Somaliland,PW,SO,not recognised
+Somaliland,PY,SO,not recognised
+Somaliland,QA,SO,not recognised
+Somaliland,RO,SO,not recognised
+Somaliland,RS,SO,not recognised
+Somaliland,RU,SO,not recognised
+Somaliland,RW,SO,not recognised
+Somaliland,SA,SO,not recognised
+Somaliland,SB,SO,not recognised
+Somaliland,SC,SO,not recognised
+Somaliland,SD,SO,not recognised
+Somaliland,SE,SO,not recognised
+Somaliland,SG,SO,not recognised
+Somaliland,SI,SO,not recognised
+Somaliland,SK,SO,not recognised
+Somaliland,SL,SO,not recognised
+Somaliland,SM,SO,not recognised
+Somaliland,SN,SO,not recognised
+Somaliland,SO,SO,party
+Somaliland,SR,SO,not recognised
+Somaliland,SS,SO,not recognised
+Somaliland,ST,SO,not recognised
+Somaliland,SV,SO,not recognised
+Somaliland,SY,SO,not recognised
+Somaliland,SZ,SO,not recognised
+Somaliland,TD,SO,not recognised
+Somaliland,TG,SO,not recognised
+Somaliland,TH,SO,not recognised
+Somaliland,TJ,SO,not recognised
+Somaliland,TL,SO,not recognised
+Somaliland,TM,SO,not recognised
+Somaliland,TN,SO,not recognised
+Somaliland,TO,SO,not recognised
+Somaliland,TR,SO,not recognised
+Somaliland,TT,SO,not recognised
+Somaliland,TV,SO,not recognised
+Somaliland,TZ,SO,not recognised
+Somaliland,UA,SO,not recognised
+Somaliland,UG,SO,not recognised
+Somaliland,US,SO,not recognised
+Somaliland,UY,SO,not recognised
+Somaliland,UZ,SO,not recognised
+Somaliland,VC,SO,not recognised
+Somaliland,VE,SO,not recognised
+Somaliland,VN,SO,not recognised
+Somaliland,VU,SO,not recognised
+Somaliland,WS,SO,not recognised
+Somaliland,YE,SO,not recognised
+Somaliland,ZA,SO,not recognised
+Somaliland,ZM,SO,not recognised
+Somaliland,ZW,SO,not recognised
+South Ossetia,AD,GE,not recognised
+South Ossetia,AE,GE,not recognised
+South Ossetia,AF,GE,not recognised
+South Ossetia,AG,GE,not recognised
+South Ossetia,AL,GE,not recognised
+South Ossetia,AM,GE,not recognised
+South Ossetia,AO,GE,not recognised
+South Ossetia,AR,GE,not recognised
+South Ossetia,AT,GE,not recognised
+South Ossetia,AU,GE,not recognised
+South Ossetia,AZ,GE,not recognised
+South Ossetia,BA,GE,not recognised
+South Ossetia,BB,GE,not recognised
+South Ossetia,BD,GE,not recognised
+South Ossetia,BE,GE,not recognised
+South Ossetia,BF,GE,not recognised
+South Ossetia,BG,GE,not recognised
+South Ossetia,BH,GE,not recognised
+South Ossetia,BI,GE,not recognised
+South Ossetia,BJ,GE,not recognised
+South Ossetia,BN,GE,not recognised
+South Ossetia,BO,GE,not recognised
+South Ossetia,BR,GE,not recognised
+South Ossetia,BS,GE,not recognised
+South Ossetia,BT,GE,not recognised
+South Ossetia,BW,GE,not recognised
+South Ossetia,BY,GE,not recognised
+South Ossetia,BZ,GE,not recognised
+South Ossetia,CA,GE,not recognised
+South Ossetia,CD,GE,not recognised
+South Ossetia,CF,GE,not recognised
+South Ossetia,CG,GE,not recognised
+South Ossetia,CH,GE,not recognised
+South Ossetia,CI,GE,not recognised
+South Ossetia,CL,GE,not recognised
+South Ossetia,CM,GE,not recognised
+South Ossetia,CN,GE,not recognised
+South Ossetia,CO,GE,not recognised
+South Ossetia,CR,GE,not recognised
+South Ossetia,CU,GE,not recognised
+South Ossetia,CV,GE,not recognised
+South Ossetia,CY,GE,not recognised
+South Ossetia,CZ,GE,not recognised
+South Ossetia,DE,GE,not recognised
+South Ossetia,DJ,GE,not recognised
+South Ossetia,DK,GE,not recognised
+South Ossetia,DM,GE,not recognised
+South Ossetia,DO,GE,not recognised
+South Ossetia,DZ,GE,not recognised
+South Ossetia,EC,GE,not recognised
+South Ossetia,EE,GE,not recognised
+South Ossetia,EG,GE,not recognised
+South Ossetia,ER,GE,not recognised
+South Ossetia,ES,GE,not recognised
+South Ossetia,ET,GE,not recognised
+South Ossetia,FI,GE,not recognised
+South Ossetia,FJ,GE,not recognised
+South Ossetia,FM,GE,not recognised
+South Ossetia,FR,GE,not recognised
+South Ossetia,GA,GE,not recognised
+South Ossetia,GB,GE,not recognised
+South Ossetia,GD,GE,not recognised
+South Ossetia,GE,GE,party
+South Ossetia,GH,GE,not recognised
+South Ossetia,GM,GE,not recognised
+South Ossetia,GN,GE,not recognised
+South Ossetia,GQ,GE,not recognised
+South Ossetia,GR,GE,not recognised
+South Ossetia,GT,GE,not recognised
+South Ossetia,GW,GE,not recognised
+South Ossetia,GY,GE,not recognised
+South Ossetia,HN,GE,not recognised
+South Ossetia,HR,GE,not recognised
+South Ossetia,HT,GE,not recognised
+South Ossetia,HU,GE,not recognised
+South Ossetia,ID,GE,not recognised
+South Ossetia,IE,GE,not recognised
+South Ossetia,IL,GE,not recognised
+South Ossetia,IN,GE,not recognised
+South Ossetia,IQ,GE,not recognised
+South Ossetia,IR,GE,not recognised
+South Ossetia,IS,GE,not recognised
+South Ossetia,IT,GE,not recognised
+South Ossetia,JM,GE,not recognised
+South Ossetia,JO,GE,not recognised
+South Ossetia,JP,GE,not recognised
+South Ossetia,KE,GE,not recognised
+South Ossetia,KG,GE,not recognised
+South Ossetia,KH,GE,not recognised
+South Ossetia,KI,GE,not recognised
+South Ossetia,KM,GE,not recognised
+South Ossetia,KN,GE,not recognised
+South Ossetia,KP,GE,not recognised
+South Ossetia,KR,GE,not recognised
+South Ossetia,KW,GE,not recognised
+South Ossetia,KZ,GE,not recognised
+South Ossetia,LA,GE,not recognised
+South Ossetia,LB,GE,not recognised
+South Ossetia,LC,GE,not recognised
+South Ossetia,LI,GE,not recognised
+South Ossetia,LK,GE,not recognised
+South Ossetia,LR,GE,not recognised
+South Ossetia,LS,GE,not recognised
+South Ossetia,LT,GE,not recognised
+South Ossetia,LU,GE,not recognised
+South Ossetia,LV,GE,not recognised
+South Ossetia,LY,GE,not recognised
+South Ossetia,MA,GE,not recognised
+South Ossetia,MC,GE,not recognised
+South Ossetia,MD,GE,not recognised
+South Ossetia,ME,GE,not recognised
+South Ossetia,MG,GE,not recognised
+South Ossetia,MH,GE,not recognised
+South Ossetia,MK,GE,not recognised
+South Ossetia,ML,GE,not recognised
+South Ossetia,MM,GE,not recognised
+South Ossetia,MN,GE,not recognised
+South Ossetia,MR,GE,not recognised
+South Ossetia,MT,GE,not recognised
+South Ossetia,MU,GE,not recognised
+South Ossetia,MV,GE,not recognised
+South Ossetia,MW,GE,not recognised
+South Ossetia,MX,GE,not recognised
+South Ossetia,MY,GE,not recognised
+South Ossetia,MZ,GE,not recognised
+South Ossetia,NA,GE,not recognised
+South Ossetia,NE,GE,not recognised
+South Ossetia,NG,GE,not recognised
+South Ossetia,NI,South_Ossetia,recognises
+South Ossetia,NL,GE,not recognised
+South Ossetia,NO,GE,not recognised
+South Ossetia,NP,GE,not recognised
+South Ossetia,NR,GE,not recognised
+South Ossetia,NZ,GE,not recognised
+South Ossetia,OM,GE,not recognised
+South Ossetia,PA,GE,not recognised
+South Ossetia,PE,GE,not recognised
+South Ossetia,PG,GE,not recognised
+South Ossetia,PH,GE,not recognised
+South Ossetia,PK,GE,not recognised
+South Ossetia,PL,GE,not recognised
+South Ossetia,PT,GE,not recognised
+South Ossetia,PW,GE,not recognised
+South Ossetia,PY,GE,not recognised
+South Ossetia,QA,GE,not recognised
+South Ossetia,RO,GE,not recognised
+South Ossetia,RS,GE,not recognised
+South Ossetia,RU,South_Ossetia,recognises
+South Ossetia,RW,GE,not recognised
+South Ossetia,SA,GE,not recognised
+South Ossetia,SB,GE,not recognised
+South Ossetia,SC,GE,not recognised
+South Ossetia,SD,GE,not recognised
+South Ossetia,SE,GE,not recognised
+South Ossetia,SG,GE,not recognised
+South Ossetia,SI,GE,not recognised
+South Ossetia,SK,GE,not recognised
+South Ossetia,SL,GE,not recognised
+South Ossetia,SM,GE,not recognised
+South Ossetia,SN,GE,not recognised
+South Ossetia,SO,GE,not recognised
+South Ossetia,SR,GE,not recognised
+South Ossetia,SS,GE,not recognised
+South Ossetia,ST,GE,not recognised
+South Ossetia,SV,GE,not recognised
+South Ossetia,SY,South_Ossetia,recognises
+South Ossetia,SZ,GE,not recognised
+South Ossetia,TD,GE,not recognised
+South Ossetia,TG,GE,not recognised
+South Ossetia,TH,GE,not recognised
+South Ossetia,TJ,GE,not recognised
+South Ossetia,TL,GE,not recognised
+South Ossetia,TM,GE,not recognised
+South Ossetia,TN,GE,not recognised
+South Ossetia,TO,GE,not recognised
+South Ossetia,TR,GE,not recognised
+South Ossetia,TT,GE,not recognised
+South Ossetia,TV,GE,not recognised
+South Ossetia,TZ,GE,not recognised
+South Ossetia,UA,GE,not recognised
+South Ossetia,UG,GE,not recognised
+South Ossetia,US,GE,not recognised
+South Ossetia,UY,GE,not recognised
+South Ossetia,UZ,GE,not recognised
+South Ossetia,VC,GE,not recognised
+South Ossetia,VE,South_Ossetia,recognises
+South Ossetia,VN,GE,not recognised
+South Ossetia,VU,GE,not recognised
+South Ossetia,WS,GE,not recognised
+South Ossetia,YE,GE,not recognised
+South Ossetia,ZA,GE,not recognised
+South Ossetia,ZM,GE,not recognised
+South Ossetia,ZW,GE,not recognised
+Southern Kuril Islands,JP,JP,party
+Southern Kuril Islands,RU,RU,party
+Southern Patagonian Ice Field,AR,AR,party
+Southern Patagonian Ice Field,CL,CL,party
+Spratly Islands (held by China),CN,CN,party
+Spratly Islands (held by China),PH,PH,party
+Spratly Islands (held by China),TW,TW,party
+Spratly Islands (held by China),VN,VN,party
+Spratly Islands (held by Malaysia),CN,CN,party
+Spratly Islands (held by Malaysia),MY,MY,party
+Spratly Islands (held by Malaysia),TW,TW,party
+Spratly Islands (held by Malaysia),VN,VN,party
+Spratly Islands (held by Malaysia): inside the Kalayaan Island Group,CN,CN,party
+Spratly Islands (held by Malaysia): inside the Kalayaan Island Group,MY,MY,party
+Spratly Islands (held by Malaysia): inside the Kalayaan Island Group,PH,PH,party
+Spratly Islands (held by Malaysia): inside the Kalayaan Island Group,TW,TW,party
+Spratly Islands (held by Malaysia): inside the Kalayaan Island Group,VN,VN,party
+Spratly Islands (held by Taiwan): Itu Aba,BZ,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,CN,CN,party
+Spratly Islands (held by Taiwan): Itu Aba,GT,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,HT,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,KN,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,LC,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,MH,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,PH,PH,party
+Spratly Islands (held by Taiwan): Itu Aba,PW,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,PY,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,SZ,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,TV,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,TW,TW,party
+Spratly Islands (held by Taiwan): Itu Aba,VC,TW,recognises
+Spratly Islands (held by Taiwan): Itu Aba,VN,VN,party
+Spratly Islands (held by Vietnam),CN,CN,party
+Spratly Islands (held by Vietnam),TW,TW,party
+Spratly Islands (held by Vietnam),VN,VN,party
+Spratly Islands (held by Vietnam): Amboyna Cay and Barque Canada Reef,CN,CN,party
+Spratly Islands (held by Vietnam): Amboyna Cay and Barque Canada Reef,MY,MY,party
+Spratly Islands (held by Vietnam): Amboyna Cay and Barque Canada Reef,PH,PH,party
+Spratly Islands (held by Vietnam): Amboyna Cay and Barque Canada Reef,TW,TW,party
+Spratly Islands (held by Vietnam): Amboyna Cay and Barque Canada Reef,VN,VN,party
+Spratly Islands (held by Vietnam): inside the Kalayaan Island Group,CN,CN,party
+Spratly Islands (held by Vietnam): inside the Kalayaan Island Group,PH,PH,party
+Spratly Islands (held by Vietnam): inside the Kalayaan Island Group,TW,TW,party
+Spratly Islands (held by Vietnam): inside the Kalayaan Island Group,VN,VN,party
+Spratly Islands (held by the Philippines),CN,CN,party
+Spratly Islands (held by the Philippines),PH,PH,party
+Spratly Islands (held by the Philippines),TW,TW,party
+Spratly Islands (held by the Philippines),VN,VN,party
+Spratly Islands (held by the Philippines): Commodore Reef,CN,CN,party
+Spratly Islands (held by the Philippines): Commodore Reef,MY,MY,party
+Spratly Islands (held by the Philippines): Commodore Reef,PH,PH,party
+Spratly Islands (held by the Philippines): Commodore Reef,TW,TW,party
+Spratly Islands (held by the Philippines): Commodore Reef,VN,VN,party
+TW,AD,CN,statement
+TW,AE,CN,statement
+TW,AF,CN,statement
+TW,AG,CN,statement
+TW,AL,CN,statement
+TW,AM,CN,statement
+TW,AO,CN,statement
+TW,AZ,CN,statement
+TW,BA,CN,statement
+TW,BD,CN,statement
+TW,BF,CN,statement
+TW,BG,CN,statement
+TW,BH,CN,statement
+TW,BI,CN,statement
+TW,BJ,CN,statement
+TW,BN,CN,statement
+TW,BO,CN,statement
+TW,BR,CN,statement
+TW,BS,CN,statement
+TW,BW,CN,statement
+TW,BY,CN,statement
+TW,BZ,TW,recognises
+TW,CD,CN,statement
+TW,CF,CN,statement
+TW,CG,CN,statement
+TW,CI,CN,statement
+TW,CL,CN,statement
+TW,CM,CN,statement
+TW,CN,CN,party
+TW,CO,CN,statement
+TW,CR,CN,statement
+TW,CU,CN,statement
+TW,CV,CN,statement
+TW,CZ,CN,statement
+TW,DE,CN,statement
+TW,DJ,CN,statement
+TW,DM,CN,statement
+TW,DO,CN,statement
+TW,DZ,CN,statement
+TW,EC,CN,statement
+TW,EE,CN,statement
+TW,EG,CN,statement
+TW,ER,CN,statement
+TW,ET,CN,statement
+TW,FJ,CN,statement
+TW,FM,CN,statement
+TW,FR,CN,statement
+TW,GA,CN,statement
+TW,GD,CN,statement
+TW,GE,CN,statement
+TW,GH,CN,statement
+TW,GM,CN,statement
+TW,GN,CN,statement
+TW,GQ,CN,statement
+TW,GT,TW,recognises
+TW,GW,CN,statement
+TW,HN,CN,statement
+TW,HR,CN,statement
+TW,HT,TW,recognises
+TW,HU,CN,statement
+TW,ID,CN,statement
+TW,IL,CN,statement
+TW,IQ,CN,statement
+TW,IR,CN,statement
+TW,JO,CN,statement
+TW,KE,CN,statement
+TW,KG,CN,statement
+TW,KH,CN,statement
+TW,KI,CN,statement
+TW,KM,CN,statement
+TW,KN,TW,recognises
+TW,KP,CN,statement
+TW,KW,CN,statement
+TW,KZ,CN,statement
+TW,LA,CN,statement
+TW,LC,TW,recognises
+TW,LK,CN,statement
+TW,LR,CN,statement
+TW,LS,CN,statement
+TW,LT,CN,statement
+TW,LV,CN,statement
+TW,LY,CN,statement
+TW,MA,CN,statement
+TW,MD,CN,statement
+TW,ME,CN,statement
+TW,MG,CN,statement
+TW,MH,TW,recognises
+TW,MK,CN,statement
+TW,ML,CN,statement
+TW,MM,CN,statement
+TW,MN,CN,statement
+TW,MR,CN,statement
+TW,MU,CN,statement
+TW,MV,CN,statement
+TW,MW,CN,statement
+TW,MX,CN,statement
+TW,MY,CN,statement
+TW,MZ,CN,statement
+TW,NA,CN,statement
+TW,NE,CN,statement
+TW,NG,CN,statement
+TW,NI,CN,statement
+TW,NP,CN,statement
+TW,NR,CN,statement
+TW,OM,CN,statement
+TW,PA,CN,statement
+TW,PE,CN,statement
+TW,PG,CN,statement
+TW,PK,CN,statement
+TW,PL,CN,statement
+TW,PT,CN,statement
+TW,PW,TW,recognises
+TW,PY,TW,recognises
+TW,RO,CN,statement
+TW,RS,CN,statement
+TW,RU,CN,statement
+TW,RW,CN,statement
+TW,SA,CN,statement
+TW,SB,CN,statement
+TW,SC,CN,statement
+TW,SD,CN,statement
+TW,SG,CN,statement
+TW,SI,CN,statement
+TW,SK,CN,statement
+TW,SL,CN,statement
+TW,SN,CN,statement
+TW,SO,CN,statement
+TW,SR,CN,statement
+TW,SS,CN,statement
+TW,ST,CN,statement
+TW,SV,CN,statement
+TW,SY,CN,statement
+TW,SZ,TW,recognises
+TW,TD,CN,statement
+TW,TG,CN,statement
+TW,TH,CN,statement
+TW,TJ,CN,statement
+TW,TL,CN,statement
+TW,TM,CN,statement
+TW,TN,CN,statement
+TW,TO,CN,statement
+TW,TV,TW,recognises
+TW,TW,TW,party
+TW,TZ,CN,statement
+TW,UA,CN,statement
+TW,UG,CN,statement
+TW,UY,CN,statement
+TW,UZ,CN,statement
+TW,VC,TW,recognises
+TW,VE,CN,statement
+TW,VN,CN,statement
+TW,VU,CN,statement
+TW,WS,CN,statement
+TW,YE,CN,statement
+TW,ZA,CN,statement
+TW,ZM,CN,statement
+TW,ZW,CN,statement
+Ta Krabey (Ta Khwai),KH,KH,party
+Ta Krabey (Ta Khwai),TH,TH,party
+Ta Muen Thom,KH,KH,party
+Ta Muen Thom,TH,TH,party
+Tigri Area (New River Triangle),GY,GY,party
+Tigri Area (New River Triangle),SR,SR,party
+Transnistria,AD,MD,not recognised
+Transnistria,AE,MD,not recognised
+Transnistria,AF,MD,not recognised
+Transnistria,AG,MD,not recognised
+Transnistria,AL,MD,not recognised
+Transnistria,AM,MD,not recognised
+Transnistria,AO,MD,not recognised
+Transnistria,AR,MD,not recognised
+Transnistria,AT,MD,not recognised
+Transnistria,AU,MD,not recognised
+Transnistria,AZ,MD,not recognised
+Transnistria,BA,MD,not recognised
+Transnistria,BB,MD,not recognised
+Transnistria,BD,MD,not recognised
+Transnistria,BE,MD,not recognised
+Transnistria,BF,MD,not recognised
+Transnistria,BG,MD,not recognised
+Transnistria,BH,MD,not recognised
+Transnistria,BI,MD,not recognised
+Transnistria,BJ,MD,not recognised
+Transnistria,BN,MD,not recognised
+Transnistria,BO,MD,not recognised
+Transnistria,BR,MD,not recognised
+Transnistria,BS,MD,not recognised
+Transnistria,BT,MD,not recognised
+Transnistria,BW,MD,not recognised
+Transnistria,BY,MD,not recognised
+Transnistria,BZ,MD,not recognised
+Transnistria,CA,MD,not recognised
+Transnistria,CD,MD,not recognised
+Transnistria,CF,MD,not recognised
+Transnistria,CG,MD,not recognised
+Transnistria,CH,MD,not recognised
+Transnistria,CI,MD,not recognised
+Transnistria,CL,MD,not recognised
+Transnistria,CM,MD,not recognised
+Transnistria,CN,MD,not recognised
+Transnistria,CO,MD,not recognised
+Transnistria,CR,MD,not recognised
+Transnistria,CU,MD,not recognised
+Transnistria,CV,MD,not recognised
+Transnistria,CY,MD,not recognised
+Transnistria,CZ,MD,not recognised
+Transnistria,DE,MD,not recognised
+Transnistria,DJ,MD,not recognised
+Transnistria,DK,MD,not recognised
+Transnistria,DM,MD,not recognised
+Transnistria,DO,MD,not recognised
+Transnistria,DZ,MD,not recognised
+Transnistria,EC,MD,not recognised
+Transnistria,EE,MD,not recognised
+Transnistria,EG,MD,not recognised
+Transnistria,ER,MD,not recognised
+Transnistria,ES,MD,not recognised
+Transnistria,ET,MD,not recognised
+Transnistria,FI,MD,not recognised
+Transnistria,FJ,MD,not recognised
+Transnistria,FM,MD,not recognised
+Transnistria,FR,MD,not recognised
+Transnistria,GA,MD,not recognised
+Transnistria,GB,MD,not recognised
+Transnistria,GD,MD,not recognised
+Transnistria,GE,MD,not recognised
+Transnistria,GH,MD,not recognised
+Transnistria,GM,MD,not recognised
+Transnistria,GN,MD,not recognised
+Transnistria,GQ,MD,not recognised
+Transnistria,GR,MD,not recognised
+Transnistria,GT,MD,not recognised
+Transnistria,GW,MD,not recognised
+Transnistria,GY,MD,not recognised
+Transnistria,HN,MD,not recognised
+Transnistria,HR,MD,not recognised
+Transnistria,HT,MD,not recognised
+Transnistria,HU,MD,not recognised
+Transnistria,ID,MD,not recognised
+Transnistria,IE,MD,not recognised
+Transnistria,IL,MD,not recognised
+Transnistria,IN,MD,not recognised
+Transnistria,IQ,MD,not recognised
+Transnistria,IR,MD,not recognised
+Transnistria,IS,MD,not recognised
+Transnistria,IT,MD,not recognised
+Transnistria,JM,MD,not recognised
+Transnistria,JO,MD,not recognised
+Transnistria,JP,MD,not recognised
+Transnistria,KE,MD,not recognised
+Transnistria,KG,MD,not recognised
+Transnistria,KH,MD,not recognised
+Transnistria,KI,MD,not recognised
+Transnistria,KM,MD,not recognised
+Transnistria,KN,MD,not recognised
+Transnistria,KP,MD,not recognised
+Transnistria,KR,MD,not recognised
+Transnistria,KW,MD,not recognised
+Transnistria,KZ,MD,not recognised
+Transnistria,LA,MD,not recognised
+Transnistria,LB,MD,not recognised
+Transnistria,LC,MD,not recognised
+Transnistria,LI,MD,not recognised
+Transnistria,LK,MD,not recognised
+Transnistria,LR,MD,not recognised
+Transnistria,LS,MD,not recognised
+Transnistria,LT,MD,not recognised
+Transnistria,LU,MD,not recognised
+Transnistria,LV,MD,not recognised
+Transnistria,LY,MD,not recognised
+Transnistria,MA,MD,not recognised
+Transnistria,MC,MD,not recognised
+Transnistria,MD,MD,party
+Transnistria,ME,MD,not recognised
+Transnistria,MG,MD,not recognised
+Transnistria,MH,MD,not recognised
+Transnistria,MK,MD,not recognised
+Transnistria,ML,MD,not recognised
+Transnistria,MM,MD,not recognised
+Transnistria,MN,MD,not recognised
+Transnistria,MR,MD,not recognised
+Transnistria,MT,MD,not recognised
+Transnistria,MU,MD,not recognised
+Transnistria,MV,MD,not recognised
+Transnistria,MW,MD,not recognised
+Transnistria,MX,MD,not recognised
+Transnistria,MY,MD,not recognised
+Transnistria,MZ,MD,not recognised
+Transnistria,NA,MD,not recognised
+Transnistria,NE,MD,not recognised
+Transnistria,NG,MD,not recognised
+Transnistria,NI,MD,not recognised
+Transnistria,NL,MD,not recognised
+Transnistria,NO,MD,not recognised
+Transnistria,NP,MD,not recognised
+Transnistria,NR,MD,not recognised
+Transnistria,NZ,MD,not recognised
+Transnistria,OM,MD,not recognised
+Transnistria,PA,MD,not recognised
+Transnistria,PE,MD,not recognised
+Transnistria,PG,MD,not recognised
+Transnistria,PH,MD,not recognised
+Transnistria,PK,MD,not recognised
+Transnistria,PL,MD,not recognised
+Transnistria,PT,MD,not recognised
+Transnistria,PW,MD,not recognised
+Transnistria,PY,MD,not recognised
+Transnistria,QA,MD,not recognised
+Transnistria,RO,MD,not recognised
+Transnistria,RS,MD,not recognised
+Transnistria,RU,MD,not recognised
+Transnistria,RW,MD,not recognised
+Transnistria,SA,MD,not recognised
+Transnistria,SB,MD,not recognised
+Transnistria,SC,MD,not recognised
+Transnistria,SD,MD,not recognised
+Transnistria,SE,MD,not recognised
+Transnistria,SG,MD,not recognised
+Transnistria,SI,MD,not recognised
+Transnistria,SK,MD,not recognised
+Transnistria,SL,MD,not recognised
+Transnistria,SM,MD,not recognised
+Transnistria,SN,MD,not recognised
+Transnistria,SO,MD,not recognised
+Transnistria,SR,MD,not recognised
+Transnistria,SS,MD,not recognised
+Transnistria,ST,MD,not recognised
+Transnistria,SV,MD,not recognised
+Transnistria,SY,MD,not recognised
+Transnistria,SZ,MD,not recognised
+Transnistria,TD,MD,not recognised
+Transnistria,TG,MD,not recognised
+Transnistria,TH,MD,not recognised
+Transnistria,TJ,MD,not recognised
+Transnistria,TL,MD,not recognised
+Transnistria,TM,MD,not recognised
+Transnistria,TN,MD,not recognised
+Transnistria,TO,MD,not recognised
+Transnistria,TR,MD,not recognised
+Transnistria,TT,MD,not recognised
+Transnistria,TV,MD,not recognised
+Transnistria,TZ,MD,not recognised
+Transnistria,UA,MD,not recognised
+Transnistria,UG,MD,not recognised
+Transnistria,US,MD,not recognised
+Transnistria,UY,MD,not recognised
+Transnistria,UZ,MD,not recognised
+Transnistria,VC,MD,not recognised
+Transnistria,VE,MD,not recognised
+Transnistria,VN,MD,not recognised
+Transnistria,VU,MD,not recognised
+Transnistria,WS,MD,not recognised
+Transnistria,YE,MD,not recognised
+Transnistria,ZA,MD,not recognised
+Transnistria,ZM,MD,not recognised
+Transnistria,ZW,MD,not recognised
+Tromelin Island,FR,FR,party
+Tromelin Island,MG,MG,party
+Tromelin Island,MU,MU,party
+United Nations Buffer Zone in Cyprus,AF,CY,vote
+United Nations Buffer Zone in Cyprus,AO,CY,vote
+United Nations Buffer Zone in Cyprus,AR,CY,vote
+United Nations Buffer Zone in Cyprus,AT,CY,vote
+United Nations Buffer Zone in Cyprus,AU,CY,vote
+United Nations Buffer Zone in Cyprus,BB,CY,vote
+United Nations Buffer Zone in Cyprus,BF,CY,vote
+United Nations Buffer Zone in Cyprus,BG,CY,vote
+United Nations Buffer Zone in Cyprus,BI,CY,vote
+United Nations Buffer Zone in Cyprus,BJ,CY,vote
+United Nations Buffer Zone in Cyprus,BO,CY,vote
+United Nations Buffer Zone in Cyprus,BR,CY,vote
+United Nations Buffer Zone in Cyprus,BS,CY,vote
+United Nations Buffer Zone in Cyprus,BT,CY,vote
+United Nations Buffer Zone in Cyprus,BW,CY,vote
+United Nations Buffer Zone in Cyprus,BY,CY,vote
+United Nations Buffer Zone in Cyprus,CG,CY,vote
+United Nations Buffer Zone in Cyprus,CI,CY,vote
+United Nations Buffer Zone in Cyprus,CM,CY,vote
+United Nations Buffer Zone in Cyprus,CN,CY,vote
+United Nations Buffer Zone in Cyprus,CO,CY,vote
+United Nations Buffer Zone in Cyprus,CR,CY,vote
+United Nations Buffer Zone in Cyprus,CU,CY,vote
+United Nations Buffer Zone in Cyprus,CV,CY,vote
+United Nations Buffer Zone in Cyprus,CY,CY,party
+United Nations Buffer Zone in Cyprus,DM,CY,vote
+United Nations Buffer Zone in Cyprus,DO,CY,vote
+United Nations Buffer Zone in Cyprus,DZ,CY,vote
+United Nations Buffer Zone in Cyprus,EC,CY,vote
+United Nations Buffer Zone in Cyprus,EG,CY,vote
+United Nations Buffer Zone in Cyprus,ES,CY,vote
+United Nations Buffer Zone in Cyprus,ET,CY,vote
+United Nations Buffer Zone in Cyprus,FI,CY,vote
+United Nations Buffer Zone in Cyprus,FJ,CY,vote
+United Nations Buffer Zone in Cyprus,FR,CY,vote
+United Nations Buffer Zone in Cyprus,GH,CY,vote
+United Nations Buffer Zone in Cyprus,GM,CY,vote
+United Nations Buffer Zone in Cyprus,GN,CY,vote
+United Nations Buffer Zone in Cyprus,GR,CY,vote
+United Nations Buffer Zone in Cyprus,GY,CY,vote
+United Nations Buffer Zone in Cyprus,HT,CY,vote
+United Nations Buffer Zone in Cyprus,HU,CY,vote
+United Nations Buffer Zone in Cyprus,IE,CY,vote
+United Nations Buffer Zone in Cyprus,IN,CY,vote
+United Nations Buffer Zone in Cyprus,JM,CY,vote
+United Nations Buffer Zone in Cyprus,KE,CY,vote
+United Nations Buffer Zone in Cyprus,LA,CY,vote
+United Nations Buffer Zone in Cyprus,LB,CY,vote
+United Nations Buffer Zone in Cyprus,LC,CY,vote
+United Nations Buffer Zone in Cyprus,LK,CY,vote
+United Nations Buffer Zone in Cyprus,LR,CY,vote
+United Nations Buffer Zone in Cyprus,LS,CY,vote
+United Nations Buffer Zone in Cyprus,LY,CY,vote
+United Nations Buffer Zone in Cyprus,MG,CY,vote
+United Nations Buffer Zone in Cyprus,ML,CY,vote
+United Nations Buffer Zone in Cyprus,MM,CY,vote
+United Nations Buffer Zone in Cyprus,MN,CY,vote
+United Nations Buffer Zone in Cyprus,MT,CY,vote
+United Nations Buffer Zone in Cyprus,MU,CY,vote
+United Nations Buffer Zone in Cyprus,MW,CY,vote
+United Nations Buffer Zone in Cyprus,MX,CY,vote
+United Nations Buffer Zone in Cyprus,MZ,CY,vote
+United Nations Buffer Zone in Cyprus,NE,CY,vote
+United Nations Buffer Zone in Cyprus,NG,CY,vote
+United Nations Buffer Zone in Cyprus,NI,CY,vote
+United Nations Buffer Zone in Cyprus,NP,CY,vote
+United Nations Buffer Zone in Cyprus,NZ,CY,vote
+United Nations Buffer Zone in Cyprus,PA,CY,vote
+United Nations Buffer Zone in Cyprus,PE,CY,vote
+United Nations Buffer Zone in Cyprus,PG,CY,vote
+United Nations Buffer Zone in Cyprus,PH,CY,vote
+United Nations Buffer Zone in Cyprus,PL,CY,vote
+United Nations Buffer Zone in Cyprus,PT,CY,vote
+United Nations Buffer Zone in Cyprus,PY,CY,vote
+United Nations Buffer Zone in Cyprus,RO,CY,vote
+United Nations Buffer Zone in Cyprus,RU,CY,vote
+United Nations Buffer Zone in Cyprus,RW,CY,vote
+United Nations Buffer Zone in Cyprus,SC,CY,vote
+United Nations Buffer Zone in Cyprus,SD,CY,vote
+United Nations Buffer Zone in Cyprus,SE,CY,vote
+United Nations Buffer Zone in Cyprus,SL,CY,vote
+United Nations Buffer Zone in Cyprus,SN,CY,vote
+United Nations Buffer Zone in Cyprus,SR,CY,vote
+United Nations Buffer Zone in Cyprus,ST,CY,vote
+United Nations Buffer Zone in Cyprus,SY,CY,vote
+United Nations Buffer Zone in Cyprus,SZ,CY,vote
+United Nations Buffer Zone in Cyprus,TG,CY,vote
+United Nations Buffer Zone in Cyprus,TH,CY,vote
+United Nations Buffer Zone in Cyprus,TT,CY,vote
+United Nations Buffer Zone in Cyprus,UA,CY,vote
+United Nations Buffer Zone in Cyprus,UG,CY,vote
+United Nations Buffer Zone in Cyprus,UY,CY,vote
+United Nations Buffer Zone in Cyprus,VC,CY,vote
+United Nations Buffer Zone in Cyprus,VE,CY,vote
+United Nations Buffer Zone in Cyprus,VN,CY,vote
+United Nations Buffer Zone in Cyprus,VU,CY,vote
+United Nations Buffer Zone in Cyprus,WS,CY,vote
+United Nations Buffer Zone in Cyprus,ZM,CY,vote
+United Nations Buffer Zone in Cyprus,ZW,CY,vote
+West Bank without East Jerusalem,AD,PS,vote
+West Bank without East Jerusalem,AE,PS,vote
+West Bank without East Jerusalem,AG,PS,vote
+West Bank without East Jerusalem,AL,PS,vote
+West Bank without East Jerusalem,AM,PS,vote
+West Bank without East Jerusalem,AO,PS,vote
+West Bank without East Jerusalem,AT,PS,vote
+West Bank without East Jerusalem,AU,PS,vote
+West Bank without East Jerusalem,AZ,PS,vote
+West Bank without East Jerusalem,BA,PS,vote
+West Bank without East Jerusalem,BB,PS,vote
+West Bank without East Jerusalem,BD,PS,vote
+West Bank without East Jerusalem,BE,PS,vote
+West Bank without East Jerusalem,BF,PS,vote
+West Bank without East Jerusalem,BG,PS,vote
+West Bank without East Jerusalem,BH,PS,vote
+West Bank without East Jerusalem,BI,PS,vote
+West Bank without East Jerusalem,BJ,PS,vote
+West Bank without East Jerusalem,BN,PS,vote
+West Bank without East Jerusalem,BR,PS,vote
+West Bank without East Jerusalem,BS,PS,vote
+West Bank without East Jerusalem,BT,PS,vote
+West Bank without East Jerusalem,BW,PS,vote
+West Bank without East Jerusalem,BY,PS,vote
+West Bank without East Jerusalem,BZ,PS,vote
+West Bank without East Jerusalem,CA,PS,vote
+West Bank without East Jerusalem,CG,PS,vote
+West Bank without East Jerusalem,CH,PS,vote
+West Bank without East Jerusalem,CL,PS,vote
+West Bank without East Jerusalem,CN,PS,vote
+West Bank without East Jerusalem,CO,PS,vote
+West Bank without East Jerusalem,CU,PS,vote
+West Bank without East Jerusalem,CV,PS,vote
+West Bank without East Jerusalem,CY,PS,vote
+West Bank without East Jerusalem,CZ,PS,vote
+West Bank without East Jerusalem,DE,PS,vote
+West Bank without East Jerusalem,DJ,PS,vote
+West Bank without East Jerusalem,DK,PS,vote
+West Bank without East Jerusalem,DO,PS,vote
+West Bank without East Jerusalem,DZ,PS,vote
+West Bank without East Jerusalem,EE,PS,vote
+West Bank without East Jerusalem,EG,PS,vote
+West Bank without East Jerusalem,ER,PS,vote
+West Bank without East Jerusalem,ES,PS,vote
+West Bank without East Jerusalem,ET,PS,vote
+West Bank without East Jerusalem,FI,PS,vote
+West Bank without East Jerusalem,FR,PS,vote
+West Bank without East Jerusalem,GA,PS,vote
+West Bank without East Jerusalem,GB,PS,vote
+West Bank without East Jerusalem,GD,PS,vote
+West Bank without East Jerusalem,GH,PS,vote
+West Bank without East Jerusalem,GM,PS,vote
+West Bank without East Jerusalem,GN,PS,vote
+West Bank without East Jerusalem,GR,PS,vote
+West Bank without East Jerusalem,GT,PS,vote
+West Bank without East Jerusalem,GW,PS,vote
+West Bank without East Jerusalem,GY,PS,vote
+West Bank without East Jerusalem,HN,PS,vote
+West Bank without East Jerusalem,HR,PS,vote
+West Bank without East Jerusalem,HT,PS,vote
+West Bank without East Jerusalem,HU,PS,vote
+West Bank without East Jerusalem,ID,PS,vote
+West Bank without East Jerusalem,IE,PS,vote
+West Bank without East Jerusalem,IL,IL,party
+West Bank without East Jerusalem,IN,PS,vote
+West Bank without East Jerusalem,IQ,PS,vote
+West Bank without East Jerusalem,IR,PS,vote
+West Bank without East Jerusalem,IS,PS,vote
+West Bank without East Jerusalem,IT,PS,vote
+West Bank without East Jerusalem,JM,PS,vote
+West Bank without East Jerusalem,JO,PS,vote
+West Bank without East Jerusalem,JP,PS,vote
+West Bank without East Jerusalem,KE,PS,vote
+West Bank without East Jerusalem,KH,PS,vote
+West Bank without East Jerusalem,KM,PS,vote
+West Bank without East Jerusalem,KN,PS,vote
+West Bank without East Jerusalem,KP,PS,vote
+West Bank without East Jerusalem,KR,PS,vote
+West Bank without East Jerusalem,KW,PS,vote
+West Bank without East Jerusalem,KZ,PS,vote
+West Bank without East Jerusalem,LA,PS,vote
+West Bank without East Jerusalem,LB,PS,vote
+West Bank without East Jerusalem,LC,PS,vote
+West Bank without East Jerusalem,LI,PS,vote
+West Bank without East Jerusalem,LK,PS,vote
+West Bank without East Jerusalem,LR,PS,vote
+West Bank without East Jerusalem,LS,PS,vote
+West Bank without East Jerusalem,LT,PS,vote
+West Bank without East Jerusalem,LU,PS,vote
+West Bank without East Jerusalem,LV,PS,vote
+West Bank without East Jerusalem,LY,PS,vote
+West Bank without East Jerusalem,MA,PS,vote
+West Bank without East Jerusalem,MC,PS,vote
+West Bank without East Jerusalem,MD,PS,vote
+West Bank without East Jerusalem,ME,PS,vote
+West Bank without East Jerusalem,MK,PS,vote
+West Bank without East Jerusalem,ML,PS,vote
+West Bank without East Jerusalem,MM,PS,vote
+West Bank without East Jerusalem,MN,PS,vote
+West Bank without East Jerusalem,MR,PS,vote
+West Bank without East Jerusalem,MT,PS,vote
+West Bank without East Jerusalem,MU,PS,vote
+West Bank without East Jerusalem,MV,PS,vote
+West Bank without East Jerusalem,MX,PS,vote
+West Bank without East Jerusalem,MY,PS,vote
+West Bank without East Jerusalem,MZ,PS,vote
+West Bank without East Jerusalem,NA,PS,vote
+West Bank without East Jerusalem,NE,PS,vote
+West Bank without East Jerusalem,NG,PS,vote
+West Bank without East Jerusalem,NI,PS,vote
+West Bank without East Jerusalem,NL,PS,vote
+West Bank without East Jerusalem,NO,PS,vote
+West Bank without East Jerusalem,NP,PS,vote
+West Bank without East Jerusalem,NZ,PS,vote
+West Bank without East Jerusalem,OM,PS,vote
+West Bank without East Jerusalem,PE,PS,vote
+West Bank without East Jerusalem,PH,PS,vote
+West Bank without East Jerusalem,PK,PS,vote
+West Bank without East Jerusalem,PL,PS,vote
+West Bank without East Jerusalem,PS,PS,party
+West Bank without East Jerusalem,PT,PS,vote
+West Bank without East Jerusalem,QA,PS,vote
+West Bank without East Jerusalem,RO,PS,vote
+West Bank without East Jerusalem,RS,PS,vote
+West Bank without East Jerusalem,RU,PS,vote
+West Bank without East Jerusalem,SA,PS,vote
+West Bank without East Jerusalem,SB,PS,vote
+West Bank without East Jerusalem,SC,PS,vote
+West Bank without East Jerusalem,SD,PS,vote
+West Bank without East Jerusalem,SE,PS,vote
+West Bank without East Jerusalem,SG,PS,vote
+West Bank without East Jerusalem,SI,PS,vote
+West Bank without East Jerusalem,SK,PS,vote
+West Bank without East Jerusalem,SL,PS,vote
+West Bank without East Jerusalem,SM,PS,vote
+West Bank without East Jerusalem,SN,PS,vote
+West Bank without East Jerusalem,SO,PS,vote
+West Bank without East Jerusalem,SR,PS,vote
+West Bank without East Jerusalem,SV,PS,vote
+West Bank without East Jerusalem,SY,PS,vote
+West Bank without East Jerusalem,TD,PS,vote
+West Bank without East Jerusalem,TH,PS,vote
+West Bank without East Jerusalem,TJ,PS,vote
+West Bank without East Jerusalem,TL,PS,vote
+West Bank without East Jerusalem,TM,PS,vote
+West Bank without East Jerusalem,TN,PS,vote
+West Bank without East Jerusalem,TR,PS,vote
+West Bank without East Jerusalem,TT,PS,vote
+West Bank without East Jerusalem,TZ,PS,vote
+West Bank without East Jerusalem,UA,PS,vote
+West Bank without East Jerusalem,UG,PS,vote
+West Bank without East Jerusalem,UY,PS,vote
+West Bank without East Jerusalem,UZ,PS,vote
+West Bank without East Jerusalem,VN,PS,vote
+West Bank without East Jerusalem,VU,PS,vote
+West Bank without East Jerusalem,YE,PS,vote
+West Bank without East Jerusalem,ZA,PS,vote
+West Bank without East Jerusalem,ZW,PS,vote
+Western Sahara (held by Morocco),EH,EH,party
+Western Sahara (held by Morocco),MA,MA,party
+Western Sahara (held by the Polisario Front),AO,EH,recognises
+Western Sahara (held by the Polisario Front),BW,EH,recognises
+Western Sahara (held by the Polisario Front),BZ,EH,recognises
+Western Sahara (held by the Polisario Front),CU,EH,recognises
+Western Sahara (held by the Polisario Front),DZ,EH,recognises
+Western Sahara (held by the Polisario Front),EH,EH,party
+Western Sahara (held by the Polisario Front),ET,EH,recognises
+Western Sahara (held by the Polisario Front),GH,EH,recognises
+Western Sahara (held by the Polisario Front),IR,EH,recognises
+Western Sahara (held by the Polisario Front),KE,EH,recognises
+Western Sahara (held by the Polisario Front),KP,EH,recognises
+Western Sahara (held by the Polisario Front),LA,EH,recognises
+Western Sahara (held by the Polisario Front),LS,EH,recognises
+Western Sahara (held by the Polisario Front),LY,EH,recognises
+Western Sahara (held by the Polisario Front),MA,MA,party
+Western Sahara (held by the Polisario Front),MR,EH,recognises
+Western Sahara (held by the Polisario Front),MU,EH,recognises
+Western Sahara (held by the Polisario Front),MX,EH,recognises
+Western Sahara (held by the Polisario Front),MZ,EH,recognises
+Western Sahara (held by the Polisario Front),NA,EH,recognises
+Western Sahara (held by the Polisario Front),NG,EH,recognises
+Western Sahara (held by the Polisario Front),NI,EH,recognises
+Western Sahara (held by the Polisario Front),RW,EH,recognises
+Western Sahara (held by the Polisario Front),SS,EH,recognises
+Western Sahara (held by the Polisario Front),TL,EH,recognises
+Western Sahara (held by the Polisario Front),TT,EH,recognises
+Western Sahara (held by the Polisario Front),TZ,EH,recognises
+Western Sahara (held by the Polisario Front),UG,EH,recognises
+Western Sahara (held by the Polisario Front),UY,EH,recognises
+Western Sahara (held by the Polisario Front),VE,EH,recognises
+Western Sahara (held by the Polisario Front),VN,EH,recognises
+Western Sahara (held by the Polisario Front),VU,EH,recognises
+Western Sahara (held by the Polisario Front),ZA,EH,recognises
+Western Sahara (held by the Polisario Front),ZW,EH,recognises
+YT,AE,KM,vote
+YT,AR,KM,vote
+YT,AU,KM,vote
+YT,AZ,KM,vote
+YT,BB,KM,vote
+YT,BF,KM,vote
+YT,BH,KM,vote
+YT,BI,KM,vote
+YT,BJ,KM,vote
+YT,BN,KM,vote
+YT,BO,KM,vote
+YT,BR,KM,vote
+YT,BS,KM,vote
+YT,BW,KM,vote
+YT,CF,KM,vote
+YT,CG,KM,vote
+YT,CI,KM,vote
+YT,CM,KM,vote
+YT,CN,KM,vote
+YT,CO,KM,vote
+YT,CR,KM,vote
+YT,CU,KM,vote
+YT,CV,KM,vote
+YT,DZ,KM,vote
+YT,EC,KM,vote
+YT,EG,KM,vote
+YT,ET,KM,vote
+YT,FI,KM,vote
+YT,FR,FR,party
+YT,GA,KM,vote
+YT,GD,KM,vote
+YT,GH,KM,vote
+YT,GM,KM,vote
+YT,GN,KM,vote
+YT,GT,KM,vote
+YT,HN,KM,vote
+YT,ID,KM,vote
+YT,IN,KM,vote
+YT,IQ,KM,vote
+YT,IR,KM,vote
+YT,JM,KM,vote
+YT,KE,KM,vote
+YT,KH,KM,vote
+YT,KM,KM,party
+YT,KP,KM,vote
+YT,KW,KM,vote
+YT,KZ,KM,vote
+YT,LA,KM,vote
+YT,LK,KM,vote
+YT,LY,KM,vote
+YT,MA,KM,vote
+YT,MG,KM,vote
+YT,ML,KM,vote
+YT,MM,KM,vote
+YT,MN,KM,vote
+YT,MR,KM,vote
+YT,MU,KM,vote
+YT,MV,KM,vote
+YT,MX,KM,vote
+YT,MZ,KM,vote
+YT,NE,KM,vote
+YT,NG,KM,vote
+YT,NI,KM,vote
+YT,NP,KM,vote
+YT,NZ,KM,vote
+YT,OM,KM,vote
+YT,PA,KM,vote
+YT,PE,KM,vote
+YT,PH,KM,vote
+YT,PK,KM,vote
+YT,SA,KM,vote
+YT,SD,KM,vote
+YT,SE,KM,vote
+YT,SG,KM,vote
+YT,SN,KM,vote
+YT,SR,KM,vote
+YT,SV,KM,vote
+YT,TG,KM,vote
+YT,TH,KM,vote
+YT,TN,KM,vote
+YT,TR,KM,vote
+YT,TZ,KM,vote
+YT,UY,KM,vote
+YT,VE,KM,vote
+YT,YE,KM,vote
+YT,ZA,KM,vote
+YT,ZM,KM,vote
+YT,ZW,KM,vote
