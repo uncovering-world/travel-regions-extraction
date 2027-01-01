@@ -44,7 +44,7 @@ def drawn_with(f: dict) -> str:
     one = lambda k: (f.get(k) or [""])[0]
     holder, claimants = one("holder"), [c for c in one("claimants").split() if c not in ("none", "unknown")]
     if holder in ("", "none", "split", "unknown"):
-        return ""
+        return claimants[0] if len(claimants) == 1 else ""
     owner = one("owner")
     if owner not in ("", "-", "unknown", holder):
         return owner

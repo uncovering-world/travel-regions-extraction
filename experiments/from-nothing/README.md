@@ -373,6 +373,17 @@ Written on 2027-01-01, before it starts. D112 and D113 changed words of step 3: 
 
 **Passed if** both give the three lands as the edition has them (no claim of Armenia; Gaza no zone; the West Bank one place), and they give the same holder, claimants and zone on at least eight of the nine. Then stage C starts from the run's facts with the answers for these nine lands put in place of the old ones. At most 6 million weighted tokens.
 
+**Result, 2027-01-01: not passed.** 4.9 million weighted tokens.
+
+- The three lands came out as the edition has them, with both readers: no claim of Armenia, Gaza no zone, the West Bank one place. By `4-decide.py` both readers' tables give the same list of territories for all nine.
+- But holder, claimants and zone were all the same on five of the nine only, not eight. The West Bank: `PS` and `IL`; Gaza: `PS` and `split`; the UNDOF zone: `SY` and `split`; the Pechory district: with and without Estonia.
+- One control moved: both call the UNDOF zone no zone, where run 5 and the edition have one. Israel's army has stood in it since December 2024 and Syrian police work there, so the agreement is hardly carried out. The edition has no place there, so by [deciding.md](../../docs/deciding.md) nothing more is spent on it; it is to be looked at for the next edition.
+- One reader searched the common folder of pages once, against the conditions.
+
+**Mended after it:** land that its holders treat as one unit gets `split` as its holder, like land with a moving front. This is what the edition has for the West Bank, it takes away the question that divided the readers, and it makes the page shorter. "We have no territorial claims" without the name of the land or of the state that holds it is not enough to end a claim. The script of step 4 now names the only claimant of land with several holders.
+
+**Once more, on four lands,** by two new readers under the same conditions: the West Bank, Gaza, the Pechory district, and as a control Western Sahara in one row, which has to be cut along its line. Passed if both give `split` for the first two, both cut Western Sahara in two with the same holders, and at most one of the four lands has a difference in holder, claimants or zone. At most 3 million weighted tokens.
+
 ## Status
 
 Run 5 started on 2027-01-01. Stages A and B have passed; the mended words are being tried, then stage C.

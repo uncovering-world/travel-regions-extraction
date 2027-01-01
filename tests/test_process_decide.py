@@ -78,6 +78,7 @@ def test_the_check_wants_every_fact_and_residents_of_a_zone_only(tmp_path):
     ("AA", "BB CC", "-", "the neighbour claimed by BB CC"),      # the holder does not claim it, several others do
     ("AA", "none", "BB", "BB"),                                  # leased
     ("split", "AA BB", "-", ""),
+    ("split", "BB", "-", "BB"),                                  # several hold it, one claims it
 ])
 def test_whose_land_a_special_place_is_drawn_with(holder, claimants, owner, expected):
     assert step.drawn_with({"holder": [holder], "claimants": [claimants], "owner": [owner]}) == expected
