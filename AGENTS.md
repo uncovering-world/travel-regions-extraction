@@ -57,6 +57,8 @@ Project skills live in `.agents/skills/` (`.claude/skills` points there).
 |---|---|
 | Session start; "where are we", "what next"; saving progress at the end of a piece of work | `ctr-status` |
 | The owner makes, or wants to prepare, a normative choice | `ctr-decide` |
+| Is the set right, complete, reproducible, ready for release; a check fails or lists findings | `ctr-check` |
+| Show the result to a person: the interactive report, the version for somebody from outside | `ctr-report` |
 | A question needs facts, sources or outside practice | `ctr-research` |
 | Which country a state that is not a party considers a disputed region to belong to | `ctr-positions` |
 | A question depends on how rules behave over many cases or data | `ctr-experiment` |

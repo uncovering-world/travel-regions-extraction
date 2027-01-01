@@ -1,0 +1,201 @@
+{
+ "run": "run5",
+ "places": 25294,
+ "equal": 25268,
+ "differ": 26,
+ "territories_with_places": 251,
+ "disputed_pairs": 34,
+ "answers": {
+  "differ": 6,
+  "equal": 2348,
+  "only_edition": 67,
+  "only_run": 461
+ },
+ "other_answers": [
+  {
+   "edition": "FK",
+   "run": "FK",
+   "state": "GB",
+   "says": "FK",
+   "says_in_run": "GB"
+  },
+  {
+   "edition": "GI",
+   "run": "GI",
+   "state": "GB",
+   "says": "GI",
+   "says_in_run": "GB"
+  },
+  {
+   "edition": "GS",
+   "run": "GS",
+   "state": "GB",
+   "says": "GS",
+   "says_in_run": "GB"
+  },
+  {
+   "edition": "YT",
+   "run": "YT",
+   "state": "FR",
+   "says": "YT",
+   "says_in_run": "FR"
+  },
+  {
+   "edition": "area/kosovo",
+   "run": "Kosovo",
+   "state": "GD",
+   "says": "RS",
+   "says_in_run": "XK"
+  },
+  {
+   "edition": "area/kosovo",
+   "run": "Kosovo",
+   "state": "SR",
+   "says": "RS",
+   "says_in_run": "XK"
+  }
+ ],
+ "by_territory": {
+  "AQ": {
+   "differ": 4
+  },
+  "BZ": {
+   "differ": 5
+  },
+  "CL": {
+   "equal": 109,
+   "differ": 1
+  },
+  "CY": {
+   "equal": 25,
+   "differ": 5
+  },
+  "DE": {
+   "equal": 1654,
+   "differ": 1
+  },
+  "FK": {
+   "equal": 3
+  },
+  "GI": {
+   "equal": 10
+  },
+  "GS": {
+   "equal": 1
+  },
+  "HU": {
+   "equal": 152,
+   "differ": 1
+  },
+  "IL": {
+   "equal": 127,
+   "differ": 2
+  },
+  "IN": {
+   "equal": 1055,
+   "differ": 3
+  },
+  "JO": {
+   "equal": 34,
+   "differ": 1
+  },
+  "KP": {
+   "equal": 46
+  },
+  "MY": {
+   "equal": 93,
+   "differ": 1
+  },
+  "TW": {
+   "equal": 149
+  },
+  "YT": {
+   "equal": 1
+  },
+  "area/abkhazia": {
+   "equal": 11
+  },
+  "area/armistice-no-mans-lands": {
+   "equal": 1,
+   "differ": 1
+  },
+  "area/arunachal-pradesh": {
+   "equal": 1
+  },
+  "area/azad-kashmir": {
+   "equal": 2
+  },
+  "area/belize-guatemala-claim": {
+   "equal": 8
+  },
+  "area/ceuta": {
+   "equal": 2
+  },
+  "area/crimea": {
+   "equal": 59
+  },
+  "area/donetsk-oblast": {
+   "equal": 7
+  },
+  "area/east-jerusalem": {
+   "equal": 52
+  },
+  "area/gilgit-baltistan": {
+   "equal": 3
+  },
+  "area/golan-heights": {
+   "equal": 5
+  },
+  "area/hatay": {
+   "equal": 9
+  },
+  "area/indian-jammu-kashmir-ladakh": {
+   "equal": 31
+  },
+  "area/junagadh": {
+   "equal": 4
+  },
+  "area/kherson-oblast": {
+   "equal": 2
+  },
+  "area/korean-dmz": {
+   "equal": 2
+  },
+  "area/kosovo": {
+   "equal": 22
+  },
+  "area/melilla": {
+   "equal": 1
+  },
+  "area/northern-cyprus": {
+   "equal": 13
+  },
+  "area/sabah": {
+   "equal": 3
+  },
+  "area/sapodilla-cayes": {
+   "equal": 1
+  },
+  "area/somaliland": {
+   "equal": 3
+  },
+  "area/south-ossetia": {
+   "differ": 1
+  },
+  "area/ta-muen-thom-emerald-triangle": {
+   "equal": 1
+  },
+  "area/transnistria": {
+   "equal": 3
+  },
+  "area/west-bank": {
+   "equal": 36
+  },
+  "area/western-sahara-moroccan-controlled": {
+   "equal": 1
+  },
+  "area/zaporizhzhia-oblast": {
+   "equal": 2
+  }
+ }
+}

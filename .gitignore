@@ -23,3 +23,6 @@ experiments/release-draft/release/added_land_D081.csv
 # Downloads of the name lists (data/names/lists.py)
 data/names/cache/
 data/custom-geometries/cache/
+
+# The report: built by tools/report/build.py
+tools/report/out/

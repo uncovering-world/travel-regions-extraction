@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whose land is it</title>
+<meta name="claude:search" content="An interactive political atlas: a world map of every country and every disputed land. Press a land to see who runs it, who claims it and in which years, what every state says, and the sources with quotes. Choose a country to see the map through its eyes. Below are the full list, the rules and the check by a second build. White page, grey land, orange disputes; in Russian and English.">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="top"><h1 data-t="title"></h1><div class="lang"><button id="lang-ru" type="button">Русский</button><button id="lang-en" type="button">English</button></div></div>
+  <p id="lead"></p>
+  <nav class="scroll"><a href="#map" data-t="nav_map"></a><a href="#list" data-t="nav_list"></a><a href="#rules" data-t="nav_rules"></a><a href="#check" data-t="nav_check"></a><a href="#limits" data-t="nav_not"></a></nav>
+</header>
+<section id="reader" class="band" hidden></section>
+<main id="report">
+  <section id="map">
+    <div class="bar band">
+      <label><span data-t="find"></span><input id="find" type="search" list="names" autocomplete="off"><datalist id="names"></datalist></label>
+      <label><span data-t="eyes"></span><select id="eyes"></select></label>
+    </div>
+    <div class="stage">
+      <div class="world"><canvas id="world" tabindex="0"></canvas>
+        <div class="zoom"><button id="in" type="button">+</button><button id="out" type="button">−</button><button id="home" type="button">⌂</button></div>
+        <div id="tip" hidden></div><div id="legend"></div>
+      </div>
+      <aside id="card" aria-live="polite"></aside>
+    </div>
+    <p class="band small" data-t="map_note"></p>
+  </section>
+  <section id="list" class="band"></section>
+  <section id="rules" class="band"></section>
+  <section id="check" class="band"></section>
+  <section id="limits" class="band"></section>
+</main>
+<footer class="band small"><p id="status"></p><p data-t="credit"></p><p><a data-t="data" href="https://github.com/uncovering-world/travel-regions-extraction"></a></p></footer>
+<script type="application/json" id="d">/*DATA*/</script>
+<script type="application/json" id="l">/*LAND*/</script>
+<script>
+/*JS*/
+</script>
+</body>
+</html>

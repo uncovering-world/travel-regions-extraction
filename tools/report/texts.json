@@ -1,0 +1,454 @@
+{
+ "title": [
+  "Чья это земля",
+  "Whose land is it"
+ ],
+ "lead": [
+  "Весь мир поделён на {n} земель. О {d} из них государства не согласны между собой или земля ничья. По каждой видно, кто ею управляет, кто на неё претендует, что об этом говорят остальные страны и откуда это известно.",
+  "The whole world in {n} pieces of land. States disagree about {d} of them, or nobody claims them. For each you see who runs it, who claims it, what other states say, and how that is known."
+ ],
+ "draft": [
+  "Черновик: мир на {day}. Ещё не выпущен.",
+  "Draft: the world on {day}. Not released yet."
+ ],
+ "released": [
+  "Издание {r}: мир на {day}.",
+  "Edition {r}: the world on {day}."
+ ],
+ "nav_map": [
+  "Карта",
+  "Map"
+ ],
+ "nav_list": [
+  "Список",
+  "List"
+ ],
+ "nav_rules": [
+  "Правила",
+  "Rules"
+ ],
+ "nav_check": [
+  "Проверка",
+  "Check"
+ ],
+ "nav_not": [
+  "Чего не показано",
+  "Limits"
+ ],
+ "find": [
+  "Найти землю или страну",
+  "Find a land or a country"
+ ],
+ "eyes": [
+  "Чьими глазами смотреть",
+  "Through whose eyes"
+ ],
+ "nobody": [
+  "Ничьими: кто управляет на деле",
+  "Nobody's: who runs it in fact"
+ ],
+ "zoom_in": [
+  "Ближе",
+  "Zoom in"
+ ],
+ "zoom_out": [
+  "Дальше",
+  "Zoom out"
+ ],
+ "home": [
+  "Весь мир",
+  "Whole world"
+ ],
+ "k_ordinary": [
+  "без спора",
+  "no dispute"
+ ],
+ "k_disputed": [
+  "на землю претендует кто-то ещё",
+  "somebody else claims it"
+ ],
+ "k_zone": [
+  "зона без хозяина или ничья земля",
+  "zone without a holder, or unclaimed"
+ ],
+ "k_holder": [
+  "считает землёй того, кто ею управляет",
+  "says it belongs to whoever runs it"
+ ],
+ "k_claimant": [
+  "считает землёй претендента",
+  "says it belongs to a claimant"
+ ],
+ "k_unknown": [
+  "ответ не найден",
+  "no answer found"
+ ],
+ "map_note": [
+  "Границы на карте упрощены примерно до километра. Колесо мыши работает после щелчка по карте.",
+  "Borders are simplified to about a kilometre. The mouse wheel works after a click on the map."
+ ],
+ "run_by": [
+  "Управляет",
+  "Runs it"
+ ],
+ "claimed_by": [
+  "Претендует",
+  "Claims it"
+ ],
+ "no_single": [
+  "никто один",
+  "no single state"
+ ],
+ "none_claims": [
+  "никто",
+  "nobody"
+ ],
+ "own_entry": [
+  "Отдельная строка в международном списке стран и территорий (ISO).",
+  "An entry of its own in the international list of countries and territories (ISO)."
+ ],
+ "why_claim": [
+  "Отдельная земля, потому что на неё официально претендует ещё одно государство и повторяло это хотя бы в двух разных годах из последних десяти.",
+  "A land of its own because another state claims it officially and has said so in at least two different years of the last ten."
+ ],
+ "why_zone": [
+  "Отдельная земля: это обитаемая зона с особым управлением.",
+  "A land of its own: an inhabited zone under a regime of its own."
+ ],
+ "why_free": [
+  "Отдельная земля: её не требует ни одно государство.",
+  "A land of its own: no state claims it."
+ ],
+ "when": [
+  "Когда об этом заявляли",
+  "When the claim was made"
+ ],
+ "when_note": [
+  "Закрашен год, в котором мы нашли официальное заявление. Нажмите на год. Пустой год не значит, что государство молчало: когда набиралось достаточно лет, дальше не искали.",
+  "A filled year has an official statement that we found. Press a year. An empty year does not mean that the state was silent: once enough years were found, the search stopped."
+ ],
+ "no_steps": [
+  "Отдельные заявления с датами для этой земли не собирали: она и так стоит в списке ISO или претензия видна из самого спора.",
+  "No dated statements were collected for this land: it is in the ISO list anyway, or the claim shows in the dispute itself."
+ ],
+ "not_counted": [
+  "не засчитано",
+  "not counted"
+ ],
+ "states_say": [
+  "Что говорят страны",
+  "What states say"
+ ],
+ "say_for": [
+  "{who}: {n}",
+  "{who}: {n}"
+ ],
+ "say_unknown": [
+  "ответ не найден: {n}",
+  "no answer found: {n}"
+ ],
+ "b_party": [
+  "сторона спора",
+  "party to the dispute"
+ ],
+ "b_recognises": [
+  "признаёт это государство",
+  "recognises that state"
+ ],
+ "b_not_recognised": [
+  "не признаёт другую сторону",
+  "does not recognise the other side"
+ ],
+ "b_vote": [
+  "голосование в ООН",
+  "vote in the UN"
+ ],
+ "b_statement": [
+  "заявление",
+  "statement"
+ ],
+ "sources": [
+  "Подробности и источники",
+  "Details and sources"
+ ],
+ "sources_note": [
+  "Записи на английском, цитаты на языке источника.",
+  "Notes in English, quotes in the language of the source."
+ ],
+ "f_parties": [
+  "Стороны",
+  "Parties"
+ ],
+ "f_holder": [
+  "Кто управляет",
+  "Who runs it"
+ ],
+ "f_holder_since": [
+  "С какого года",
+  "Since"
+ ],
+ "f_on_the_ground": [
+  "Что на месте",
+  "On the ground"
+ ],
+ "f_origin": [
+  "Откуда спор",
+  "How it came about"
+ ],
+ "f_inhabited": [
+  "Живут ли люди",
+  "Inhabited"
+ ],
+ "f_traveller_access": [
+  "Доступ для путешественника",
+  "Access"
+ ],
+ "f_stated_outline": [
+  "Заявленная граница",
+  "Stated outline"
+ ],
+ "source": [
+  "источник",
+  "source"
+ ],
+ "again_ok": [
+  "Вторая сборка с нуля дала здесь тот же ответ ({n} мест).",
+  "The second build from nothing gave the same answer here ({n} places)."
+ ],
+ "again_bad": [
+  "Во второй сборке расходятся {n} мест из {m}.",
+  "The second build differs at {n} of {m} places."
+ ],
+ "again_none": [
+  "Мест для сравнения здесь нет.",
+  "No places to compare here."
+ ],
+ "list_h": [
+  "Все земли, о которых есть вопрос",
+  "Every land with a question about it"
+ ],
+ "c_land": [
+  "Земля",
+  "Land"
+ ],
+ "c_says": [
+  "Ответы стран: за управляющего / за претендентов",
+  "Answers of states: for the holder / for claimants"
+ ],
+ "special_h": [
+  "Споры, которые не стали отдельной землёй",
+  "Disputes that did not become a land of their own"
+ ],
+ "special_note": [
+  "Таких мест {n}. Они остаются частью соседней земли.",
+  "There are {n}. They stay a part of the land they lie in."
+ ],
+ "c_why": [
+  "Почему",
+  "Why"
+ ],
+ "c_with": [
+  "Относится к",
+  "Goes with"
+ ],
+ "rules_h": [
+  "Правила",
+  "The rules"
+ ],
+ "rules": [
+  "Вся суша поделена без дыр и наложений. Основа: международный список стран и территорий ISO.\nОтдельная земля получается там, где на неё официально претендует кто-то ещё.\nПретензия считается, если её повторяли хотя бы в двух разных годах из последних десяти.\nКончается она договором, судом, законом или словами самого правительства.\nОтдельны также ничья земля и обитаемые зоны с особым управлением.\nАренда и правила въезда отдельной земли не создают.\nЕсли землю держат двое и между ними твёрдая линия, это две земли. Если фронт движется, одна.\nУ спорной земли нет «нашего» ответа: написано, кто управляет, кто претендует и что говорит каждая страна.\nГде ответ не найден, так и написано: «не найден». Догадок нет.",
+  "All land is divided with no gaps and no overlaps. The base is the ISO list of countries and territories.\nA land becomes separate where somebody else claims it officially.\nA claim counts if it was repeated in at least two different years of the last ten.\nIt ends by a treaty, a court, a law or the government's own word.\nUnclaimed land and inhabited zones under a regime of their own are separate too.\nA lease or an entry rule makes no separate land.\nIf two hold parts of a land and a line that stands still divides them, it is two lands. If the front moves, one.\nA disputed land has no answer of ours: we say who runs it, who claims it and what each state says.\nWhere no answer was found, it says so. There are no guesses."
+ ],
+ "check_h": [
+  "Мир собрали второй раз с нуля, и ответы совпали",
+  "The world was built a second time from nothing, and the answers agreed"
+ ],
+ "check_p": [
+  "Вторую сборку сделали программы-помощники, которые нашей карты не видели. У них были только правила и открытые источники. Потом обе карты сравнили в {n} местах, куда ездят путешественники.",
+  "The second build was made by AI helpers who had not seen our map. They had only the rules and open sources. Then both maps were compared at {n} places that travellers visit."
+ ],
+ "n_places": [
+  "мест в той же земле и с теми же претендентами",
+  "places with the same holder and the same claimants"
+ ],
+ "n_answers": [
+  "ответов стран совпали",
+  "of the answers of states agree"
+ ],
+ "n_quotes": [
+  "цитат нашлись на своих страницах",
+  "quotes found on their pages"
+ ],
+ "n_tests": [
+  "проверок программы пройдено",
+  "program tests passed"
+ ],
+ "checks_old": [
+  "Технические проверки сделаны на другой версии ({c}).",
+  "The technical checks were made on another version ({c})."
+ ],
+ "diff_h": [
+  "Все {n} расхождений",
+  "All {n} differences"
+ ],
+ "c_edition": [
+  "У нас",
+  "Ours"
+ ],
+ "c_run": [
+  "Во второй сборке",
+  "Second build"
+ ],
+ "c_places": [
+  "Мест",
+  "Places"
+ ],
+ "c_cause": [
+  "Причина",
+  "Cause"
+ ],
+ "c_whose": [
+  "Чьё расхождение",
+  "Whose"
+ ],
+ "w_run": [
+  "ошибка второй сборки",
+  "mistake of the second build"
+ ],
+ "w_edition": [
+  "наша ошибка",
+  "our mistake"
+ ],
+ "w_border": [
+  "точка на самой границе",
+  "on the border itself"
+ ],
+ "w_same": [
+  "тот же ответ другими словами",
+  "same answer in other words"
+ ],
+ "not_h": [
+  "Чего это не показывает",
+  "What this does not show"
+ ],
+ "not": [
+  "Совпадение ответов ещё не значит, что они верны. Обе сборки делали модели одной компании, и читали они одни и те же источники.\nЧеловек со стороны правила ещё не проверял.\nУ {u} небольших споров, которые отдельной землёй не стали, никто пока не искал свежих заявлений претендента.\nГраница точная у мест, куда ездят люди. Вдали от них она может быть грубой.\nКарта на этой странице нарисована по открытым данным и упрощена. Рабочая карта точнее.",
+  "Answers that agree need not be true. Both builds were made by models of one company that read the same sources.\nNo person from outside has checked the rules yet.\nFor {u} small disputes that did not become a land of their own, nobody has looked for recent statements of the claimant.\nA border is exact near places people visit. Far from them it may be rough.\nThe map on this page is drawn from open data and simplified. The working map is more exact."
+ ],
+ "credit": [
+  "Контуры: Государственный департамент США (World Polygons 11.4), Natural Earth, © участники OpenStreetMap (ODbL).",
+  "Outlines: US Department of State (World Polygons 11.4), Natural Earth, © OpenStreetMap contributors (ODbL)."
+ ],
+ "data": [
+  "Данные и правила целиком",
+  "The data and the rules in full"
+ ],
+ "r_title": [
+  "Сначала ответьте сами",
+  "Answer first"
+ ],
+ "r_who": [
+  "Кто здесь управляет",
+  "Who runs it"
+ ],
+ "r_claims": [
+  "Кто ещё претендует",
+  "Who else claims it"
+ ],
+ "r_basis": [
+  "На чём основано: годы, слова, ссылки",
+  "What it rests on: years, words, links"
+ ],
+ "r_sure": [
+  "Уверены? Если нет, почему",
+  "Are you sure? If not, why"
+ ],
+ "r_end": [
+  "В конце",
+  "At the end"
+ ],
+ "r_q1": [
+  "Какие слова в правилах были непонятны или допускали два ответа?",
+  "Which words of the rules were unclear or allowed two answers?"
+ ],
+ "r_q2": [
+  "Какой ответ по правилам показался вам странным?",
+  "Which answer by the rules seemed odd to you?"
+ ],
+ "r_q3": [
+  "Сколько времени ушло?",
+  "How long did it take?"
+ ],
+ "r_done": [
+  "Готово, показать ответы карты",
+  "Done, show the map's answers"
+ ],
+ "r_left": [
+  "Ответов заполнено: {n} из {m}. Ответы хранятся только в этом браузере.",
+  "Answered: {n} of {m}. Answers are kept in this browser only."
+ ],
+ "r_need": [
+  "Сначала заполните первые два поля у каждого места. Если не нашли, напишите «не знаю».",
+  "First fill in the first two fields for every place. If you found nothing, write \"don't know\"."
+ ],
+ "r_copy": [
+  "Скопировать мои ответы",
+  "Copy my answers"
+ ],
+ "r_copied": [
+  "Скопировано",
+  "Copied"
+ ],
+ "r_manual": [
+  "Скопируйте текст ниже",
+  "Copy the text below"
+ ],
+ "r_result": [
+  "Ваши ответы и ответы карты",
+  "Your answers and the map's"
+ ],
+ "r_you": [
+  "Вы",
+  "You"
+ ],
+ "r_map": [
+  "Карта",
+  "The map"
+ ],
+ "r_send": [
+  "Скопируйте ответы и отправьте тому, кто прислал вам страницу. После этого можно смотреть карту.",
+  "Copy your answers and send them to whoever sent you this page. Then look at the map."
+ ],
+ "r_place": [
+  "Место",
+  "Place"
+ ],
+ "r_open": [
+  "Открыть на карте",
+  "Open on the map"
+ ],
+ "km2": [
+  "км²",
+  "km²"
+ ],
+ "ordinary": [
+  "Других претендентов на эту землю нет.",
+  "Nobody else claims this land."
+ ],
+ "all_steps": [
+  "Все найденные заявления: {n}",
+  "All statements found: {n}"
+ ],
+ "only_parties": [
+  "нашлись ответы только самих сторон",
+  "only the parties' own answers were found"
+ ],
+ "check_ours": [
+  "Сравнение нашло и нашу ошибку: Гватемала требует также острова Белиза, а у нас они были без спора. Это исправлено, и числа ниже посчитаны после исправления.",
+  "The comparison also found a mistake of ours: Guatemala claims the islands of Belize too, and we had them without a dispute. That is mended, and the numbers below were counted afterwards."
+ ],
+ "one_sided": [
+  "Сравнить удалось {k} ответов. Ещё {r} ответов нашла только вторая сборка и {e} только наша: там, где ответ не найден, мы его не додумывали.",
+  "{k} answers could be compared. Another {r} were found by the second build only and {e} by ours only: where no answer was found, none was made up."
+ ]
+}

@@ -2,7 +2,7 @@
 # before it: docs/release-process.md
 PY := .venv/bin/python
 
-.PHONY: help setup package from-scratch check compare map
+.PHONY: help setup package from-scratch check check-map compare map report
 
 help:            ## this list
 	@grep -E '^[a-z-]+: .*##|^[a-z-]+:  *##' $(MAKEFILE_LIST) | sed 's/:.*##/ —/'
@@ -23,9 +23,15 @@ from-scratch: setup ## delete every derived file, build all again, compare with 
 compare: setup   ## build nothing; is what is on disk the committed package?
 	$(PY) experiments/release-draft/make.py --compare
 
-check: setup     ## tests, and the package against its schema
-	$(PY) -m pytest -q
-	$(PY) experiments/release-draft/check_package.py
+check: setup     ## every check that needs no download: tests, schema, quotes, statements, outlines
+	$(PY) tools/check_all.py
+
+check-map: setup ## the same and the drawn map (after a build; needs GADM)
+	$(PY) tools/check_all.py --map
+
+report: check    ## the interactive report, tools/report/out/report.html, built and tried out in Chrome
+	$(PY) tools/report/build.py $(ARGS)
+	node tools/report/look.mjs
 
 map: setup       ## the map in a browser, after a build (needs Node.js)
 	cd tools/map-viewer && npm install && npm run dev

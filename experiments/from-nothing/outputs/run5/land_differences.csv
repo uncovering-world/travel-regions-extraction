@@ -1,0 +1,15 @@
+edition,run,places,holder,claimants,holder_in_run,claimants_in_run,whose,cause
+BZ,BZ,5,BZ,,BZ,GT,run,the run called all of Belize disputed and left the limits of Guatemala's claim in a note; the page now has a field for a claim to a part
+AQ,AQ,4,AQ,,,AR AU CL FR GB NO NZ,same,the same answer: a treaty sets the claims aside; the run names those who made them
+CY,Northern Cyprus,3,CY,,northern-cyprus,CY,run,Natural Earth's rough line was taken beside a place; the page now asks for a closer one within 5 km
+CY,United Nations Buffer Zone in Cyprus,2,CY,,,CY northern-cyprus,run,Natural Earth's rough line was taken beside a place; the page now asks for a closer one within 5 km
+IL,Golan Heights,2,IL,,IL,SY,run,Natural Earth's rough line was taken beside a place; the page now asks for a closer one within 5 km
+IN,Arunachal Pradesh,2,IN,,IN,CN,run,the whole state was drawn and not the part that China claims; the page now says to compare the outline with the claimed land
+CL,AR,1,CL,,AR,,border,the place stands on the border itself; the two maps draw the line on either side of it
+DE,NL,1,DE,,NL,,border,the place stands on the border itself; the two maps draw the line on either side of it
+HU,SK,1,HU,,SK,,border,the place stands on the border itself; the two maps draw the line on either side of it
+IN,Junagadh and Manavadar,1,IN,,IN,PK,run,Natural Earth's rough line was taken beside a place; the page now asks for a closer one within 5 km
+JO,West Bank without East Jerusalem,1,JO,,,IL PS,border,the place stands on the border itself; the two maps draw the line on either side of it
+MY,SG,1,MY,,SG,,border,the place stands on the border itself; the two maps draw the line on either side of it
+area/armistice-no-mans-lands,West Bank without East Jerusalem,1,IL,PS,,IL PS,same,the same answer under another name: the run has no territory of its own for the no-man's-lands of 1949
+area/south-ossetia,RU,1,south-ossetia,GE,RU,,border,the place stands on the border itself; the two maps draw the line on either side of it

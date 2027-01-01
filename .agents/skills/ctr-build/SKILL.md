@@ -14,6 +14,8 @@ The process is written once, for people and agents alike. The rules are on one p
 | build the package from the tables that are in the repository | `docs/release-process.md`, "Build the edition"; it is `make from-scratch` |
 | replace a source that changed or is gone | `docs/release-process.md`, "When a source has changed or gone" |
 
+When the set is built, check it with `ctr-check` and show it with `ctr-report`.
+
 From nothing means: copy `process/` into a new empty folder outside the repository and work there, without opening the repository's `data/`, `experiments/` or `docs/`, so that nothing of the earlier result leaks into the new one.
 
 Before a step with web searches (steps 2, 3 and 6, a new edition, a source that is gone), run `printenv CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION`. Missing or below 4000: advise the person, once and before starting, to restart with `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION=4000 claude --resume`, and say why: all agents of a session share one limit, and refused searches make claims look given up. "Before you begin" in `process/README.md` says what to do if they do not.

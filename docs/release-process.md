@@ -30,7 +30,9 @@ It creates `.venv`, deletes every derived file, downloads the sources, runs all 
 |---|---|
 | `make package` | the same build over what is there; downloads already made are used again |
 | `make compare` | builds nothing; compares what is on disk with the committed package |
-| `make check` | tests, and the package against its [schema](../schemas/political-territory-set/README.md) |
+| `make check` | every check that needs no download: see [Check](#check) |
+| `make check-map` | the same, and the findings on the drawn map |
+| `make report` | the [interactive report](../tools/report/README.md) for people |
 | `make map` | the built map in a browser (needs Node.js) |
 
 GADM 4.1 is read from `$GADM_GPKG` if you already have `gadm_410.gpkg`. Each step's log is in `experiments/release-draft/cache/make/`. The steps and their order are the list `STEPS` in [make.py](../experiments/release-draft/make.py).
@@ -131,6 +133,32 @@ Then look at every territory that is new or changed, whatever the checks say. Ne
 ### 13. Release
 
 When the checks pass, `make from-scratch` on a clean clone gives the committed package, and the owner has said to release: set `status` to `release` in `experiments/release-draft/build.py`, rebuild, draw the pictures (`python experiments/release-draft/pictures.py docs/releases/<year>`), commit, tag, and write the page `docs/releases/<year>.md` after the one of [2026](releases/2026.md), with the "Known gaps" of the [package's README](../experiments/release-draft/README.md).
+
+## Check
+
+Four kinds of checks, each for what the others cannot see. An edition needs all four.
+
+| | Question | How | Who |
+|---|---|---|---|
+| 1 | Is the package whole, and does every quote stand on its page? | `make check`; each line says what it answers. Before a release also `make compare`, `data/state-positions/check.py --verify` and `data/entry-rules/verify_facts.py`, which open the pages of the statements and of the entry rules | a script |
+| 2 | Is the land where it should be? | `make check-map`, then the pictures of `plot_findings.py` and of every area the change touched. A finding is an error or a fact; only looking tells. Explained islets go into `inputs/known_fragments.csv` | eyes |
+| 3 | Would somebody else get the same? (rule 30) | the set is made once more [from nothing](../process/README.md) by helpers who do not see this repository; then `check_points.py POINTS PLACED` (it also writes `release/points_check.csv`: look at its diff) and `experiments/from-nothing/compare_land.py RUN POINTS PLACED` | other readers, then a script |
+| 4 | Is it true, and can the rules be understood? | a person from outside answers about a few places and compares afterwards: the report with `--reader` | a person |
+
+**Reading kind 3.** `compare_land.py` ends with an error while a difference has no cause. For each difference open the sources of both sides before you write the cause into `inputs/<run>/land_causes.csv`, and begin with the question whether the edition is wrong: run 5 found such a mistake (D114). `whose` is `run`, `edition`, `border` (the place stands on the line) or `same` (one answer in two wordings). A mistake of the edition is mended, built and compared again; a mistake of the run means that a page of `process/` can be read in two ways, and the page is mended and tried.
+
+**What it does not show.** Equal answers are not true answers: helpers of one maker that read one encyclopaedia can be wrong together. Say so wherever the numbers are given, and do not write "independently verified".
+
+## Report
+
+`make report` builds `tools/report/out/report.html`. Commit first, so that the page can show the checks of the same commit. Before you hand it over:
+
+1. `look.mjs` says "no faults", and you have opened its pictures.
+2. If a territory was added or its outline changed: `python tools/report/land.py <run>/set`, then `python tools/report/land.py --check`; a new territory also needs its Russian name in `names_ru.csv`.
+3. Read `rules`, `check_ours` and `not` in `texts.json` against the edition: these sentences are written by hand.
+4. For a person from outside build with `--reader` and hand over `reader.html`, not `report.html`: it asks first and shows the answers afterwards. The page says so itself. Its places stay out of git, and nobody tells the person an answer before they have finished.
+
+Never hand over the viewer of `tools/map-viewer` or its data: they contain GADM, which may not be passed on.
 
 ## When a source has changed or gone
 
