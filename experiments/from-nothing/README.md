@@ -323,9 +323,13 @@ Matched by hand, by one judge who knows both lists. How many of the 226 become t
 
 **What the lead found unclear** (the pages stay as they are until the run has ended, for none of it changed the result): `2-places.md` still names a question 6 that is gone; the rule that a moving front makes one place stands only in step 3; places without a point of their own share one; small islands in a river that two states run together. iso.org refuses programs, so the number of entries came from an encyclopaedia that quotes it.
 
+### Stage B: what is added to the plan before its start
+
+Agreed with the owner on 2027-01-01. The same lead goes on with the steps 3 and 4. Of the two readers of each run of rows one is Claude Opus 5.6 and one is Claude Sonnet; the third, who settles, is Opus. At most three helpers at a time. Nobody is told of stage A's comparison. Stage B stops when the run has cost 105 million weighted tokens in all, so that stage C can end below 120. How often the two readers agree is counted from their own tables, apart from the comparison with the edition.
+
 ## Status
 
-Run 5 started on 2027-01-01. Stage A has passed; stage B waits for the owner.
+Run 5 started on 2027-01-01. Stage A has passed; stage B is at work.
 
 Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 
