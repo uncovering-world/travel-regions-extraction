@@ -435,7 +435,7 @@ The condition counted mistakes of the edition against the page, which was not me
 
 ### What run 5 shows
 
-Somebody who knows nothing of the edition and follows the pages gets, for 25,294 places of the consumer, the same land with the same claimants for all but 27, and the same answer of a state in 99.75% of the cases where both have one. Every difference is explained: 19 were mistakes of the run that the pages now prevent, 2 were answers that are equal under another name, 6 lie on a border. The trial after it found two places more, and there the mistake was the edition's.
+Somebody who knows nothing of the edition and follows the pages gets, for 25,294 places of the consumer, the same land with the same claimants for all but 27, and the same answer of a state in 99.75% of the cases where both have one. Every difference is explained: 19 were mistakes of the run that the pages now prevent, 2 were answers that are equal under another name, 6 lie on a border. The trial after it found two places more, and there the mistake was the edition's. Counted again by [compare_land.py](compare_land.py) after the edition was mended (D114): 26 of 25,294 places differ, 15 by mistakes of the run, 6 on a border, 5 in name only (four of them in Antarctica, which the first count had left out); [every pair with its cause](outputs/run5/land_differences.csv). Of the answers of states, 2,354 could be compared and 2,348 are equal; 461 more were found by the run only and 67 by the edition only.
 
 **What it does not show:** that the answers are true. Both sides read the same encyclopaedia and the same open data, and all readers are models of one maker. It was not done by people, and step 2 to 8 once only.
 

@@ -30,7 +30,7 @@ It creates `.venv`, deletes every derived file, downloads the sources, runs all 
 |---|---|
 | `make package` | the same build over what is there; downloads already made are used again |
 | `make compare` | builds nothing; compares what is on disk with the committed package |
-| `make check` | every check that needs no download: see [Check](#check) |
+| `make check` | the checks that are done after every change: see [Check](#check) |
 | `make check-map` | the same, and the findings on the drawn map |
 | `make report` | the [interactive report](../tools/report/README.md) for people |
 | `make map` | the built map in a browser (needs Node.js) |
@@ -141,9 +141,11 @@ Four kinds of checks, each for what the others cannot see. An edition needs all 
 | | Question | How | Who |
 |---|---|---|---|
 | 1 | Is the package whole, and does every quote stand on its page? | `make check`; each line says what it answers. Before a release also `make compare`, `data/state-positions/check.py --verify` and `data/entry-rules/verify_facts.py`, which open the pages of the statements and of the entry rules | a script |
-| 2 | Is the land where it should be? | `make check-map`, then the pictures of `plot_findings.py` and of every area the change touched. A finding is an error or a fact; only looking tells. Explained islets go into `inputs/known_fragments.csv` | eyes |
+| 2 | Is the land where it should be? | `make check-map`, then the pictures of `plot_findings.py` and of every area the change touched. A finding is an error or a fact; only looking tells. Begin with those near a place of the consumer: `findings_near.py POINTS`. One with no place within a kilometre may be left (D106); the package's README says how many were left. Explained islets go into `inputs/known_fragments.csv` | eyes |
 | 3 | Would somebody else get the same? (rule 30) | the set is made once more [from nothing](../process/README.md) by helpers who do not see this repository; then `check_points.py POINTS PLACED` (it also writes `release/points_check.csv`: look at its diff) and `experiments/from-nothing/compare_land.py RUN POINTS PLACED` | other readers, then a script |
 | 4 | Is it true, and can the rules be understood? | a person from outside answers about a few places and compares afterwards: the report with `--reader` | a person |
+
+**On which commit.** A result counts for the commit it was made on, with nothing changed since. Kind 3 holds on until a rule or a page of `process/` changes the answer of a place; a correction of the edition itself only needs `compare_land.py` again. Once before a release, `make from-scratch` in a fresh clone (about three hours).
 
 **Reading kind 3.** `compare_land.py` ends with an error while a difference has no cause. For each difference open the sources of both sides before you write the cause into `inputs/<run>/land_causes.csv`, and begin with the question whether the edition is wrong: run 5 found such a mistake (D114). `whose` is `run`, `edition`, `border` (the place stands on the line) or `same` (one answer in two wordings). A mistake of the edition is mended, built and compared again; a mistake of the run means that a page of `process/` can be read in two ways, and the page is mended and tried.
 
@@ -151,7 +153,7 @@ Four kinds of checks, each for what the others cannot see. An edition needs all 
 
 ## Report
 
-`make report` builds `tools/report/out/report.html`. Commit first, so that the page can show the checks of the same commit. Before you hand it over:
+`make report` builds `tools/report/out/report.html`. Commit first: the page shows the checks only if they were made on the same commit with nothing changed since. Before you hand it over:
 
 1. `look.mjs` says "no faults", and you have opened its pictures.
 2. If a territory was added or its outline changed: `python tools/report/land.py <run>/set`, then `python tools/report/land.py --check`; a new territory also needs its Russian name in `names_ru.csv`.

@@ -109,7 +109,8 @@ def last_run():
         sys.exit(f"differences without a cause: {bare}")
     run["causes_ru"] = {r["cause"]: r["ru"] for r in read(HERE / "causes_ru.csv")}
     english = {(r["common_name"] or r["name"]): r["region_id"] for r in read(RELEASE / "regions.csv") if "/" in r["region_id"]}
-    run["lands"] = {**english, **{r["feature"]: r["region"] for r in read(HERE / "land.csv") if r["source"] == "set"}}
+    run["lands"] = {**english, **{r["feature"]: r["region"] for r in read(HERE / "land.csv") if r["source"] == "set"},
+                    "United Nations Buffer Zone in Cyprus": "area/cyprus-buffer-zone"}
     count = {n: len(read(folder / f"{n}.csv")) for n in ("places", "facts", "territories", "views") if (folder / f"{n}.csv").exists()}
     run["tables"] = count
     return run
@@ -119,7 +120,8 @@ def checks():
     path = HERE / "out/checks.json"
     if path.exists():
         made = json.loads(path.read_text(encoding="utf-8"))
-        return {k: made[k] for k in ("commit", "tests", "quotes")}
+        if made["clean"]:                    # results of a tree with changes belong to no commit
+            return {k: made[k] for k in ("commit", "tests", "quotes")}
     return None
 
 

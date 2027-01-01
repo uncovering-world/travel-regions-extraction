@@ -4,7 +4,7 @@ Updated: 2027-01-01.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D114 in [decisions.md](decisions.md), R045–R079 in [spec.md](spec.md)); the agent decides on further ones by the criteria of [deciding.md](deciding.md) (D111). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D114 in [decisions.md](decisions.md), R045–R079 in [spec.md](spec.md)); the agent decides on further ones by the criteria of [deciding.md](deciding.md) (D111). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)) and, by anybody, in the [interactive report](../tools/report/README.md) (`make report`). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
 
 ## State of the candidate
 
@@ -17,12 +17,12 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Is it reproducible (D094, D103): shown on 2027-01-01
 
-- [Run 5](../experiments/from-nothing/README.md#what-run-5-shows): the whole set made from nothing by somebody who did not know the edition. 25,294 places of the consumer: the same land with the same claimants for all but 27; the same answer of a state in 99.75% of the cases. What was wrong in the pages and in the edition (the cayes of Belize, D114) is mended.
+- [Run 5](../experiments/from-nothing/README.md#what-run-5-shows): the whole set made from nothing by somebody who did not know the edition. 25,294 places of the consumer: the same land with the same claimants for all but 26 ([each with its cause](../experiments/from-nothing/outputs/run5/land_differences.csv), counted after the edition was mended); the same answer of a state in 99.7% of the 2,354 that both have. What was wrong in the pages and in the edition (the cayes of Belize, D114) is mended.
 - Before it, four [trials](../experiments/per-place-questions/README.md) on single lands. All of them show that the answers repeat, not that they are right; the check of right is the person from outside.
 
 ## Waiting for the owner
 
-- **Whom to ask as the person from outside** (an hour: eight places, rules and questions, without our answers; the task is ready and stays outside the repository, for it names places), **and the word that the package is released** (D094). The rules are shown to the owner on one page.
+- **Whom to ask as the person from outside** (an hour: eight places, rules and questions, without our answers; the task is ready and stays outside the repository, for it names places; since 2027-01-01 it is one interactive page, [tools/report](../tools/report/README.md), that asks first and shows the map and its answers afterwards), **and the word that the package is released** (D094). The rules are shown to the owner on one page.
 - The consumer's page of requirements says that only an act in force ends a claim; D112 adds the word of the claimant's own government. The session that keeps that page asks the owner.
 - A set for a past year. The owner asked on 2027-01-01 whether the world of about 2020 could be made, so that people who were in Nagorno-Karabakh can mark it. First look: `process/2-lists.py --day 2020-09-01` finds it in four lists, and Natural Earth 4.1.0 has its outline; the pages speak of "the day of the edition" everywhere. Not tried: who said what by that day (steps 3 and 6), the base map and the ISO list of that time. The end of 2019 would do for the owner. To be settled: how the consumer shows two years side by side. Not now: the release of 2026 comes first (owner, 2027-01-01).
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
@@ -30,7 +30,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Next step
 
-1. The owner looks at the rules on one page; a person from outside reads eight places by them; the word; then `status` `release` in the manifest, a tag, and a message to the sessions of the consumer.
+1. The owner looks at the rules on one page; a person from outside reads eight places by them; the word; `make from-scratch` once more in a fresh clone (three hours of one core; the agent does it); then `status` `release` in the manifest, a tag, and a message to the sessions of the consumer.
 2. Release notes: both readers and the makers are models of one maker, both sides read the same encyclopaedia, agreement is not correctness.
 
 For the next edition:

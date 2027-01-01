@@ -8,9 +8,9 @@ description: Use when the political territory set is to be shown to people - the
 There is one report for everybody: an HTML file built from the tables by `tools/report/`. What is in it and how it is built stands in `tools/report/README.md`; what to do before it leaves your hands, in `docs/release-process.md`, "Report". Read both, then:
 
 1. Commit. The page shows the checks only if they were made on the same commit.
-2. `make report`. For a person from outside build with `--reader` as well, and try that file with `look.mjs` too.
+2. `make report` (with a Python of your own: `make report PY=/path/to/python`). For a person from outside build with `--reader` as well, and try that file with `look.mjs` too.
 3. Open the pictures that `look.mjs` leaves and look at them.
-4. Hand over the one file, never its folder: `report.html` to whoever wants to see the result, `reader.html` to whoever is to check the rules before seeing the answers.
+4. Hand over the one file, never its folder: `reader.html` if this person is to answer the questions first and so check the rules, `report.html` if not. Whoever has seen `report.html` can no longer be the one who checks. If the request does not say which, prepare both and ask whoever asked you.
 
 | What may go out | What stays here |
 |---|---|

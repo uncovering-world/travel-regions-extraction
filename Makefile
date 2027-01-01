@@ -1,13 +1,14 @@
 # The political territory set, from the sources to the package. What each step does and what a person or an agent does
 # before it: docs/release-process.md
 PY := .venv/bin/python
+# a Python of your own with requirements.txt: make check PY=/path/to/python
 
 .PHONY: help setup package from-scratch check check-map compare map report
 
 help:            ## this list
 	@grep -E '^[a-z-]+: .*##|^[a-z-]+:  *##' $(MAKEFILE_LIST) | sed 's/:.*##/ —/'
 
-setup: .venv/ok  ## Python environment in .venv, with the pinned versions
+setup: $(if $(filter .venv/bin/python,$(PY)),.venv/ok)  ## Python environment in .venv, with the pinned versions
 
 .venv/ok: requirements.txt
 	python3 -m venv .venv
@@ -23,7 +24,7 @@ from-scratch: setup ## delete every derived file, build all again, compare with 
 compare: setup   ## build nothing; is what is on disk the committed package?
 	$(PY) experiments/release-draft/make.py --compare
 
-check: setup     ## every check that needs no download: tests, schema, quotes, statements, outlines
+check: setup     ## the checks done after every change: tests, schema, quotes, statements, outlines
 	$(PY) tools/check_all.py
 
 check-map: setup ## the same and the drawn map (after a build; needs GADM)
