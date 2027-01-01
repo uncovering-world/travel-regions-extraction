@@ -8,7 +8,7 @@ artsvashen,data/custom-geometries: artsvashen
 arunachal-pradesh,GADM Z07
 azad-kashmir,GADM Z06.1_1
 baikonur,data/custom-geometries: baikonur
-belize-guatemala-claim,data/custom-geometries: belize-south-of-sibun
+belize-guatemala-claim,data/custom-geometries: belize-south-of-sibun; data/custom-geometries: belize-cayes
 bir-tawil,data/custom-geometries: bir-tawil
 ceuta,GADM ESP.7.1_1
 crimea,GADM UKR.4_1 UKR.20_1

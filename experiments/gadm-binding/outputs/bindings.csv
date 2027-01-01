@@ -257,7 +257,7 @@ area/armistice-no-mans-lands,"1949 no-man's-lands (Latrun, Jerusalem) and Mount 
 area/artsvashen,Artsvashen (Bashkend),points of view differ,,,,no GADM unit named ['artsvashen']
 area/arunachal-pradesh,Arunachal Pradesh,points of view differ,Z07,GID_0,GADM pseudo-country,GADM NAME_0 Arunachal Pradesh
 area/azad-kashmir,Azad Jammu and Kashmir,points of view differ,Z06.1_1,GID_1,reviewed,GADM's pseudo-country Z06 also holds Gilgit-Baltistan (Z06.6_1); Azad Kashmir is Z06.1_1
-area/belize-guatemala-claim,Belize south of the Sibun River (and Belize as a whole),points of view differ,,,,no GADM unit named ['belize south sibun river']
+area/belize-guatemala-claim,"Belize south of the Sibun River, with the islands (and Belize as a whole)",points of view differ,,,,no GADM unit named ['belize south sibun river']
 area/bir-tawil,Bir Tawil,unclaimed land,,,,no GADM unit named ['bir tawil']
 area/ceuta,Ceuta,points of view differ,ESP.7.1_1,GID_2,exact name,"searched ['ceuta']; country not known, all searched"
 area/crimea,Crimea and Sevastopol,points of view differ,UKR.4_1 UKR.20_1,GID_1,reviewed,GADM's units Crimea and Sevastopol' (attributed to Ukraine)

@@ -58,7 +58,8 @@ Built and checked with shapely 2 / GEOS from the project's scratch environment; 
 | 3 | `sool-boocame` → area/sool-sanaag-cayn (the rest of it is districts of GADM) | the south-eastern corner of the land Somaliland claims, OSM | ODbL 1.0 |
 | 3 | `cyprus-buffer-zone`, `northern-cyprus`, `south-ossetia`, `gornja-siga`, `kuril-islands`, `somaliland`, `kalapani` → IN | OpenStreetMap mappers (`northern-cyprus` and `south-ossetia` as of 2026-12-22) | ODbL 1.0 |
 | 3 | `siachen` → area/indian-jammu-kashmir-ladakh, `demchok` → area/demchok (what is left of the sector is area/demchok-china) | OSM (`siachen` is a line of control, D066: OSM's India–Pakistan Line of Control ways north of the agreed line, along the Saltoro Ridge to the China border, with the glacier as the holder's point; Demchok is OSM's India-controlled western sector) | ODbL 1.0 |
-| 3 | `belize-south-of-sibun` → area/belize-guatemala-claim | OSM: the northern limit of Guatemala's land claim (30 ways of relation 13573970), a line that divides Belize (D066); the claim to the islands has no line in any source, so the cayes stay Belize's | ODbL 1.0 |
+| 3 | `belize-south-of-sibun` → area/belize-guatemala-claim | OSM: the northern limit of Guatemala's land claim (30 ways of relation 13573970), a line that divides Belize (D066); the islands are drawn by `belize-cayes` | ODbL 1.0 |
+| 2 | `belize-cayes` → area/belize-guatemala-claim | the coastline, US DoS: every island of Belize but Saint George's Caye, as Guatemala's letter of 1999 claims them (D114) | US government work |
 | 3 | `sakteng` → area/sakteng | OSM: the wildlife sanctuary (relation 7094760) | ODbL 1.0 |
 | 3 | `puntland` → rule/so-puntland | OSM: the state (relation 13702728): Bari and Nugaal; the north of Mudug, which Puntland also holds in part, is not in it | ODbL 1.0 |
 | 3 | `bhutan-china-north` → BT | OSM: Bhutan-controlled part of the northern disputed area | ODbL 1.0 |

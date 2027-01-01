@@ -633,6 +633,7 @@ area/armistice-no-mans-lands,custom geometry,mount-scopus-enclave.geojson,includ
 area/artsvashen,custom geometry,artsvashen.geojson,include,1,AM AZ,AM>AZ
 area/arunachal-pradesh,GADM 4.1,Z07,include,2,,
 area/azad-kashmir,GADM 4.1,Z06.1_1,include,2,,
+area/belize-guatemala-claim,custom geometry,belize-cayes.geojson,include,1,BZ,BZ>area/belize-guatemala-claim
 area/belize-guatemala-claim,custom geometry,belize-south-of-sibun.geojson,include,1,BZ,
 area/belize-guatemala-claim,added land (D081),added_land_D081.geojson,include,3,,
 area/bir-tawil,custom geometry,bir-tawil.geojson,include,1,EG SD,

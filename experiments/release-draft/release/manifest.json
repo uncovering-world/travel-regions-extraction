@@ -3,7 +3,7 @@
   "release": "draft-2026-12-22",
   "status": "draft",
   "cutoff": "2026-12-31",
-  "rules": "docs/spec.md 0.4.37-draft (D038-D113)",
+  "rules": "docs/spec.md 0.4.38-draft (D038-D114)",
   "registry": {
     "ISO 3166-1": "iso-codes 4.20.1",
     "Natural Earth": "v5.1.2"
@@ -34,10 +34,10 @@
     "file": "added_land_D081.geojson",
     "table": "added_land_D081.csv",
     "summary": "added_land_D081.json",
-    "bytes": 1072898685,
-    "sha256": "91fc25c8c327664ff6011eb98c233d6f4fcbeed2f4d6bc5142e349860ec13f3a",
-    "table_sha256": "db39f46e5fa963f2d9d03411e065622eccfb7e3a3a812fae070e118add168abc",
-    "pieces": 553641,
+    "bytes": 1072557737,
+    "sha256": "b02a340f78c1eb3ac3a03e8522df41e2c6eee341b36ef76add20e0d069e3dbd9",
+    "table_sha256": "e17913ea392d37c93189beeafc9bf536bc36ae59dd2dfcc7c8f24523906546d5",
+    "pieces": 553343,
     "undecided_pieces": 4
   },
   "views": "views.csv: whose a disputed region (one with claimants in regions.csv) is under each state's view, with its basis; a pair not listed is unknown for a disputed region, never the controller, and the region's own country (or none, if unclaimed) for every other region",
@@ -115,13 +115,13 @@
   "counts": {
     "regions": 314,
     "countries_in_tree": 256,
-    "membership_rows": 715,
+    "membership_rows": 716,
     "gaps": 4
   },
   "inputs": {
-    "experiments/stage1-list/outputs/regions.csv": "d1f7692839f0052f2f8554f9f23f1b3c481726804cbac45118e1278ef9e005a0",
+    "experiments/stage1-list/outputs/regions.csv": "0e82b3bb18d5914b5397e4ea0b4c37a43d84a7c74dbb11ef512a34cb8279a9a3",
     "experiments/stage1-list/outputs/control.csv": "d43e14dd4a6b6d75eeaff19eb124823eb87129069a78b7445352499cdf2b3d76",
-    "experiments/gadm-binding/outputs/bindings.csv": "0fdc03260c24f755f72b50fdfc2b1b4706c2cdc24965cd6e05194a9884ae8064",
+    "experiments/gadm-binding/outputs/bindings.csv": "79b20b9b25b8e59865495172f62cbadaeda0857562c7ab6ae514db0bed599dc5",
     "experiments/outline-sources/outputs/items.csv": "4f039cbdbdb3bded5937915b32afac92cc0685b23a868b8046d850c7da045e23",
     "data/entry-rules/census.csv": "ffd496a089f58e6c4cb9a9ec478c859ed7207c39fea96df50a931d6248d109eb",
     "experiments/release-draft/inputs/attribution.csv": "6156f651d5c371adbe9cb4a0793092621a13b1b362cccb8f169c96c1fe803621",
@@ -132,14 +132,14 @@
     "data/state-positions/votes.csv": "c056010d60721996656b1c8adfed2536fd181b800609a2cc671b8f1c5e87171d",
     "data/state-positions/positions.csv": "ae7d6a2a8aaf3edec72c896a7c72bd66137d93682a3ac0f73b48f6e6ad0da0df",
     "data/state-positions/stated.csv": "a027ef56c4330e9b46f70009f866f341fc5f4bfb44e1486ce87edc64f6b2f9b2",
-    "data/custom-geometries/sources.csv": "6a783cd354c7aeeb76283c66e9b033101d48cefe0e6547903ec31ff330ccc7f6",
+    "data/custom-geometries/sources.csv": "a50af25ab413eac26d8dc8b1fbd0d53592d2621523b16a50fe19b4f3217ef25b",
     "experiments/stage1-list/inputs/claims.csv": "c02df6e0e6f9e5a57ff35f899f98c934947eb0aa2df2bc82006b6482385a897c",
     "experiments/stage1-list/inputs/parts.csv": "2995e9186d9efa672caacc9662241d783df2265eb0079dcfbe16293450a52f31",
-    "data/custom-geometries/sources.json": "e8b98c6461a20980327e3f5924236335f5849f6f555af52ea40973c961d4f2e2",
+    "data/custom-geometries/sources.json": "86bf3cf7cd5f1109a37f144b5d9cf1813bdb6aec4568ca9bab6a3a1971a159cc",
     "experiments/expedition-regions/outputs/summary.json": "f7450dac76833cece8353d21dbd3e2a4c962e704f338f74265972b41cd2d40ac",
-    "data/names/common_names.csv": "2c287be6d7615d30f5bffd259e13ea479131354ecd6d4dbf7f0b64b64c0aeb0d",
+    "data/names/common_names.csv": "2e9998f6611568e6c1ede310c6a7cc9cde731845766bbcbb6b2c66e83051b00a",
     "data/names/lists.py": "1e3e8c852c2d3743fa05fba3c562575180e80158a5b94713886bdcc407c0f890",
-    "docs/spec.md": "95b358111afc61a74f829c817231d7718dc02fe8657b10c9c5e83e9462c128e7"
+    "docs/spec.md": "e989622c7f92761472e820cf3811b9fca22acc038ee1b3ab789b5470ec3416d5"
   },
   "correspondence": "none: first draft"
 }

@@ -465,6 +465,15 @@ def build_place(place: dict, inputs: dict, paths: dict, built: list = ()) -> byt
             raise SystemExit(f"{place['place']}: {len(parts)} parts contain the {len(points)} points")
         geometry = mapping(unary_union(parts))
         operation += f"; only the parts that contain the points {sel['part_at']}"
+    if "parts_without" in sel:
+        # every polygon part of the source feature but those that contain the given points (the islands of a country)
+        whole = shape(geometry)
+        points = [Point(xy) for xy in sel["parts_without"]]
+        out = [g for g in getattr(whole, "geoms", [whole]) if any(g.contains(pt) for pt in points)]
+        if len(out) != len(points):
+            raise SystemExit(f"{place['place']}: {len(out)} parts contain the {len(points)} points to leave out")
+        geometry = mapping(unary_union([g for g in getattr(whole, "geoms", [whole]) if g not in out]))
+        operation += f"; without the parts that contain the points {sel['parts_without']}"
     if "parts_in" in sel:
         # only the islands of the source feature that lie wholly inside a box: an archipelago without a list of its own
         whole = shape(geometry)

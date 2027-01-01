@@ -1,24 +1,24 @@
 {
  "bbox": null,
  "wp_parts": 352608,
- "pieces": 553641,
+ "pieces": 553343,
  "below_floor": {
   "floor_km2": 0.01,
   "pieces": 1769515,
   "km2": 3031.635
  },
  "by_basis": {
-  "country_code": 79774,
+  "country_code": 79716,
   "hand_decided": 4,
-  "longest_border": 473859,
+  "longest_border": 473619,
   "undecided": 4
  },
  "regions_gaining_land": 221,
- "added_km2": 527301.345,
+ "added_km2": 527294.469,
  "undecided_km2": 48.04,
  "pieces_by_km2": {
-  "<0.1": 428989,
-  "<1": 107848,
+  "<0.1": 428694,
+  "<1": 107845,
   "<10": 15316,
   ">=10": 1488
  },
@@ -30,5 +30,8 @@
  "inputs": {
   "WorldPolygons11_4.gpkg": "55fab422ef09e35eb48d68141b9ece0ace86d4276dfe332a04dfd401c0bfc80c",
   "gadm_410.gpkg size": 2759749632
- }
+ },
+ "changed_since_full_run": [
+  "belize-cayes"
+ ]
 }

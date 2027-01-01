@@ -66,7 +66,8 @@ The smallest are Migingo (0.01 km²), Vatican City (0.5) and the Spratly Islands
 For the release notes. Nothing here stops a consumer from loading the package.
 
 - **No holder known:** Minerva Reefs and Imia/Kardak, four pieces of added land, 48 km² in all (`gaps.csv`).
-- **Only partly outlined:** of Ta Muen Thom and Ta Krabey the temples themselves, not the disputed land around them; of Guatemala's claim the mainland, without the islands, which stay Belize's.
+- **Only partly outlined:** of Ta Muen Thom and Ta Krabey the temples themselves, not the disputed land around them.
+- **Belize:** Guatemala claims the land south of the Sibun and the islands except Saint George's Caye (D114); no source says where the claim runs from the source of the river to the western border, so the line there is OpenStreetMap's.
 - **Withdrawn recognitions of Kosovo** follow Wikipedia's list, which counts withdrawals that Serbia reported and Kosovo disputes (Grenada and Suriname among them).
 - **Hatay** is in the set because Syria claimed it officially in 2018 and 2021 (D093); the present government leaves it out of its maps.
 - **Lines taken from one open source:** al-Fashaga lies between the border and the river as OpenStreetMap draws them; the land held by neither Somaliland nor Puntland follows districts, and the line of control differs from them in places.

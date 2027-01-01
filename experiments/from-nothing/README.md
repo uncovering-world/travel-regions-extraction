@@ -425,9 +425,25 @@ Written on 2027-01-01. The lead of stages A and B goes on with the steps 5 to 8.
 
 Written before it starts. Two readers do step 3 for the row "Belize" alone. One new worker draws the six lands (Northern Cyprus, the buffer zone, the Golan Heights, Junagadh, Arunachal Pradesh, southern Belize) by the mended step 5, without knowing what went wrong; it gets the downloads of the run. **Passed if** both readers name the southern part in the row, and if of all places of the consumer at most two lie on another side of these six outlines than in the edition, each of them settled by a source. At most 5 million weighted tokens.
 
+**Result, 2027-01-01: by its number not passed (four differences, two were allowed); none of the mistakes of stage C is left.** 3.1 million weighted tokens.
+
+- Both readers give the row "Belize" the name of its southern part, and both say that the claim takes in the cayes too. They differ on who holds Sarstoon Island, where no place of the consumer lies.
+- The eight places beside the lines in Cyprus, the Golan Heights and Junagadh now lie where the edition has them, and so do the two in Arunachal Pradesh: without knowing the edition the worker took the land that China claims instead of the whole state.
+- The four differences. Two places lie on cayes of Belize: **the edition was wrong**, Guatemala claims the islands too, and this is mended (D114; with the places in the water beside them it is six). One is a bridge that is the border itself. One lies near the line from the source of the Sibun to the border, which no source describes; the edition keeps the line of OpenStreetMap.
+
+The condition counted mistakes of the edition against the page, which was not meant. By the criteria of [deciding.md](../../docs/deciding.md) the mended words stay: they set ten places right and none wrong, and no further trial is made.
+
+### What run 5 shows
+
+Somebody who knows nothing of the edition and follows the pages gets, for 25,294 places of the consumer, the same land with the same claimants for all but 27, and the same answer of a state in 99.75% of the cases where both have one. Every difference is explained: 19 were mistakes of the run that the pages now prevent, 2 were answers that are equal under another name, 6 lie on a border. The trial after it found two places more, and there the mistake was the edition's.
+
+**What it does not show:** that the answers are true. Both sides read the same encyclopaedia and the same open data, and all readers are models of one maker. It was not done by people, and step 2 to 8 once only.
+
+**Cost:** about 101 million weighted tokens with all trials of the day, near 2 to 3% of a week's limit by the count of the computer's housekeeper session. The requirement is a tenth of a week.
+
 ## Status
 
-Run 5 started on 2027-01-01. Stages A and B have passed; stage C has passed by its condition; the words mended after it are being tried on six lands.
+Run 5 started on 2027-01-01. Stages A and B have passed; all three stages have passed by their conditions; what they found wrong in the pages and in the edition is mended.
 
 Run 4, of the disputed part only, ended on 2026-12-30: the points of view are reproducible, the list is not. How to go on is for the owner to decide.
 

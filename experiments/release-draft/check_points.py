@@ -82,7 +82,21 @@ def moved_with_a_rim(held: dict, how: dict, points) -> None:
                     held[i], how[i] = receiver, "land"
 
 
-def nearest(held: dict, how: dict, points) -> None:
+def nearest(held: dict, how: dict, points, clip: dict) -> None:
+    """A point on no land: the nearest GADM unit's region, or the region whose own outline takes land from it there, if the
+    drawn map has that one nearer (an islet of a claimed group is not its donor's)."""
+    drawn = {f["properties"]["id"]: f["geometry"] for f in json.loads(MAP.read_text(encoding="utf-8"))["features"]}
+    shapes = {}
+
+    def away(region, x, y, kx):
+        if region not in drawn:
+            return math.inf
+        if region not in shapes:
+            shapes[region] = shapely.from_geojson(json.dumps(drawn[region]))
+        g = shapely.clip_by_rect(shapes[region], x - 0.06 / kx, y - 0.06, x + 0.06 / kx, y + 0.06)
+        return math.inf if g.is_empty else shapely.distance(
+            shapely.transform(g, lambda c: (c - (x, y)) * (111.32 * kx, 110.57)), shapely.Point(0, 0))
+
     gadm = sqlite3.connect(f"file:{GADM}?mode=ro", uri=True)
     region_of, *_ = regions_of_rows(gadm)
     for i in range(len(points)):
@@ -100,6 +114,9 @@ def nearest(held: dict, how: dict, points) -> None:
                 if not g.is_empty:
                     best = min(best, (shapely.distance(g, shapely.Point(0, 0)), region_of[fid]))
         if best[1]:
+            takers = [(away(r, x, y, kx), r) for r, donors in clip.items() if best[1] in donors]
+            if takers and min(takers)[0] < away(best[1], x, y, kx):
+                best = min(takers)
             held[i], how[i] = best[1], "nearest"
 
 
@@ -127,7 +144,7 @@ def main() -> int:
     if len(sys.argv) > 2:
         moved_with_a_rim(held, how, points)
         added_land(held, how, points)
-        nearest(held, how, points)
+        nearest(held, how, points, clip)
         with open(sys.argv[2], "w", encoding="utf-8", newline="") as handle:
             w = csv.writer(handle, lineterminator="\n")
             w.writerow(["place_id", "territory", "how"])

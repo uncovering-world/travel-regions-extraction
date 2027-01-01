@@ -4083,8 +4083,113 @@
     }
    },
    "file": "belize-south-of-sibun.geojson",
-   "notes": "A dividing line, not an outline: the consumer splits Belize's units by it and gives the side with the point, down to the Sarstoon, to the area. From the river's headwaters to the border OSM draws a straight line. The land south of it is 10,562 km² in GADM 4.1; the register gives 12,272 km² for the claim. Natural Earth draws a smaller area (7,957 km²) along another branch in the west. The claim also covers islands (the case is 'territorial, insular and maritime'), but no line that says which was found: the cayes stay Belize's.",
+   "notes": "A dividing line, not an outline: the consumer splits Belize's units by it and gives the side with the point, down to the Sarstoon, to the area. From the river's headwaters to the border OSM draws a straight line. The land south of it is 10,562 km² in GADM 4.1; the register gives 12,272 km² for the claim. Natural Earth draws a smaller area (7,957 km²) along another branch in the west. The claim also covers islands (the case is 'territorial, insular and maritime'), which are drawn by belize-cayes (D114).",
    "remnants_to": ""
+  },
+  {
+   "place": "belize-cayes",
+   "region": "area/belize-guatemala-claim",
+   "donors": "BZ",
+   "rank": 2,
+   "whose_line": "the coastline (uncontested), as drawn by the US Department of State",
+   "publisher": "US Department of State, Office of the Geographer and Global Issues (World Polygons, high-resolution layer DoS_WP_11_4)",
+   "source_url": "https://data.geodata.state.gov/WorldPolygons.zip",
+   "version_or_date": "World Polygons 11.4 BETA, 2025-02-24; read 2027-01-01",
+   "licence": "US government work, not subject to US copyright (17 U.S.C. § 105)",
+   "input": "dos-worldpolygons-11.4",
+   "feature_id": "DoS_WP_11_4 fid 29 (Belize): every island off the coast but Saint George's Caye",
+   "select": {
+    "layer": "DoS_WP_11_4",
+    "fids": [
+     29
+    ],
+    "attributes": [
+     "WP_Name",
+     "WP_ID",
+     "Map_Label",
+     "NOTES",
+     "US_Recog",
+     "Show_Disp",
+     "GENC_3"
+    ],
+    "parts_without": [
+     [
+      -88.7,
+      17.2
+     ],
+     [
+      -88.0724,
+      17.55472
+     ],
+     [
+      -88.254766,
+      17.722082
+     ],
+     [
+      -88.241768,
+      17.737087
+     ],
+     [
+      -88.245815,
+      17.7505
+     ],
+     [
+      -88.112219,
+      18.333396
+     ],
+     [
+      -88.254123,
+      17.729312
+     ],
+     [
+      -88.242713,
+      17.718751
+     ],
+     [
+      -88.244198,
+      17.758572
+     ],
+     [
+      -88.255911,
+      17.714446
+     ],
+     [
+      -88.100978,
+      18.328783
+     ],
+     [
+      -88.125064,
+      18.328307
+     ],
+     [
+      -88.092917,
+      18.273362
+     ],
+     [
+      -88.094945,
+      18.275068
+     ],
+     [
+      -88.115245,
+      18.336575
+     ],
+     [
+      -88.097371,
+      18.287301
+     ],
+     [
+      -88.122972,
+      18.32645
+     ],
+     [
+      -88.097996,
+      18.288028
+     ]
+    ]
+   },
+   "file": "belize-cayes.geojson",
+   "notes": "The islands along the coast of Belize, which Guatemala claims beside the land south of the Sibun: 'Guatemala claims the adjacent islands which, except for Saint George Caye, were not part of the Concession Treaties' (letter of its foreign minister, 1999-10-18). The letter names no island but the one it leaves out. Sixteen islets in the lagoons and mangroves of the northern mainland, which GADM draws as part of it, are left out too. The Sapodilla Cayes, which Honduras claims too, are a feature and a territory of their own. Found by run 5 from nothing (D114).",
+   "remnants_to": "BZ>area/belize-guatemala-claim"
   },
   {
    "place": "puntland",

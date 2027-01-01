@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.33-draft. Date: 2027-01-01. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.34-draft. Date: 2027-01-01. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -1136,3 +1136,13 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: on (2), the view of a third state does not count words of a fallen regime (R066), so the two rules differ.
 - Status: accepted.
 - Basis: decided by the agent (D111), 2027-01-01. The mended words are to be tried on the lands they touch before run 5 goes on.
+
+### D114 — What the whole run from nothing found in the edition: the cayes of Belize are claimed too
+
+- Decision: the islands along the coast of Belize, except Saint George's Caye, belong to the political territory that Guatemala claims (`area/belize-guatemala-claim`), beside the land south of the Sibun. The Sapodilla Cayes stay a territory of their own, since Honduras claims them too.
+- Rationale: the edition left the islands with Belize because no source had a line around them. Two readers of a trial, who knew nothing of the edition, both wrote that the claim takes them in, and the words bear it out: "Guatemala claims the adjacent islands which, except for Saint George Caye, were not part of the Concession Treaties of 1783 and 1786" ([letter of its foreign minister, 1999-10-18](https://www.pressoffice.gov.bz/wp-content/uploads/2019/12/SteinEnglishOctober99.pdf), translation published by Belize); the case before the Court is about a "territorial, insular and maritime" claim. An island needs no line: its coast is its outline.
+- Score: 1 the answer "who claims it" becomes right for six places on or beside the cayes; 2 and 3 by the checks of the package; 4 both readers agree on the islands; 5 the claim has been before the Court since 2019; 6 done by one script; 7 a caye off the coast is as disputed as the coast behind it; 8 no new rule.
+- Other findings of run 5, each looked at, no change: the no-man's-lands of 1949 stay a territory of their own (2 places; what third states say about the West Bank and East Jerusalem does not name them); the UNDOF zone stays for this edition (no place; two readers found Israeli and Syrian forces in it and no zone at work, to be looked at next year); where the claim runs from the source of the Sibun to the western border no source says, so the line of OpenStreetMap stays (1 place near it).
+- Counterarguments: the letter is 27 years old, and the memorial to the Court is not public. It names no island but the one it leaves out, so Ambergris Caye in the north counts as claimed.
+- Status: accepted.
+- Basis: decided by the agent (D111), 2027-01-01.
