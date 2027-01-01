@@ -29,3 +29,26 @@ Counted on the 252 places of run 5 and the consumer's catalogue, without new rea
 | No coming and going | no case `taken back` within the last ten years among those that would have ended |
 | Cost | at most 10 million weighted tokens for the four readers; a yearly edition would need about half |
 | Common sense | Karabakh ends; whatever else changes can be told in one sentence to somebody who knows the place |
+
+## Result of change 1, 2027-01-01
+
+Four readers, 78 pairs, 1.75 million weighted tokens. Tables: [outputs/](outputs/).
+
+| Criterion | Result | |
+|---|---|---|
+| Right answers on land with places | one claim of the 43 ends, Armenia's to Nagorno-Karabakh; the other 42 stay, among them all of the 34 disputed territories | met |
+| The same answer from independent readers | 0 differences of 43 and 0 of 35 | met |
+| No coming and going | no case `taken back` | met |
+| Cost | 1.75 million of the 10 allowed; about 0.9 for one reader of all 78 | met |
+| Common sense | Karabakh is Azerbaijan: its claimant's own prime minister says so. Nothing else changes | met |
+
+The words that end the claim, read in the saved page afterwards: "Yes, we recognized Karabakh as part of Azerbaijan, but we did so only after the top leadership of the Russian Federation publicly stated this twice" (Prime Minister Pashinyan, [Armenpress, 2026-04-01](https://armenpress.am/en/article/1246249)). Both readers found this page, and a second statement of May 2026. Both set aside the words of May 2023, which carry a condition.
+
+**What this does not show**
+
+- 77 of the 78 answers are `no`, so agreement was easy; the trial has one case in which the change does something.
+- Most `no` rest on one or two searches and on summaries. For the small lands of lot 2 (Sudan and South Sudan, Mont Blanc, Bhutan) "no waiver" means that none was met.
+- Both models come from one maker.
+- Hatay stays disputed: both readers found maps, logos or school books without it, and no words of the present government. By the rule of ten years it leaves with the edition of 2028, if Syria does not claim it anew.
+
+**Words to be mended if the change is adopted:** land that a treaty divides (Hans Island, Saint Martin: each side gives up its part only); land that two states own together (Moselle, Pheasant Island); whether a name takes in the districts around it ("Karabakh").
