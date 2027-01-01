@@ -748,4 +748,4 @@ The base substrate meets the requirements of Track Your Regions: [What the base 
    2. the land should by right become its own, and whoever holds it has no right to keep it.
 2. A proposal to settle the dispute by a vote or in court does not take the claim away.
 3. A wish to have the land, support for the self-determination of its people, a call on the other side to leave, and the word "disputed" alone are no claim.
-4. Whether a claim is kept up is asked by R051 as amended by D071 and D095. What the claimant's own view shows is R067; for a claimant that itself says that the status is open see Q026.
+4. Whether a claim is kept up is asked by R051 as amended by D071 and D095. The claimant's own view shows the claimant (R076, item 1), also if it says itself that the status is open.

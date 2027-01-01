@@ -1090,7 +1090,7 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Rules: R078 added; note on R072. Q026 added.
 - How it is read (not from the owner): the two halves of (2) may stand in different official statements; once both are shown, a year in which the state upholds either of them counts towards the two years of D071. A wish to have land, for security or otherwise, is not a right to it. A claim that names no land that can be found on a map (Bolivia's constitution, Article 267: a right to "the territory that gives access to the Pacific Ocean") gives no place.
 - Consequence: none in the edition. The pages of `process/` say it from now on. The answer of the trial on Kashmir would be another by the new page; the page was not tried again.
-- Not decided: what the view of a claimant shows that itself says that the status is open (Q026).
+- Not decided here: what the view of a claimant shows that itself says that the status is open (Q026). Closed the same day: by the requirements adopted in D104 it shows the claimant.
 - Counterarguments: the line between "we want it" and "we have a right to it" is thin where officials speak loosely, as on Greenland. Pakistan's foreign ministry said in 2006 that it had "never claimed Kashmir to be an integral part of Pakistan" ([Dawn](https://www.dawn.com/news/223058)); by (2) that does not matter, by a stricter reading it would.
 - Status: accepted.
 - Basis: owner decision, 2027-01-01, in answer to the question whether to record the rule with its two parts, the sentence on votes and courts, and a table of six cases: "Да".

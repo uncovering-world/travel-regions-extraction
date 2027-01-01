@@ -23,7 +23,6 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 - Whether the state of the trials, the fourth passed with 20 of 20, is enough for reproducibility (D094, D103; [trial-4.md](../experiments/per-place-questions/trial-4.md)); then the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
-- What the view of Pakistan shows for Kashmir, which it claims but whose status it calls open (Q026); the agent counts the consequences first.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
 ## Next step
