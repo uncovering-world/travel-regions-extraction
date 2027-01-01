@@ -1,6 +1,6 @@
 # Make the political territory set of the world, from nothing
 
-You need nothing but this folder, a computer with an internet connection, and time. You need not know the project, its earlier results or the year of the last one. If you are an agent, this page is your task; if you are a person, it is the same task.
+You need nothing but this folder, the list of places that Track Your Regions has ([1-start.md](1-start.md)), a computer with an internet connection, and time. You need not know the project, its earlier results or the year of the last one. If you are an agent, this page is your task; if you are a person, it is the same task.
 
 ## What you make
 
@@ -33,7 +33,9 @@ Do them in this order. Each step starts from the files of the steps before, ends
 | 7 | Give each territory a readable name | you | `names.csv` | [7-names.md](7-names.md) |
 | 8 | Build the set and check it | a script | `set/`, `report.md` | [8-build.md](8-build.md) |
 
-All pages have been tried by people who knew nothing of the project, and mended where they were read in two ways. Installing a program library that a page names is part of the work.
+There is one version of these pages. Whoever makes an edition and whoever checks whether it can be made again follow the same ones, for the whole world.
+
+All steps have been done by agents who knew nothing of the project, and the pages were mended where they were read in two ways; what has changed since is said at the top of a page. Installing a program library that a page names is part of the work.
 
 ## Before you begin
 

@@ -6,7 +6,7 @@ The plan down to "Known limits before the start" is committed before the start. 
 
 **Question.** Do two finders who work alone, of two different models, with today's page, give the same answer to "who runs it, who claims it" on the lands where the new words could change it?
 
-**The page** is [process/3-short.md](../../process/3-short.md); [page-5.md](page-5.md) is the same text. The pages of `process/` are not changed until the result is written down.
+**The page** is [process/3-short.md](https://github.com/uncovering-world/travel-regions-extraction/blob/7752404/process/3-short.md); [page-5.md](page-5.md) is the same text. The pages of `process/` are not changed until the result is written down.
 
 **Lands,** named by that agent and not drawn by lot: Jammu and Kashmir (the union territory); Ladakh, the part that India runs; the British base areas in Cyprus; Sabah west of the Pandasan River; Pechory district; Armenia inside its borders of 1991; Belize, the mainland north of the Sibun River; of the West Bank, the Areas A and B; Gibraltar; Hatay. All ten count.
 

@@ -16,7 +16,7 @@ This writes `agreed.csv`, the answers that are the same, and `open.csv`, the oth
 
 Read [3-facts.md](3-facts.md) first. Then take the places of `open.csv` one after the other.
 
-1. **The rows first.** If only one of the two has a row for a part of a place, decide by the words of `holder` whether it is a place of its own. If it is, its answers are settled like the others; if not, write `drop` as the value of each of its fields. If the parts are right and the row of the whole is not, `drop` the whole.
+1. **The rows first.** If only one of the two has a row for a part of a place, decide by *Which land* in 3-facts.md whether it is a place of its own. If it is, its answers are settled like the others; if not, write `drop` as the value of each of its fields. If the parts are right and the row of the whole is not, `drop` the whole.
 2. **Open both sources** and look for both quotes. An answer whose quote is not there, or does not say what the answer says, falls.
 3. **One found something, the other did not:** what was found counts, if it meets the words of the page. That is the most frequent case.
 4. **Both found something, and it says different things:** *Sources*, 1, in 3-facts.md says which one wins.

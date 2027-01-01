@@ -1,8 +1,8 @@
 # Step 5: find the land of each territory
 
-**Not tested yet.**
+**Changed on 2026-12-31, not tried since.**
 
-You start from `countries.csv`, `places.csv`, `facts.csv` and `decided.csv`. The result is a map of the world's countries, and an outline for each place that this map does not draw as you need it. You never draw a line yourself: every line comes from a source.
+You start from `catalogue.csv`, `countries.csv`, `places.csv`, `facts.csv` and `decided.csv`. The result is a map of the world's countries, and an outline for each place that this map does not draw as you need it. You never draw a line yourself: every line comes from a source.
 
 ## 1. The base map
 
@@ -30,9 +30,9 @@ Go through every row of `places.csv`:
 
 Whose land is a place that is no territory? `drawn_with` names a holder or claimant. If that party has a territory of its own beside the place (Ladakh beside Siachen), the land goes to that territory and not to the entry: `to` is the name of the territory of that party with the longest common border. The same holds for land of a dependency that has an entry of its own. If `drawn_with` is empty, or if no source has a line around the place, the land stays as the base map has it. Name these places in the report.
 
-If no source on the list below has a polygon of a place that step 4 calls a territory, add two rows for it to `facts.csv` and run step 4 again: `drawn` = `no`, with "no outline found" in `doubt`; and `places` = `yes` if a place of the catalogue or of the expected ones lies within 2 km of the point in `places.csv`, or if the claim is known to cover one, otherwise `no`. A place without a row `drawn` counts as drawn. List these places in the report.
+If no source on the list below has a polygon of a place that step 4 calls a territory, add two rows for it to `facts.csv` and run step 4 again: `drawn` = `no`, with "no outline found" in `doubt`; and `places` = `yes` if a place of `catalogue.csv` lies within 2 km of the point in `places.csv`, or if the claim is known to cover one, otherwise `no`. A place without a row `drawn` counts as drawn. List these places in the report.
 
-- *For `no` (invented):* a treaty between Ruritania and Graustark describes the edge of the Orsa valley by streams and hilltops. No source on the list has the valley as a polygon, and nobody expects a traveller there: `drawn` = `no`, `places` = `no`. The valley stays with its holder.
+- *For `no` (invented):* a treaty between Ruritania and Graustark describes the edge of the Orsa valley by streams and hilltops. No source on the list has the valley as a polygon, and no place of `catalogue.csv` is there: `drawn` = `no`, `places` = `no`. The valley stays with its holder.
 - *Against (invented):* the ruins of Karsk, which the catalogue has, stand in the same valley: `places` = `yes`. An outline has to be found.
 
 **It must be the land that is claimed.** A river, a shore or a ridge may be taken from an open map of nature where a party states that very line ("up to the river"). A feature that only bears the same name is not it: compare as told below.

@@ -1,6 +1,6 @@
 # Status
 
-Updated: 2026-12-31.
+Updated: 2027-01-01.
 
 ## Focus
 
@@ -21,7 +21,7 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- Whether reproducibility counts as shown (D094, D103). The [fifth trial](../experiments/per-place-questions/trial-5.md) (ten lands, the page after D109) did not pass, three differed; two unclear places of the page were mended, and the [sixth](../experiments/per-place-questions/trial-6.md) (seven lands, the last) passed with 7 of 7. The fourth had passed with 20 of 20 before D109. To be said with the release: models of one maker, no person, few lands with the page of today. Then the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
+- The start of a full build from nothing with the rules of today, by the pages of `process/` and nothing else. The trials on a part are not enough: an independent agent said so on 2027-01-01 (of the 34 disputed territories with places seven were asked about after D109, and nobody had to find them), and the owner wants the whole set made by one version of the pages (D110). The separate short page is gone, its words are in [3-facts.md](../process/3-facts.md). Then the review of the rules, then the word that the package is released (D094). Then manifest `status` `release`, a tag, and a message to TYR's Syncer session. `added_land_D081` (1 GB, derived from GADM) stays out of git and is handed over on this machine.
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 

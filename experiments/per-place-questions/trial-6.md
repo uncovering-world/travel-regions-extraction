@@ -6,7 +6,7 @@ The plan down to "Known limits before the start" is committed before the start. 
 
 **Question.** Do two finders who work alone, of two different models, with the mended page, give the same answer to "who runs it, who claims it" on lands of these two kinds?
 
-**The page** is [process/3-short.md](../../process/3-short.md); [page-6.md](page-6.md) is the same text. The pages of `process/` are not changed until the result is written down.
+**The page** is [process/3-short.md](https://github.com/uncovering-world/travel-regions-extraction/blob/f406cda/process/3-short.md); [page-6.md](page-6.md) is the same text. The pages of `process/` are not changed until the result is written down.
 
 **Lands,** chosen for the two kinds and not drawn by lot; all but the first were never tried with the page after D109:
 

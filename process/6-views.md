@@ -1,6 +1,6 @@
 # Step 6: find what each state says about each disputed territory
 
-**Not tested yet.**
+**Changed on 2026-12-31, not tried since.**
 
 A territory is disputed if `facts.csv` names a claimant other than its holder, and `decided.csv` calls it a territory. What the parties say is already in `facts.csv`: for each claimant the land is its own. This step is about all other states.
 

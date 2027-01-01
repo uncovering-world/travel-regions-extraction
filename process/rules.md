@@ -54,4 +54,4 @@ The numbers 14 to 18 and 29 are not used any more; they told which entry rules c
 
 ## What an edition waits for
 
-30. **The same answers.** An edition is released only when people who start from nothing, by these pages, get the same answers to "who runs it" and "who claims it" for the land where Track Your Regions has places, and the same answers of the states. The check is made with the short form of step 3, [3-short.md](3-short.md). How many differences are allowed is written down before it. How well they agreed is said with every edition. (D094, D100, D103)
+30. **The same answers.** An edition is released only when people who start from nothing, by these pages, get the same answers to "who runs it" and "who claims it" for the land where Track Your Regions has places, and the same answers of the states. The check is the work itself: the set is made once more from nothing, by these pages and no others, by somebody who knows neither the edition nor its makers. How many differences are allowed is written down before it. How well they agreed is said with every edition. (D094, D100, D103)

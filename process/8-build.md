@@ -1,6 +1,6 @@
 # Step 8: build the set and check it
 
-**Not tested yet.**
+**Changed on 2026-12-31, not tried since.**
 
 `python3 process/8-build.py build --day <the day>` (needs Python 3.11 or later and the package shapely 2) reads the tables of steps 1 to 7 and writes the folder `set/`:
 

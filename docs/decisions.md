@@ -1,6 +1,6 @@
 # Canonical Travel Regions — decision log
 
-Version: 0.4.31-draft. Date: 2027-01-01. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
+Version: 0.4.32-draft. Date: 2027-01-01. Related documents: [spec.md](spec.md), [open-questions.md](open-questions.md).
 
 The current normative decisions on Stage 1 are D032–D037, extended by the owner's decisions of 2026-10-03, D038–D091: a reference registry of countries, Antarctica, special places, outlines, the settling rule for contested control, the treatment of each kind of disputed area, yearly releases, amendments to CR-W and the product profile. Earlier research/experimental entries preserve the history but do not override them. D004–D007 remain accepted product constraints.
 
@@ -1094,3 +1094,13 @@ Taken one at a time in conversation with the owner; the backlog and its order ar
 - Counterarguments: the line between "we want it" and "we have a right to it" is thin where officials speak loosely, as on Greenland. Pakistan's foreign ministry said in 2006 that it had "never claimed Kashmir to be an integral part of Pakistan" ([Dawn](https://www.dawn.com/news/223058)); by (2) that does not matter, by a stricter reading it would.
 - Status: accepted.
 - Basis: owner decision, 2027-01-01, in answer to the question whether to record the rule with its two parts, the sentence on votes and courts, and a table of six cases: "Да".
+
+### D110 — One version of the pages, and it makes the whole set from nothing
+
+- Decision: the pages of `process/` are written so that the whole set can be made by them from nothing. There is no second version of them for checking.
+- Rationale: until now step 3 had two pages on the same questions, a long one for making an edition and a short one on which reproducibility was tried. What was tried was therefore not what an edition is made by. A build that looks only at part of the land would need orders that stand in no page, and would try those orders instead of the pages.
+- Rules: no R item changes. Rule 30 of [process/rules.md](../process/rules.md) says now that the check is the work itself, done once more from nothing.
+- How it is read (not from the owner): the short page is taken into [3-facts.md](../process/3-facts.md), in its tried wording; what only the long page had (fronts, agreements on one unit, leases, zones, residents, the searches for acts) stays. The list of the consumer's places is an input of step 5 only; steps 2 and 3 treat all land alike. D103 stands: a release is judged by the land with places, and the whole list is compared and told beside it.
+- Counterarguments: a full build costs more than a trial on a part, so it can be done less often. The joined page is long and has not been tried as a whole.
+- Status: accepted.
+- Basis: owner, 2027-01-01: "порядок-то должен быть такой, чтобы мы с нуля могли собрать и полностью все. … Я не хочу делать документы двух разных версий для проверки условно и основные."
