@@ -221,7 +221,7 @@ The pairs of readers differ, so a few points mean nothing; the hoped-for gain wo
 - Italy: 10 of 16, and all four refusals are faults of our map, which cut Sardinia into three.
 - United Kingdom, Nepal, Indonesia: no answer. The guides list so few places that our map put Northern Ireland into Argyll and southern Sumatra into Java. The readers refused our map, not the guides. This part of the test was badly made.
 
-So about nine of ten is within reach of a good division, and the pass mark stays. Both sets of random towns were refused whole.
+So about nine of ten is within reach of a good division, and the pass mark stays. The division from random towns was refused whole by all six readers.
 
 **What follows**
 
