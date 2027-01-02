@@ -441,6 +441,23 @@ Somebody who knows nothing of the edition and follows the pages gets, for 25,294
 
 **Cost:** about 101 million weighted tokens with all trials of the day, near 2 to 3% of a week's limit by the count of the computer's housekeeper session. The requirement is a tenth of a week.
 
+## A person reads the rules, 2027-01-02
+
+The owner of the product answered the eight questions that were prepared for a person from outside: who runs a place, and who else claims it, by a short form of the rules, about half an hour in all, with the encyclopaedia and without a program. The owner took part in making the rules, so this is not a reader who knows nothing; the places stay unnamed here.
+
+| | Same as the edition |
+|---|---|
+| who runs the land | 8 of 8 |
+| no claim where the edition has none | 5 of 5 |
+| the claim where the edition has one | 1 of 3, and that one (Hatay) was remembered from our talks, not found |
+
+**The two that were missed**, opened again in the sources: both claims stand.
+
+- Spain and Gibraltar: the reader saw the dispute and was not sure whether it is about the isthmus only. Spain asks for both back, "tanto del cedido conforme al Tratado de Utrecht, como del que fue ocupado posteriormente" (its mission to the UN, 2022-06-13), and called the occupation unlawful and asked for restitution in 2017 and 2018 too.
+- Pakistan and Junagadh: neither page that the reader opened, on the place and on the state of India around it, speaks of it. Pakistan's official map of 2020 shows it, and its foreign ministry said on 2024-09-05 that "Junagadh was a part of Pakistan and India's illegal occupation of it is a violation of the United Nations Charter" ([Daily Times](https://dailytimes.com.pk/1224062/pakistan-considers-junagadh-issue-as-unfinished-agenda-like-iiojk-fo/), read again on 2027-01-02).
+
+**What it shows.** The rules made nobody see a dispute where there is none, and no answer of the edition was found wrong. But a person who looks up a place does not find a quiet claim, because the page of the place does not name it; and three answers were reasoned from how lively the dispute is ("not very active", "no dispute on the spot"), which the rules do not ask about. The short form now says so. So questions of this kind test whether the rules are clear; whether the claims are true is better tested by showing a person our quotes and asking if they say what we say they do.
+
 ## Status
 
 Run 5 started on 2027-01-01. Stages A and B have passed; all three stages have passed by their conditions; what they found wrong in the pages and in the edition is mended.
