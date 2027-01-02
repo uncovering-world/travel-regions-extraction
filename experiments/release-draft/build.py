@@ -423,7 +423,7 @@ def main() -> None:
         # the version of the package's format (schemas/political-territory-set): see the README there for what changes it
         "format": FORMAT,
         # status: "draft" (a consumer loads it for checks and never publishes it) or "release" (TYR request 31)
-        "release": "draft-2026-12-22", "status": "draft",
+        "release": "2026", "status": "release",
         "cutoff": "2026-12-31",
         "rules": f"docs/spec.md {spec_version} (D038-{last_d})",
         "registry": {"ISO 3166-1": "iso-codes 4.20.1", "Natural Earth": "v5.1.2"},
