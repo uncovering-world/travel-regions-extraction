@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rough maps and lists of typical.py's regions for readers: one picture and one text per country.
+"""Rough maps and lists of spoken.py's regions for readers: one picture and one text per country.
 
     GADM_GPKG=<gadm_410.gpkg> python3 draw_tree.py <folder> [code ...]
 
@@ -20,12 +20,13 @@ from matplotlib import pyplot as plt  # noqa: E402
 from matplotlib.collections import PolyCollection  # noqa: E402
 
 import first_look  # noqa: E402
+import spoken  # noqa: E402
 import tree  # noqa: E402
 import typical  # noqa: E402
 
 
 def main(folder, codes):
-    t = tree.Tree("sights")
+    t, seen = tree.Tree("sights"), spoken.views()
     for code in codes:
         out, code = code, code[:2]
         if out == "IT-decoy":
@@ -33,7 +34,7 @@ def main(folder, codes):
             seats = random.Random(1).sample(sorted(places), 20)
             cut = {c: [p for p in places if min(seats, key=lambda q: tree.km(t.middle([p]), t.middle([q]))) == c] for c in seats}
         else:
-            cut = typical.Cut(t, code)()
+            cut = {" + ".join(k): v for k, v in spoken.cut(t, seen, tree.COUNTRY[code], **spoken.PLAIN).items()}
         lines = [f"{tree.COUNTRY[code]}: {len(cut)} regions", ""]
         for k, (name, places) in enumerate(sorted(cut.items()), 1):
             best = sorted(places, key=lambda p: (-t.worth[p], p))[:10]

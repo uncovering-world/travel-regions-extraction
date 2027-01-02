@@ -165,6 +165,35 @@ What is wrong, by cause:
 
 **Next**: the first two have one cause. The tree does not know which of its levels people speak of. To be tried: how often travellers look a region up, against how often they look up its parts (page views of Wikivoyage in all languages). Popularity may decide a level (yardstick, second question); the named cases stay as they are.
 
+## Fifth look, 2027-01-02: the level travellers speak of
+
+What the readers refused had one cause: the tree does not know which of its levels people mean. Page views tell it. Readers of the English Wikivoyage in November 2026 opened Tuscany five times as often as any of its provinces, but Cornwall 2.6 times as often as the West Country, Phuket 2.8 times as often as Southern Thailand and the Altai Krai 2.6 times as often as Western Siberia.
+
+The rule ([spoken.py](spoken.py), numbers in [outputs/spoken.json](outputs/spoken.json)):
+
+1. A country is split if its typical part has 12 days (fourth look) or by rule 2.
+2. Below the country a region is split if one of its parts is looked up at least half as often as the whole, or if it has more than 150 days.
+3. A part stands by itself if it is looked up half as often as the whole, or has 12 days, or has 3 days and is looked up a quarter as often (the last is not asked of the parts of a country). The others join the nearest, and the region carries all their names.
+4. A town directly under a region: as in the fourth look.
+
+| | Regions | Guides: together, apart | Moves of a quarter that keep 90% | The worst |
+|---|---|---|---|---|
+| Italy | 28 | 0.74, 1.00 | 9 of 10 | half 0.625: 76% |
+| Thailand | 8 | 0.61, 0.98 | 8 of 10 | some 0.3125: 75% |
+| Japan | 13 | 0.90, 1.00 | 6 of 10 | half 0.375: 78% |
+| Nepal | 7 | 0.86, 0.97 | 8 of 10 | typical 15: 15% |
+| Tanzania | 6 | 1.00, 1.00 | 10 of 10 | half 0.375: 100% |
+| Russia | 69 | no independent guide | 9 of 10 | typical 9: 84% |
+| United Kingdom | 47 | 0.69, 0.96 | 9 of 10 | half 0.375: 89% |
+| Indonesia | 11 | 0.97, 1.00 | 9 of 10 | half 0.375: 39% |
+
+- Every named case comes out, the Highlands now as one region.
+- It is much steadier than the rules before. What still moves most is the half: 0.375 takes Java and parts of Japan to pieces, and 0.625 joins parts of Italy.
+- Five numbers now, where the fourth look had two, and all were chosen with these countries in view. **No more tuning on them**: the rule goes to two new readers as it is.
+- Seen and left: many small English counties; Chubu whole; Nepal as before, since its middle level is hardly looked up at all; views are of one language and one month.
+
+`cache/views_en.csv`: Wikimedia, `pageviews-202611-user.bz2`, lines of `en.wikivoyage`, all devices, sha256 528e238e….
+
 ## Status
 
-Running. The cut tree by its typical part leads and does not pass; the control countries are closed.
+Running. The tree cut by what travellers look up leads; two new readers have it. The control countries are closed.

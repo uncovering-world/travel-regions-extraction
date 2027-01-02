@@ -29,7 +29,7 @@ Updated: 2027-01-02.
 
 ## Next step
 
-1. Existing borders, level chosen by the typical part (#36, #38): all named cases of the eight working countries come out, but two blind readers find only 83 of 148 regions right. Too large blocks and official scraps: to be tried, whether page views tell which level people speak of. Then names of joined parts and real outlines. The control countries stay closed (#42).
+1. Existing borders, level chosen by what travellers look up and by days (#36, #38, `spoken.py`): steadier, and mends most of what two blind readers refused in the version before (83 of 148 right). Two new readers have it. Then real outlines, and the control countries (#42); no more tuning on the eight working ones.
 2. The remaining common data of #35, as far as that needs them.
 
 The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.
