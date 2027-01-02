@@ -80,7 +80,7 @@ Inputs in `cache/`, sha256: `destinations.csv` 29858353…, `guide_places.csv` f
 
 ## Third look, 2027-01-02: contents that do not favour English
 
-The same tree of regions, but the days come from Wikidata: 10,158 sights and natural places with ten or more language links in the eight countries ([sights.py](sights.py); days as in the first look, each given to the nearest destination). Numbers in [outputs/tree_sights.json](outputs/tree_sights.json), a rough map by [draw_tree.py](draw_tree.py). A region is split if its parts that have 10 days of their own hold at least 80% of it; the others join the nearest.
+The same tree of regions, but the days come from Wikidata: 10,358 sights and natural places with ten or more language links in the eight countries ([sights.py](sights.py); days as in the first look, each given to the nearest destination). Numbers in [outputs/tree_sights.json](outputs/tree_sights.json), a rough map by [draw_tree.py](draw_tree.py). A region is split if its parts that have 10 days of their own hold at least 80% of it; the others join the nearest.
 
 | 10 days, 80% | Regions | Guides: together, apart | 7.5 / 12.5 days: regions, pairs kept |
 |---|---|---|---|
