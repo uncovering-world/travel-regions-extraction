@@ -4,8 +4,11 @@
     GADM_GPKG=<gadm_410.gpkg> python3 draw_tree.py <folder> [code ...]
 
 IT-decoy is a bad division on purpose (20 random towns, every destination to the nearest): readers who approve of it read nothing.
+IT-guide and so on is the division of a published guide, by the destinations it lists (cache/guide_places.csv): the mark a good division gets
+from these readers. Its pictures and texts are not published: the guides are commercial works.
 
 On the map every small area takes the region of the destination nearest to it: for looking only, the borders are not exact."""
+import csv
 import math
 import random
 import sys
@@ -24,6 +27,8 @@ import spoken  # noqa: E402
 import tree  # noqa: E402
 import typical  # noqa: E402
 
+GUIDE = {"IT": "Rough Guides", "TH": "Rough Guides", "JP": "japan-guide", "NP": "Rough Guides", "GB": "Rough Guides", "ID": "Lonely Planet"}
+
 
 def main(folder, codes):
     t, seen = tree.Tree("sights"), spoken.views()
@@ -33,6 +38,14 @@ def main(folder, codes):
             places = [p for p in t.places("Italy") if t.rows[p]["lat"] and t.rows[p]["kind"] == "city"]
             seats = random.Random(1).sample(sorted(places), 20)
             cut = {c: [p for p in places if min(seats, key=lambda q: tree.km(t.middle([p]), t.middle([q]))) == c] for c in seats}
+        elif out.endswith("-guide"):
+            spots, cut = [(p, t.middle([p])) for p in t.places(tree.COUNTRY[code]) if t.rows[p]["lat"]], {}
+            for r in csv.DictReader((typical.HERE / "cache/guide_places.csv").open()):
+                if (r["country"], r["guide"], r["level"]) == (code, GUIDE[code], "1") and r["lat"]:
+                    at = (float(r["lon"]), float(r["lat"]))
+                    p = min(spots, key=lambda s: (tree.km(at, s[1]), s[0]))
+                    if tree.km(at, p[1]) <= 5 and not any(p[0] in v for v in cut.values()):
+                        cut.setdefault(r["region"], []).append(p[0])
         else:
             cut = {" + ".join(k): v for k, v in spoken.cut(t, seen, tree.COUNTRY[code], **spoken.PLAIN).items()}
         lines = [f"{tree.COUNTRY[code]}: {len(cut)} regions", ""]

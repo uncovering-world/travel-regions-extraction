@@ -194,6 +194,41 @@ The rule ([spoken.py](spoken.py), numbers in [outputs/spoken.json](outputs/spoke
 
 `cache/views_en.csv`: Wikimedia, `pageviews-202611-user.bz2`, lines of `en.wikivoyage`, all devices, sha256 528e238e….
 
+## Readers of the fifth look, and of the guides, 2027-01-02
+
+Same readers' task, two new readers each time (Sonnet, medium effort, no web page opened); the files are `reader3` to `reader6` in [outputs/readings](outputs/readings).
+
+**The fifth look is not better.** Right for both readers:
+
+| | Fourth look | Fifth look |
+|---|---|---|
+| Italy | 20 of 33 | 22 of 28 |
+| Thailand | 3 of 5 | 4 of 8 |
+| Japan | 6 of 9 | 7 of 13 |
+| Nepal | 2 of 7 | 3 of 7 |
+| Tanzania | 0 of 2 | 3 of 6 |
+| Russia | 26 of 47 | 25 of 69 |
+| United Kingdom | 18 of 30 | 24 of 47 |
+| Indonesia | 8 of 15 | 4 of 11 |
+| **All** | **83 of 148, 56%** | **92 of 189, 49%** |
+| weighed by days | 55% | 53% |
+
+The pairs of readers differ, so a few points mean nothing; the hoped-for gain would have been larger than that. The commonest fault now is "wrong parts together" (45 of 97 remarks): a remainder given to its nearest neighbour is nearly always read as a mistake (Yakutia with Magadan, Yokohama with Nikko, Krabi with Pattani). Next come single official units that nobody travels for (Tambov, Lipetsk, Mordovia).
+
+**Can nine of ten be reached at all?** To see it, two readers were given the divisions of published guides in the same form: Rough Guides, Lonely Planet and japan-guide for six countries.
+
+- Thailand and Japan, where the guide lists enough places for the rough map to come out: 13 of 15 right for both, and no region wrong for both.
+- Italy: 10 of 16, and all four refusals are faults of our map, which cut Sardinia into three.
+- United Kingdom, Nepal, Indonesia: no answer. The guides list so few places that our map put Northern Ireland into Argyll and southern Sumatra into Java. The readers refused our map, not the guides. This part of the test was badly made.
+
+So about nine of ten is within reach of a good division, and the pass mark stays. Both sets of random towns were refused whole.
+
+**What follows**
+
+1. No remainder goes to the nearest neighbour. Either a region is split into parts that cover it, or it stays whole.
+2. The map must come from the real small areas of every region before anybody reads it again. The rough one costs verdicts in every round.
+3. How fine the regions should be is a question for the product and goes to the owner: guides stop at "Southern Thailand" or "the Andaman coast", travellers look up Phuket.
+
 ## Status
 
-Running. The tree cut by what travellers look up leads; two new readers have it. The control countries are closed.
+Running. No version passes: 56% and 49% of the regions are right for both readers, against about 90% for a guide's. The control countries are closed.

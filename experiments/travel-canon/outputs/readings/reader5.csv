@@ -1,0 +1,79 @@
+division,number,region,verdict,kind,reason
+NP,1,The Central Hills,wrong,wrong name,Outline runs from Langtang to the Everest area; high Himalaya called Central Hills after Dhulikhel and Nagarkot
+NP,2,The Eastern Terai and hills,cannot tell,,"Terai towns, eastern hills and Kanchenjunga in one catch-all; usable as eastern Nepal but broad"
+NP,3,The Kathmandu Valley,right,,
+NP,4,The Western Hills,right,,
+NP,5,The Western Terai,wrong,wrong parts together,"Holds the whole far west mountains and hills (Rara, Dolpo) plus Chitwan and Lumbini; not a Terai and far too large"
+GB,1,Argyll,wrong,wrong parts together,Northern Ireland joined to Argyll and named Argyll
+GB,2,"Bristol, Bath and Somerset",wrong,too large,"All southern England with London under the name Bristol, Bath and Somerset"
+GB,3,Central Scotland,right,,
+GB,4,Clyde,right,,
+GB,5,Devon and Cornwall,right,,
+GB,6,Edinburgh and the Lothians,right,,
+GB,7,Highland region,wrong,wrong parts together,"Orkney and Shetland, and Skye, put into the Highlands; the northern isles are trips of their own"
+GB,8,Mid-Wales,wrong,wrong parts together,Mid-Wales also takes a wide strip of English border counties
+GB,9,North Wales,right,,
+GB,10,Northeast Scotland,right,,
+GB,11,Skye and the Western Isles,wrong,wrong name,Outline is the Outer Hebrides only; Skye lies in region 7
+GB,12,South Wales,right,,
+GB,13,Southern Scotland,wrong,wrong parts together,"Southern Scotland includes Cumbria with the Lake District, and Northumberland and Durham"
+GB,14,The Northwest,wrong,too large,"Northern England, the Midlands, Lincolnshire and Norfolk called The Northwest"
+Italy-B,1,Aci Trezza,wrong,wrong parts together,"Eastern Sicily with southern Calabria, named after a village"
+Italy-B,2,Arona,wrong,wrong parts together,"Aosta valley with Milan, Pavia and Alessandria; named Arona"
+Italy-B,3,Bominaco,wrong,wrong parts together,"Pieces of Abruzzo, southern Marche and Lazio; named after a hamlet"
+Italy-B,4,Canazei,wrong,wrong name,Dolomites and South Tyrol with bits of Friuli named after Canazei
+Italy-B,5,Castellammare di Stabia,wrong,wrong name,Naples and the Campanian coast named Castellammare di Stabia
+Italy-B,6,Chianciano Terme,wrong,wrong parts together,Umbria with Arezzo and northern Lazio; named Chianciano Terme
+Italy-B,7,Gargnano,wrong,wrong name,"Lake Garda with Verona, Trento and Brescia named after Gargnano"
+Italy-B,8,Heraclea Minoa,wrong,too small,A slice of central-southern Sicily nobody would name as an aim; named Heraclea Minoa
+Italy-B,9,Laveno,wrong,wrong name,The Lombard and Piedmontese lakes named after Laveno
+Italy-B,10,Limone Piemonte,wrong,wrong parts together,Piedmont with Genoa and western Liguria; named Limone Piemonte
+Italy-B,11,Pacentro,wrong,wrong parts together,"Molise with southern Abruzzo, cut from the rest of Abruzzo; named Pacentro"
+Italy-B,12,Paulilatino,wrong,wrong name,Sardinia is a fine region but is named after Paulilatino
+Italy-B,13,Priverno,wrong,wrong name,Rome and southern Lazio named Priverno
+Italy-B,14,Ravenna,wrong,wrong parts together,Ferrara and Romagna with northern Marche; named Ravenna
+Italy-B,15,Reggio Emilia,wrong,wrong parts together,"Emilia with Pisa, Lucca, Lerici and Mantua; named Reggio Emilia"
+Italy-B,16,Salemi,wrong,wrong name,Western Sicily named after Salemi
+Italy-B,17,San Quirico d'Orcia,wrong,wrong name,Western Tuscany with Florence named after San Quirico d'Orcia; Tuscany is split
+Italy-B,18,Sant'Angelo Dei Lombardi,wrong,too large,"Puglia, Basilicata, northern Calabria and inland Campania named after a small Irpinian town"
+Italy-B,19,Tirano,wrong,wrong parts together,Valtellina with Madonna di Campiglio and Val Venosta
+Italy-B,20,Venice/Torcello,wrong,wrong name,"Veneto, Friuli and Trieste named Venice/Torcello"
+ID,1,Bali,wrong,wrong parts together,Bali includes the eastern end of Java
+ID,2,Java,wrong,wrong parts together,"Java also holds southern Sumatra, Bangka-Belitung and West Kalimantan"
+ID,3,Kalimantan,wrong,wrong parts together,Kalimantan holds a large part of western Sulawesi and lacks West Kalimantan
+ID,4,Maluku,wrong,wrong parts together,Maluku includes southern Papua (Merauke area)
+ID,5,Nusa Tenggara,right,,
+ID,6,Papua,wrong,wrong parts together,Papua includes much of North Maluku (Halmahera)
+ID,7,Sulawesi,right,,
+ID,8,Sumatra,right,,
+TH,1,Andaman coast,right,,
+TH,2,Central Plains,right,,
+TH,3,East Coast,right,,
+TH,4,Gulf coast,right,,
+TH,5,Isaan,right,,
+TH,6,The North,right,,
+Italy-A,1,Abruzzo and Molise,right,,
+Italy-A,2,Basilicata and Calabria,cannot tell,,"Often paired by guides, but Matera and the Calabrian coast share little"
+Italy-A,3,Campania,right,,
+Italy-A,4,Emilia-Romagna,right,,
+Italy-A,5,Friuli-Venezia Giulia,right,,
+Italy-A,6,Le Marche,right,,
+Italy-A,7,Liguria,wrong,wrong parts together,"Liguria also takes north-western Sardinia (Alghero, Sassari area)"
+Italy-A,8,Lombardy and the Lakes,right,,
+Italy-A,9,Piemonte and Valle d'Aosta,right,,
+Italy-A,10,Puglia,right,,
+Italy-A,11,Rome and Lazio,wrong,wrong parts together,Most of Sardinia belongs to Rome and Lazio
+Italy-A,12,Sicily,wrong,wrong parts together,Sicily takes southern Sardinia and the toe of Calabria
+Italy-A,13,Trentino-Alto Adige,right,,
+Italy-A,14,Tuscany,right,,
+Italy-A,15,Umbria,wrong,wrong parts together,Umbria reaches the coast through southern Tuscany (Maremma)
+Italy-A,16,Veneto,right,,
+JP,1,Chubu,cannot tell,,"Official region, but Nagoya, the Alps, Fuji and Kanazawa are several trips and few travellers say Chubu"
+JP,2,Chugoku,right,,
+JP,3,Hokkaido,right,,
+JP,4,Kansai,right,,
+JP,5,Kanto,right,,
+JP,6,Kyushu,right,,
+JP,7,Okinawa,right,,
+JP,8,Shikoku,right,,
+JP,9,Tohoku,right,,

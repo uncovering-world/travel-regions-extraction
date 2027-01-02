@@ -1,0 +1,79 @@
+division,number,region,verdict,kind,reason
+JP,1,Chubu,wrong,too large,"Statistical block: Fuji, the Japan Alps, Kanazawa/Hokuriku, Nagoya and Niigata; two visitors may share nothing and few name it as their aim"
+JP,2,Chugoku,right,,
+JP,3,Hokkaido,right,,
+JP,4,Kansai,right,,
+JP,5,Kanto,right,,
+JP,6,Kyushu,right,,
+JP,7,Okinawa,right,,
+JP,8,Shikoku,right,,
+JP,9,Tohoku,right,,
+Italy-A,1,Abruzzo and Molise,right,,
+Italy-A,2,Basilicata and Calabria,cannot tell,,Two quite different areas (Matera; Calabrian coasts) often paired in guides; the toe of Calabria is drawn into Sicily
+Italy-A,3,Campania,right,,
+Italy-A,4,Emilia-Romagna,right,,
+Italy-A,5,Friuli-Venezia Giulia,right,,
+Italy-A,6,Le Marche,right,,
+Italy-A,7,Liguria,wrong,wrong parts together,Includes north-west Sardinia with the Ligurian coast
+Italy-A,8,Lombardy and the Lakes,right,,
+Italy-A,9,Piemonte and Valle d'Aosta,cannot tell,,Aosta mountains and Piedmont are commonly paired but are distinct trips
+Italy-A,10,Puglia,right,,
+Italy-A,11,Rome and Lazio,wrong,wrong parts together,Holds a large central part of Sardinia with southern Lazio; northern Lazio is cut off
+Italy-A,12,Sicily,wrong,wrong parts together,Includes southern Sardinia and the Reggio tip of Calabria
+Italy-A,13,Trentino-Alto Adige,right,,
+Italy-A,14,Tuscany,right,,
+Italy-A,15,Umbria,wrong,wrong parts together,Takes northern Lazio and reaches the Tyrrhenian coast; the name Umbria does not cover it
+Italy-A,16,Veneto,right,,
+TH,1,Andaman coast,right,,
+TH,2,Central Plains,cannot tell,,"Conventional central region, but it puts Bangkok together with Kanchanaburi, Phitsanulok and the western mountains"
+TH,3,East Coast,right,,
+TH,4,Gulf coast,right,,
+TH,5,Isaan,right,,
+TH,6,The North,right,,
+Italy-B,1,Aci Trezza,wrong,wrong parts together,"Eastern Sicily and Aeolians with southern Calabria, named after a small village"
+Italy-B,2,Arona,wrong,wrong parts together,"Aosta Valley, Milan, Pavia and Alessandria in one band; named after Arona"
+Italy-B,3,Bominaco,wrong,wrong parts together,Inland Abruzzo with southern Marche and bits of Lazio; named after a hamlet
+Italy-B,4,Canazei,wrong,wrong name,"A sensible Dolomites / eastern Alps area, but nobody calls it Canazei"
+Italy-B,5,Castellammare di Stabia,wrong,wrong name,"Naples, Capri, Pompeii and Cilento are not known as Castellammare di Stabia"
+Italy-B,6,Chianciano Terme,wrong,wrong name,Umbria with Arezzo and northern Lazio named after a small spa town
+Italy-B,7,Gargnano,wrong,wrong name,"Lake Garda with Verona, Trento and Brescia; a village name does not cover it"
+Italy-B,8,Heraclea Minoa,wrong,wrong parts together,"A slice of central Sicily plus Cefalu and Lampedusa, named after an archaeological site"
+Italy-B,9,Laveno,wrong,wrong name,"Maggiore and Como lakes make a good region (Italian Lakes), but not ""Laveno"""
+Italy-B,10,Limone Piemonte,wrong,wrong parts together,"Southern Piedmont and Turin with Genoa and western Liguria, named after a ski village"
+Italy-B,11,Pacentro,wrong,wrong name,Coastal Abruzzo and Molise named after the village of Pacentro
+Italy-B,12,Paulilatino,wrong,wrong name,This is the whole of Sardinia; named after an inland village
+Italy-B,13,Priverno,wrong,wrong name,Rome and Lazio named Priverno
+Italy-B,14,Ravenna,wrong,wrong parts together,"Romagna, Ferrara and northern Marche down to Ancona; Ravenna does not cover it"
+Italy-B,15,Reggio Emilia,wrong,wrong parts together,"Emilia with Pisa, Lucca, Carrara and Lerici, named Reggio Emilia"
+Italy-B,16,Salemi,wrong,wrong name,"Western Sicily with Palermo and the Egadi is a good area, but not ""Salemi"""
+Italy-B,17,San Quirico d'Orcia,wrong,wrong name,"Florence, Siena and southern Tuscany named after one small town; northern Tuscany is cut off"
+Italy-B,18,Sant'Angelo Dei Lombardi,wrong,too large,"Puglia, Basilicata, northern Calabria and inland Campania together under a small town name"
+Italy-B,19,Tirano,wrong,wrong name,Valtellina and neighbouring Alpine valleys; Tirano does not name the area
+Italy-B,20,Venice/Torcello,wrong,wrong name,Veneto and Friuli with Trieste; Torcello is one islet of the Venetian lagoon
+ID,1,Bali,right,,
+ID,2,Java,wrong,wrong parts together,Java joined with southern Sumatra and western Borneo
+ID,3,Kalimantan,wrong,wrong parts together,Western Borneo is missing and a part of western Sulawesi is included
+ID,4,Maluku,wrong,wrong parts together,Takes in the south of Papua
+ID,5,Nusa Tenggara,right,,
+ID,6,Papua,wrong,wrong parts together,Includes North Maluku (Halmahera) and lacks southern Papua
+ID,7,Sulawesi,wrong,wrong parts together,A large western part of Sulawesi is given to Kalimantan
+ID,8,Sumatra,wrong,wrong parts together,The southern third of Sumatra is given to Java
+GB,1,Argyll,wrong,wrong parts together,Argyll and the islands joined with all of Northern Ireland
+GB,2,"Bristol, Bath and Somerset",wrong,too large,"All of southern England including London under the name Bristol, Bath and Somerset"
+GB,3,Central Scotland,right,,
+GB,4,Clyde,cannot tell,,Presumably Glasgow and the Clyde valley; only New Lanark is listed and the name is unusual
+GB,5,Devon and Cornwall,right,,
+GB,6,Edinburgh and the Lothians,right,,
+GB,7,Highland region,wrong,wrong parts together,Orkney and Shetland are added to the Highlands
+GB,8,Mid-Wales,wrong,wrong parts together,Includes a good part of the English West Midlands and borders
+GB,9,North Wales,right,,
+GB,10,Northeast Scotland,right,,
+GB,11,Skye and the Western Isles,wrong,wrong name,The outline holds only the Western Isles; Skye lies in region 7
+GB,12,South Wales,right,,
+GB,13,Southern Scotland,wrong,wrong parts together,Reaches far into England: Cumbria with the Lake District and Northumberland
+GB,14,The Northwest,wrong,too large,"Northern England, the Midlands and Norfolk together called The Northwest"
+NP,1,The Central Hills,wrong,wrong name,"Named Central Hills with Nagarkot and Dhulikhel, but reaches the high Himalaya including apparently the Everest area"
+NP,2,The Eastern Terai and hills,wrong,wrong parts together,Eastern Himalaya and hills joined with the plains as far as Birgunj
+NP,3,The Kathmandu Valley,right,,
+NP,4,The Western Hills,cannot tell,,"Pokhara, hill towns, Annapurna and Mustang: a common western trip but very varied, and ""Hills"" understates it"
+NP,5,The Western Terai,wrong,wrong parts together,"Chitwan and Lumbini plains joined with the whole far-western mountains (Dolpo, Humla, Rara); name says Terai"

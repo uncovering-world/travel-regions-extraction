@@ -25,11 +25,12 @@ Updated: 2027-01-02.
 ## Waiting for the owner
 
 - A set for a past year. The owner asked on 2027-01-01 whether the world of about 2020 could be made, so that people who were in Nagorno-Karabakh can mark it. First look: `process/2-lists.py --day 2020-09-01` finds it in four lists, and Natural Earth 4.1.0 has its outline; the pages speak of "the day of the edition" everywhere. Not tried: who said what by that day (steps 3 and 6), the base map and the ISO list of that time. The end of 2019 would do for the owner. To be settled: how the consumer shows two years side by side. Put off on 2027-01-01 until the release of 2026 was out.
+- How fine travel regions should be, by an example: does a week on Phuket tick the whole south of Thailand, or Phuket alone? Guides do the first, page views speak for the second. Asked on 2027-01-02.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
 ## Next step
 
-1. Existing borders, level chosen by what travellers look up and by days (#36, #38, `spoken.py`): steadier, and mends most of what two blind readers refused in the version before (83 of 148 right). Two new readers have it. Then real outlines, and the control countries (#42); no more tuning on the eight working ones.
+1. Existing borders, level chosen by contents and by what travellers look up (#36, #38): two versions read blind, 56% and 49% of the regions right for both readers; the divisions of guides reach about 90% where they could be tested. Next: no remainder joined to a neighbour, and real outlines of every region before the next reading. The control countries stay closed (#42).
 2. The remaining common data of #35, as far as that needs them.
 
 The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.

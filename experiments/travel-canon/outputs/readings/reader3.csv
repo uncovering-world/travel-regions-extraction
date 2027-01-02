@@ -1,0 +1,210 @@
+division,number,region,verdict,kind,reason
+GB,1,Ayrshire,cannot tell,,
+GB,2,Berkshire + Buckinghamshire,wrong,wrong parts together,Windsor/Thames and Milton Keynes; nobody names this pair as an aim
+GB,3,Cambridgeshire,cannot tell,,
+GB,4,Central Belt,wrong,too large,"Edinburgh, Glasgow and Loch Lomond/Trossachs: distinct trips"
+GB,5,Cheshire,cannot tell,,
+GB,6,Clydesdale + Scottish Borders,right,,
+GB,7,Cornwall,right,,
+GB,8,County Durham,cannot tell,,
+GB,9,Cumbria,right,,
+GB,10,Derbyshire + Nottinghamshire,wrong,wrong parts together,Peak District lumped with Nottingham area; not an aim as a whole
+GB,11,Devon,right,,
+GB,12,Dorset,right,,
+GB,13,Dumfries and Galloway,right,,
+GB,14,East Sussex,cannot tell,,
+GB,15,Essex (England),cannot tell,,
+GB,16,Gloucestershire,wrong,other,"county line cuts the Cotswolds, the region travellers actually name"
+GB,17,Greater Manchester,right,,
+GB,18,Hampshire,cannot tell,,
+GB,19,Harris,wrong,wrong name,"holds Barra, the Uists and St Kilda, far more than Harris"
+GB,20,Hertfordshire + Bedfordshire,wrong,other,commuter counties; no trip aimed at this pair
+GB,21,Isle of Wight,right,,
+GB,22,Kent,right,,
+GB,23,Lancashire,right,,
+GB,24,Lewis,wrong,too small,part of one island with Harris; 3 destinations; Outer Hebrides is the region
+GB,25,Lincolnshire,right,,
+GB,26,London,right,,
+GB,27,Merseyside,right,,
+GB,28,Mull,wrong,wrong name,"Islay, Jura, Coll, Tiree, Colonsay are not Mull"
+GB,29,Norfolk (England) + Suffolk,right,,
+GB,30,North East Scotland,wrong,wrong parts together,"Perthshire, Fife and Dundee are not North East Scotland"
+GB,31,North Yorkshire + East Yorkshire,right,,
+GB,32,Northamptonshire + Leicestershire + Rutland (England),wrong,wrong parts together,three Midland counties with no common trip
+GB,33,Northern Ireland,right,,
+GB,34,Northumberland,right,,
+GB,35,Orkney Islands,right,,
+GB,36,Oxfordshire,cannot tell,,
+GB,37,Scottish Highlands,right,,
+GB,38,Shetland Islands,right,,
+GB,39,Skye,right,,
+GB,40,Small Isles,wrong,too small,four small islets; rarely an aim of their own
+GB,41,Somerset (England),right,,
+GB,42,Surrey + West Sussex,wrong,wrong parts together,London commuter Surrey with the South Downs and coast of West Sussex
+GB,43,Tyne and Wear,right,,
+GB,44,Wales,wrong,too large,"Snowdonia, Pembrokeshire and Cardiff share little; England is cut far finer"
+GB,45,West Midlands (region),wrong,too large,"Birmingham, Stratford, Shropshire and Malvern hills in one"
+GB,46,West Yorkshire + South Yorkshire,wrong,other,"two urban counties; nobody names the pair, and Yorkshire is split oddly"
+GB,47,Wiltshire,right,,
+TZ,1,Central Tanzania,wrong,wrong parts together,"central plateau joined with the southern parks (Selous, Udzungwa, Ruaha); the shape has a detached piece"
+TZ,2,Northeast Tanzania,right,,
+TZ,3,Northwest Tanzania,wrong,too large,"Lake Victoria, Tabora, Kigoma/Mahale and Sumbawanga share no trip"
+TZ,4,Pembwe and the Southeast,wrong,wrong parts together,"Pemba, Dar es Salaam, Mafia and Mtwara/Kilwa together; ""Pembwe"" does not fit"
+TZ,5,Southern Highlands (Tanzania),right,,
+TZ,6,Zanzibar,right,,also takes a mainland district that looks out of place
+Italy-A,1,Aci Trezza,wrong,wrong parts together,eastern Sicily and Aeolians with southern Calabria; village name
+Italy-A,2,Arona,wrong,wrong parts together,Aosta Valley with Milan and Pavia; named for a small town
+Italy-A,3,Bominaco,wrong,wrong parts together,inland Abruzzo with southern Marche and a piece of Lazio; hamlet name
+Italy-A,4,Canazei,wrong,wrong name,Dolomites/South Tyrol and north Friuli; Canazei is one village
+Italy-A,5,Castellammare di Stabia,wrong,wrong name,"this is Campania (Naples, Capri, Cilento), not Castellammare"
+Italy-A,6,Chianciano Terme,wrong,wrong parts together,Umbria with northern Lazio and Arezzo; named for a spa town
+Italy-A,7,Gargnano,wrong,wrong parts together,"Garda with Verona, Brescia and Trento; named for one village"
+Italy-A,8,Heraclea Minoa,wrong,wrong parts together,slice of central/south Sicily with Cefalu and Lampedusa; ruin-site name
+Italy-A,9,Laveno,wrong,wrong name,this is the Italian Lakes and Ossola; Laveno is a minor town
+Italy-A,10,Limone Piemonte,wrong,wrong parts together,Piedmont with Genoa and western Liguria; Limone is a resort village
+Italy-A,11,Pacentro,wrong,wrong parts together,eastern Abruzzo with Molise; village name
+Italy-A,12,Paulilatino,wrong,wrong name,all of Sardinia named after a village
+Italy-A,13,Priverno,wrong,wrong name,Rome and Lazio named after Priverno
+Italy-A,14,Ravenna,wrong,wrong parts together,"Romagna, Ferrara and northern Marche"
+Italy-A,15,Reggio Emilia,wrong,wrong parts together,"Emilia with Pisa, Lucca and La Spezia coast"
+Italy-A,16,Salemi,wrong,wrong name,western Sicily named Salemi; Sicily cut into three odd pieces
+Italy-A,17,San Quirico d'Orcia,wrong,wrong name,Florence and Siena (most of Tuscany) named after a small town
+Italy-A,18,Sant'Angelo Dei Lombardi,wrong,too large,"Puglia, Basilicata, Irpinia and north Calabria; village name"
+Italy-A,19,Tirano,wrong,wrong parts together,Valtellina with Madonna di Campiglio and Val Venosta
+Italy-A,20,Venice/Torcello,wrong,wrong parts together,Veneto with Friuli and Trieste under the name Venice
+JP,1,Chubu,wrong,too large,"Fuji, the Japan Alps, Nagoya, Noto and Niigata share little"
+JP,2,Hiroshima (prefecture) + Yamaguchi (prefecture),right,,
+JP,3,Hokkaido,right,,
+JP,4,Kanagawa + Gunma + Saitama (prefecture) + Tochigi (prefecture),wrong,wrong parts together,Yokohama/Kamakura/Hakone with Nikko and Oze; no such region
+JP,5,Kansai,right,,
+JP,6,Kyushu,right,,"includes Amami islands, minor point"
+JP,7,Okayama (prefecture),cannot tell,,
+JP,8,Okinawa,right,,
+JP,9,Shikoku,right,,
+JP,10,Shimane,cannot tell,,
+JP,11,Tohoku,right,,
+JP,12,Tokyo (prefecture) + Chiba (prefecture) + Ibaraki,wrong,wrong parts together,"Tokyo (a trip of its own) with Chiba, Ibaraki and remote Ogasawara"
+JP,13,Tottori (prefecture),wrong,too small,one thin prefecture; travellers speak of San-in
+RU,1,Altai Krai,right,,
+RU,2,Altai Republic,right,,
+RU,3,Amur Oblast + Jewish Autonomous Oblast,cannot tell,,
+RU,4,Arkhangelsk Oblast,wrong,wrong parts together,Arkhangelsk and Solovki with Franz Josef Land and Novaya Zemlya
+RU,5,Bashkortostan,right,,
+RU,6,Belgorod Oblast,wrong,too small,one destination (Shebekino); no trip aims here
+RU,7,Bryansk Oblast,wrong,too small,one city; no trip aims at the oblast
+RU,8,Buryatia,right,,
+RU,9,Chechnya,right,,
+RU,10,Chelyabinsk Oblast,cannot tell,,
+RU,11,Chukotka,right,,
+RU,12,Crimea,right,,
+RU,13,Dagestan,right,,
+RU,14,Irkutsk Oblast,right,,
+RU,15,Ivanovo Oblast,cannot tell,,
+RU,16,Kabardino-Balkaria,cannot tell,,appears to include Karachay-Cherkessia too; unsure
+RU,17,Kaliningrad Oblast,right,,
+RU,18,Kalmykia,right,,
+RU,19,Kaluga Oblast,cannot tell,,
+RU,20,Kamchatka,right,,
+RU,21,Karelia,right,,
+RU,22,Kemerovo Oblast,cannot tell,,
+RU,23,Khabarovsk Krai,cannot tell,,
+RU,24,Khakassia,cannot tell,,
+RU,25,Khantia-Mansia,cannot tell,,
+RU,26,Komi Republic,right,,
+RU,27,Kostroma Oblast,cannot tell,,
+RU,28,Krasnodar Krai and Adygea,right,,
+RU,29,Krasnoyarsk Krai,wrong,too large,Arctic Taimyr and southern Siberian Krasnoyarsk share nothing
+RU,30,Kuril Islands,right,,
+RU,31,Kursk Oblast,cannot tell,,
+RU,32,Leningrad Oblast,wrong,wrong name,Saint Petersburg is the aim; hiding it inside Leningrad Oblast misnames the region
+RU,33,Lipetsk Oblast,wrong,too small,one minor city; not an aim
+RU,34,Mordovia,wrong,too small,one city; not an aim
+RU,35,Moscow Oblast,wrong,wrong name,"Moscow is the aim and should not be inside ""Moscow Oblast"""
+RU,36,Murmansk Oblast,right,,
+RU,37,Nenetsia,cannot tell,,
+RU,38,Nizhny Novgorod Oblast,cannot tell,,
+RU,39,North Ossetia + Ingushetia,wrong,wrong parts together,two republics travellers name separately
+RU,40,Novgorod Oblast,right,,
+RU,41,Novosibirsk Oblast,cannot tell,,
+RU,42,Omsk Oblast,cannot tell,,
+RU,43,Orenburg Oblast,cannot tell,,
+RU,44,Oryol Oblast,cannot tell,,
+RU,45,Penza Oblast + Saratov Oblast,cannot tell,,
+RU,46,Perm Krai,right,,
+RU,47,Primorsky Krai,right,,
+RU,48,Pskov Oblast,right,,
+RU,49,Rostov Oblast,cannot tell,,
+RU,50,Ryazan Oblast,cannot tell,,
+RU,51,Sakhalin,right,,
+RU,52,Samara Oblast + Ulyanovsk Oblast,cannot tell,,
+RU,53,Smolensk Oblast,cannot tell,,
+RU,54,Stavropol Krai,cannot tell,,
+RU,55,Sverdlovsk Oblast + Kurgan Oblast + Tyumen Oblast,wrong,wrong parts together,"Yekaterinburg (Urals), Tobolsk/Tyumen and Kurgan"
+RU,56,Tambov Oblast,wrong,too small,one city; not an aim
+RU,57,Tatarstan + Chuvashia + Kirov Oblast + Mari El + Udmurtia,wrong,wrong parts together,five units from Kazan to Kirov; Kazan/Tatarstan is an aim of its own
+RU,58,Tomsk Oblast,cannot tell,,
+RU,59,Tula Oblast,cannot tell,,
+RU,60,Tuva,right,,
+RU,61,Tver Oblast,cannot tell,,
+RU,62,Vladimir Oblast,right,,
+RU,63,Volgograd Oblast + Astrakhan Oblast,wrong,wrong parts together,Volgograd war sites and the Volga delta
+RU,64,Vologda Oblast,right,,
+RU,65,Voronezh Oblast,cannot tell,,
+RU,66,Yakutia + Magadan Oblast,wrong,wrong parts together,"Yakutia with Magadan: vast, separate trips"
+RU,67,Yamalia,cannot tell,,
+RU,68,Yaroslavl Oblast,right,,
+RU,69,Zabaykalsky Krai,right,,
+NP,1,Annapurna,wrong,too large,"Annapurna, Mustang, Dolpo and Manaslu/Gorkha as one ""Annapurna"""
+NP,2,Central Himalayas,wrong,wrong parts together,Langtang and the Jiri side lie apart on either side of Kathmandu
+NP,3,Eastern Tarai,right,,
+NP,4,Kathmandu Valley,right,,
+NP,5,Khumbu,right,,
+NP,6,Middle Hills,wrong,wrong parts together,several detached pieces from far west to far east
+NP,7,Western Tarai,wrong,too large,"Chitwan, Lumbini, Bardiya and the far west plus hill districts"
+Italy-B,1,Abruzzo,right,,
+Italy-B,2,Aosta Valley,right,,
+Italy-B,3,Apulia,right,,
+Italy-B,4,Avellino (province) + Molise,wrong,wrong parts together,Irpinia/Benevento with Molise and Termoli coast; no common trip
+Italy-B,5,Basilicata,right,,
+Italy-B,6,Calabria,right,,
+Italy-B,7,Castelli Romani,wrong,wrong name,"Tivoli, Anzio and Subiaco are not Castelli Romani"
+Italy-B,8,Friuli-Venezia Giulia,right,,
+Italy-B,9,Grande Milano + Southern Lombardy + Varese (province),wrong,wrong parts together,"Milan with Varese lakes, Pavia and Mantua"
+Italy-B,10,Ischia,right,,
+Italy-B,11,Lake Como,right,,
+Italy-B,12,Latina (province) + Frosinone (province),cannot tell,,
+Italy-B,13,Liguria,right,,
+Italy-B,14,Lombardian Alps and Prealps,right,,
+Italy-B,15,Marche,right,,
+Italy-B,16,Modena (province) + Ferrara (province) + Parma (province) + Piacenza (province) + Reggio Emilia (province),right,,
+Italy-B,17,Naples,right,,
+Italy-B,18,Piedmont,right,,
+Italy-B,19,Ravenna (province) + Forlì-Cesena + Rimini (province),right,,
+Italy-B,20,Rome + Rieti (province) + Viterbo (province),wrong,wrong parts together,Rome is a trip of its own; Viterbo and Rieti added
+Italy-B,21,Salerno (province),wrong,wrong parts together,Amalfi coast cut from Sorrento/Naples and joined with Cilento
+Italy-B,22,Sardinia,right,,
+Italy-B,23,Sicily,right,,
+Italy-B,24,South Tyrol,right,,
+Italy-B,25,Trentino,right,,
+Italy-B,26,Tuscany,right,,
+Italy-B,27,Umbria,right,,
+Italy-B,28,Veneto,right,,
+TH,1,Central Thailand,wrong,too large,Bangkok with Kanchanaburi and the Hua Hin coast
+TH,2,Eastern Thailand,right,,
+TH,3,Isaan,right,,
+TH,4,Ko Pha-ngan,wrong,wrong name,Ko Tao and Chumphon are not Ko Pha-ngan
+TH,5,Ko Samui,wrong,wrong name,"Khao Sok, Surat Thani and Nakhon Si Thammarat are not Ko Samui"
+TH,6,Krabi Province + Southern Andaman Coast + Southern Gulf Coast,wrong,wrong parts together,"Phi Phi/Lanta/Lipe with Songkhla, Pattani and Betong"
+TH,7,Northern Thailand,right,,
+TH,8,Phuket + Northern Andaman Coast,right,,
+ID,1,Bali,right,,
+ID,2,Flores (Indonesia) + Sumba,wrong,wrong parts together,Sumba is a separate island trip from Flores/Komodo
+ID,3,Java,wrong,too large,"Jakarta, Yogyakarta/Borobudur and Bromo share little"
+ID,4,Kalimantan,cannot tell,,
+ID,5,Lombok,right,,
+ID,6,Maluku,right,,
+ID,7,Papua,wrong,too large,Raja Ampat and the Baliem Valley are separate trips
+ID,8,Sulawesi,cannot tell,,
+ID,9,Sumatra,wrong,too large,"Aceh, Toba, West Sumatra, Mentawai and Palembang"
+ID,10,Sumbawa,right,,
+ID,11,West Timor,wrong,wrong name,"holds Alor, Rote and Solor, not just West Timor"
