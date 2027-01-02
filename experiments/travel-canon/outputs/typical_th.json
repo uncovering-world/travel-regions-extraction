@@ -1,0 +1,101 @@
+{
+ "geometric": {
+  "regions": 5,
+  "kept together, apart": [
+   0.91,
+   0.88
+  ],
+  "without the rule of water": 5,
+  "moved": {
+   "typical 9": [
+    5,
+    1.0
+   ],
+   "typical 15": [
+    5,
+    1.0
+   ],
+   "floor 2.25": [
+    5,
+    1.0
+   ],
+   "floor 3.75": [
+    5,
+    1.0
+   ]
+  },
+  "days": {
+   "Central Thailand": 28.2,
+   "Eastern Thailand": 11.8,
+   "Isaan": 13.4,
+   "Northern Thailand": 22.2,
+   "Southern Thailand": 15.9
+  }
+ },
+ "mean": {
+  "regions": 5,
+  "kept together, apart": [
+   0.91,
+   0.88
+  ],
+  "without the rule of water": 5,
+  "moved": {
+   "typical 9": [
+    5,
+    1.0
+   ],
+   "typical 15": [
+    5,
+    1.0
+   ],
+   "floor 2.25": [
+    5,
+    1.0
+   ],
+   "floor 3.75": [
+    5,
+    1.0
+   ]
+  },
+  "days": {
+   "Central Thailand": 28.2,
+   "Eastern Thailand": 11.8,
+   "Isaan": 13.4,
+   "Northern Thailand": 22.2,
+   "Southern Thailand": 15.9
+  }
+ },
+ "median": {
+  "regions": 5,
+  "kept together, apart": [
+   0.91,
+   0.88
+  ],
+  "without the rule of water": 5,
+  "moved": {
+   "typical 9": [
+    5,
+    1.0
+   ],
+   "typical 15": [
+    5,
+    1.0
+   ],
+   "floor 2.25": [
+    5,
+    1.0
+   ],
+   "floor 3.75": [
+    5,
+    1.0
+   ]
+  },
+  "days": {
+   "Central Thailand": 28.2,
+   "Eastern Thailand": 11.8,
+   "Isaan": 13.4,
+   "Northern Thailand": 22.2,
+   "Southern Thailand": 15.9
+  }
+ }
+}

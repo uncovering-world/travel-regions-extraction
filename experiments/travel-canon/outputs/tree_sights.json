@@ -14,8 +14,8 @@
    ],
    "moved": {
     "least 7.5": [
-     30,
-     0.83
+     29,
+     0.85
     ],
     "least 12.5": [
      20,
@@ -417,27 +417,26 @@
    ]
   },
   "one number, 7.5 days": {
-   "regions": 6,
+   "regions": 5,
    "kept together, apart": [
-    0.87,
-    0.89
+    0.91,
+    0.88
    ],
    "moved": {
     "least 5.625": [
      7,
-     0.7
+     0.65
     ],
     "least 9.375": [
      5,
-     0.94
+     1.0
     ]
    },
    "names": [
     "Central Thailand",
-    "Chiang Mai Province + Chiang Rai Province + Mae Hong Son Province + Northern River Valleys",
     "Eastern Thailand",
     "Isaan",
-    "Lower Northern Thailand",
+    "Northern Thailand",
     "Southern Thailand"
    ]
   },
@@ -449,8 +448,8 @@
    ],
    "moved": {
     "least 7.5": [
-     6,
-     0.94
+     5,
+     1.0
     ],
     "least 12.5": [
      4,
@@ -627,8 +626,8 @@
      0.75
     ],
     "least 9.375": [
-     27,
-     0.87
+     26,
+     0.83
     ]
    },
    "names": [
@@ -680,7 +679,7 @@
     ]
    },
    "names": [
-    "Aichi + Fukui (prefecture) + Gifu (prefecture)",
+    "Aichi + Fukui (prefecture) + Gifu (prefecture) + Ishikawa + Toyama (prefecture)",
     "Akita (prefecture) + Aomori (prefecture) + Iwate",
     "Central Hokkaido + Southern Hokkaido",
     "Chiba (prefecture) + Ibaraki + Kanagawa + Saitama (prefecture)",
@@ -691,13 +690,13 @@
     "Fukushima (prefecture) + Miyagi + Yamagata (prefecture)",
     "Gunma + Tochigi (prefecture)",
     "Hyogo + Osaka (prefecture)",
-    "Ishikawa + Nagano (prefecture) + Niigata (prefecture) + Toyama (prefecture)",
     "Izu Islands",
     "Kagoshima (prefecture)",
     "Kumamoto (prefecture) + Miyazaki (prefecture)",
     "Kyoto (prefecture)",
     "Mie + Shiga",
     "Miyako Islands + Yaeyama Islands",
+    "Nagano (prefecture) + Niigata (prefecture)",
     "Nara (prefecture) + Wakayama (prefecture)",
     "Shikoku",
     "Shizuoka (prefecture)",
@@ -717,12 +716,12 @@
      0.82
     ],
     "least 18.75": [
-     12,
-     0.67
+     13,
+     0.71
     ]
    },
    "names": [
-    "Aichi + Fukui (prefecture) + Gifu (prefecture)",
+    "Aichi + Fukui (prefecture) + Gifu (prefecture) + Ishikawa + Toyama (prefecture)",
     "Akita (prefecture) + Aomori (prefecture) + Iwate",
     "Central Hokkaido + Southern Hokkaido",
     "Chiba (prefecture) + Gunma + Ibaraki + Kanagawa + Saitama (prefecture) + Tochigi (prefecture)",
@@ -731,10 +730,10 @@
     "Fukuoka (prefecture) + Kumamoto (prefecture) + Miyazaki (prefecture) + Nagasaki (prefecture) + Oita (prefecture) + Saga (prefecture)",
     "Fukushima (prefecture) + Miyagi + Yamagata (prefecture)",
     "Hyogo + Osaka (prefecture)",
-    "Ishikawa + Nagano (prefecture) + Niigata (prefecture) + Toyama (prefecture)",
     "Izu Islands",
     "Kagoshima (prefecture)",
     "Kyoto (prefecture) + Mie + Shiga",
+    "Nagano (prefecture) + Niigata (prefecture)",
     "Nara (prefecture) + Wakayama (prefecture)",
     "Okinawa",
     "Shikoku",
@@ -743,31 +742,32 @@
    ]
   },
   "one number, 20 days": {
-   "regions": 11,
+   "regions": 12,
    "kept together, apart": [
-    0.73,
+    0.68,
     0.98
    ],
    "moved": {
     "least 15": [
      18,
-     0.66
+     0.7
     ],
     "least 25": [
      11,
-     1.0
+     0.91
     ]
    },
    "names": [
-    "Aichi + Fukui (prefecture) + Gifu (prefecture) + Shizuoka (prefecture) + Yamanashi (prefecture)",
+    "Aichi + Fukui (prefecture) + Gifu (prefecture) + Ishikawa + Toyama (prefecture)",
     "Chiba (prefecture) + Gunma + Ibaraki + Kanagawa + Saitama (prefecture) + Tochigi (prefecture)",
     "Chugoku + Shikoku",
     "Hokkaido",
     "Hyogo + Nara (prefecture) + Osaka (prefecture) + Wakayama (prefecture)",
-    "Ishikawa + Nagano (prefecture) + Niigata (prefecture) + Toyama (prefecture)",
     "Kyoto (prefecture) + Mie + Shiga",
     "Kyushu",
+    "Nagano (prefecture) + Niigata (prefecture)",
     "Okinawa",
+    "Shizuoka (prefecture) + Yamanashi (prefecture)",
     "Tohoku",
     "Tokyo (prefecture)"
    ]
@@ -777,13 +777,13 @@
   "destinations": 71,
   "days": 118,
   "pairs together, apart": [
-   53,
-   208
+   50,
+   189
   ],
   "10 days": {
    "regions": 4,
    "kept together, apart": [
-    0.87,
+    0.86,
     0.72
    ],
    "moved": {
@@ -870,8 +870,8 @@
   "one number, 7.5 days": {
    "regions": 6,
    "kept together, apart": [
-    0.87,
-    0.82
+    0.86,
+    0.8
    ],
    "moved": {
     "least 5.625": [
@@ -895,7 +895,7 @@
   "one number, 10 days": {
    "regions": 4,
    "kept together, apart": [
-    0.87,
+    0.86,
     0.72
    ],
    "moved": {
@@ -918,7 +918,7 @@
   "one number, 15 days": {
    "regions": 4,
    "kept together, apart": [
-    0.87,
+    0.86,
     0.72
    ],
    "moved": {
@@ -941,7 +941,7 @@
   "one number, 20 days": {
    "regions": 2,
    "kept together, apart": [
-    0.87,
+    0.86,
     0.62
    ],
    "moved": {
@@ -975,8 +975,8 @@
    ],
    "moved": {
     "least 7.5": [
-     5,
-     0.2
+     4,
+     0.29
     ],
     "least 12.5": [
      1,
@@ -1052,7 +1052,7 @@
    ]
   },
   "one number, 7.5 days": {
-   "regions": 5,
+   "regions": 4,
    "kept together, apart": [
     1.0,
     1.0
@@ -1060,97 +1060,93 @@
    "moved": {
     "least 5.625": [
      5,
-     1.0
+     0.69
     ],
     "least 9.375": [
-     4,
-     0.83
+     3,
+     0.75
     ]
    },
    "names": [
-    "Central Tanzania",
-    "Northeast Tanzania",
+    "Central Tanzania + Northeast Tanzania",
     "Northwest Tanzania",
     "Pembwe and the Southeast + Zanzibar",
     "Southern Highlands (Tanzania)"
    ]
   },
   "one number, 10 days": {
-   "regions": 4,
-   "kept together, apart": [
-    1.0,
-    1.0
-   ],
-   "moved": {
-    "least 7.5": [
-     5,
-     0.83
-    ],
-    "least 12.5": [
-     4,
-     1.0
-    ]
-   },
-   "names": [
-    "Central Tanzania + Southern Highlands (Tanzania)",
-    "Northeast Tanzania",
-    "Northwest Tanzania",
-    "Pembwe and the Southeast + Zanzibar"
-   ]
-  },
-  "one number, 15 days": {
    "regions": 3,
    "kept together, apart": [
     1.0,
     1.0
    ],
    "moved": {
-    "least 11.25": [
+    "least 7.5": [
      4,
-     0.59
+     0.75
     ],
-    "least 18.75": [
-     2,
-     0.82
-    ]
-   },
-   "names": [
-    "Central Tanzania + Pembwe and the Southeast + Southern Highlands (Tanzania) + Zanzibar",
-    "Northeast Tanzania",
-    "Northwest Tanzania"
-   ]
-  },
-  "one number, 20 days": {
-   "regions": 2,
-   "kept together, apart": [
-    1.0,
-    1.0
-   ],
-   "moved": {
-    "least 15": [
+    "least 12.5": [
      3,
-     0.82
-    ],
-    "least 25": [
-     2,
      1.0
     ]
    },
    "names": [
-    "Central Tanzania + Pembwe and the Southeast + Southern Highlands (Tanzania) + Zanzibar",
-    "Northeast Tanzania + Northwest Tanzania"
+    "Central Tanzania + Northeast Tanzania + Southern Highlands (Tanzania)",
+    "Northwest Tanzania",
+    "Pembwe and the Southeast + Zanzibar"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 2,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 11.25": [
+     3,
+     0.56
+    ],
+    "least 18.75": [
+     1,
+     0.69
+    ]
+   },
+   "names": [
+    "Central Tanzania + Northeast Tanzania + Pembwe and the Southeast + Southern Highlands (Tanzania) + Zanzibar",
+    "Northwest Tanzania"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 1,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 15": [
+     2,
+     0.69
+    ],
+    "least 25": [
+     1,
+     1.0
+    ]
+   },
+   "names": [
+    "Tanzania"
    ]
   }
  },
  "RU": {
   "destinations": 321,
-  "days": 1498,
+  "days": 1497,
   "pairs together, apart": [
    0,
    0
   ],
   "10 days": {
-   "regions": 44,
+   "regions": 43,
    "kept together, apart": [
     null,
     null
@@ -1162,11 +1158,11 @@
     ],
     "least 12.5": [
      36,
-     0.92
+     0.91
     ],
     "share 0.6": [
-     49,
-     0.7
+     50,
+     0.68
     ],
     "share 1": [
      12,
@@ -1185,11 +1181,11 @@
     "Chukotka",
     "Crimea",
     "Dagestan",
-    "Esso",
     "Irkutsk Oblast",
     "Kabardino-Balkaria",
     "Kaliningrad Oblast",
     "Kalmykia",
+    "Kamchatka",
     "Karachay-Cherkessia",
     "Karelia",
     "Khabarovsk Krai",
@@ -1201,7 +1197,6 @@
     "Leningrad Oblast",
     "Magadan Oblast",
     "Murmansk Oblast",
-    "Nalychevo Nature Park",
     "North Ossetia",
     "Novgorod Oblast",
     "Orenburg Oblast",
@@ -1221,7 +1216,7 @@
    ]
   },
   "20 days": {
-   "regions": 19,
+   "regions": 24,
    "kept together, apart": [
     null,
     null
@@ -1229,41 +1224,46 @@
    "moved": {
     "least 15": [
      34,
-     0.64
+     0.91
     ],
     "least 25": [
      17,
-     0.99
+     0.71
     ],
     "share 0.6": [
-     27,
-     0.65
+     28,
+     0.86
     ],
     "share 1": [
      1,
-     0.09
+     0.07
     ]
    },
    "names": [
     "Arkhangelsk Oblast",
     "Central Russia",
     "Chernozemye",
+    "Chukotka",
     "Crimea",
     "Eastern Siberia",
+    "Kamchatka",
     "Karelia",
+    "Khabarovsk Krai",
     "Komi Republic",
     "Krasnodar Krai and Adygea",
     "Krasnoyarsk (region)",
+    "Kuril Islands",
     "Leningrad Oblast",
     "Murmansk Oblast",
     "North Caucasus",
     "Novgorod Oblast",
-    "Russian Far East",
+    "Primorsky Krai",
     "Taymyria",
     "Urals",
     "Volga Region",
     "Vologda Oblast",
-    "Western Siberia"
+    "Western Siberia",
+    "Yakutia"
    ]
   },
   "40 days": {
@@ -1282,8 +1282,8 @@
      1.0
     ],
     "share 0.6": [
-     10,
-     0.94
+     13,
+     0.79
     ],
     "share 1": [
      1,
@@ -1303,25 +1303,26 @@
    ]
   },
   "one number, 7.5 days": {
-   "regions": 80,
+   "regions": 82,
    "kept together, apart": [
     null,
     null
    ],
    "moved": {
     "least 5.625": [
-     97,
-     0.88
+     101,
+     0.85
     ],
     "least 9.375": [
      64,
-     0.87
+     0.86
     ]
    },
    "names": [
+    "Aldan",
     "Altai Krai",
     "Altai Republic",
-    "Amur Oblast",
+    "Amur Oblast + Jewish Autonomous Oblast",
     "Anadyr",
     "Arctic Russia",
     "Arkhangelsk",
@@ -1344,18 +1345,20 @@
     "Franz Josef Land",
     "Irkutsk Oblast",
     "Ivanovo Oblast + Kostroma Oblast + Vladimir Oblast + Yaroslavl Oblast",
-    "Jewish Autonomous Oblast + Khabarovsk Krai",
     "Kabardino-Balkaria",
     "Kaliningrad Oblast",
     "Kalmykia",
     "Kaluga Oblast + Moscow Oblast + Tver Oblast",
+    "Kandalaksha",
     "Karachay-Cherkessia",
     "Karelia",
     "Karelian Isthmus",
     "Kargopol",
     "Kemerovo Oblast + Khakassia + Tomsk Oblast",
+    "Khabarovsk Krai",
     "Khantia-Mansia",
     "Kirov Oblast",
+    "Kirovsk",
     "Krasnodar Krai and Adygea + Stavropol Krai",
     "Kunashir + Kurilsk",
     "Kungur",
@@ -1364,15 +1367,12 @@
     "Magadan Oblast",
     "Magnitogorsk",
     "Mordovia + Penza Oblast",
-    "Murmansk Oblast",
-    "Nalychevo Nature Park",
     "Nenetsia",
     "Nizhny Novgorod Oblast",
     "Novaya Chara",
     "Novgorod",
     "Novosibirsk Oblast + Omsk Oblast",
     "Orenburg Oblast",
-    "Pechora-Ilych Nature Reserve",
     "Perm",
     "Primorsky Krai",
     "Pskov Oblast",
@@ -1384,6 +1384,7 @@
     "Saratov Oblast",
     "Severo-Kurilsk",
     "Smolensk",
+    "Sosnogorsk",
     "Sverdlovsk Oblast",
     "Tatarstan + Udmurtia",
     "Taymyria",
@@ -1398,28 +1399,29 @@
     "West Leningrad Oblast",
     "Yakutsk",
     "Yamalia",
+    "Yelizovo",
     "Zlatoust"
    ]
   },
   "one number, 10 days": {
-   "regions": 57,
+   "regions": 56,
    "kept together, apart": [
     null,
     null
    ],
    "moved": {
     "least 7.5": [
-     80,
-     0.84
+     82,
+     0.83
     ],
     "least 12.5": [
-     43,
-     0.75
+     44,
+     0.8
     ]
    },
    "names": [
     "Altai Krai + Altai Republic",
-    "Amur Oblast",
+    "Amur Oblast + Jewish Autonomous Oblast",
     "Arctic Russia",
     "Arkhangelsk Oblast + Nenetsia",
     "Astrakhan Oblast + Volgograd Oblast",
@@ -1434,32 +1436,31 @@
     "Chuvashia + Mari El + Samara Oblast + Tatarstan + Udmurtia + Ulyanovsk Oblast",
     "Crimea",
     "Dagestan",
-    "Esso",
     "Evenkia + Krasnoyarsk (region)",
     "Irkutsk Oblast + Tuva",
     "Ivanovo Oblast + Kostroma Oblast + Vladimir Oblast + Yaroslavl Oblast",
-    "Jewish Autonomous Oblast + Khabarovsk Krai",
     "Kabardino-Balkaria",
     "Kaliningrad Oblast",
     "Kalmykia",
     "Kaluga Oblast + Moscow Oblast + Tver Oblast",
+    "Kamchatka",
     "Karachay-Cherkessia",
     "Karelia",
     "Karelian Isthmus + Saint Petersburg (district) + West Leningrad Oblast",
     "Kemerovo Oblast + Khakassia + Tomsk Oblast",
+    "Khabarovsk Krai",
     "Khantia-Mansia",
     "Kirov Oblast + Nizhny Novgorod Oblast",
+    "Komi Republic",
     "Krasnodar Krai and Adygea + Stavropol Krai",
     "Kurgan Oblast + Tyumen Oblast",
     "Kuril Islands",
     "Magadan Oblast",
     "Mordovia + Penza Oblast + Saratov Oblast",
     "Murmansk Oblast",
-    "Nalychevo Nature Park",
     "Novgorod Oblast",
     "Novosibirsk Oblast + Omsk Oblast",
     "Orenburg Oblast",
-    "Pechora-Ilych Nature Reserve",
     "Perm Krai",
     "Primorsky Krai",
     "Pskov Oblast",
@@ -1472,7 +1473,7 @@
     "Tiksi",
     "Ufa",
     "Vologda Oblast",
-    "Vorkuta",
+    "Yakutsk",
     "Yamalia",
     "Zabaykalsky Krai"
    ]
@@ -1486,7 +1487,7 @@
    "moved": {
     "least 11.25": [
      48,
-     0.62
+     0.61
     ],
     "least 18.75": [
      34,
@@ -1546,8 +1547,8 @@
      0.97
     ],
     "least 25": [
-     25,
-     0.87
+     26,
+     0.88
     ]
    },
    "names": [
@@ -1854,7 +1855,7 @@
    ],
    "moved": {
     "least 11.25": [
-     35,
+     36,
      0.74
     ],
     "least 18.75": [
@@ -1955,8 +1956,8 @@
      1.0
     ],
     "share 0.6": [
-     10,
-     1.0
+     11,
+     0.98
     ],
     "share 1": [
      8,
@@ -1980,24 +1981,24 @@
    "regions": 7,
    "kept together, apart": [
     1.0,
-    0.99
+    0.98
    ],
    "moved": {
     "least 15": [
      10,
-     0.53
+     0.45
     ],
     "least 25": [
      6,
-     0.76
+     0.95
     ],
     "share 0.6": [
      8,
-     0.69
+     0.65
     ],
     "share 1": [
      1,
-     0.24
+     0.28
     ]
    },
    "names": [
@@ -2039,19 +2040,19 @@
    ]
   },
   "one number, 7.5 days": {
-   "regions": 21,
+   "regions": 22,
    "kept together, apart": [
-    0.38,
+    0.3,
     1.0
    ],
    "moved": {
     "least 5.625": [
-     25,
-     0.9
+     27,
+     0.87
     ],
     "least 9.375": [
      18,
-     0.81
+     0.75
     ]
    },
    "names": [
@@ -2067,8 +2068,9 @@
     "East Parahyangan + North Coast (West Java) + Parahyangan",
     "Flores (Indonesia) + Sumba",
     "Jambi (province) + West Sumatra",
-    "Jepara-Rembang + Kedu + Semarang Metropolitan Area + Surakarta + Yogyakarta Special Region",
+    "Jepara-Rembang + Semarang Metropolitan Area + Surakarta + Yogyakarta Special Region",
     "Kalimantan",
+    "Kedu",
     "Lombok + Sumbawa",
     "Maluku",
     "Northern Sulawesi",
@@ -2086,12 +2088,12 @@
    ],
    "moved": {
     "least 7.5": [
-     21,
-     0.75
+     22,
+     0.69
     ],
     "least 12.5": [
-     14,
-     0.78
+     13,
+     0.76
     ]
    },
    "names": [
@@ -2114,7 +2116,7 @@
    ]
   },
   "one number, 15 days": {
-   "regions": 11,
+   "regions": 12,
    "kept together, apart": [
     0.55,
     1.0
@@ -2122,11 +2124,11 @@
    "moved": {
     "least 11.25": [
      14,
-     0.92
+     0.95
     ],
     "least 18.75": [
      9,
-     0.67
+     0.66
     ]
    },
    "names": [
@@ -2135,39 +2137,39 @@
     "Bangka-Belitung + Bengkulu (province) + Jambi (province) + Lampung + Riau + Riau Islands + South Sumatra + West Sumatra",
     "Central Java",
     "East Java",
+    "Flores (Indonesia) + Lombok + Sumba + Sumbawa",
     "Kalimantan",
     "Maluku",
-    "Nusa Tenggara",
     "Papua",
     "Sulawesi",
+    "West Timor",
     "Western Java"
    ]
   },
   "one number, 20 days": {
-   "regions": 8,
+   "regions": 7,
    "kept together, apart": [
-    0.78,
-    0.99
+    1.0,
+    0.98
    ],
    "moved": {
     "least 15": [
-     11,
-     0.64
+     12,
+     0.36
     ],
     "least 25": [
-     8,
-     1.0
+     6,
+     0.95
     ]
    },
    "names": [
-    "Bali + Kalimantan",
-    "Central Java + East Java",
+    "Bali",
+    "Java + Kalimantan",
     "Maluku",
     "Nusa Tenggara",
     "Papua",
     "Sulawesi",
-    "Sumatra",
-    "Western Java"
+    "Sumatra"
    ]
   }
  }

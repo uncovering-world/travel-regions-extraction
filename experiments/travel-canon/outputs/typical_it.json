@@ -1,0 +1,173 @@
+{
+ "geometric": {
+  "regions": 33,
+  "kept together, apart": [
+   0.74,
+   1.0
+  ],
+  "without the rule of water": 33,
+  "moved": {
+   "typical 9": [
+    33,
+    1.0
+   ],
+   "typical 15": [
+    21,
+    0.69
+   ],
+   "floor 2.25": [
+    33,
+    1.0
+   ],
+   "floor 3.75": [
+    33,
+    1.0
+   ]
+  },
+  "days": {
+   "Abruzzo": 20.8,
+   "Aosta Valley": 38.8,
+   "Apulia": 13.1,
+   "Basilicata": 4.7,
+   "Belluno (province)": 27.4,
+   "Calabria": 8.7,
+   "Castelli Romani": 6.6,
+   "Emilia-Romagna": 35.6,
+   "Friuli-Venezia Giulia": 27.7,
+   "Frosinone (province)": 4.9,
+   "Grande Milano": 26.9,
+   "Lake Como": 20.2,
+   "Latina (province)": 8.1,
+   "Liguria": 16.0,
+   "Lombardian Alps and Prealps": 52.6,
+   "Marche": 8.8,
+   "Metropolitan Naples": 51.4,
+   "Metropolitan Venice": 65.5,
+   "Padova (province)": 4.8,
+   "Piedmont": 79.9,
+   "Rome": 175.2,
+   "Salerno (province)": 7.6,
+   "Sardinia": 19.7,
+   "Sicily": 56.1,
+   "South Tyrol": 44.6,
+   "Southern Lombardy": 9.9,
+   "Trentino": 18.1,
+   "Tuscany": 67.7,
+   "Umbria": 10.8,
+   "Varese (province)": 4.3,
+   "Verona (province)": 12.4,
+   "Vicenza (province)": 9.2,
+   "Viterbo (province)": 7.7
+  }
+ },
+ "mean": {
+  "regions": 33,
+  "kept together, apart": [
+   0.74,
+   1.0
+  ],
+  "without the rule of water": 33,
+  "moved": {
+   "typical 9": [
+    39,
+    0.83
+   ],
+   "typical 15": [
+    33,
+    1.0
+   ],
+   "floor 2.25": [
+    33,
+    1.0
+   ],
+   "floor 3.75": [
+    33,
+    1.0
+   ]
+  },
+  "days": {
+   "Abruzzo": 20.8,
+   "Aosta Valley": 38.8,
+   "Apulia": 13.1,
+   "Basilicata": 4.7,
+   "Belluno (province)": 27.4,
+   "Calabria": 8.7,
+   "Castelli Romani": 6.6,
+   "Emilia-Romagna": 35.6,
+   "Friuli-Venezia Giulia": 27.7,
+   "Frosinone (province)": 4.9,
+   "Grande Milano": 26.9,
+   "Lake Como": 20.2,
+   "Latina (province)": 8.1,
+   "Liguria": 16.0,
+   "Lombardian Alps and Prealps": 52.6,
+   "Marche": 8.8,
+   "Metropolitan Naples": 51.4,
+   "Metropolitan Venice": 65.5,
+   "Padova (province)": 4.8,
+   "Piedmont": 79.9,
+   "Rome": 175.2,
+   "Salerno (province)": 7.6,
+   "Sardinia": 19.7,
+   "Sicily": 56.1,
+   "South Tyrol": 44.6,
+   "Southern Lombardy": 9.9,
+   "Trentino": 18.1,
+   "Tuscany": 67.7,
+   "Umbria": 10.8,
+   "Varese (province)": 4.3,
+   "Verona (province)": 12.4,
+   "Vicenza (province)": 9.2,
+   "Viterbo (province)": 7.7
+  }
+ },
+ "median": {
+  "regions": 21,
+  "kept together, apart": [
+   0.89,
+   0.96
+  ],
+  "without the rule of water": 21,
+  "moved": {
+   "typical 9": [
+    25,
+    0.77
+   ],
+   "typical 15": [
+    21,
+    1.0
+   ],
+   "floor 2.25": [
+    21,
+    1.0
+   ],
+   "floor 3.75": [
+    21,
+    1.0
+   ]
+  },
+  "days": {
+   "Abruzzo": 20.8,
+   "Aosta Valley": 38.8,
+   "Emilia-Romagna": 35.6,
+   "Friuli-Venezia Giulia": 27.7,
+   "Grande Milano": 26.9,
+   "Lake Como": 20.2,
+   "Lazio": 202.2,
+   "Liguria": 16.0,
+   "Lombardian Alps and Prealps": 57.1,
+   "Marche": 8.8,
+   "Piedmont": 79.9,
+   "Sardinia": 19.7,
+   "Sicily": 56.1,
+   "South Tyrol": 44.6,
+   "Southern Italy": 85.4,
+   "Southern Lombardy": 9.9,
+   "Trentino": 18.1,
+   "Tuscany": 67.7,
+   "Umbria": 11.0,
+   "Varese (province)": 4.3,
+   "Veneto": 114.9
+  }
+ }
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Things to see by Wikidata, for the eight working countries: items with ten or more language links, a point and their classes.
 
-Writes cache/sights.csv (country, item, links, lon, lat, days). What counts as a sight or nature, and the days, as in
+Writes cache/sights.csv (country, item, links, lon, lat, days, kind). What counts as a sight or nature, and the days, as in
 first_look.py. The number of languages that have an article does not depend on how much one language wrote."""
 import csv
 import json
@@ -72,10 +72,11 @@ def main():
                 continue
             n = int(r["links"])
             times = 10 if n >= 80 else 3 if n >= 40 else 1.5 if n >= 20 else 1
-            out[key[:2], r["item"].rsplit("/", 1)[1]] = (n, *r["coord"][6:-1].split(), round(times * (4 if k & NATURE and not k & SIGHT else 2) / 9, 3))
+            out[key[:2], r["item"].rsplit("/", 1)[1]] = (n, *r["coord"][6:-1].split(), round(times * (4 if k & NATURE and not k & SIGHT else 2) / 9, 3),
+                                                                                 "built" if k & SIGHT else "nature")
     with (HERE / "cache/sights.csv").open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["country", "item", "links", "lon", "lat", "days"])
+        w.writerow(["country", "item", "links", "lon", "lat", "days", "kind"])
         w.writerows((*k, *v) for k, v in sorted(out.items()))
     for c in ITEM:
         print(c, sum(k[0] == c for k in out), "sights,", round(sum(v[3] for k, v in out.items() if k[0] == c)), "days")

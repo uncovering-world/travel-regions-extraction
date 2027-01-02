@@ -36,7 +36,15 @@ class Tree:
         self.worth = {t: (3 + 1.5 * int(r["see"]) + 3 * int(r["do"])) / 9 for t, r in rows.items()}
         if by == "sights":
             self.worth = dict.fromkeys(rows, 0.0)
-            self.lost = defaultdict(float)
+            # a town or park whose point is more than 20 km from every point Wikidata gives it has no point (points.py)
+            known, self.doubted = defaultdict(list), []
+            for r in csv.DictReader((HERE / "cache/points.csv").open()):
+                known[r["title"]].append((float(r["lon"]), float(r["lat"])))
+            for t, r in rows.items():
+                if r["lat"] and known[t] and r["kind"] in ("city", "park") and min(km((float(r["lon"]), float(r["lat"])), k) for k in known[t]) > 20:
+                    self.doubted.append(t)
+                    r["lat"] = r["lon"] = ""
+            self.lost, self.built = defaultdict(float), defaultdict(float)
             for code, top in COUNTRY.items():
                 spots = [(p, float(rows[p]["lon"]), float(rows[p]["lat"])) for p in self.places(top) if rows[p]["lat"]]
                 x, y = np.array([a for _, a, _ in spots]), np.array([b for _, _, b in spots])
@@ -47,6 +55,7 @@ class Tree:
                         k = int(d.argmin())
                         if d[k] <= 500:                    # Siberia is wide; overseas land stays out
                             self.worth[spots[k][0]] += float(s["days"])
+                            self.built[spots[k][0]] += float(s["days"]) * (s["kind"] == "built")
                         else:
                             self.lost[code] += float(s["days"])
 

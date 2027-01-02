@@ -1,0 +1,131 @@
+{
+ "geometric": {
+  "regions": 15,
+  "kept together, apart": [
+   0.62,
+   1.0
+  ],
+  "without the rule of water": 10,
+  "moved": {
+   "typical 9": [
+    15,
+    1.0
+   ],
+   "typical 15": [
+    15,
+    1.0
+   ],
+   "floor 2.25": [
+    17,
+    0.96
+   ],
+   "floor 3.75": [
+    15,
+    1.0
+   ]
+  },
+  "days": {
+   "Bali": 21.4,
+   "Central Java": 25.9,
+   "East Java": 17.8,
+   "Flores (Indonesia)": 15.9,
+   "Kalimantan": 19.0,
+   "Lombok": 8.4,
+   "Maluku": 31.1,
+   "Nusa Tenggara": 11.1,
+   "Papua": 32.3,
+   "Riau Islands": 7.8,
+   "Sulawesi": 28.3,
+   "Sumatra": 53.0,
+   "Sumbawa": 4.4,
+   "West Timor": 6.0,
+   "Western Java": 27.9
+  }
+ },
+ "mean": {
+  "regions": 15,
+  "kept together, apart": [
+   0.62,
+   1.0
+  ],
+  "without the rule of water": 10,
+  "moved": {
+   "typical 9": [
+    15,
+    1.0
+   ],
+   "typical 15": [
+    15,
+    1.0
+   ],
+   "floor 2.25": [
+    17,
+    0.96
+   ],
+   "floor 3.75": [
+    15,
+    1.0
+   ]
+  },
+  "days": {
+   "Bali": 21.4,
+   "Central Java": 25.9,
+   "East Java": 17.8,
+   "Flores (Indonesia)": 15.9,
+   "Kalimantan": 19.0,
+   "Lombok": 8.4,
+   "Maluku": 31.1,
+   "Nusa Tenggara": 11.1,
+   "Papua": 32.3,
+   "Riau Islands": 7.8,
+   "Sulawesi": 28.3,
+   "Sumatra": 53.0,
+   "Sumbawa": 4.4,
+   "West Timor": 6.0,
+   "Western Java": 27.9
+  }
+ },
+ "median": {
+  "regions": 15,
+  "kept together, apart": [
+   0.62,
+   1.0
+  ],
+  "without the rule of water": 10,
+  "moved": {
+   "typical 9": [
+    17,
+    0.97
+   ],
+   "typical 15": [
+    15,
+    1.0
+   ],
+   "floor 2.25": [
+    17,
+    0.96
+   ],
+   "floor 3.75": [
+    15,
+    1.0
+   ]
+  },
+  "days": {
+   "Bali": 21.4,
+   "Central Java": 25.9,
+   "East Java": 17.8,
+   "Flores (Indonesia)": 15.9,
+   "Kalimantan": 19.0,
+   "Lombok": 8.4,
+   "Maluku": 31.1,
+   "Nusa Tenggara": 11.1,
+   "Papua": 32.3,
+   "Riau Islands": 7.8,
+   "Sulawesi": 28.3,
+   "Sumatra": 53.0,
+   "Sumbawa": 4.4,
+   "West Timor": 6.0,
+   "Western Java": 27.9
+  }
+ }
+}

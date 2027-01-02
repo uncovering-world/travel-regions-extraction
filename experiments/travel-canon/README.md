@@ -107,6 +107,37 @@ The 10 days were picked after seeing these eight countries, so the table is no p
 
 `cache/sights.csv`: Wikidata, 2027-01-02, sha256 35f84354…; the number of items was compared with a separate count for all countries but the United Kingdom, and agreed.
 
+## Fourth look, 2027-01-02: the typical part decides
+
+The third look lost names (Calabria in "Apulia") and Zanzibar, and made regions of mountain villages. The rule was changed ([typical.py](typical.py), numbers in `outputs/typical_*.json`):
+
+1. A part of the tree counts if it has 3 days of its own.
+2. A region is split if its typical part has 12 days. Typical is the geometric mean: with the plain mean one rich city decides for all its neighbours, and with the median a part more or less does.
+3. Every part that counts then stands by itself, however small; only what has less than 3 days joins the nearest.
+4. A town directly under a region is a part only if what people built in it makes 12 days, so London and Rome, but not Courmayeur.
+5. If a region is not split, a part that counts and shares no land with another is taken out all the same.
+6. A destination whose point is more than 20 km from Wikidata's ([points.py](points.py)) is not used for placing sights. 56 are; one village had the point of Rome and took its monuments.
+
+| | Regions | Guides: together, apart | 9 / 15 days: regions, pairs kept |
+|---|---|---|---|
+| Italy | 33 | 0.74, 1.00 | 33, 100% / 21, 69% |
+| Thailand | 5 | 0.91, 0.88 | 5, 100% / 5, 100% |
+| Japan | 9 | 1.00, 1.00 | 18, 87% / 9, 100% |
+| Nepal | 7 | 0.86, 0.97 | 7, 100% / 1, 15% |
+| Tanzania | 2 | 1.00, 1.00 (six pairs) | 6, 20% / 2, 100% |
+| Russia | 47 | no independent guide | 51, 94% / 42, 96% |
+| United Kingdom | 30 | 0.73, 0.97 | 35, 79% / 28, 99% |
+| Indonesia | 15 | 0.62, 1.00 | 15, 100% / 15, 100% |
+
+- **Every named case of the working countries comes out**, Zanzibar and Hokkaido among them. The low "together" in Italy, the United Kingdom and Indonesia means finer regions than the guides' (Flores and Lombok are apart here).
+- The 3 days hardly matter: a quarter more or less keeps 96% or more. The 12 days hold in four of the eight countries (Thailand, Russia, Indonesia, and Japan nearly); in the others the country stands close to a jump. The yardstick's 90% is not reached.
+- The 12 days and the rules were chosen with these countries in view. Only the control countries can show that they hold elsewhere.
+- Doubtful by eye: the provinces of Veneto and Lombardy stand alone beside whole Tuscany; Rome apart from four pieces of Lazio; Tanzania's mainland is one region; "Central Russia" has Moscow and 150 days in one.
+
+**Next**: two readers who do not know the method mark every region (yardstick, 6). A bad division of Italy, made from random towns, lies among the maps, to see whether they read.
+
+`cache/points.csv`: Wikidata, 2027-01-02, sha256 66de2570…; `cache/sights.csv` now has a column for built or natural, sha256 731af4f9….
+
 ## Status
 
-Running. Official divisions, ERP and a cut tree have had first looks; the cut tree with Wikidata's sights leads. No result has been put to the whole yardstick yet.
+Running. The cut tree by its typical part leads and goes to the readers; the control countries are closed.

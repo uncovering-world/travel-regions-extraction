@@ -1,0 +1,123 @@
+{
+ "geometric": {
+  "regions": 9,
+  "kept together, apart": [
+   1.0,
+   1.0
+  ],
+  "without the rule of water": 9,
+  "moved": {
+   "typical 9": [
+    18,
+    0.87
+   ],
+   "typical 15": [
+    9,
+    1.0
+   ],
+   "floor 2.25": [
+    9,
+    1.0
+   ],
+   "floor 3.75": [
+    9,
+    1.0
+   ]
+  },
+  "days": {
+   "Chubu": 81.1,
+   "Chugoku": 25.4,
+   "Hokkaido": 49.0,
+   "Kansai": 76.4,
+   "Kanto": 101.7,
+   "Kyushu": 50.5,
+   "Okinawa": 30.9,
+   "Shikoku": 18.4,
+   "Tohoku": 36.5
+  }
+ },
+ "mean": {
+  "regions": 19,
+  "kept together, apart": [
+   0.86,
+   1.0
+  ],
+  "without the rule of water": 19,
+  "moved": {
+   "typical 9": [
+    29,
+    0.75
+   ],
+   "typical 15": [
+    9,
+    0.72
+   ],
+   "floor 2.25": [
+    19,
+    1.0
+   ],
+   "floor 3.75": [
+    17,
+    0.99
+   ]
+  },
+  "days": {
+   "Central Hokkaido": 12.0,
+   "Chiba (prefecture)": 5.8,
+   "Chubu": 81.1,
+   "Chugoku": 25.4,
+   "Eastern Hokkaido": 21.3,
+   "Gunma": 3.7,
+   "Ibaraki": 3.7,
+   "Izu Islands": 15.4,
+   "Kanagawa": 14.5,
+   "Kansai": 76.4,
+   "Kyushu": 50.5,
+   "Northern Hokkaido": 9.6,
+   "Okinawa": 30.9,
+   "Saitama (prefecture)": 6.2,
+   "Shikoku": 18.4,
+   "Southern Hokkaido": 6.1,
+   "Tochigi (prefecture)": 9.9,
+   "Tohoku": 36.5,
+   "Tokyo": 42.5
+  }
+ },
+ "median": {
+  "regions": 9,
+  "kept together, apart": [
+   1.0,
+   1.0
+  ],
+  "without the rule of water": 9,
+  "moved": {
+   "typical 9": [
+    18,
+    0.87
+   ],
+   "typical 15": [
+    9,
+    1.0
+   ],
+   "floor 2.25": [
+    9,
+    1.0
+   ],
+   "floor 3.75": [
+    9,
+    1.0
+   ]
+  },
+  "days": {
+   "Chubu": 81.1,
+   "Chugoku": 25.4,
+   "Hokkaido": 49.0,
+   "Kansai": 76.4,
+   "Kanto": 101.7,
+   "Kyushu": 50.5,
+   "Okinawa": 30.9,
+   "Shikoku": 18.4,
+   "Tohoku": 36.5
+  }
+ }
+}

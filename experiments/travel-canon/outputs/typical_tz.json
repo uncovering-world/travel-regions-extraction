@@ -1,0 +1,92 @@
+{
+ "geometric": {
+  "regions": 2,
+  "kept together, apart": [
+   1.0,
+   1.0
+  ],
+  "without the rule of water": 1,
+  "moved": {
+   "typical 9": [
+    6,
+    0.2
+   ],
+   "typical 15": [
+    2,
+    1.0
+   ],
+   "floor 2.25": [
+    2,
+    1.0
+   ],
+   "floor 3.75": [
+    2,
+    1.0
+   ]
+  },
+  "days": {
+   "Tanzania": 63.2,
+   "Zanzibar": 4.3
+  }
+ },
+ "mean": {
+  "regions": 2,
+  "kept together, apart": [
+   1.0,
+   1.0
+  ],
+  "without the rule of water": 1,
+  "moved": {
+   "typical 9": [
+    6,
+    0.2
+   ],
+   "typical 15": [
+    2,
+    1.0
+   ],
+   "floor 2.25": [
+    2,
+    1.0
+   ],
+   "floor 3.75": [
+    2,
+    1.0
+   ]
+  },
+  "days": {
+   "Tanzania": 63.2,
+   "Zanzibar": 4.3
+  }
+ },
+ "median": {
+  "regions": 2,
+  "kept together, apart": [
+   1.0,
+   1.0
+  ],
+  "without the rule of water": 1,
+  "moved": {
+   "typical 9": [
+    6,
+    0.2
+   ],
+   "typical 15": [
+    2,
+    1.0
+   ],
+   "floor 2.25": [
+    2,
+    1.0
+   ],
+   "floor 3.75": [
+    2,
+    1.0
+   ]
+  },
+  "days": {
+   "Tanzania": 63.2,
+   "Zanzibar": 4.3
+  }
+ }
+}

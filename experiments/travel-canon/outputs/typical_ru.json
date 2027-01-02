@@ -1,0 +1,241 @@
+{
+ "geometric": {
+  "regions": 47,
+  "kept together, apart": [
+   null,
+   null
+  ],
+  "without the rule of water": 47,
+  "moved": {
+   "typical 9": [
+    51,
+    0.94
+   ],
+   "typical 15": [
+    42,
+    0.96
+   ],
+   "floor 2.25": [
+    48,
+    1.0
+   ],
+   "floor 3.75": [
+    47,
+    1.0
+   ]
+  },
+  "days": {
+   "Amur Oblast": 13.4,
+   "Arkhangelsk Oblast": 63.4,
+   "Bashkortostan": 26.2,
+   "Buryatia": 23.3,
+   "Central Russia": 150.3,
+   "Chechnya": 5.4,
+   "Chelyabinsk Oblast": 22.2,
+   "Chernozemye": 30.5,
+   "Chukotka": 32.2,
+   "Crimea": 34.1,
+   "Dagestan": 24.5,
+   "Evenkia": 5.1,
+   "Irkutsk Oblast": 20.9,
+   "Kabardino-Balkaria": 27.1,
+   "Kaliningrad Oblast": 13.9,
+   "Kalmykia": 11.4,
+   "Kamchatka": 43.5,
+   "Karelia": 33.3,
+   "Khabarovsk Krai": 28.3,
+   "Khantia-Mansia": 15.6,
+   "Komi Republic": 47.1,
+   "Krasnodar Krai and Adygea": 64.4,
+   "Krasnoyarsk (region)": 22.4,
+   "Kuril Islands": 32.7,
+   "Leningrad Oblast": 95.2,
+   "Magadan Oblast": 10.8,
+   "Murmansk Oblast": 41.8,
+   "Nenetsia": 10.0,
+   "North Ossetia": 15.7,
+   "Novgorod Oblast": 30.7,
+   "Orenburg Oblast": 17.7,
+   "Perm Krai": 25.7,
+   "Primorsky Krai": 20.3,
+   "Pskov Oblast": 15.0,
+   "Rostov Oblast": 19.5,
+   "Sakhalin": 11.7,
+   "Stavropol Krai": 6.3,
+   "Sverdlovsk Oblast": 27.5,
+   "Taymyria": 39.8,
+   "Tuva": 8.0,
+   "Tyumen Oblast": 10.9,
+   "Volga Region": 97.8,
+   "Vologda Oblast": 22.5,
+   "Western Siberia": 69.3,
+   "Yakutia": 69.2,
+   "Yamalia": 15.5,
+   "Zabaykalsky Krai": 25.1
+  }
+ },
+ "mean": {
+  "regions": 61,
+  "kept together, apart": [
+   null,
+   null
+  ],
+  "without the rule of water": 61,
+  "moved": {
+   "typical 9": [
+    67,
+    0.9
+   ],
+   "typical 15": [
+    61,
+    1.0
+   ],
+   "floor 2.25": [
+    63,
+    0.98
+   ],
+   "floor 3.75": [
+    60,
+    0.98
+   ]
+  },
+  "days": {
+   "Amur Oblast": 13.4,
+   "Arkhangelsk Oblast": 63.4,
+   "Bashkortostan": 26.2,
+   "Buryatia": 23.3,
+   "Central Leningrad Oblast": 5.7,
+   "Chechnya": 5.4,
+   "Chelyabinsk Oblast": 22.2,
+   "Chernozemye": 30.5,
+   "Chukotka": 32.2,
+   "Crimea": 34.1,
+   "Dagestan": 24.5,
+   "East Leningrad Oblast": 5.3,
+   "East Moscow Oblast": 8.4,
+   "Evenkia": 5.1,
+   "Irkutsk Oblast": 20.9,
+   "Kabardino-Balkaria": 27.1,
+   "Kaliningrad Oblast": 13.9,
+   "Kalmykia": 11.4,
+   "Kaluga Oblast": 3.9,
+   "Kamchatka": 43.5,
+   "Karelia": 33.3,
+   "Karelian Isthmus": 7.9,
+   "Khabarovsk Krai": 28.3,
+   "Khantia-Mansia": 15.6,
+   "Komi Republic": 47.1,
+   "Kostroma Oblast": 4.6,
+   "Krasnodar Krai and Adygea": 64.4,
+   "Krasnoyarsk (region)": 22.4,
+   "Kuril Islands": 32.7,
+   "Magadan Oblast": 10.8,
+   "Moscow": 66.4,
+   "Murmansk Oblast": 41.8,
+   "Nenetsia": 10.0,
+   "North Moscow Oblast": 10.1,
+   "North Ossetia": 15.7,
+   "Novgorod Oblast": 30.7,
+   "Orenburg Oblast": 17.7,
+   "Perm Krai": 25.7,
+   "Primorsky Krai": 20.3,
+   "Pskov Oblast": 15.0,
+   "Rostov Oblast": 19.5,
+   "Ryazan Oblast": 4.7,
+   "Saint Petersburg (district)": 67.2,
+   "Sakhalin": 11.7,
+   "Smolensk Oblast": 22.2,
+   "Stavropol Krai": 6.3,
+   "Sverdlovsk Oblast": 27.5,
+   "Taymyria": 39.8,
+   "Tula Oblast": 6.2,
+   "Tuva": 8.0,
+   "Tyumen Oblast": 10.9,
+   "Vladimir Oblast": 6.8,
+   "Volga Region": 97.8,
+   "Vologda Oblast": 22.5,
+   "West Leningrad Oblast": 9.1,
+   "West Moscow Oblast": 9.1,
+   "Western Siberia": 69.3,
+   "Yakutia": 69.2,
+   "Yamalia": 15.5,
+   "Yaroslavl Oblast": 7.9,
+   "Zabaykalsky Krai": 25.1
+  }
+ },
+ "median": {
+  "regions": 47,
+  "kept together, apart": [
+   null,
+   null
+  ],
+  "without the rule of water": 47,
+  "moved": {
+   "typical 9": [
+    47,
+    1.0
+   ],
+   "typical 15": [
+    47,
+    1.0
+   ],
+   "floor 2.25": [
+    48,
+    1.0
+   ],
+   "floor 3.75": [
+    47,
+    1.0
+   ]
+  },
+  "days": {
+   "Amur Oblast": 13.4,
+   "Arkhangelsk Oblast": 63.4,
+   "Bashkortostan": 26.2,
+   "Buryatia": 23.3,
+   "Central Russia": 150.3,
+   "Chechnya": 5.4,
+   "Chelyabinsk Oblast": 22.2,
+   "Chernozemye": 30.5,
+   "Chukotka": 32.2,
+   "Crimea": 34.1,
+   "Dagestan": 24.5,
+   "Evenkia": 5.1,
+   "Irkutsk Oblast": 20.9,
+   "Kabardino-Balkaria": 27.1,
+   "Kaliningrad Oblast": 13.9,
+   "Kalmykia": 11.4,
+   "Kamchatka": 43.5,
+   "Karelia": 33.3,
+   "Khabarovsk Krai": 28.3,
+   "Khantia-Mansia": 15.6,
+   "Komi Republic": 47.1,
+   "Krasnodar Krai and Adygea": 64.4,
+   "Krasnoyarsk (region)": 22.4,
+   "Kuril Islands": 32.7,
+   "Leningrad Oblast": 95.2,
+   "Magadan Oblast": 10.8,
+   "Murmansk Oblast": 41.8,
+   "Nenetsia": 10.0,
+   "North Ossetia": 15.7,
+   "Novgorod Oblast": 30.7,
+   "Orenburg Oblast": 17.7,
+   "Perm Krai": 25.7,
+   "Primorsky Krai": 20.3,
+   "Pskov Oblast": 15.0,
+   "Rostov Oblast": 19.5,
+   "Sakhalin": 11.7,
+   "Stavropol Krai": 6.3,
+   "Sverdlovsk Oblast": 27.5,
+   "Taymyria": 39.8,
+   "Tuva": 8.0,
+   "Tyumen Oblast": 10.9,
+   "Volga Region": 97.8,
+   "Vologda Oblast": 22.5,
+   "Western Siberia": 69.3,
+   "Yakutia": 69.2,
+   "Yamalia": 15.5,
+   "Zabaykalsky Krai": 25.1
+  }
+ }
+}
