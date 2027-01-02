@@ -227,7 +227,20 @@ So about nine of ten is within reach of a good division, and the pass mark stays
 
 1. No remainder goes to the nearest neighbour. Either a region is split into parts that cover it, or it stays whole.
 2. The map must come from the real small areas of every region before anybody reads it again. The rough one costs verdicts in every round.
-3. How fine the regions should be is a question for the product and goes to the owner: guides stop at "Southern Thailand" or "the Andaman coast", travellers look up Phuket.
+3. How fine the regions should be was asked by an example: does a week on Phuket alone tick Phuket or the whole south of Thailand? See the next section.
+
+## The owner's test, 2027-01-02
+
+The owner named no size but a test: it depends on what the person saw, and on whether they can honestly say that they saw the south of Thailand, or whether there are other must-sees outside Phuket that one needs to understand the real local culture.
+
+Our reading of it, to be tried and not yet a rule: a region is too large if somebody who saw one part of it well has missed must-sees **of another culture** in the rest; more of the same elsewhere does not make it too large.
+
+In the data of this experiment:
+
+- Southern Thailand: Phuket holds 10% of what there is to do. Outside it stand, among others, Wat Phra Mahathat and the mosques Krue Sae and Talo Mano. A week on Phuket is not the south.
+- Tuscany: Florence holds 42%. The best-known buildings of Siena, Pisa, Lucca and Arezzo are cathedrals, squares and palaces, as in Florence. By the test, much more of the same.
+
+So neither days nor page views are the measure that is missing, but a difference of culture between parts. ERP has such a measure in its specification, and no version here has used it yet. To be found: open data on language and religion by area, and whether they separate the cases that readers agreed on.
 
 ## Status
 
