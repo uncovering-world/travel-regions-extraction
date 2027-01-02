@@ -3,7 +3,7 @@
 PY := .venv/bin/python
 # a Python of your own with requirements.txt: make check PY=/path/to/python
 
-.PHONY: help setup package from-scratch check check-map compare map report
+.PHONY: help setup tables package from-scratch check check-map compare map report
 
 help:            ## this list
 	@grep -E '^[a-z-]+: .*##|^[a-z-]+:  *##' $(MAKEFILE_LIST) | sed 's/:.*##/ —/'
@@ -14,6 +14,9 @@ setup: $(if $(filter .venv/bin/python,$(PY)),.venv/ok)  ## Python environment in
 	python3 -m venv .venv
 	$(PY) -m pip install --quiet -r requirements.txt
 	touch $@
+
+tables: setup    ## after a change of facts that moves no border: the package without the land, in minutes
+	$(PY) experiments/release-draft/make.py --tables $(ARGS)
 
 package: setup   ## build the package; downloads what is missing, uses the caches
 	$(PY) experiments/release-draft/make.py $(ARGS)

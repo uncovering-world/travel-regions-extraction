@@ -1,98 +1,115 @@
-# Canonical Travel Regions
+# Whose land is it, and where do people travel
 
-Working specification and experimental data for building a reproducible, single-level partition of the world into travel regions — the travel canon for [Track Your Regions](https://github.com/uncovering-world/track-your-regions).
+This repository makes the map divisions behind [Track Your Regions](https://github.com/uncovering-world/track-your-regions), a place to mark where you have been.
 
-The partition is constructed in two stages from a **base substrate** (today GADM 4.1, added land and own outlines). Stage 1 establishes mandatory hard boundaries; its result is the **political territory set** (whose land it is), made of political territories. A separate political territory does not mean a separate country. Stage 2 may subdivide each political territory using destination semantics; its result is the **travel canon** (where people travel), made of travel regions. The names are fixed in spec R068. The invariant `Stage2Partition refines Stage1Partition` prevents later work from crossing a mandatory boundary. These stages are not a user-visible hierarchy; the Stage 2 output is the single-level travel canon.
-
-The current normative Stage 1 production profile is **`S1-core-v1`**, containing only **CR-W: proven hard territorial TravelDecision discontinuity**, subject to all five proof gates in spec R044. CR-J remains a well-defined normative candidate, not adopted. Undefined territorial/legal identity is excluded; P1/P2/P3 remain historical non-production experiment profiles. No final world partition is produced.
-
-## The 2026 edition
+| Name | The question it answers | State |
+|---|---|---|
+| **political territory set** | Whose land is it, and who says that it is theirs? | made; one edition a year |
+| **travel canon** | Into which regions do people travel? | does not exist yet ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28)) |
 
 ![World map of the 65 political territories that have no ISO 3166-1 entry of their own](docs/releases/2026/map.png)
 
-314 political territories, a release candidate: [what is in it, why, and how sure it is](docs/releases/2026.md).
+The **2026 edition** has 314 political territories: [what is in it, and how sure it is](docs/releases/2026.md). Downloads: [releases](https://github.com/uncovering-world/travel-regions-extraction/releases). A separate territory does not mean a separate country, and the set takes no side: it records who runs a land, who claims it, what other states say, and where that is written.
 
-## Repository contents
+## If you come back after a year
 
-- `AGENTS.md` — invariants, skills and validation for coding agents;
-- [docs/status.md](docs/status.md) — current focus, decisions waiting for the owner, active experiments, next step;
-- [GitHub Issues](https://github.com/uncovering-world/travel-regions-extraction/issues) and [project 3](https://github.com/orgs/uncovering-world/projects/3) — task register and dedicated Canonical Travel Regions board;
-- [docs/workflow.md](docs/workflow.md) — how work is done and where results land; project skills in `.agents/skills/` (`.claude/skills` links there);
-- [docs/reviews/](docs/reviews/) — non-normative reviews of the project;
-- `docs/spec.md` — normative specification;
-- `docs/decisions.md` — decision log and current statuses;
-- `docs/open-questions.md` — unresolved model questions;
-- `docs/partition-architecture.md` — concise guide to the two-stage construction model;
-- [data/search-log](data/search-log/README.md) — where we have looked: pages read and searches made for each place, also those that found nothing;
-- `data/adversarial-test-set.csv` — adversarial corpus for future experiments;
-- `experiments/q001/` — the complete Experiment Q001 factual dataset, evaluator contract, fixtures, provenance, and validation artifacts.
-- `experiments/q001/stage1-core-adoption.md` — CR-W adoption, residual questions, accepted-regression gaps and the separate current evaluator input contract.
-- [Source-to-explanation pilot](experiments/source-pilot/README.md) — readable Denmark/Greenland, France/Reunion and Tibet dossiers, fresh source observations, exceptions and precise research gaps; not production certificates.
+Read this page, then [docs/status.md](docs/status.md): where the work stopped and what is next. Then open Claude Code in this folder and say what you want in plain words. The skills know which page to follow:
 
-## Build the political territory set
+| Say | Skill |
+|---|---|
+| "Where are we?" | `ctr-status` |
+| "Prepare the edition of 2027" | `ctr-build` |
+| "Is the set ready for release?" | `ctr-check` |
+| "Build the report" | `ctr-report` |
+| "This rule gives nonsense for X" | `ctr-decide` |
 
-Two ways in, one text for people and agents:
+Before an edition, start it with `CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION=4000 claude`: the search for claims needs many more web searches than a session has by default.
 
-- **From nothing**, knowing nothing about the project: start at [process/README.md](process/README.md) (agents: skill `ctr-build`). All eight steps were done once from the pages alone ([what came out](experiments/from-nothing/README.md)).
-- **From the tables that are here**, one command:
+Nothing runs by itself. Somebody has to start the yearly work, and only the owner says "release".
 
-```bash
-make from-scratch   # downloads the sources, runs every step, compares the result with the committed package
+## How it fits together
+
+```mermaid
+flowchart LR
+  web[web pages of states,<br>encyclopaedia, UN] -- "people or agents read,<br>copy the words" --> facts[tables of facts<br>data/]
+  rules[rules<br>process/rules.md] --> list
+  facts --> list[list of territories<br>experiments/stage1-list]
+  open[open maps and GADM] --> land
+  list --> land[land of each territory] --> package[the package<br>experiments/release-draft/release]
+  package --> checks[checks] --> report[report] --> release[release]
+  again[the same made again<br>from nothing, process/] -. compared .-> package
 ```
 
-[docs/release-process.md](docs/release-process.md) tells what it needs, how the next edition is prepared, and what to do when a source has changed or gone. The repository holds no downloaded data: links with checksums, tables of facts with their sources, and scripts.
+**Reading is done by people or agents; everything after it is done by scripts.** So a wrong answer is nearly always mended in a table of facts, and the rest is built again.
 
-## Working toward the travel canon
+## The year, in order
 
-The owner and coding agents work in conversation: each question gets the means it needs — a decision, a discussion, desk research, an experiment or code. Results land in fixed places with fixed markings; see [docs/workflow.md](docs/workflow.md). Normative documents change by decisions under the criteria of [docs/deciding.md](docs/deciding.md), or by the owner's word. Stage 2 design and experiments are allowed; no Stage 2 rule is adopted yet. Start from [docs/status.md](docs/status.md).
+| | Do | With |
+|---|---|---|
+| 1 | Bring the facts to the new day: new disputes, claims said again, what states say, new versions of the sources | [steps 1 to 9](docs/release-process.md#prepare-the-next-edition); agents, days |
+| 2 | Build the package | `make package` (hours: the land is measured again). After a change of facts that moves no border, `make tables` (two minutes); it says so if a border did move |
+| 3 | Check it, and look at what the checks found | `make check`, `make check-map`, `make map` |
+| 4 | See what changed since the last edition; each change needs a reason | `python experiments/release-draft/changes.py <last tag>` |
+| 5 | Have the whole set made once more by agents who have not seen it, and explain every difference | [process/README.md](process/README.md), then [Check, kind 3](docs/release-process.md#check) |
+| 6 | Show it to people | `make report` |
+| 7 | Write the page of the edition, and get the owner's word | [step 13](docs/release-process.md#13-release) |
+| 8 | Release: four commands, each stops at the first thing that is wrong | `python tools/release.py` `clean DIR`, `mark 2027`, `pack DIR`, `publish DIR` |
+| 9 | Tell Track Your Regions, save the state in `docs/status.md` | |
 
-## Current Stage 1 core
+If step 3, 4 or 5 finds a mistake, mend it as below and go on from step 2.
 
-```bash
-PYTHONPATH=src python3 -m ctr_evaluator evaluate-core --input experiments/q001/stage1-core-example.json
-```
+Only the commands, on a fresh computer: `git clone`, then `make from-scratch`. It downloads everything and builds the committed edition again, byte for byte, in about three hours ([what it needs](docs/release-process.md#build-the-edition-that-is-in-the-repository)). `make help` lists all commands.
 
-The example is a synthetic proof fixture, not geographic evidence. Real inputs require an explicit versioned CR-W gate audit: nonempty disjoint scopes, matched civilian short-stay context, territorial legal effect, standing rule at the comparison time, and verified evidence for both decisions and relevant exceptions. One valid witness is sufficient regardless of class frequency. A missing certificate does not imply `hard_compatible`; positive full equality is required only across accepted hard decision dimensions. Jurisdiction and identity are not completeness requirements.
+## When something is wrong
 
-Claims, dispute/control/military labels, dependency, autonomy, overseas and island status cannot split by themselves. D004–D007 remain accepted product regressions, even where CR-W does not guarantee them. Q001 is narrowed; Q002/Q004/Q005/Q006/Q007/Q008/Q009/Q011 remain open in their residual scope. Stage 2 is not implemented.
-
-## Validate Q001
-
-```bash
-cd experiments/q001
-python3 validate.py
-```
-
-The expected result for the current snapshot is `PASS`, with 49 comparisons, 56 factual units, and four verified regime-witness comparisons.
-
-The reference evaluator implements `experiments/q001/evaluator-contract.md`. Interpret real-data outcomes together with their explicit data and model blockers.
-
-## Historical Q001 reference evaluator
-
-The historical evaluator implements P1/P2/P3 under contract/spec `0.2.0-draft`, preserving evaluator `0.2.0` serialization and the 147 recorded outputs. These profiles are not the current normative production profile. Historical P1 certificates lack the full new gate audit and are not automatically CR-W certificates. P3 is non-production and model-unresolved where identity matters, preserving already sufficient historical P1/P2 splits; it is not a Stage 2 destination evaluator. `hard_compatible` is always profile-relative and never a final-region merge instruction.
-
-Python 3.11 or newer is required. For a development installation:
+**One land looks wrong** (its claimants, its holder, its border):
 
 ```bash
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install -e .
+python tools/why.py hatay      # or an ISO code: GI; or a part of the name
 ```
 
-Run the evaluator and its tests with:
+It prints every row about the land in the order in which the rows are used: facts, judgements made by hand, what the rules made of them, where the outline comes from, the package. Read from the top. The first row that is wrong is the place to mend; never mend a file under `outputs/` or `release/`, the next build overwrites it. Then `make tables`, or `make package` if it tells you that land moved; then `make check`, and look at `git diff`: only what you meant may have changed.
 
-```bash
-python -m ctr_evaluator validate-fixtures
-python -m ctr_evaluator evaluate --comparison C001 --profile P1
-python -m ctr_evaluator evaluate-all --profile P1
-python -m ctr_evaluator evaluate-all --profiles P1,P2,P3
-python -m pytest
-```
+If every row is right and the answer is still nonsense, the rule is wrong: [docs/deciding.md](docs/deciding.md).
 
-Set another Q001 directory with the global option before the subcommand:
+**A command fails.** Look in this order, from cheap to dear:
 
-```bash
-python -m ctr_evaluator --q001-dir path/to/q001 evaluate-all --profiles P1,P2,P3
-```
+| | Look | It tells |
+|---|---|---|
+| 1 | `git status`, `git log -5` | whether tables were changed and not built again |
+| 2 | `make check` | which part is broken; each line says what it answers |
+| 3 | `make compare` | which built files differ from the committed ones |
+| 4 | `experiments/release-draft/cache/make/<step>.log` | why a step of the build stopped. A message that names a row: that row is missing or wrong |
+| 5 | `make package ARGS="--from <script>"` | goes on from the step that failed, without the long ones before it |
 
-A complete historical three-profile run writes deterministic artifacts under `experiments/q001/results/`; `evaluate-core` only emits its separately versioned JSON to stdout and never writes those artifacts. See `docs/evaluator-implementation.md` for both paths and the limits of evidence normalization.
+| You see | Do |
+|---|---|
+| a download fails, or its checksum does not fit | [when a source has changed or gone](docs/release-process.md#when-a-source-has-changed-or-gone) |
+| a quote is "not found" | the page has changed: find the archived copy or another source ([UPDATING.md](data/disputed-areas/UPDATING.md)) |
+| `check-map` lists findings | each is an error or a fact of the world, only looking tells ([step 11](docs/release-process.md#11-findings-and-the-map)) |
+| the build is killed | too little memory: `ARGS="--workers 2"` |
+| Python packages do not install | the versions in `requirements.txt` fit Python 3.14 and 3.15; `make check PY=/path/to/python` takes another Python |
+| the report is out of date or empty in places | [tools/report/README.md](tools/report/README.md) |
+
+## Where things are
+
+| Folder | What | Change it by hand? |
+|---|---|---|
+| [data/](data/disputed-areas/README.md) | facts with their sources, outlines, names, and where we have looked ([search-log](data/search-log/README.md)) | yes |
+| `experiments/*/inputs/` | judgements that the build needs, one table each | yes |
+| `experiments/*/outputs/`, [experiments/release-draft/release/](experiments/release-draft/README.md) | built | no |
+| [process/](process/README.md) | the pages and scripts to make the set from nothing; [rules.md](process/rules.md) is all rules on one page | only by [a decision](docs/deciding.md) |
+| [schemas/](schemas/political-territory-set/README.md) | every file and column of the package | with its version |
+| `tools/` | [the report](tools/report/README.md), the map viewer, `check_all.py`, `why.py`, `release.py` | |
+| [docs/](docs/workflow.md) | [status](docs/status.md), [full rules](docs/spec.md), [decisions with reasons](docs/decisions.md), [open questions](docs/open-questions.md), [release pages](docs/releases/2026.md) | |
+| other folders of `experiments/` | trials, each with a README: what was asked and what came out. `q001` and `source-pilot` are frozen ([the old evaluator](docs/evaluator-implementation.md)) | no |
+
+**Not in the repository**, and needed for some steps:
+
+| What | For | Where from |
+|---|---|---|
+| GADM 4.1 (`gadm_410.gpkg`) | the build and the map. Its terms forbid passing it on | `$GADM_GPKG`, else `../track-your-regions/deployment/`, else `make` downloads it |
+| the places of Track Your Regions, `points.tsv` | to see whether places stand in the right land | its database; the query is at the top of [check_points.py](experiments/release-draft/check_points.py). Not public: publish counts only, never names or coordinates |
+| the last set made from nothing | kind 3 of the checks, and the land of the report (`land.py`) | `~/.cache/ctr-from-nothing/` on the owner's computer. Its tables are in [experiments/from-nothing](experiments/from-nothing/README.md); its land (1 GB) is not. If it is gone, the next run makes another |
+
+Work that spans sessions is in the [issues](https://github.com/uncovering-world/travel-regions-extraction/issues) and on [project 3](https://github.com/orgs/uncovering-world/projects/3). Rules for agents: [AGENTS.md](AGENTS.md).

@@ -47,3 +47,58 @@ Comparisons, profiles, rule IDs, witnesses, blockers, and evidence references ar
 C001/P1 is documented as `data_unknown`. Its candidate witness and E01 are provisional, so fixture F013 and outcome precedence identify `E01.status` as a concrete verification blocker. The evaluator precedence is unchanged.
 
 C032 and C040 now carry explicit `evaluator_data_blockers` for the missing facts already documented in the snapshot. The adapter consumes these records without comparison-specific logic. Representative result and blocker checks are generated from the contract and currently report no mismatches.
+
+# How to run it
+
+Moved here from the README on 2027-01-02.
+
+## Current Stage 1 core
+
+```bash
+PYTHONPATH=src python3 -m ctr_evaluator evaluate-core --input experiments/q001/stage1-core-example.json
+```
+
+The example is a synthetic proof fixture, not geographic evidence. Real inputs require an explicit versioned CR-W gate audit: nonempty disjoint scopes, matched civilian short-stay context, territorial legal effect, standing rule at the comparison time, and verified evidence for both decisions and relevant exceptions. One valid witness is sufficient regardless of class frequency. A missing certificate does not imply `hard_compatible`; positive full equality is required only across accepted hard decision dimensions. Jurisdiction and identity are not completeness requirements.
+
+Claims, dispute/control/military labels, dependency, autonomy, overseas and island status cannot split by themselves. D004–D007 remain accepted product regressions, even where CR-W does not guarantee them. Q001 is narrowed; Q002/Q004/Q005/Q006/Q007/Q008/Q009/Q011 remain open in their residual scope. Stage 2 is not implemented.
+
+## Validate Q001
+
+```bash
+cd experiments/q001
+python3 validate.py
+```
+
+The expected result for the current snapshot is `PASS`, with 49 comparisons, 56 factual units, and four verified regime-witness comparisons.
+
+The reference evaluator implements `experiments/q001/evaluator-contract.md`. Interpret real-data outcomes together with their explicit data and model blockers.
+
+## Historical Q001 reference evaluator
+
+The historical evaluator implements P1/P2/P3 under contract/spec `0.2.0-draft`, preserving evaluator `0.2.0` serialization and the 147 recorded outputs. These profiles are not the current normative production profile. Historical P1 certificates lack the full new gate audit and are not automatically CR-W certificates. P3 is non-production and model-unresolved where identity matters, preserving already sufficient historical P1/P2 splits; it is not a Stage 2 destination evaluator. `hard_compatible` is always profile-relative and never a final-region merge instruction.
+
+Python 3.11 or newer is required. For a development installation:
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+```
+
+Run the evaluator and its tests with:
+
+```bash
+python -m ctr_evaluator validate-fixtures
+python -m ctr_evaluator evaluate --comparison C001 --profile P1
+python -m ctr_evaluator evaluate-all --profile P1
+python -m ctr_evaluator evaluate-all --profiles P1,P2,P3
+python -m pytest
+```
+
+Set another Q001 directory with the global option before the subcommand:
+
+```bash
+python -m ctr_evaluator --q001-dir path/to/q001 evaluate-all --profiles P1,P2,P3
+```
+
+A complete historical three-profile run writes deterministic artifacts under `experiments/q001/results/`; `evaluate-core` only emits its separately versioned JSON to stdout and never writes those artifacts.

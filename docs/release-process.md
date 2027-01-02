@@ -28,7 +28,8 @@ It creates `.venv`, deletes every derived file, downloads the sources, runs all 
 
 | Command | What it does |
 |---|---|
-| `make package` | the same build over what is there; downloads already made are used again |
+| `make package` | the same build over what is there; downloads already made are used again. The added land is measured again each time: hours |
+| `make tables` | the package without the land and the map, in two minutes: after a change of facts that moves no border. It compares, and stops if the land of a territory changed |
 | `make compare` | builds nothing; compares what is on disk with the committed package |
 | `make check` | the checks that are done after every change: see [Check](#check) |
 | `make check-map` | the same, and the findings on the drawn map |
@@ -36,6 +37,8 @@ It creates `.venv`, deletes every derived file, downloads the sources, runs all 
 | `make map` | the built map in a browser (needs Node.js) |
 
 GADM 4.1 is read from `$GADM_GPKG` if you already have `gadm_410.gpkg`. Each step's log is in `experiments/release-draft/cache/make/`. The steps and their order are the list `STEPS` in [make.py](../experiments/release-draft/make.py).
+
+**Something is wrong with one land?** `python tools/why.py <id>` prints every row about it, from the facts to the package. The order in which to look for a fault stands in the [README](../README.md#when-something-is-wrong).
 
 The package is `experiments/release-draft/release/`. `added_land_D081.geojson` (1 GB) is built there but is not in git: it is derived from GADM, whose terms forbid redistribution, so everybody builds it for themselves.
 
@@ -47,7 +50,7 @@ Work through the steps in this order; later steps use the results of earlier one
 
 - **Nothing from memory.** A fact is entered only with a source that was opened for this purpose and a passage copied from it. No source: the fact stays out, and the gap is visible.
 - **Start where the last edition looked.** [data/search-log](../data/search-log/README.md) lists the pages read and the searches made for each place, also those that found nothing. Open these again first, then look for what is new, and add your own searches.
-- **A rule is not changed on the way.** When a case does not fit the rules of [spec.md](spec.md), write down the case and ask the owner (skill `ctr-decide`).
+- **A rule is not changed on the way.** When a case does not fit the rules of [spec.md](spec.md), write down the case and go through [deciding.md](deciding.md) (skill `ctr-decide`): try the change on every case, score it, decide.
 
 | | Step | What you judge | How |
 |---|---|---|---|
@@ -145,7 +148,7 @@ Each command stops at the first thing that is wrong. Afterwards tell the consume
 
 ## Check
 
-Four kinds of checks, each for what the others cannot see. An edition needs all four.
+Four kinds of checks, each for what the others cannot see. An edition needs the first three. The fourth is done when there is somebody; the release page says whether it was.
 
 | | Question | How | Who |
 |---|---|---|---|

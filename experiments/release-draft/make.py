@@ -4,6 +4,7 @@
     python experiments/release-draft/make.py --clean      # delete every derived file first, then build
     python experiments/release-draft/make.py              # build over what is there; the caches make it faster
     python experiments/release-draft/make.py --from render_map.py   # go on after a stop: this step's group and the rest
+    python experiments/release-draft/make.py --tables     # after a change of facts that moves no border: minutes, not hours
     python experiments/release-draft/make.py --compare    # only compare what is on disk with the committed package
 
 What goes in: the committed tables (facts, judgements) and what the steps download and check by sha256: GADM 4.1, World
@@ -57,6 +58,8 @@ STEPS = [
     [f"{D}/build.py"],                                              # the package itself, with every hash
     [f"{D}/sample.py"],
 ]
+LAND = {"added_land_D081.py", "overlaps_D078.py", "render_map.py", "areas.py", "export_viewer_data.py", "check_cover.py",
+        "check_custom.py", "check_countries.py", "check_display.py"}             # what --tables leaves out
 OUTPUTS = ["experiments/stage1-world-draft/outputs", "experiments/claim-activity/outputs", "experiments/stage1-list/outputs",
            "experiments/expedition-regions/outputs", "data/custom-geometries/land", "schemas/political-territory-set/sample",
            "data/disputed-areas/pages"]
@@ -155,6 +158,12 @@ def groups_from(script: str) -> list[list[str]]:
     raise SystemExit(f"no step runs {script}")
 
 
+def land_moved() -> list[str]:
+    """What --tables must not pass over: the built files that say which land a territory has, where they left the committed ones."""
+    return git("diff", "--name-only", "HEAD", "--", f"{D}/release/membership.csv", f"{D}/release/geometry",
+               "data/custom-geometries/land", "data/custom-geometries/*.geojson").splitlines()
+
+
 def compare() -> int:
     files = derived()
     differ = [f for f in files if not (REPO / f).exists()
@@ -177,6 +186,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--clean", action="store_true", help="delete every derived file and cache first")
     ap.add_argument("--compare", action="store_true", help="build nothing, only compare")
+    ap.add_argument("--tables", action="store_true", help="leave out the land and the map; stops if the change moved a border")
     ap.add_argument("--from", dest="start", metavar="SCRIPT", help="go on after a stop: begin with the first group of "
                     "steps that runs this script; what the steps before it wrote is taken as it is")
     ap.add_argument("--workers", type=int, default=6, help="processes of the added-land step, about 1 GB of memory each")
@@ -187,6 +197,10 @@ def main() -> int:
     if args.start and args.clean:
         ap.error("--from goes on with what is there, --clean deletes it")
     steps = groups_from(args.start) if args.start else STEPS
+    if args.tables:
+        if args.clean:
+            ap.error("--clean deletes the land, --tables does not build it")
+        steps = [kept for group in steps if (kept := [s for s in group if Path(s.split()[0]).name not in LAND])]
     t0 = time.time()
     env = {**os.environ, "GADM_GPKG": str(gadm()), "PYTHONPATH": str(REPO / "src")}
     if args.clean:
@@ -195,6 +209,9 @@ def main() -> int:
         with turn(args.lock), ThreadPoolExecutor(len(group)) as pool:
             list(pool.map(lambda s: run(s, env, args.workers), group))
     print(f"built in {(time.time() - t0) / 60:.0f} min")
+    if args.tables and (moved := land_moved()):
+        print("this change moved land, so the package is not finished: run `make package`. Moved:", *moved[:10], sep="\n  ")
+        return 1
     return compare()
 
 
