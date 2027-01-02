@@ -1,0 +1,620 @@
+{
+ "IT": {
+  "regions": 20,
+  "kept together, apart": [
+   0.95,
+   0.96
+  ],
+  "read before under this name": {
+   "all right": 13,
+   "all wrong": [
+    "Frosinone (province)",
+    "Latina (province)",
+    "Castelli Romani"
+   ],
+   "mixed": 0
+  },
+  "moved": {
+   "other 0.225": [
+    20,
+    1.0
+   ],
+   "other 0.375": [
+    20,
+    1.0
+   ],
+   "floor 2.25": [
+    20,
+    1.0
+   ],
+   "floor 3.75": [
+    20,
+    1.0
+   ],
+   "typical 9": [
+    20,
+    1.0
+   ],
+   "typical 15": [
+    20,
+    1.0
+   ],
+   "cap 112.5": [
+    28,
+    0.86
+   ],
+   "cap 187.5": [
+    20,
+    0.99
+   ],
+   "half 0.375": [
+    20,
+    1.0
+   ],
+   "half 0.625": [
+    20,
+    1.0
+   ]
+  },
+  "days": {
+   "Abruzzo": 20.8,
+   "Aosta Valley": 38.8,
+   "Castelli Romani": 6.6,
+   "Emilia-Romagna": 35.6,
+   "Friuli-Venezia Giulia": 27.7,
+   "Frosinone (province)": 4.9,
+   "Latina (province)": 8.1,
+   "Liguria": 16.0,
+   "Lombardy": 118.4,
+   "Marche": 8.8,
+   "Piedmont": 79.9,
+   "Rome": 174.1,
+   "Sardinia": 19.7,
+   "Sicily": 56.1,
+   "Southern Italy": 85.4,
+   "Trentino-Alto Adige": 62.7,
+   "Tuscany": 67.7,
+   "Umbria": 10.8,
+   "Veneto": 114.9,
+   "Viterbo (province) + Rieti (province)": 8.8
+  }
+ },
+ "TH": {
+  "regions": 5,
+  "kept together, apart": [
+   0.91,
+   0.88
+  ],
+  "read before under this name": {
+   "all right": 3,
+   "all wrong": [],
+   "mixed": 2
+  },
+  "moved": {
+   "other 0.225": [
+    8,
+    0.63
+   ],
+   "other 0.375": [
+    5,
+    1.0
+   ],
+   "floor 2.25": [
+    5,
+    1.0
+   ],
+   "floor 3.75": [
+    5,
+    1.0
+   ],
+   "typical 9": [
+    5,
+    1.0
+   ],
+   "typical 15": [
+    5,
+    1.0
+   ],
+   "cap 112.5": [
+    5,
+    1.0
+   ],
+   "cap 187.5": [
+    5,
+    1.0
+   ],
+   "half 0.375": [
+    5,
+    1.0
+   ],
+   "half 0.625": [
+    5,
+    1.0
+   ]
+  },
+  "days": {
+   "Central Thailand": 28.2,
+   "Eastern Thailand": 11.8,
+   "Isaan": 13.4,
+   "Northern Thailand": 22.2,
+   "Southern Thailand": 15.9
+  }
+ },
+ "JP": {
+  "regions": 9,
+  "kept together, apart": [
+   1.0,
+   1.0
+  ],
+  "read before under this name": {
+   "all right": 6,
+   "all wrong": [
+    "Chubu"
+   ],
+   "mixed": 2
+  },
+  "moved": {
+   "other 0.225": [
+    9,
+    1.0
+   ],
+   "other 0.375": [
+    9,
+    1.0
+   ],
+   "floor 2.25": [
+    9,
+    1.0
+   ],
+   "floor 3.75": [
+    9,
+    1.0
+   ],
+   "typical 9": [
+    9,
+    1.0
+   ],
+   "typical 15": [
+    9,
+    1.0
+   ],
+   "cap 112.5": [
+    9,
+    1.0
+   ],
+   "cap 187.5": [
+    9,
+    1.0
+   ],
+   "half 0.375": [
+    9,
+    1.0
+   ],
+   "half 0.625": [
+    9,
+    1.0
+   ]
+  },
+  "days": {
+   "Chubu": 81.1,
+   "Chugoku": 25.4,
+   "Hokkaido": 49.0,
+   "Kansai": 76.4,
+   "Kanto": 101.7,
+   "Kyushu": 50.5,
+   "Okinawa": 30.9,
+   "Shikoku": 18.4,
+   "Tohoku": 36.5
+  }
+ },
+ "NP": {
+  "regions": 7,
+  "kept together, apart": [
+   0.86,
+   0.97
+  ],
+  "read before under this name": {
+   "all right": 2,
+   "all wrong": [
+    "Annapurna",
+    "Middle Hills",
+    "Western Tarai"
+   ],
+   "mixed": 1
+  },
+  "moved": {
+   "other 0.225": [
+    8,
+    0.99
+   ],
+   "other 0.375": [
+    7,
+    1.0
+   ],
+   "floor 2.25": [
+    7,
+    1.0
+   ],
+   "floor 3.75": [
+    7,
+    1.0
+   ],
+   "typical 9": [
+    7,
+    1.0
+   ],
+   "typical 15": [
+    4,
+    0.37
+   ],
+   "cap 112.5": [
+    7,
+    1.0
+   ],
+   "cap 187.5": [
+    7,
+    1.0
+   ],
+   "half 0.375": [
+    7,
+    1.0
+   ],
+   "half 0.625": [
+    7,
+    1.0
+   ]
+  },
+  "days": {
+   "Annapurna": 32.9,
+   "Eastern Tarai": 9.0,
+   "Himalayas (Nepal)": 8.6,
+   "Kathmandu Valley": 10.3,
+   "Khumbu": 37.0,
+   "Middle Hills": 15.4,
+   "Western Tarai": 5.1
+  }
+ },
+ "TZ": {
+  "regions": 5,
+  "kept together, apart": [
+   1.0,
+   1.0
+  ],
+  "read before under this name": {
+   "all right": 1,
+   "all wrong": [
+    "Tanzania",
+    "Central Tanzania"
+   ],
+   "mixed": 2
+  },
+  "moved": {
+   "other 0.225": [
+    6,
+    0.67
+   ],
+   "other 0.375": [
+    2,
+    0.31
+   ],
+   "floor 2.25": [
+    5,
+    1.0
+   ],
+   "floor 3.75": [
+    5,
+    1.0
+   ],
+   "typical 9": [
+    6,
+    0.67
+   ],
+   "typical 15": [
+    5,
+    1.0
+   ],
+   "cap 112.5": [
+    5,
+    1.0
+   ],
+   "cap 187.5": [
+    5,
+    1.0
+   ],
+   "half 0.375": [
+    5,
+    1.0
+   ],
+   "half 0.625": [
+    5,
+    1.0
+   ]
+  },
+  "days": {
+   "Central Tanzania": 7.2,
+   "Northwest Tanzania": 17.9,
+   "Southern Highlands (Tanzania)": 8.9,
+   "Tanzania": 29.2,
+   "Zanzibar": 4.3
+  }
+ },
+ "RU": {
+  "regions": 57,
+  "kept together, apart": [
+   null,
+   null
+  ],
+  "read before under this name": {
+   "all right": 23,
+   "all wrong": [
+    "Leningrad Oblast",
+    "Krasnoyarsk Krai",
+    "Evenkia",
+    "Western Siberia",
+    "North Ossetia",
+    "Volga Region"
+   ],
+   "mixed": 20
+  },
+  "moved": {
+   "other 0.225": [
+    58,
+    0.98
+   ],
+   "other 0.375": [
+    56,
+    0.96
+   ],
+   "floor 2.25": [
+    58,
+    1.0
+   ],
+   "floor 3.75": [
+    56,
+    0.99
+   ],
+   "typical 9": [
+    57,
+    1.0
+   ],
+   "typical 15": [
+    57,
+    1.0
+   ],
+   "cap 112.5": [
+    57,
+    1.0
+   ],
+   "cap 187.5": [
+    44,
+    0.64
+   ],
+   "half 0.375": [
+    57,
+    1.0
+   ],
+   "half 0.625": [
+    57,
+    1.0
+   ]
+  },
+  "days": {
+   "Altai Republic": 21.2,
+   "Amur Oblast + Jewish Autonomous Oblast": 14.3,
+   "Arkhangelsk Oblast": 63.4,
+   "Bashkortostan": 26.2,
+   "Chechnya": 5.4,
+   "Chelyabinsk Oblast": 22.2,
+   "Chernozemye": 30.5,
+   "Chukotka": 32.2,
+   "Chuvashia": 3.9,
+   "Crimea": 34.1,
+   "Dagestan": 24.5,
+   "Eastern Siberia": 52.2,
+   "Evenkia": 21.5,
+   "Kabardino-Balkaria": 16.9,
+   "Kaliningrad Oblast": 13.9,
+   "Kalmykia": 11.4,
+   "Kaluga Oblast": 3.9,
+   "Kamchatka": 43.5,
+   "Karelia": 33.3,
+   "Khabarovsk Krai": 27.4,
+   "Khakassia": 6.1,
+   "Khantia-Mansia": 15.6,
+   "Komi Republic": 47.1,
+   "Kostroma Oblast + Ivanovo Oblast": 4.6,
+   "Krasnodar Krai and Adygea": 64.4,
+   "Krasnoyarsk Krai": 45.8,
+   "Kuril Islands": 32.7,
+   "Leningrad Oblast": 95.2,
+   "Magadan Oblast": 10.8,
+   "Mari El": 4.2,
+   "Moscow Oblast + Tver Oblast": 94.1,
+   "Murmansk Oblast": 41.8,
+   "Nenetsia": 10.0,
+   "North Caucasus": 11.3,
+   "North Ossetia": 14.6,
+   "Novgorod Oblast": 30.7,
+   "Orenburg Oblast": 17.7,
+   "Perm Krai": 25.7,
+   "Primorsky Krai": 20.3,
+   "Pskov Oblast": 15.0,
+   "Rostov Oblast": 19.5,
+   "Ryazan Oblast": 4.7,
+   "Sakhalin": 11.7,
+   "Smolensk Oblast": 22.2,
+   "Stavropol Krai": 6.3,
+   "Sverdlovsk Oblast": 27.5,
+   "Tula Oblast": 6.2,
+   "Tyumen Oblast + Kurgan Oblast": 10.9,
+   "Udmurtia": 5.0,
+   "Vladimir Oblast": 6.8,
+   "Volga Region": 84.7,
+   "Vologda Oblast": 22.5,
+   "Western Siberia": 42.0,
+   "Yakutia": 69.2,
+   "Yamalia": 15.5,
+   "Yaroslavl Oblast": 7.9,
+   "Zabaykalsky Krai": 25.1
+  }
+ },
+ "GB": {
+  "regions": 20,
+  "kept together, apart": [
+   0.81,
+   0.95
+  ],
+  "read before under this name": {
+   "all right": 10,
+   "all wrong": [
+    "East Midlands",
+    "North West England",
+    "South East England",
+    "West Country",
+    "Central Belt",
+    "North East Scotland",
+    "Wales"
+   ],
+   "mixed": 2
+  },
+  "moved": {
+   "other 0.225": [
+    20,
+    1.0
+   ],
+   "other 0.375": [
+    20,
+    1.0
+   ],
+   "floor 2.25": [
+    21,
+    0.98
+   ],
+   "floor 3.75": [
+    19,
+    0.99
+   ],
+   "typical 9": [
+    20,
+    1.0
+   ],
+   "typical 15": [
+    20,
+    1.0
+   ],
+   "cap 112.5": [
+    23,
+    0.98
+   ],
+   "cap 187.5": [
+    20,
+    1.0
+   ],
+   "half 0.375": [
+    23,
+    1.0
+   ],
+   "half 0.625": [
+    20,
+    1.0
+   ]
+  },
+  "days": {
+   "Central Belt": 46.0,
+   "East Midlands": 24.2,
+   "East of England": 37.6,
+   "Hebrides": 37.8,
+   "London": 131.6,
+   "North East England": 21.7,
+   "North East Scotland": 47.7,
+   "North West England": 44.9,
+   "Northern Ireland": 29.5,
+   "Orkney Islands": 23.1,
+   "Outer Hebrides": 30.1,
+   "Scottish Borders": 3.1,
+   "Scottish Highlands": 115.9,
+   "Shetland Islands": 25.5,
+   "South East England": 63.2,
+   "South West (Scotland)": 15.0,
+   "Wales": 62.8,
+   "West Country": 76.0,
+   "West Midlands (region)": 14.5,
+   "Yorkshire": 21.0
+  }
+ },
+ "ID": {
+  "regions": 17,
+  "kept together, apart": [
+   0.96,
+   1.0
+  ],
+  "read before under this name": {
+   "all right": 5,
+   "all wrong": [
+    "Nusa Tenggara"
+   ],
+   "mixed": 5
+  },
+  "moved": {
+   "other 0.225": [
+    19,
+    0.99
+   ],
+   "other 0.375": [
+    16,
+    1.0
+   ],
+   "floor 2.25": [
+    19,
+    0.99
+   ],
+   "floor 3.75": [
+    16,
+    1.0
+   ],
+   "typical 9": [
+    17,
+    1.0
+   ],
+   "typical 15": [
+    17,
+    1.0
+   ],
+   "cap 112.5": [
+    17,
+    1.0
+   ],
+   "cap 187.5": [
+    17,
+    1.0
+   ],
+   "half 0.375": [
+    17,
+    1.0
+   ],
+   "half 0.625": [
+    17,
+    1.0
+   ]
+  },
+  "days": {
+   "Bali": 21.4,
+   "Banda Islands": 3.8,
+   "Central Sulawesi": 10.3,
+   "Flores (Indonesia)": 15.9,
+   "Java": 71.5,
+   "Kalimantan": 15.9,
+   "Lombok": 8.4,
+   "Maluku": 27.3,
+   "Minahasa": 5.9,
+   "Northern Sulawesi": 5.6,
+   "Nusa Tenggara": 11.1,
+   "Papua": 32.3,
+   "Southeast Sulawesi + Southern Sulawesi": 6.6,
+   "Sumatra": 60.7,
+   "Sumbawa": 4.4,
+   "West Kalimantan": 3.1,
+   "West Timor": 6.0
+  }
+ }
+}

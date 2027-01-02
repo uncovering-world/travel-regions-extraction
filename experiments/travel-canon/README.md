@@ -242,6 +242,40 @@ In the data of this experiment:
 
 So neither days nor page views are the measure that is missing, but a difference of culture between parts. ERP has such a measure in its specification, and no version here has used it yet. To be found: open data on language and religion by area, and whether they separate the cases that readers agreed on.
 
+## Sixth look, 2027-01-02: another culture stands by itself, the rest stays together
+
+The owner's test, tried with the one side of culture for which an open map of the world was found: language. Source: the Glottography project's digitisation of Asher & Moseley's *Atlas of the World's Languages* (2007), CC BY 4.0 by its README; families by Glottolog. Whether the publisher of the atlas agreed to that licence was not checked and has to be before anything is released. GeoEPR and GREG were looked at and dropped: both put Malays on most of Phuket.
+
+What it says of the cases so far: no difference inside Tuscany, Sicily, Hokkaido or Central Russia; a large one for the Altai Republic (0.71), Khakassia (0.69), Chuvashia (0.90), Udmurtia (0.79), Lampung on Sumatra (0.44).
+
+The rule ([culture.py](culture.py), numbers in [outputs/culture.json](outputs/culture.json)):
+
+1. A country is split into its parts of 3 days if the typical one has 12; so is a region of more than 150 days.
+2. In any other region a part of 3 days stands by itself if its languages differ from all the rest by 0.3 or more, or if it shares no land with another part and is looked up at least half as often as the whole. **Everything else stays one region under its own name.**
+3. Only parts under 3 days in a split by rule 1 join the nearest.
+
+| | Regions | Guides: together, apart | Moves of a quarter that keep 90% | The worst |
+|---|---|---|---|---|
+| Italy | 20 | 0.95, 0.96 | 9 of 10 | cap 112.5: 86% |
+| Thailand | 5 | 0.91, 0.88 | 9 of 10 | other 0.225: 63% |
+| Japan | 9 | 1.00, 1.00 | 10 of 10 | other 0.225: 100% |
+| Nepal | 7 | 0.86, 0.97 | 9 of 10 | typical 15: 37% |
+| Tanzania | 5 | 1.00, 1.00 | 7 of 10 | other 0.375: 31% |
+| Russia | 57 | no independent guide | 9 of 10 | cap 187.5: 64% |
+| United Kingdom | 20 | 0.81, 0.95 | 10 of 10 | floor 2.25: 98% |
+| Indonesia | 17 | 0.96, 1.00 | 10 of 10 | other 0.225: 99% |
+
+- **The steadiest so far**: 73 of 80 moves keep 90%. The closest to the guides in Italy, Japan and Indonesia.
+- Every named case comes out, Zanzibar by the water and its name.
+- Hardly any remainders are joined: the commonest fault of the fifth look is gone by construction.
+- **Not read by anybody yet.** Regions that readers refused before are back or still there: the West Country, Chubu, South East England, Wales, the Volga. By the owner's test some of them may be right, since language shows no other culture in them; the readers were asked another question.
+- Weak: the 150 days cut Lazio into scraps because Rome is rich; the Malay south of Thailand stays with Phuket (0.23), since Wikivoyage's part there is mixed; mainland Tanzania keeps a remainder called "Tanzania"; language does not see religion, dialect or history (Venice and Verona, Wales and England are alike to it).
+- Five numbers, chosen with these countries in view.
+
+**Next**: real outlines of the regions, then readers with the owner's question: has somebody who saw the best of one part missed must-sees of another culture in the rest?
+
+`cache/asher_traditional.geojson` and `cache/glottolog_languoid.csv`: read on 2027-01-02.
+
 ## Status
 
-Running. No version passes: 56% and 49% of the regions are right for both readers, against about 90% for a guide's. The control countries are closed.
+Running. The sixth rule leads: steadiest and closest to the guides, not read yet. The fourth and fifth were read and do not pass (56%, 49%). The control countries are closed.
