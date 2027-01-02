@@ -276,6 +276,29 @@ The rule ([culture.py](culture.py), numbers in [outputs/culture.json](outputs/cu
 
 `cache/asher_traditional.geojson` (sha256 161a6fcb…) and `cache/glottolog_languoid.csv` (59ef4356…): read on 2027-01-02.
 
+## ERP has not had its trial yet (2027-01-02)
+
+The owner asked whether ERP is being tuned here. It is not. The first two looks ran a small part of it, and the later rules are another method that borrowed from it:
+
+| In the specification of ERP | Tried |
+|---|---|
+| days of a trip, from sights by rank | yes, in ERP and in the later rules |
+| travel time | by land over the friction surface, in "bases first" only; no ferries, no public transport, no hubs |
+| language | in the sixth rule, not in ERP |
+| religion, script, ethnic groups | no |
+| vibe: food, nightlife, beaches, views, facilities | no |
+| diversity, pull of famous places | no |
+| many passes and the stability of borders | no |
+
+So "ERP as written takes famous places apart" stands, since that is its upper limit of days. "The program draws lines nobody knows" was seen without culture, hubs and ferries, and is not shown for the whole method. The specification itself says that at the Thai-Malay border religion matters more than language; that is where the sixth rule fails.
+
+**Plan**
+
+1. Data for all parts: OpenStreetMap, one pass over the planet. Places of worship carry their religion, and their shares by area give religion below the country by one method for the world; restaurants, bars, beaches, viewpoints and hotels give the vibe; stations, airports and ferries the transport. Counting buildings is not counting believers: to be checked against known cases first.
+2. ERP as specified with all of it, for Italy and Thailand.
+3. The sixth rule with ERP's measures in place of language alone: borders and names from what exists, ERP's measures decide what is split.
+4. Both by the same yardstick and the same readers.
+
 ## Status
 
 Running. The sixth rule leads: steadiest and closest to the guides, not read yet. The fourth and fifth were read and do not pass (56%, 49%). The control countries are closed.
