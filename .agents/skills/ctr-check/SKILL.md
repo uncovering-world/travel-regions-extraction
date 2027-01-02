@@ -25,4 +25,4 @@ Python is `.venv/bin/python` after `make setup`, or any Python with `requirement
 
 An exit code of 0 from a check of the map means only that it ended. Its findings are listed, and somebody has to look at them.
 
-To say that a release may go out is the owner's (`docs/deciding.md`).
+To say that a release may go out is the owner's (`docs/deciding.md`). When the owner has said it, the release is made by `tools/release.py` (`docs/release-process.md`, step 13), not by hand.

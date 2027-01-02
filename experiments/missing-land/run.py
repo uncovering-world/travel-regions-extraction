@@ -110,7 +110,6 @@ def main() -> None:
         near = [pts[i] for i in ptree.query(m["part"].buffer(deg))
                 if GEOD.inv(pts[i][0], pts[i][1], *shapely.ops.nearest_points(m["part"], shapely.Point(pts[i][:2]))[0].coords[0])[2] <= NEAR_M]
         m["points_within_1km"] = len(near)
-        m["example_point"] = near[0][2] if near else ""
         del m["part"]
     missing.sort(key=lambda m: (-m["uncovered_km2"], m["wp_fid"]))
     (HERE / "outputs").mkdir(exist_ok=True)

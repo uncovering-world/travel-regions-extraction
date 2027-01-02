@@ -2,8 +2,8 @@
 """Catalogue points that lie in no GADM 4.1 unit, and where D081's added land puts them (TYR's request).
 
 Reads TYR's read-only points snapshot, GADM 4.1, the canon's own land files, World Polygons 11.4 and
-release/added_land_D081.geojson (built by added_land_D081.py). Writes release/points_outside_gadm.csv, one row
-per point in no GADM unit:
+release/added_land_D081.geojson (built by added_land_D081.py). Writes cache/points_outside_gadm.csv, one row
+per point in no GADM unit (the catalogue is not public: the file stays out of git, publish its counts only):
 
   status: added_piece (in a D081 piece), own_land (in an own land file), wp_land_below_floor (on World Polygons
           land no piece covers: under D083's floor or narrower than the snap), water (in neither source)
@@ -29,7 +29,7 @@ GADM = Path(os.environ.get("GADM_GPKG", REPO.parent / "track-your-regions" / "de
 WP = REPO / "data" / "custom-geometries" / "cache" / "WorldPolygons11_4.gpkg"
 POINTS = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / "tyr-scratch" / "real-points" / "points.csv"
 ADDED = HERE / "release" / "added_land_D081.geojson"
-OUT = HERE / "release" / "points_outside_gadm.csv"
+OUT = HERE / "cache" / "points_outside_gadm.csv"
 
 
 def gpkg_geometry(blob: bytes):

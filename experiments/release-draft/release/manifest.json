@@ -1,5 +1,5 @@
 {
-  "format": "2.0.0",
+  "format": "3.0.0",
   "release": "draft-2026-12-22",
   "status": "draft",
   "cutoff": "2026-12-31",
@@ -141,5 +141,5 @@
     "data/names/lists.py": "1e3e8c852c2d3743fa05fba3c562575180e80158a5b94713886bdcc407c0f890",
     "docs/spec.md": "e989622c7f92761472e820cf3811b9fca22acc038ee1b3ab789b5470ec3416d5"
   },
-  "correspondence": "none: first draft"
+  "correspondence": "none: first edition"
 }

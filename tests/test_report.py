@@ -34,3 +34,11 @@ def test_sentences():
     page = (REPORT / "page.js").read_text(encoding="utf-8") + (REPORT / "page.html").read_text(encoding="utf-8")
     asked = set(re.findall(r"\bT\('(\w+)'", page)) | set(re.findall(r'data-t="(\w+)"', page))
     assert not {a for a in asked if a not in texts and not a.endswith("_")}
+
+
+def test_no_place_of_the_consumer_in_the_package():
+    """The consumer's catalogue is not public: no table of the package may have its places as rows."""
+    for table in (REPORT.parents[1] / "experiments/release-draft/release").glob("*.csv"):
+        if table.name != "added_land_D081.csv":
+            with table.open(encoding="utf-8") as handle:
+                assert not {"place_id", "location_id", "experience_id", "example_point"} & set(handle.readline().strip().split(",")), table.name

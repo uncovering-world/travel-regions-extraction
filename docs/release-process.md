@@ -132,7 +132,16 @@ Then look at every territory that is new or changed, whatever the checks say. Ne
 
 ### 13. Release
 
-When the checks pass, `make from-scratch` on a clean clone gives the committed package, and the owner has said to release: set `status` to `release` in `experiments/release-draft/build.py`, rebuild, draw the pictures (`python experiments/release-draft/pictures.py docs/releases/<year>`), commit, tag, and write the page `docs/releases/<year>.md` after the one of [2026](releases/2026.md), with the "Known gaps" of the [package's README](../experiments/release-draft/README.md).
+Write the page `docs/releases/<year>.md` after the one of [2026](releases/2026.md), with the "Known gaps" of the [package's README](../experiments/release-draft/README.md) and a paragraph that begins with `**Release candidate.`; draw its pictures (`python experiments/release-draft/pictures.py docs/releases/<year>`). Then [tools/release.py](../tools/release.py) does the rest:
+
+| Command | What it does |
+|---|---|
+| `python tools/release.py clean DIR` | clones the repository into the new folder DIR and builds everything there from nothing; about three hours |
+| `python tools/release.py mark <year>` | names the edition and sets its status to `release`, in the build, the package and the page; then look at `git diff`, commit and push |
+| `python tools/release.py pack DIR` | compares the package with the one built in DIR, runs every check, builds the report and puts the files of the release into `dist/`; shows nothing to anybody |
+| `python tools/release.py publish DIR` | does the same, then sets the tag and makes the release on GitHub. **Only after the owner has said to release this edition** |
+
+Each command stops at the first thing that is wrong. Afterwards tell the consumer, and bring `docs/status.md` up to date.
 
 ## Check
 
@@ -142,7 +151,7 @@ Four kinds of checks, each for what the others cannot see. An edition needs all 
 |---|---|---|---|
 | 1 | Is the package whole, and does every quote stand on its page? | `make check`; each line says what it answers. Before a release also `make compare`, `data/state-positions/check.py --verify` and `data/entry-rules/verify_facts.py`, which open the pages of the statements and of the entry rules | a script |
 | 2 | Is the land where it should be? | `make check-map`, then the pictures of `plot_findings.py` and of every area the change touched. A finding is an error or a fact; only looking tells. Begin with those near a place of the consumer: `findings_near.py POINTS`. One with no place within a kilometre may be left (D106); the package's README says how many were left. Explained islets go into `inputs/known_fragments.csv` | eyes |
-| 3 | Would somebody else get the same? (rule 30) | the set is made once more [from nothing](../process/README.md) by helpers who do not see this repository; then `check_points.py POINTS PLACED` (it also writes `release/points_check.csv`: look at its diff) and `experiments/from-nothing/compare_land.py RUN POINTS PLACED` | other readers, then a script |
+| 3 | Would somebody else get the same? (rule 30) | the set is made once more [from nothing](../process/README.md) by helpers who do not see this repository; then `check_points.py POINTS PLACED` (it also writes `cache/points_check.csv`, the places that another source puts in another country: look at them) and `experiments/from-nothing/compare_land.py RUN POINTS PLACED` | other readers, then a script |
 | 4 | Is it true, and can the rules be understood? | a person from outside answers about a few places and compares afterwards: the report with `--reader` | a person |
 
 **On which commit.** A result counts for the commit it was made on, with nothing changed since. Kind 3 holds on until a rule or a page of `process/` changes the answer of a place; a correction of the edition itself only needs `compare_land.py` again. Once before a release, `make from-scratch` in a fresh clone (about three hours).

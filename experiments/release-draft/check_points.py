@@ -9,7 +9,8 @@ from TYR's development database, read only:
     select id, name, st_x(g), st_y(g) from (select id, name, st_pointonsurface(coalesce(pin, location)) g
       from experiences where coalesce(pin, location) is not null and not coalesce(gone, false) and merged_into_id is null) t
 
-Writes release/points_check.csv. Run from the repository root (about 10 seconds; needs shapely, pyproj):
+Writes cache/points_check.csv: it names places of a catalogue that is not public, so it stays out of git and out of the
+package; publish its counts only. Run from the repository root (about 10 seconds; needs shapely, pyproj):
     python experiments/release-draft/check_points.py <points.tsv> [placed.csv]
 With a second file it also writes there which territory every place stands in, at full precision: GADM's units, the own
 outlines and the added land, not the simplified map; what D073 moved is read off the drawn map (run render_map.py and
@@ -167,7 +168,7 @@ def main() -> int:
                     metres = round(part.exterior.distance(points[i]) * 111_000)     # rough: degrees, not projected
                     out.append([rows[i][0], rows[i][1], rows[i][2], rows[i][3], region, code, metres])
     out.sort(key=lambda r: (r[4], r[5], -r[6], r[0]))
-    with (ROOT / "release" / "points_check.csv").open("w", encoding="utf-8", newline="") as handle:
+    with (ROOT / "cache" / "points_check.csv").open("w", encoding="utf-8", newline="") as handle:
         w = csv.writer(handle, lineterminator="\n")
         w.writerow(["place_id", "name", "lon", "lat", "region", "world_polygons", "about_m_inside"])
         w.writerows(out)

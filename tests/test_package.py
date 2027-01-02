@@ -53,7 +53,7 @@ def replace(path, old, new):
     ("views.csv", "area/crimea,UA,UA,party,,", "area/crimea,UA,UA,party,,https://example.org", "exactly when the state is not a party"),
     ("membership.csv", "belize-south-of-sibun.geojson", "belize.geojson", "geometry/"),
     ("control.csv", "whole,settled", "whole,unsettled", "state or extent"),
-    ("manifest.json", '"format": "2', '"format": "9', "the schema is"),
+    ("manifest.json", '"format": "3', '"format": "9', "the schema is"),
     ("manifest.json", '"parties"', '"sides"', "no parties"),
 ])
 def test_a_break_is_named(tmp_path, name, old, new, said):

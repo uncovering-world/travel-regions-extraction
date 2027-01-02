@@ -74,7 +74,7 @@ import lists  # noqa: E402
 import own_outlines  # noqa: E402
 import positions  # noqa: E402
 
-FORMAT = "2.0.0"
+FORMAT = "3.0.0"
 
 
 def read(rel: str) -> list[dict]:
@@ -472,7 +472,7 @@ def main() -> None:
         "counts": {"regions": len(table), "countries_in_tree": len(children),
                    "membership_rows": len(membership), "gaps": len(gaps)},
         "inputs": {rel: hashlib.sha256((REPO / rel).read_bytes()).hexdigest() for rel in INPUTS},
-        "correspondence": "none: first draft",
+        "correspondence": "none: first edition",
     }
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(manifest["counts"]), "gaps:", [g["item"] for g in gaps])

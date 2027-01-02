@@ -1,5 +1,5 @@
 {
-  "format": "2.0.0",
+  "format": "3.0.0",
   "release": "sample",
   "status": "draft",
   "cutoff": "2026-12-31",
@@ -112,5 +112,5 @@
     "gaps": 0
   },
   "inputs": {},
-  "correspondence": "none: first draft"
+  "correspondence": "none: first edition"
 }

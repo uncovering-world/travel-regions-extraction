@@ -13,9 +13,6 @@ What comes out: release/, the outputs/ of the steps, data/custom-geometries/*.ge
 end every derived file is compared with the committed one, byte by byte; added_land_D081.*, which is not in git, by the
 hashes in the committed manifest. Exit code 1: something differs.
 
-Not built here: release/points_check.csv and points_outside_gadm.csv. They compare the package with the consumer's
-catalogue, which is not public, and nothing in the package depends on them.
-
 Needs Python 3.11 or later, requirements.txt, about 12 GB of disk and 8 GB of memory. GADM is read from $GADM_GPKG,
 else from ../track-your-regions/deployment/gadm_410.gpkg, else downloaded into cache/ (GADM's terms: academic and other
 non-commercial use, no redistribution).
@@ -44,7 +41,6 @@ import download  # noqa: E402
 RELEASE = HERE / "release"
 GADM_URL = "https://geodata.ucdavis.edu/gadm/gadm4.1/gadm_410-gpkg.zip"
 GADM_SHA256 = "5a85ef31541c85e12eed7eabfebe59c88c05881367101696d86abef56bfb4ec2"
-NOT_BUILT = {"points_check.csv", "points_outside_gadm.csv"}
 D = "experiments/release-draft"
 # Steps of one group do not depend on each other and run side by side.
 STEPS = [
@@ -90,8 +86,7 @@ def kept_geometries() -> set[str]:
 def derived() -> list[str]:
     """Every committed file that this script writes."""
     keep = kept_geometries()
-    out = [f for f in git("ls-files", *OUTPUTS, *FILES, f"{D}/release").splitlines()
-           if not (f.startswith(f"{D}/release/") and Path(f).name in NOT_BUILT)]
+    out = git("ls-files", *OUTPUTS, *FILES, f"{D}/release").splitlines()
     out += [f for f in git("ls-files", "data/custom-geometries").splitlines()
             if f.count("/") == 2 and f.endswith(".geojson") and Path(f).name not in keep]
     return sorted(set(out))
