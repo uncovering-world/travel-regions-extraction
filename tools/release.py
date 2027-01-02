@@ -55,6 +55,9 @@ def clean(folder):
         sys.exit(f"{folder} exists: a build from nothing begins in a new folder")
     if git("status", "--porcelain"):
         sys.exit("commit first: the clone has only what is committed")
+    if "changed_since_full_run" in (REPO / "experiments/release-draft/release/added_land_D081.json").read_text():
+        sys.exit("the added land comes from a partial run (--changed), which a full one does not repeat byte for byte: "
+                 "run experiments/release-draft/added_land_D081.py whole, then build.py and sample.py, and commit")
     run("git", "clone", "-q", REPO, folder)
     lock = ["--lock", SHARED_LOCK] if SHARED_LOCK.exists() else []
     gadm = os.environ.get("GADM_GPKG") or REPO.parent / "track-your-regions/deployment/gadm_410.gpkg"

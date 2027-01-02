@@ -4,8 +4,8 @@
  "pieces": 553343,
  "below_floor": {
   "floor_km2": 0.01,
-  "pieces": 1769515,
-  "km2": 3031.635
+  "pieces": 1765706,
+  "km2": 3027.272
  },
  "by_basis": {
   "country_code": 79716,
@@ -30,8 +30,5 @@
  "inputs": {
   "WorldPolygons11_4.gpkg": "55fab422ef09e35eb48d68141b9ece0ace86d4276dfe332a04dfd401c0bfc80c",
   "gadm_410.gpkg size": 2759749632
- },
- "changed_since_full_run": [
-  "belize-cayes"
- ]
+ }
 }
