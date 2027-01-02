@@ -21,7 +21,7 @@ STAGES = [
     ("2. Judgements made by hand (mend here)", ["experiments/stage1-list/inputs/*.csv", "experiments/gadm-binding/inputs/*.csv",
                                                  "experiments/release-draft/inputs/*.csv", "experiments/outline-sources/inputs/*.csv",
                                                  "data/names/common_names.csv"]),
-    ("3. What the rules made of them (made by experiments/stage1-list/run.py)", ["experiments/claim-activity/outputs/*.csv",
+    ("3. What the rules made of them (made by the build: claim-activity, then stage1-list)", ["experiments/claim-activity/outputs/*.csv",
                                                                                   "experiments/stage1-list/outputs/*.csv"]),
     ("4. Its land: where each outline comes from (data/custom-geometries/sources.json)", ["data/custom-geometries/sources.csv"]),
     ("5. The package (made by make package)", [f"{RELEASE}/regions.csv", f"{RELEASE}/control.csv", f"{RELEASE}/views.csv",
@@ -48,7 +48,15 @@ def main(asked):
             names.add(r["part_of"])
     if len(names) > 1:
         print("also read as:", *sorted(names - {short}))
+    known = {(r["region_id"], r["common_name"] or r["name"]) for _, _, r in rows(f"{RELEASE}/regions.csv")}
+    known |= {(r["area_id"], r["name"]) for _, _, r in rows("data/disputed-areas/areas.csv")}
     wanted, shown = names | {f"area/{n}" for n in names}, 0
+    if not wanted & {i for i, _ in known}:
+        found = sorted(x for x in known if short.lower() in " ".join(x).lower())
+        print(f"no land has the id {asked}" + ("; called like that:" if found else ""))
+        for pair in found:
+            print("  ", *pair)
+        return 1
     for title, patterns in STAGES:
         print(f"\n{title}")
         before = shown
@@ -62,14 +70,14 @@ def main(asked):
                     print("      " + " | ".join(f"{k}: {v[:160]}" for k, v in row.items() if v and v not in wanted))
         if shown == before:
             print("  nothing")
-    if not shown:
-        like = {(r["region_id"], r["common_name"] or r["name"]) for _, _, r in rows(f"{RELEASE}/regions.csv")}
-        like |= {(r["area_id"], r.get("name", "")) for _, _, r in rows("data/disputed-areas/areas.csv")}
-        found = sorted(x for x in like if short.lower() in " ".join(x).lower())
-        print(f"\nno land has the id {asked}" + ("; called like that:" if found else ""))
-        for pair in found:
-            print("  ", *pair)
-        return 1
+    bare = lambda codes: {c.removeprefix("area/") for c in codes}
+    said = bare(r["claimant"] for _, _, r in rows("experiments/claim-activity/inputs/steps.csv") if r["area_id"] in names and r["use"] == "yes")
+    judged = bare(c for _, _, r in rows("experiments/stage1-list/inputs/claims.csv") if r["area_id"] in names for c in r["claimants"].split())
+    built = bare(c for _, _, r in rows(f"{RELEASE}/regions.csv") if r["region_id"] in wanted for c in r["claimants"].split())
+    print("\nIn short, claimants: statements recorded of", *(sorted(said) or ["nobody"]), "| claims.csv names", *(sorted(judged) or ["nobody"]),
+          "| the package has", *(sorted(built) or ["nobody"]))
+    for c in sorted((judged | built) - said):
+        print(f"  {c}: no statement of it is recorded for this land. Look here first: a wrong code, or a claim nobody has proved")
     return 0
 
 

@@ -54,7 +54,7 @@ Work through the steps in this order; later steps use the results of earlier one
 
 | | Step | What you judge | How |
 |---|---|---|---|
-| 1 | **Set the day** the edition describes | the day itself (owner) | `RELEASE_YEAR` in `experiments/stage1-list/run.py`, `cutoff` and `release` in `experiments/release-draft/build.py` |
+| 1 | **Set the day** the edition describes | the day itself (owner) | `RELEASE_YEAR` in `experiments/stage1-list/run.py`; in `experiments/release-draft/build.py` `cutoff`, and `"release": "draft-<year>", "status": "draft"` (`tools/release.py mark` puts the final words there) |
 | 2 | **Newer versions of the sources** | whether to move: never automatic, a decision per source (R045) | the [table of downloads](#where-each-download-is-pinned) |
 | 3 | **Disputed areas**: new ones, ended ones, who holds them, whether people live there, access | every fact | [data/disputed-areas/UPDATING.md](../data/disputed-areas/UPDATING.md) |
 | 4 | **Entry rules** for a part of a country | whether a passage is such a rule and is in force | [data/entry-rules/UPDATING.md](../data/entry-rules/UPDATING.md) |
@@ -157,6 +157,8 @@ Four kinds of checks, each for what the others cannot see. An edition needs the 
 | 3 | Would somebody else get the same? (rule 30) | the set is made once more [from nothing](../process/README.md) by helpers who do not see this repository; then `check_points.py POINTS PLACED` (it also writes `cache/points_check.csv`, the places that another source puts in another country: look at them) and `experiments/from-nothing/compare_land.py RUN POINTS PLACED` | other readers, then a script |
 | 4 | Is it true, and can the rules be understood? | a person from outside answers about a few places and compares afterwards: the report with `--reader` | a person |
 
+**The two files.** POINTS is the list of the consumer's places (id, name, longitude, latitude, separated by tabs; the query is at the top of `check_points.py`). PLACED is what `check_points.py` writes: which territory each of them stands in. Both stay outside the repository.
+
 **On which commit.** A result counts for the commit it was made on, with nothing changed since. Kind 3 holds on until a rule or a page of `process/` changes the answer of a place; a correction of the edition itself only needs `compare_land.py` again. Once before a release, `make from-scratch` in a fresh clone (about three hours).
 
 **Reading kind 3.** `compare_land.py` ends with an error while a difference has no cause. For each difference open the sources of both sides before you write the cause into `inputs/<run>/land_causes.csv`, and begin with the question whether the edition is wrong: run 5 found such a mistake (D114). `whose` is `run`, `edition`, `border` (the place stands on the line) or `same` (one answer in two wordings). A mistake of the edition is mended, built and compared again; a mistake of the run means that a page of `process/` can be read in two ways, and the page is mended and tried.
@@ -199,6 +201,8 @@ Example, 2026-12-23: OCHA republished its boundaries of Yemen, Sudan and Georgia
 | Wikipedia revisions, UN votes | `data/state-positions/lists.json`, `data/entry-rules/sources.json`, `WIKIPEDIA_REVISION` in `data/disputed-areas/discover.py` |
 
 The last row is read only while preparing an edition; the build does not need it.
+
+**Is there a newer version?** The pinned address of each source stands in the file named above. Look at the publisher's own page: GADM [gadm.org](https://gadm.org), World Polygons [data.geodata.state.gov](https://data.geodata.state.gov), Natural Earth [its releases](https://github.com/nvkelso/natural-earth-vector/releases), UCDP [its downloads](https://ucdp.uu.se/downloads/), ISO codes [iso-codes](https://salsa.debian.org/iso-codes-team/iso-codes/-/tags), CLDR [cldr-json](https://github.com/unicode-org/cldr-json/releases). Moving to a new one is a decision: try it, and see which territories and which places change.
 
 ## What cannot be repeated exactly
 

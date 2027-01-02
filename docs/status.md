@@ -32,6 +32,13 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 1. `tools/release.py`: `clean` (running since 2027-01-02), then `mark 2026`, `pack`, `publish` ([step 13](release-process.md#13-release)); then a message to the sessions of the consumer, which measures the places near borders once on the released build.
 2. Release notes: both readers and the makers are models of one maker, both sides read the same encyclopaedia, agreement is not correctness.
 
+After the release, asked for by the session of the requirements (2027-01-02):
+
+- rows of `control.csv` for the three leased lands (D105);
+- the description of milestone 1: add "How priority is set" as in TYR's milestone 10; its order begins with the closed #46 and names the closed #27;
+- [#47](https://github.com/uncovering-world/travel-regions-extraction/issues/47): named parts of a region where the source has them (TYR's ADR-0358), and a mark on a region that an empty disputed land was joined to (ADR-0356);
+- #28, #32, #34: "a region never leaves its political territory" now has the exception of ADR-0356; #34 still calls Zanzibar a territory, which ended with D101; #38 may refer to H1 to H8 in TYR's #786.
+
 For the next edition:
 
 - the United States and Greenland: words of a claim were found for one year, 2026; a second year would make it one ([trial-6.md](../experiments/per-place-questions/trial-6.md));

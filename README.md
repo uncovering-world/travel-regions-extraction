@@ -49,26 +49,26 @@ flowchart LR
 | 1 | Bring the facts to the new day: new disputes, claims said again, what states say, new versions of the sources | [steps 1 to 9](docs/release-process.md#prepare-the-next-edition); agents, days |
 | 2 | Build the package | `make package` (hours: the land is measured again). After a change of facts that moves no border, `make tables` (two minutes); it says so if a border did move |
 | 3 | Check it, and look at what the checks found | `make check`, `make check-map`, `make map` |
-| 4 | See what changed since the last edition; each change needs a reason | `python experiments/release-draft/changes.py <last tag>` |
+| 4 | See what changed since the last edition; each change needs a reason | `python experiments/release-draft/changes.py political-territory-set-2026` (the tag of the last edition) |
 | 5 | Have the whole set made once more by agents who have not seen it, and explain every difference | [process/README.md](process/README.md), then [Check, kind 3](docs/release-process.md#check) |
 | 6 | Show it to people | `make report` |
 | 7 | Write the page of the edition, and get the owner's word | [step 13](docs/release-process.md#13-release) |
 | 8 | Release: four commands, each stops at the first thing that is wrong | `python tools/release.py` `clean DIR`, `mark 2027`, `pack DIR`, `publish DIR` |
-| 9 | Tell Track Your Regions, save the state in `docs/status.md` | |
+| 9 | Tell Track Your Regions: the owner, or a message to the Claude session that looks after its requirements; its repository is not changed from here. Save the state in `docs/status.md` | `ctr-status` |
 
 If step 3, 4 or 5 finds a mistake, mend it as below and go on from step 2.
 
-Only the commands, on a fresh computer: `git clone`, then `make from-scratch`. It downloads everything and builds the committed edition again, byte for byte, in about three hours ([what it needs](docs/release-process.md#build-the-edition-that-is-in-the-repository)). `make help` lists all commands.
+Only the commands, on a fresh computer: `git clone`, then `make from-scratch`. It downloads everything and builds the committed edition again, byte for byte, in about three hours ([what it needs](docs/release-process.md#build-the-edition-that-is-in-the-repository)). `make help` lists all commands; each takes `PY=/path/to/python` if you have a Python with the packages already.
 
 ## When something is wrong
 
 **One land looks wrong** (its claimants, its holder, its border):
 
 ```bash
-python tools/why.py hatay      # or an ISO code: GI; or a part of the name
+python tools/why.py hatay      # or an ISO code: GI; for a part of a name it lists the ids
 ```
 
-It prints every row about the land in the order in which the rows are used: facts, judgements made by hand, what the rules made of them, where the outline comes from, the package. Read from the top. The first row that is wrong is the place to mend; never mend a file under `outputs/` or `release/`, the next build overwrites it. Then `make tables`, or `make package` if it tells you that land moved; then `make check`, and look at `git diff`: only what you meant may have changed.
+It prints every row about the land in the order in which the rows are used: facts, judgements made by hand, what the rules made of them, where the outline comes from, the package. Read from the top. The first row that is wrong is the place to mend; the last lines name a claimant of whom no statement is recorded, which is where a wrong code shows. If the answer was right before, `git log -p -- <table>` shows who changed the row. Never mend a file under `outputs/` or `release/`, the next build overwrites it. Then `make tables`, or `make package` if it tells you that land moved; then `make check`, and look at `git diff`: only what you meant may have changed. Commit; then `make compare` has to say that every file is the committed one.
 
 If every row is right and the answer is still nonsense, the rule is wrong: [docs/deciding.md](docs/deciding.md).
 

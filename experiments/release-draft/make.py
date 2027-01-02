@@ -48,7 +48,7 @@ STEPS = [
     ["experiments/stage1-world-draft/run.py"],                      # ISO 3166-1 and Natural Earth's points of view
     ["data/disputed-areas/build.py", "data/custom-geometries/build.py", "experiments/expedition-regions/run.py"],
     ["experiments/claim-activity/run.py", "experiments/stage1-list/run.py"],              # the list of territories
-    ["experiments/gadm-binding/run.py", "experiments/outline-sources/run.py --items"],
+    ["experiments/stage1-list/to_facts.py", "experiments/gadm-binding/run.py", "experiments/outline-sources/run.py --items"],
     [f"{D}/build.py --first-pass"],
     [f"{D}/added_land_D081.py --workers @", f"{D}/overlaps_D078.py"],                    # the long one
     [f"{D}/build.py --first-pass"],
@@ -208,10 +208,12 @@ def main() -> int:
     for group in steps:
         with turn(args.lock), ThreadPoolExecutor(len(group)) as pool:
             list(pool.map(lambda s: run(s, env, args.workers), group))
+        if args.tables and any("--first-pass" in s for s in group) and (moved := land_moved()):
+            print("this change moved land, or a territory came or went: run `make package`. (Did you only take back a change that "
+                  "was committed? Commit, then `git diff <the commit before it> -- " + D + "/release`: nothing there, nothing to "
+                  "build.) Changed:", *moved[:10], sep="\n  ")
+            return 1
     print(f"built in {(time.time() - t0) / 60:.0f} min")
-    if args.tables and (moved := land_moved()):
-        print("this change moved land, so the package is not finished: run `make package`. Moved:", *moved[:10], sep="\n  ")
-        return 1
     return compare()
 
 
