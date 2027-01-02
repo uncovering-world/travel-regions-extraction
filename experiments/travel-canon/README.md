@@ -78,6 +78,35 @@ The guides' divisions were collected on 2027-01-02: 2,990 rows of destinations w
 
 Inputs in `cache/`, sha256: `destinations.csv` 29858353…, `guide_places.csv` fa176ebc…, `friction_it.tif` 7da368bc…, `friction_th.tif` be9194d0…; the dump `enwikivoyage-20270101-pages-articles.xml.bz2` has sha1 14bf2214….
 
+## Third look, 2027-01-02: contents that do not favour English
+
+The same tree of regions, but the days come from Wikidata: 10,158 sights and natural places with ten or more language links in the eight countries ([sights.py](sights.py); days as in the first look, each given to the nearest destination). Numbers in [outputs/tree_sights.json](outputs/tree_sights.json), a rough map by [draw_tree.py](draw_tree.py). A region is split if its parts that have 10 days of their own hold at least 80% of it; the others join the nearest.
+
+| 10 days, 80% | Regions | Guides: together, apart | 7.5 / 12.5 days: regions, pairs kept |
+|---|---|---|---|
+| Italy | 21 | 0.87, 0.98 | 30, 83% / 20, 86% |
+| Thailand | 5 | 0.91, 0.88 | 5, 100% / 4, 87% |
+| Japan | 9 | 1.00, 1.00 | 11, 97% / 9, 100% |
+| Nepal | 4 | 0.87, 0.72 | 5, 87% / 1, 26% |
+| Tanzania | 1 | 1.00, 0.00 (six pairs) | 5, 20% / 1, 100% |
+| Russia | 44 | no independent guide | 60, 57% / 36, 92% |
+| United Kingdom | 27 | 0.73, 0.97 | 37, 72% / 24, 98% |
+| Indonesia | 10 | 0.64, 1.00 | 10, 100% / 10, 100% |
+
+The 10 days were picked after seeing these eight countries, so the table is no proof. The control countries have not been looked at.
+
+- **One number now gives most countries regions a traveller would recognise**, where Wikivoyage's own listings gave Nepal 1 and the United Kingdom 46 to 72.
+- Named cases that come out: Tuscany, Sicily, Hokkaido, Bali, Kaliningrad; the Highlands (as several regions) apart from Edinburgh and Glasgow; Khumbu with Everest apart from Kathmandu. **One fails: Zanzibar**, since Tanzania stays whole.
+- The 80% hardly matters between 60% and 80%, except in Japan (13 or 9 regions) and Russia (49 or 44). Without it ("one number" in the output: the weakest part always joins its nearest sibling) Tanzania and the United Kingdom come out well, but Sicily and Tuscany fall into bundles of provinces that nobody has a name for.
+- **Steadiness is not reached**: 90% for a quarter holds in Japan and Indonesia only.
+- Joined parts keep the name of the stronger one and hide the other: Calabria and Basilicata lie in "Apulia", the Marche in "Umbria", the eastern lowlands of Nepal in "Kathmandu Valley". Such a region needs another name, or the part must stay by itself.
+- Towns beside famous nature become regions of their own (Courmayeur, Ben Nevis).
+- Crimea and the Kuril Islands stand in the source's tree of Russia. In a real build the political territory set comes first (R041), and the tree is cut to it.
+
+**Next**: a reason for land that stands apart to be a region below 10 days (Zanzibar, and Calabria beside Apulia), a rule against a single town, then the map from real small areas, and the yardstick as a whole. Only after that the control countries.
+
+`cache/sights.csv`: Wikidata, 2027-01-02, sha256 35f84354…; the number of items was compared with a separate count for all countries but the United Kingdom, and agreed.
+
 ## Status
 
-Running. Official divisions, ERP and a cut tree have had first looks. No result has been put to the whole yardstick yet.
+Running. Official divisions, ERP and a cut tree have had first looks; the cut tree with Wikidata's sights leads. No result has been put to the whole yardstick yet.

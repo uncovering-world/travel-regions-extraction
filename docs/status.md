@@ -29,7 +29,7 @@ Updated: 2027-01-02.
 
 ## Next step
 
-1. Existing borders, level chosen by contents (#36, #38): a measure of contents that does not favour places written about in English, and a rule for named destinations below the level (Everest, Zanzibar). Then the whole [yardstick](../experiments/travel-canon/yardstick.md) on the eight working countries.
+1. Existing borders, level chosen by contents (#36, #38): with Wikidata's sights and 10 days most of the eight working countries look right. Open: Zanzibar and other land that stands apart, joined parts that lose their name, single towns, steadiness. Then the whole [yardstick](../experiments/travel-canon/yardstick.md); the control countries stay closed until then.
 2. The remaining common data of #35, as far as that needs them.
 
 The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.

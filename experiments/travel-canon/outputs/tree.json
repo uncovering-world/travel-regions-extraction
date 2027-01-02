@@ -146,6 +146,247 @@
     "Sicily",
     "Southern Italy"
    ]
+  },
+  "one number, 7.5 days": {
+   "regions": 54,
+   "kept together, apart": [
+    0.44,
+    1.0
+   ],
+   "moved": {
+    "least 5.625": [
+     68,
+     0.84
+    ],
+    "least 9.375": [
+     49,
+     0.96
+    ]
+   },
+   "names": [
+    "Aegadian Islands",
+    "Agrigento (province)",
+    "Alcamo",
+    "Ancona (province) + Ascoli Piceno (province) + Fermo (province) + Macerata (province)",
+    "Aosta Valley + Piedmont",
+    "Arezzo (province)",
+    "Bari (province)",
+    "Barletta-Andria-Trani + Gravina di Puglia",
+    "Basilicata",
+    "Belluno (province)",
+    "Bologna + Ferrara (province)",
+    "Brindisi (province) + Taranto (province)",
+    "Calabria",
+    "Caltanissetta (province) + Enna (province)",
+    "Campania + Molise",
+    "Castellammare del Golfo",
+    "Catania (province)",
+    "Chieti (province) + Pescara (province) + Teramo (province)",
+    "Erice",
+    "Florence (province) + Pistoia (province) + Prato (province)",
+    "Foggia (province)",
+    "Forlì-Cesena + Ravenna (province) + Rimini (province)",
+    "Friuli-Venezia Giulia",
+    "Frosinone (province) + Latina (province) + Metropolitan Rome",
+    "Grande Milano",
+    "Grosseto (province) + Siena (province)",
+    "L'Aquila (province)",
+    "Lake Como",
+    "Lecce (province)",
+    "Liguria",
+    "Livorno (province) + Pisa (province)",
+    "Lombardian Alps and Prealps",
+    "Lucca (province) + Massa-Carrara (province)",
+    "Messina (province)",
+    "Metropolitan Venice + Treviso (province)",
+    "Modena (province) + Reggio Emilia (province)",
+    "Nuoro (province)",
+    "Oristano (province)",
+    "Padova (province) + Vicenza (province)",
+    "Palermo (province)",
+    "Parma (province) + Piacenza (province)",
+    "Pesaro and Urbino (province)",
+    "Ragusa (province)",
+    "Rieti (province) + Viterbo (province)",
+    "Sassari (province)",
+    "South Tyrol",
+    "Southern Lombardy",
+    "Sud Sardegna",
+    "Syracuse (province)",
+    "Trapani",
+    "Trentino",
+    "Umbria",
+    "Varese (province)",
+    "Verona (province)"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 49,
+   "kept together, apart": [
+    0.47,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     54,
+     0.96
+    ],
+    "least 12.5": [
+     42,
+     0.91
+    ]
+   },
+   "names": [
+    "Aegadian Islands",
+    "Agrigento (province)",
+    "Alcamo",
+    "Aosta Valley + Piedmont",
+    "Arezzo (province)",
+    "Bari (province)",
+    "Barletta-Andria-Trani + Foggia (province) + Gravina di Puglia",
+    "Basilicata",
+    "Belluno (province)",
+    "Bologna + Ferrara (province)",
+    "Brindisi (province) + Taranto (province)",
+    "Calabria",
+    "Caltanissetta (province) + Enna (province)",
+    "Campania + Molise",
+    "Catania (province)",
+    "Chieti (province) + Pescara (province) + Teramo (province)",
+    "Erice",
+    "Florence (province) + Pistoia (province) + Prato (province)",
+    "Forlì-Cesena + Ravenna (province) + Rimini (province)",
+    "Friuli-Venezia Giulia",
+    "Frosinone (province) + Latina (province) + Metropolitan Rome",
+    "Grande Milano",
+    "Grosseto (province) + Siena (province)",
+    "L'Aquila (province)",
+    "Lake Como",
+    "Lecce (province)",
+    "Liguria",
+    "Livorno (province) + Pisa (province)",
+    "Lombardian Alps and Prealps",
+    "Lucca (province) + Massa-Carrara (province)",
+    "Marche",
+    "Messina (province)",
+    "Metropolitan Venice + Padova (province) + Treviso (province) + Vicenza (province)",
+    "Modena (province) + Parma (province) + Piacenza (province) + Reggio Emilia (province)",
+    "Nuoro (province)",
+    "Oristano (province)",
+    "Palermo (province)",
+    "Ragusa (province)",
+    "Rieti (province) + Viterbo (province)",
+    "Sassari (province)",
+    "South Tyrol",
+    "Southern Lombardy",
+    "Sud Sardegna",
+    "Syracuse (province)",
+    "Trapani",
+    "Trentino",
+    "Umbria",
+    "Varese (province)",
+    "Verona (province)"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 34,
+   "kept together, apart": [
+    0.62,
+    0.99
+   ],
+   "moved": {
+    "least 11.25": [
+     44,
+     0.8
+    ],
+    "least 18.75": [
+     29,
+     0.83
+    ]
+   },
+   "names": [
+    "Abruzzo",
+    "Aegadian Islands + Erice",
+    "Agrigento (province)",
+    "Alcamo",
+    "Aosta Valley + Piedmont",
+    "Arezzo (province) + Grosseto (province) + Siena (province)",
+    "Bari (province) + Brindisi (province) + Taranto (province)",
+    "Barletta-Andria-Trani + Foggia (province)",
+    "Basilicata",
+    "Calabria",
+    "Caltanissetta (province) + Enna (province)",
+    "Campania + Molise",
+    "Catania (province) + Messina (province)",
+    "Ferrara (province) + Modena (province) + Parma (province) + Piacenza (province) + Reggio Emilia (province)",
+    "Florence (province) + Pistoia (province) + Prato (province)",
+    "Forlì-Cesena + Ravenna (province) + Rimini (province)",
+    "Friuli-Venezia Giulia",
+    "Frosinone (province) + Latina (province) + Metropolitan Rome",
+    "Grande Milano + Southern Lombardy + Varese (province)",
+    "Lake Como",
+    "Lecce (province)",
+    "Liguria",
+    "Livorno (province) + Lucca (province) + Massa-Carrara (province) + Pisa (province)",
+    "Lombardian Alps and Prealps",
+    "Marche",
+    "Nuoro (province)",
+    "Oristano (province) + Sud Sardegna",
+    "Palermo (province)",
+    "Ragusa (province) + Syracuse (province)",
+    "Rieti (province) + Viterbo (province)",
+    "Sassari (province)",
+    "Trentino-Alto Adige",
+    "Umbria",
+    "Veneto"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 28,
+   "kept together, apart": [
+    0.67,
+    0.98
+   ],
+   "moved": {
+    "least 15": [
+     34,
+     0.76
+    ],
+    "least 25": [
+     24,
+     0.9
+    ]
+   },
+   "names": [
+    "Abruzzo",
+    "Aegadian Islands",
+    "Agrigento (province)",
+    "Alcamo",
+    "Aosta Valley + Piedmont",
+    "Apulia + Basilicata + Calabria",
+    "Arezzo (province) + Grosseto (province) + Siena (province)",
+    "Caltanissetta (province) + Enna (province) + Palermo (province)",
+    "Campania + Molise",
+    "Catania (province) + Messina (province)",
+    "Ferrara (province) + Modena (province) + Parma (province) + Piacenza (province) + Reggio Emilia (province)",
+    "Florence (province) + Pistoia (province) + Prato (province)",
+    "Forlì-Cesena + Ravenna (province) + Rimini (province)",
+    "Friuli-Venezia Giulia + Veneto",
+    "Frosinone (province) + Latina (province) + Metropolitan Rome",
+    "Grande Milano + Southern Lombardy + Varese (province)",
+    "Lake Como",
+    "Liguria",
+    "Livorno (province) + Lucca (province) + Massa-Carrara (province) + Pisa (province)",
+    "Lombardian Alps and Prealps",
+    "Marche",
+    "Nuoro (province)",
+    "Oristano (province) + Sud Sardegna",
+    "Ragusa (province) + Syracuse (province)",
+    "Rieti (province) + Viterbo (province)",
+    "Sassari (province)",
+    "Trentino-Alto Adige",
+    "Umbria"
+   ]
   }
  },
  "TH": {
@@ -261,6 +502,158 @@
     "Isaan",
     "Northern Thailand",
     "Southern Thailand"
+   ]
+  },
+  "one number, 7.5 days": {
+   "regions": 25,
+   "kept together, apart": [
+    0.19,
+    1.0
+   ],
+   "moved": {
+    "least 5.625": [
+     25,
+     1.0
+    ],
+    "least 9.375": [
+     23,
+     0.83
+    ]
+   },
+   "names": [
+    "Bangkok Metropolitan Area",
+    "Central Isaan",
+    "Chao Phraya Basin",
+    "Chiang Mai",
+    "Chiang Rai Province",
+    "Eastern Gulf Coast + Inner Eastern Thailand",
+    "Ko Pha-ngan",
+    "Ko Samui",
+    "Ko Tao",
+    "Krabi Province",
+    "Mae Hong Son Province",
+    "Mae Rim",
+    "Northern Andaman Coast",
+    "Northern Gulf Coast",
+    "Northern Isaan",
+    "Northern River Valleys",
+    "Phuket",
+    "Southern Andaman Coast",
+    "Southern Gulf Coast",
+    "Southern Isaan",
+    "Sukhothai",
+    "Surat Thani",
+    "Tak",
+    "Trat Province",
+    "West of Bangkok"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 22,
+   "kept together, apart": [
+    0.21,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     25,
+     0.81
+    ],
+    "least 12.5": [
+     18,
+     0.89
+    ]
+   },
+   "names": [
+    "Bangkok Metropolitan Area",
+    "Central Isaan",
+    "Chao Phraya Basin",
+    "Chiang Mai",
+    "Chiang Rai Province",
+    "Eastern Gulf Coast + Inner Eastern Thailand",
+    "Ko Pha-ngan + Ko Samui",
+    "Ko Tao",
+    "Krabi Province + Southern Andaman Coast",
+    "Lower Northern Thailand",
+    "Mae Hong Son Province",
+    "Mae Rim",
+    "Northern Andaman Coast",
+    "Northern Gulf Coast",
+    "Northern Isaan",
+    "Northern River Valleys",
+    "Phuket",
+    "Southern Gulf Coast",
+    "Southern Isaan",
+    "Surat Thani",
+    "Trat Province",
+    "West of Bangkok"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 18,
+   "kept together, apart": [
+    0.29,
+    1.0
+   ],
+   "moved": {
+    "least 11.25": [
+     19,
+     0.97
+    ],
+    "least 18.75": [
+     12,
+     0.6
+    ]
+   },
+   "names": [
+    "Bangkok Metropolitan Area",
+    "Central Isaan + Southern Isaan",
+    "Chao Phraya Basin",
+    "Chiang Mai Province + Mae Hong Son Province",
+    "Chiang Rai Province",
+    "Eastern Thailand",
+    "Ko Pha-ngan + Ko Samui",
+    "Ko Tao",
+    "Krabi Province + Southern Andaman Coast",
+    "Lower Northern Thailand",
+    "Northern Andaman Coast",
+    "Northern Gulf Coast",
+    "Northern Isaan",
+    "Northern River Valleys",
+    "Phuket",
+    "Southern Gulf Coast",
+    "Surat Thani",
+    "West of Bangkok"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 11,
+   "kept together, apart": [
+    0.44,
+    0.99
+   ],
+   "moved": {
+    "least 15": [
+     18,
+     0.55
+    ],
+    "least 25": [
+     11,
+     1.0
+    ]
+   },
+   "names": [
+    "Bangkok Metropolitan Area + Northern Gulf Coast + West of Bangkok",
+    "Central Isaan + Southern Isaan",
+    "Chao Phraya Basin",
+    "Chiang Mai Province + Chiang Rai Province + Mae Hong Son Province + Northern River Valleys",
+    "Eastern Thailand",
+    "Ko Pha-ngan",
+    "Ko Samui",
+    "Krabi Province + Southern Andaman Coast + Southern Gulf Coast",
+    "Lower Northern Thailand",
+    "Northern Andaman Coast + Phuket",
+    "Northern Isaan"
    ]
   }
  },
@@ -424,6 +817,257 @@
     "Shikoku",
     "Tohoku"
    ]
+  },
+  "one number, 7.5 days": {
+   "regions": 54,
+   "kept together, apart": [
+    0.15,
+    1.0
+   ],
+   "moved": {
+    "least 5.625": [
+     59,
+     0.92
+    ],
+    "least 9.375": [
+     50,
+     0.91
+    ]
+   },
+   "names": [
+    "Aichi",
+    "Akita (prefecture)",
+    "Aomori (prefecture)",
+    "Central Hokkaido + Southern Hokkaido",
+    "Chiba (prefecture) + Ibaraki",
+    "Daito Islands + Kerama Islands + Okinawa Island",
+    "Eastern Hokkaido",
+    "Ehime",
+    "Fukui (prefecture)",
+    "Fukuoka (prefecture)",
+    "Fukushima (prefecture)",
+    "Gifu (prefecture)",
+    "Gunma",
+    "Hamamatsu",
+    "Hiroshima (prefecture)",
+    "Hyogo",
+    "Ishikawa",
+    "Iwate",
+    "Izu Islands",
+    "Izu Peninsula",
+    "Kagawa",
+    "Kagoshima (prefecture)",
+    "Kanagawa",
+    "Kochi (prefecture)",
+    "Kumamoto (prefecture)",
+    "Kushimoto",
+    "Kyoto (prefecture)",
+    "Machida",
+    "Mie",
+    "Mima",
+    "Miyagi",
+    "Miyako Islands + Yaeyama Islands",
+    "Miyazaki (prefecture)",
+    "Miyoshi (Tokushima)",
+    "Nagano (prefecture)",
+    "Nagasaki (prefecture)",
+    "Nara (prefecture)",
+    "Niigata (prefecture)",
+    "Northern Hokkaido",
+    "Oita (prefecture)",
+    "Okayama (prefecture)",
+    "Osaka (prefecture)",
+    "Saga (prefecture)",
+    "Saitama (prefecture)",
+    "Shiga",
+    "Shimane",
+    "Tochigi (prefecture)",
+    "Tokyo",
+    "Tottori (prefecture)",
+    "Toyama (prefecture)",
+    "Wakayama",
+    "Yamagata (prefecture)",
+    "Yamaguchi (prefecture)",
+    "Yamanashi (prefecture)"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 50,
+   "kept together, apart": [
+    0.15,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     54,
+     0.91
+    ],
+    "least 12.5": [
+     46,
+     0.86
+    ]
+   },
+   "names": [
+    "Aichi",
+    "Akita (prefecture)",
+    "Aomori (prefecture)",
+    "Central Hokkaido + Southern Hokkaido",
+    "Chiba (prefecture) + Ibaraki",
+    "Daito Islands + Kerama Islands + Okinawa Island",
+    "Eastern Hokkaido",
+    "Ehime",
+    "Fukui (prefecture)",
+    "Fukuoka (prefecture)",
+    "Fukushima (prefecture)",
+    "Gifu (prefecture)",
+    "Gunma",
+    "Hamamatsu",
+    "Hiroshima (prefecture)",
+    "Hyogo",
+    "Ishikawa + Toyama (prefecture)",
+    "Iwate",
+    "Izu Islands",
+    "Izu Peninsula",
+    "Kagawa",
+    "Kagoshima (prefecture)",
+    "Kanagawa",
+    "Kochi (prefecture)",
+    "Kumamoto (prefecture)",
+    "Kyoto (prefecture)",
+    "Mie",
+    "Miyagi",
+    "Miyako Islands + Yaeyama Islands",
+    "Miyazaki (prefecture)",
+    "Nagano (prefecture)",
+    "Nagasaki (prefecture)",
+    "Nara (prefecture)",
+    "Niigata (prefecture)",
+    "Northern Hokkaido",
+    "Oita (prefecture)",
+    "Okayama (prefecture)",
+    "Osaka (prefecture)",
+    "Saga (prefecture)",
+    "Saitama (prefecture)",
+    "Shiga",
+    "Shimane",
+    "Tochigi (prefecture)",
+    "Tokushima (prefecture)",
+    "Tokyo",
+    "Tottori (prefecture)",
+    "Wakayama (prefecture)",
+    "Yamagata (prefecture)",
+    "Yamaguchi (prefecture)",
+    "Yamanashi (prefecture)"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 41,
+   "kept together, apart": [
+    0.2,
+    1.0
+   ],
+   "moved": {
+    "least 11.25": [
+     48,
+     0.82
+    ],
+    "least 18.75": [
+     33,
+     0.81
+    ]
+   },
+   "names": [
+    "Aichi",
+    "Akita (prefecture)",
+    "Aomori (prefecture)",
+    "Central Hokkaido + Southern Hokkaido",
+    "Chiba (prefecture) + Ibaraki",
+    "Daito Islands + Kerama Islands + Okinawa Island",
+    "Eastern Hokkaido",
+    "Ehime + Kochi (prefecture)",
+    "Fukui (prefecture)",
+    "Fukuoka (prefecture)",
+    "Fukushima (prefecture)",
+    "Gifu (prefecture)",
+    "Gunma",
+    "Hiroshima (prefecture)",
+    "Hyogo",
+    "Ishikawa + Toyama (prefecture)",
+    "Iwate",
+    "Kagawa",
+    "Kagoshima (prefecture)",
+    "Kanagawa",
+    "Kumamoto (prefecture) + Nagasaki (prefecture) + Saga (prefecture)",
+    "Kyoto (prefecture) + Shiga",
+    "Mie",
+    "Miyagi + Yamagata (prefecture)",
+    "Miyako Islands + Yaeyama Islands",
+    "Miyazaki (prefecture) + Oita (prefecture)",
+    "Nagano (prefecture)",
+    "Nara (prefecture)",
+    "Niigata (prefecture)",
+    "Northern Hokkaido",
+    "Okayama (prefecture)",
+    "Osaka (prefecture)",
+    "Saitama (prefecture)",
+    "Shimane",
+    "Shizuoka (prefecture) + Yamanashi (prefecture)",
+    "Tochigi (prefecture)",
+    "Tokushima (prefecture)",
+    "Tokyo (prefecture)",
+    "Tottori (prefecture)",
+    "Wakayama (prefecture)",
+    "Yamaguchi (prefecture)"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 30,
+   "kept together, apart": [
+    0.29,
+    1.0
+   ],
+   "moved": {
+    "least 15": [
+     41,
+     0.75
+    ],
+    "least 25": [
+     22,
+     0.79
+    ]
+   },
+   "names": [
+    "Aichi + Fukui (prefecture) + Gifu (prefecture)",
+    "Akita (prefecture) + Iwate",
+    "Aomori (prefecture)",
+    "Central Hokkaido + Southern Hokkaido",
+    "Chiba (prefecture) + Ibaraki",
+    "Eastern Hokkaido",
+    "Ehime + Kochi (prefecture)",
+    "Fukuoka (prefecture) + Kumamoto (prefecture) + Nagasaki (prefecture) + Saga (prefecture)",
+    "Fukushima (prefecture) + Miyagi + Yamagata (prefecture)",
+    "Gunma",
+    "Hiroshima (prefecture)",
+    "Hyogo",
+    "Ishikawa + Toyama (prefecture)",
+    "Kagawa + Tokushima (prefecture)",
+    "Kagoshima (prefecture)",
+    "Kanagawa + Saitama (prefecture)",
+    "Kyoto (prefecture) + Shiga",
+    "Mie + Nara (prefecture) + Osaka (prefecture)",
+    "Miyazaki (prefecture) + Oita (prefecture)",
+    "Nagano (prefecture)",
+    "Niigata (prefecture)",
+    "Northern Hokkaido",
+    "Okayama (prefecture) + Tottori (prefecture)",
+    "Okinawa",
+    "Shimane",
+    "Shizuoka (prefecture) + Yamanashi (prefecture)",
+    "Tochigi (prefecture)",
+    "Tokyo (prefecture)",
+    "Wakayama (prefecture)",
+    "Yamaguchi (prefecture)"
+   ]
   }
  },
  "NP": {
@@ -516,6 +1160,90 @@
    "names": [
     "Nepal"
    ]
+  },
+  "one number, 7.5 days": {
+   "regions": 2,
+   "kept together, apart": [
+    0.98,
+    0.62
+   ],
+   "moved": {
+    "least 5.625": [
+     5,
+     0.34
+    ],
+    "least 9.375": [
+     2,
+     1.0
+    ]
+   },
+   "names": [
+    "Eastern Tarai + Kathmandu Valley",
+    "Himalayas (Nepal) + Middle Hills + Western Tarai"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 2,
+   "kept together, apart": [
+    0.98,
+    0.62
+   ],
+   "moved": {
+    "least 7.5": [
+     2,
+     1.0
+    ],
+    "least 12.5": [
+     2,
+     1.0
+    ]
+   },
+   "names": [
+    "Eastern Tarai + Kathmandu Valley",
+    "Himalayas (Nepal) + Middle Hills + Western Tarai"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 2,
+   "kept together, apart": [
+    0.98,
+    0.62
+   ],
+   "moved": {
+    "least 11.25": [
+     2,
+     1.0
+    ],
+    "least 18.75": [
+     2,
+     1.0
+    ]
+   },
+   "names": [
+    "Eastern Tarai + Kathmandu Valley",
+    "Himalayas (Nepal) + Middle Hills + Western Tarai"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 2,
+   "kept together, apart": [
+    0.98,
+    0.62
+   ],
+   "moved": {
+    "least 15": [
+     2,
+     1.0
+    ],
+    "least 25": [
+     2,
+     1.0
+    ]
+   },
+   "names": [
+    "Eastern Tarai + Kathmandu Valley",
+    "Himalayas (Nepal) + Middle Hills + Western Tarai"
+   ]
   }
  },
  "TZ": {
@@ -607,6 +1335,93 @@
    },
    "names": [
     "Tanzania"
+   ]
+  },
+  "one number, 7.5 days": {
+   "regions": 4,
+   "kept together, apart": [
+    1.0,
+    1.0
+   ],
+   "moved": {
+    "least 5.625": [
+     4,
+     1.0
+    ],
+    "least 9.375": [
+     3,
+     0.89
+    ]
+   },
+   "names": [
+    "Central Tanzania + Northwest Tanzania + Southern Highlands (Tanzania)",
+    "Northeast Tanzania",
+    "Pembwe and the Southeast",
+    "Zanzibar"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 3,
+   "kept together, apart": [
+    1.0,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     4,
+     0.89
+    ],
+    "least 12.5": [
+     2,
+     0.6
+    ]
+   },
+   "names": [
+    "Central Tanzania + Northwest Tanzania + Southern Highlands (Tanzania)",
+    "Northeast Tanzania",
+    "Pembwe and the Southeast + Zanzibar"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 2,
+   "kept together, apart": [
+    1.0,
+    1.0
+   ],
+   "moved": {
+    "least 11.25": [
+     2,
+     1.0
+    ],
+    "least 18.75": [
+     2,
+     1.0
+    ]
+   },
+   "names": [
+    "Central Tanzania + Northeast Tanzania + Northwest Tanzania + Southern Highlands (Tanzania)",
+    "Pembwe and the Southeast + Zanzibar"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 2,
+   "kept together, apart": [
+    1.0,
+    1.0
+   ],
+   "moved": {
+    "least 15": [
+     2,
+     1.0
+    ],
+    "least 25": [
+     1,
+     0.59
+    ]
+   },
+   "names": [
+    "Central Tanzania + Northeast Tanzania + Northwest Tanzania + Southern Highlands (Tanzania)",
+    "Pembwe and the Southeast + Zanzibar"
    ]
   }
  },
@@ -719,6 +1534,156 @@
     "Siberia",
     "Southern Russia",
     "Volga Region"
+   ]
+  },
+  "one number, 7.5 days": {
+   "regions": 29,
+   "kept together, apart": [
+    null,
+    null
+   ],
+   "moved": {
+    "least 5.625": [
+     33,
+     0.85
+    ],
+    "least 9.375": [
+     21,
+     0.62
+    ]
+   },
+   "names": [
+    "Amur Oblast + Jewish Autonomous Oblast + Khabarovsk Krai",
+    "Arkhangelsk Oblast + Komi Republic + Nenetsia",
+    "Astrakhan Oblast + Saratov Oblast + Volgograd Oblast",
+    "Bashkortostan + Orenburg Oblast",
+    "Chelyabinsk Oblast + Perm Krai",
+    "Chernozemye",
+    "Chukotka + Magadan Oblast + Yakutia",
+    "Chuvashia + Mari El",
+    "Crimea",
+    "Eastern Siberia",
+    "Ivanovo Oblast + Kostroma Oblast + Vladimir Oblast + Yaroslavl Oblast",
+    "Kaliningrad Oblast",
+    "Kalmykia + North Caucasus + Stavropol Krai",
+    "Kaluga Oblast + Moscow Oblast + Ryazan Oblast + Smolensk Oblast + Tula Oblast + Tver Oblast",
+    "Kamchatka + Kuril Islands",
+    "Karelia + Murmansk Oblast",
+    "Khantia-Mansia + Kurgan Oblast + Sverdlovsk Oblast + Tyumen Oblast + Yamalia",
+    "Kirov Oblast",
+    "Krasnodar Krai and Adygea + Rostov Oblast",
+    "Krasnoyarsk Krai",
+    "Leningrad Oblast",
+    "Mordovia + Penza Oblast + Samara Oblast + Ulyanovsk Oblast",
+    "Nizhny Novgorod Oblast",
+    "Novgorod Oblast + Pskov Oblast",
+    "Primorsky Krai",
+    "Sakhalin",
+    "Tatarstan + Udmurtia",
+    "Vologda Oblast",
+    "Western Siberia"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 21,
+   "kept together, apart": [
+    null,
+    null
+   ],
+   "moved": {
+    "least 7.5": [
+     29,
+     0.62
+    ],
+    "least 12.5": [
+     16,
+     0.89
+    ]
+   },
+   "names": [
+    "Amur Oblast + Jewish Autonomous Oblast + Khabarovsk Krai",
+    "Arkhangelsk Oblast + Komi Republic + Nenetsia",
+    "Astrakhan Oblast + Saratov Oblast + Volgograd Oblast",
+    "Bashkortostan + Chelyabinsk Oblast + Orenburg Oblast + Perm Krai",
+    "Central Russia + Chernozemye + Kaliningrad Oblast",
+    "Chukotka + Magadan Oblast + Yakutia",
+    "Chuvashia + Kirov Oblast + Mari El + Nizhny Novgorod Oblast + Tatarstan + Udmurtia",
+    "Crimea",
+    "Eastern Siberia",
+    "Kalmykia + North Caucasus + Stavropol Krai",
+    "Kamchatka + Kuril Islands",
+    "Karelia + Murmansk Oblast",
+    "Khantia-Mansia + Kurgan Oblast + Sverdlovsk Oblast + Tyumen Oblast + Yamalia",
+    "Krasnodar Krai and Adygea + Rostov Oblast",
+    "Krasnoyarsk Krai + Western Siberia",
+    "Leningrad Oblast",
+    "Mordovia + Penza Oblast + Samara Oblast + Ulyanovsk Oblast",
+    "Novgorod Oblast + Pskov Oblast",
+    "Primorsky Krai",
+    "Sakhalin",
+    "Vologda Oblast"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 13,
+   "kept together, apart": [
+    null,
+    null
+   ],
+   "moved": {
+    "least 11.25": [
+     19,
+     0.77
+    ],
+    "least 18.75": [
+     11,
+     0.9
+    ]
+   },
+   "names": [
+    "Amur Oblast + Jewish Autonomous Oblast + Khabarovsk Krai + Primorsky Krai",
+    "Arkhangelsk Oblast + Karelia + Komi Republic + Murmansk Oblast + Nenetsia",
+    "Astrakhan Oblast + Mordovia + Penza Oblast + Samara Oblast + Saratov Oblast + Ulyanovsk Oblast + Volgograd Oblast",
+    "Central Russia + Chernozemye + Kaliningrad Oblast",
+    "Chukotka + Magadan Oblast + Yakutia",
+    "Chuvashia + Kirov Oblast + Mari El + Nizhny Novgorod Oblast + Tatarstan + Udmurtia",
+    "Eastern Siberia",
+    "Kamchatka + Kuril Islands + Sakhalin",
+    "Krasnoyarsk Krai + Western Siberia",
+    "Leningrad Oblast + Vologda Oblast",
+    "Novgorod Oblast + Pskov Oblast",
+    "Southern Russia",
+    "Urals"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 11,
+   "kept together, apart": [
+    null,
+    null
+   ],
+   "moved": {
+    "least 15": [
+     13,
+     0.9
+    ],
+    "least 25": [
+     8,
+     0.81
+    ]
+   },
+   "names": [
+    "Amur Oblast + Chukotka + Jewish Autonomous Oblast + Khabarovsk Krai + Magadan Oblast + Primorsky Krai + Yakutia",
+    "Arkhangelsk Oblast + Karelia + Komi Republic + Murmansk Oblast + Nenetsia",
+    "Astrakhan Oblast + Mordovia + Penza Oblast + Samara Oblast + Saratov Oblast + Ulyanovsk Oblast + Volgograd Oblast",
+    "Central Russia + Chernozemye + Kaliningrad Oblast",
+    "Chuvashia + Kirov Oblast + Mari El + Nizhny Novgorod Oblast + Tatarstan + Udmurtia",
+    "Eastern Siberia",
+    "Kamchatka + Kuril Islands + Sakhalin",
+    "Krasnoyarsk Krai + Western Siberia",
+    "Leningrad Oblast + Novgorod Oblast + Pskov Oblast + Vologda Oblast",
+    "Southern Russia",
+    "Urals"
    ]
   }
  },
@@ -942,6 +1907,360 @@
     "West Midlands (region)",
     "Yorkshire"
    ]
+  },
+  "one number, 7.5 days": {
+   "regions": 83,
+   "kept together, apart": [
+    0.33,
+    1.0
+   ],
+   "moved": {
+    "least 5.625": [
+     94,
+     0.94
+    ],
+    "least 9.375": [
+     78,
+     0.95
+    ]
+   },
+   "names": [
+    "Aberdeenshire + Moray",
+    "Anglesey",
+    "Angus",
+    "Argyll and Bute",
+    "Ayrshire + Clydesdale",
+    "Bath",
+    "Bedfordshire",
+    "Berkshire",
+    "Bristol",
+    "Buckinghamshire",
+    "Caithness and Sutherland + Ross and Cromarty",
+    "Cambridgeshire",
+    "Carmarthenshire",
+    "Ceredigion",
+    "Cheshire",
+    "Clwyd",
+    "Clydeside",
+    "Conwy (county borough)",
+    "County Antrim + County Londonderry",
+    "County Armagh + County Down",
+    "County Durham",
+    "County Fermanagh + County Tyrone",
+    "Cumbria",
+    "Dartmoor",
+    "Derbyshire",
+    "Dorset",
+    "Dumfries and Galloway",
+    "East Devon",
+    "East Sussex",
+    "East Yorkshire",
+    "English Riviera and South Devon",
+    "Essex (England)",
+    "Fife",
+    "Glamorgan",
+    "Gloucestershire",
+    "Greater Manchester",
+    "Gwynedd",
+    "Hampshire",
+    "Herefordshire",
+    "Hertfordshire",
+    "Isle of Wight",
+    "Kent",
+    "Lancashire",
+    "Leicestershire + Rutland (England)",
+    "Lincolnshire",
+    "London",
+    "Merseyside",
+    "Monmouthshire",
+    "Mull",
+    "Norfolk (England)",
+    "North Cornwall",
+    "North Devon",
+    "North Yorkshire",
+    "Northamptonshire",
+    "Northumberland",
+    "Nottinghamshire",
+    "Orkney Islands",
+    "Outer Hebrides",
+    "Oxfordshire",
+    "Pembrokeshire",
+    "Perth and Kinross",
+    "Powys",
+    "Scottish Borders",
+    "Shetland Islands",
+    "Shropshire",
+    "Skye + Small Isles",
+    "South Cornwall",
+    "South Yorkshire",
+    "Staffordshire",
+    "Stirlingshire and Clackmannanshire",
+    "Suffolk",
+    "Surrey",
+    "The Great Glen and Strathspey",
+    "The Lothians",
+    "Tyne and Wear",
+    "Warwickshire",
+    "West Cornwall",
+    "West Midlands (county)",
+    "West Sussex",
+    "West Yorkshire",
+    "Weston-super-Mare",
+    "Wiltshire",
+    "Worcestershire"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 77,
+   "kept together, apart": [
+    0.39,
+    0.99
+   ],
+   "moved": {
+    "least 7.5": [
+     83,
+     0.94
+    ],
+    "least 12.5": [
+     68,
+     0.84
+    ]
+   },
+   "names": [
+    "Aberdeenshire + Moray",
+    "Anglesey",
+    "Angus + Fife",
+    "Argyll and Bute",
+    "Ayrshire + Clydesdale",
+    "Bath",
+    "Bedfordshire",
+    "Berkshire",
+    "Bristol",
+    "Buckinghamshire",
+    "Caithness and Sutherland + Ross and Cromarty",
+    "Cambridgeshire",
+    "Carmarthenshire",
+    "Ceredigion",
+    "Cheshire",
+    "Clwyd",
+    "Clydeside + Stirlingshire and Clackmannanshire",
+    "Conwy (county borough)",
+    "County Antrim + County Fermanagh + County Londonderry + County Tyrone",
+    "County Armagh + County Down",
+    "County Durham",
+    "Cumbria",
+    "Dartmoor",
+    "Derbyshire",
+    "Dorset",
+    "Dumfries and Galloway",
+    "East Devon",
+    "East Sussex",
+    "East Yorkshire",
+    "English Riviera and South Devon",
+    "Essex (England)",
+    "Glamorgan",
+    "Gloucestershire",
+    "Greater Manchester",
+    "Gwynedd",
+    "Hampshire",
+    "Herefordshire + Worcestershire",
+    "Hertfordshire",
+    "Inner Hebrides",
+    "Isle of Wight",
+    "Kent",
+    "Lancashire",
+    "Leicestershire + Rutland (England)",
+    "Lincolnshire",
+    "London",
+    "Merseyside",
+    "Monmouthshire",
+    "Norfolk (England)",
+    "North Cornwall",
+    "North Devon",
+    "North Yorkshire",
+    "Northamptonshire",
+    "Northumberland",
+    "Nottinghamshire",
+    "Orkney Islands",
+    "Outer Hebrides",
+    "Oxfordshire",
+    "Pembrokeshire",
+    "Perth and Kinross",
+    "Powys",
+    "Scottish Borders",
+    "Shetland Islands",
+    "Shropshire",
+    "South Cornwall",
+    "South Yorkshire",
+    "Staffordshire",
+    "Suffolk",
+    "Surrey",
+    "The Great Glen and Strathspey",
+    "The Lothians",
+    "Tyne and Wear",
+    "Warwickshire",
+    "West Cornwall",
+    "West Midlands (county)",
+    "West Sussex",
+    "West Yorkshire",
+    "Wiltshire"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 64,
+   "kept together, apart": [
+    0.49,
+    0.98
+   ],
+   "moved": {
+    "least 11.25": [
+     71,
+     0.92
+    ],
+    "least 18.75": [
+     54,
+     0.84
+    ]
+   },
+   "names": [
+    "Aberdeenshire + Moray",
+    "Anglesey",
+    "Angus + Fife + Perth and Kinross",
+    "Argyll and Bute",
+    "Bedfordshire",
+    "Berkshire",
+    "Buckinghamshire",
+    "Caithness and Sutherland + Ross and Cromarty",
+    "Cambridgeshire",
+    "Carmarthenshire",
+    "Central Belt + Scottish Borders",
+    "Cheshire",
+    "Clwyd",
+    "Conwy (county borough)",
+    "County Antrim + County Fermanagh + County Londonderry + County Tyrone",
+    "County Armagh + County Down",
+    "County Durham",
+    "Cumbria",
+    "Dartmoor + North Devon",
+    "Derbyshire",
+    "Dorset",
+    "East Devon",
+    "East Sussex",
+    "East Yorkshire + North Yorkshire",
+    "English Riviera and South Devon",
+    "Essex (England)",
+    "Glamorgan",
+    "Gloucestershire",
+    "Greater Manchester",
+    "Gwynedd",
+    "Hampshire + Isle of Wight",
+    "Hebrides",
+    "Herefordshire + Worcestershire",
+    "Hertfordshire",
+    "Kent",
+    "Lancashire",
+    "Leicestershire + Rutland (England)",
+    "Lincolnshire",
+    "London",
+    "Merseyside",
+    "Mid Wales",
+    "Monmouthshire",
+    "Norfolk (England)",
+    "North Cornwall + South Cornwall",
+    "Northamptonshire",
+    "Northumberland",
+    "Nottinghamshire",
+    "Orkney Islands + Shetland Islands",
+    "Oxfordshire",
+    "Pembrokeshire",
+    "Shropshire",
+    "Somerset (England)",
+    "South West (Scotland)",
+    "South Yorkshire",
+    "Staffordshire",
+    "Suffolk",
+    "Surrey",
+    "The Great Glen and Strathspey",
+    "Tyne and Wear",
+    "Warwickshire + West Midlands (county)",
+    "West Cornwall",
+    "West Sussex",
+    "West Yorkshire",
+    "Wiltshire"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 54,
+   "kept together, apart": [
+    0.6,
+    0.97
+   ],
+   "moved": {
+    "least 15": [
+     64,
+     0.84
+    ],
+    "least 25": [
+     50,
+     0.89
+    ]
+   },
+   "names": [
+    "Aberdeenshire + Moray",
+    "Anglesey",
+    "Angus + Fife + Perth and Kinross",
+    "Bedfordshire + Hertfordshire",
+    "Berkshire",
+    "Buckinghamshire",
+    "Cambridgeshire",
+    "Carmarthenshire",
+    "Central Belt + Scottish Borders",
+    "Cheshire",
+    "Clwyd + Conwy (county borough)",
+    "Cumbria",
+    "Dartmoor + North Devon",
+    "Derbyshire + Nottinghamshire",
+    "Dorset",
+    "East Devon",
+    "East Sussex",
+    "East Yorkshire + North Yorkshire",
+    "English Riviera and South Devon",
+    "Essex (England)",
+    "Glamorgan + Monmouthshire",
+    "Gloucestershire",
+    "Greater Manchester",
+    "Gwynedd",
+    "Hampshire + Isle of Wight",
+    "Hebrides",
+    "Herefordshire + Worcestershire",
+    "Kent",
+    "Lancashire",
+    "Leicestershire + Northamptonshire + Rutland (England)",
+    "Lincolnshire",
+    "London",
+    "Merseyside",
+    "Mid Wales",
+    "Norfolk (England)",
+    "North Cornwall + South Cornwall",
+    "North East England",
+    "Northern Ireland",
+    "Orkney Islands + Shetland Islands",
+    "Oxfordshire",
+    "Pembrokeshire",
+    "Scottish Highlands",
+    "Shropshire",
+    "Somerset (England)",
+    "South West (Scotland)",
+    "South Yorkshire",
+    "Staffordshire",
+    "Suffolk",
+    "Surrey",
+    "Warwickshire + West Midlands (county)",
+    "West Cornwall",
+    "West Sussex",
+    "West Yorkshire",
+    "Wiltshire"
+   ]
   }
  },
  "ID": {
@@ -1065,6 +2384,191 @@
     "Nusa Tenggara",
     "Sumatra",
     "Western Java"
+   ]
+  },
+  "one number, 7.5 days": {
+   "regions": 38,
+   "kept together, apart": [
+    0.18,
+    1.0
+   ],
+   "moved": {
+    "least 5.625": [
+     42,
+     0.9
+    ],
+    "least 9.375": [
+     33,
+     0.82
+    ]
+   },
+   "names": [
+    "Aceh",
+    "Bangka-Belitung",
+    "Banten",
+    "Banyumas",
+    "Bengkulu (province) + Jambi (province) + South Sumatra",
+    "Bogor Raya",
+    "Central Bali",
+    "Central Kalimantan + South Kalimantan + West Kalimantan",
+    "Central Sulawesi",
+    "East Bali",
+    "East Java/Northwest + Ngawi (regency)",
+    "East Kalimantan",
+    "East Parahyangan",
+    "Flores (Indonesia) + Sumba",
+    "Greater Jakarta",
+    "Jepara-Rembang",
+    "Kedu",
+    "Lampung",
+    "Lombok + Sumbawa",
+    "Maluku",
+    "North Bali + West Bali",
+    "North Coast (West Java) + Parahyangan",
+    "North Sumatra",
+    "Northern Sulawesi",
+    "Papua",
+    "Pekalongan",
+    "Riau + West Sumatra",
+    "Riau Islands",
+    "Semarang Metropolitan Area",
+    "South Bali",
+    "Southeast Sulawesi + Southern Sulawesi",
+    "Southeastern Islands",
+    "Southern Mountains",
+    "Surabaya Metropolitan Area",
+    "Surakarta",
+    "The Horseshoe",
+    "West Timor",
+    "Yogyakarta Special Region"
+   ]
+  },
+  "one number, 10 days": {
+   "regions": 31,
+   "kept together, apart": [
+    0.21,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     38,
+     0.76
+    ],
+    "least 12.5": [
+     25,
+     0.83
+    ]
+   },
+   "names": [
+    "Aceh",
+    "Bangka-Belitung + Riau Islands",
+    "Banten + Greater Jakarta",
+    "Banyumas",
+    "Bengkulu (province) + Jambi (province) + Lampung + South Sumatra",
+    "Bogor Raya",
+    "Central Bali + North Bali + West Bali",
+    "Central Kalimantan + South Kalimantan + West Kalimantan",
+    "East Bali",
+    "East Java/Northwest + Ngawi (regency)",
+    "East Kalimantan",
+    "East Parahyangan + North Coast (West Java) + Parahyangan",
+    "Flores (Indonesia) + Sumba",
+    "Jepara-Rembang",
+    "Kedu",
+    "Lombok + Sumbawa",
+    "Maluku",
+    "North Sumatra",
+    "Papua",
+    "Pekalongan",
+    "Riau + West Sumatra",
+    "Semarang Metropolitan Area",
+    "South Bali",
+    "Southeastern Islands",
+    "Southern Mountains",
+    "Sulawesi",
+    "Surabaya Metropolitan Area",
+    "Surakarta",
+    "The Horseshoe",
+    "West Timor",
+    "Yogyakarta Special Region"
+   ]
+  },
+  "one number, 15 days": {
+   "regions": 21,
+   "kept together, apart": [
+    0.3,
+    1.0
+   ],
+   "moved": {
+    "least 11.25": [
+     28,
+     0.81
+    ],
+    "least 18.75": [
+     20,
+     0.96
+    ]
+   },
+   "names": [
+    "Aceh + North Sumatra",
+    "Bangka-Belitung + Riau Islands",
+    "Banten + Bogor Raya + Greater Jakarta",
+    "Banyumas + Pekalongan",
+    "Bengkulu (province) + Jambi (province) + Lampung + South Sumatra",
+    "Central Bali + North Bali + West Bali",
+    "East Bali + Southeastern Islands",
+    "East Java/Northwest + Ngawi (regency) + Southern Mountains",
+    "East Parahyangan + North Coast (West Java) + Parahyangan",
+    "Flores (Indonesia) + Sumba + West Timor",
+    "Jepara-Rembang",
+    "Kalimantan",
+    "Kedu + Yogyakarta Special Region",
+    "Lombok + Sumbawa",
+    "Maluku",
+    "Papua",
+    "Riau + West Sumatra",
+    "Semarang Metropolitan Area + Surakarta",
+    "South Bali",
+    "Sulawesi",
+    "Surabaya Metropolitan Area + The Horseshoe"
+   ]
+  },
+  "one number, 20 days": {
+   "regions": 19,
+   "kept together, apart": [
+    0.4,
+    1.0
+   ],
+   "moved": {
+    "least 15": [
+     21,
+     0.85
+    ],
+    "least 25": [
+     15,
+     0.82
+    ]
+   },
+   "names": [
+    "Aceh + North Sumatra + Riau + West Sumatra",
+    "Bangka-Belitung + Riau Islands",
+    "Banten + Bogor Raya + Greater Jakarta",
+    "Banyumas + Pekalongan",
+    "Bengkulu (province) + Jambi (province) + Lampung + South Sumatra",
+    "Central Bali + North Bali + West Bali",
+    "East Bali + Southeastern Islands",
+    "East Java/Northwest + Ngawi (regency) + Southern Mountains",
+    "East Parahyangan + North Coast (West Java) + Parahyangan",
+    "Flores (Indonesia) + Sumba + West Timor",
+    "Jepara-Rembang + Semarang Metropolitan Area + Surakarta",
+    "Kalimantan",
+    "Kedu + Yogyakarta Special Region",
+    "Lombok + Sumbawa",
+    "Maluku",
+    "Papua",
+    "South Bali",
+    "Sulawesi",
+    "Surabaya Metropolitan Area + The Horseshoe"
    ]
   }
  }
