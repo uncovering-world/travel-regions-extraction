@@ -1,0 +1,806 @@
+{
+ "it": {
+  "areas": 8100,
+  "sights": 2483,
+  "days": 946.9,
+  "official": {
+   "regions": 20,
+   "of one area": 0,
+   "over 10.5 days": 16,
+   "under 1 day": 0,
+   "most to do": [
+    {
+     "chief place": "Roma",
+     "days": 202.6,
+     "areas": 378,
+     "mostly in": "Lazio",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Venezia",
+     "days": 117.1,
+     "areas": 581,
+     "mostly in": "Veneto",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Milano",
+     "days": 103.8,
+     "areas": 1544,
+     "mostly in": "Lombardia",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Senales",
+     "days": 68.8,
+     "areas": 339,
+     "mostly in": "Trentino-Alto Adige",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Firenze",
+     "days": 66.4,
+     "areas": 290,
+     "mostly in": "Toscana",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Torino",
+     "days": 66.1,
+     "areas": 1205,
+     "mostly in": "Piemonte",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Napoli",
+     "days": 58.2,
+     "areas": 551,
+     "mostly in": "Campania",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Palermo",
+     "days": 54.3,
+     "areas": 391,
+     "mostly in": "Sicily",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Courmayeur",
+     "days": 51.0,
+     "areas": 74,
+     "mostly in": "Valle d'Aosta",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Bologna",
+     "days": 38.0,
+     "areas": 341,
+     "mostly in": "Emilia-Romagna",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "La Maddalena",
+     "days": 19.7,
+     "areas": 376,
+     "mostly in": "Sardegna",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Trieste",
+     "days": 19.1,
+     "areas": 219,
+     "mostly in": "Friuli-Venezia Giulia",
+     "same as it": 1.0
+    }
+   ]
+  },
+  "written": {
+   "regions": 93,
+   "of one area": 16,
+   "over 10.5 days": 6,
+   "under 1 day": 4,
+   "most to do": [
+    {
+     "chief place": "Roma",
+     "days": 171.1,
+     "areas": 1,
+     "mostly in": "Lazio",
+     "same as it": 0.0
+    },
+    {
+     "chief place": "Venezia",
+     "days": 52.4,
+     "areas": 1,
+     "mostly in": "Veneto",
+     "same as it": 0.0
+    },
+    {
+     "chief place": "Firenze",
+     "days": 25.6,
+     "areas": 1,
+     "mostly in": "Toscana",
+     "same as it": 0.0
+    },
+    {
+     "chief place": "Milano",
+     "days": 24.9,
+     "areas": 1,
+     "mostly in": "Lombardia",
+     "same as it": 0.0
+    },
+    {
+     "chief place": "Napoli",
+     "days": 19.4,
+     "areas": 1,
+     "mostly in": "Campania",
+     "same as it": 0.0
+    },
+    {
+     "chief place": "Courmayeur",
+     "days": 17.0,
+     "areas": 1,
+     "mostly in": "Valle d'Aosta",
+     "same as it": 0.01
+    },
+    {
+     "chief place": "Agrigento",
+     "days": 10.4,
+     "areas": 184,
+     "mostly in": "Sicily",
+     "same as it": 0.47
+    },
+    {
+     "chief place": "Cassino",
+     "days": 10.4,
+     "areas": 218,
+     "mostly in": "Lazio",
+     "same as it": 0.22
+    },
+    {
+     "chief place": "La Maddalena",
+     "days": 10.4,
+     "areas": 46,
+     "mostly in": "Lazio",
+     "same as it": 0.05
+    },
+    {
+     "chief place": "Ottaviano",
+     "days": 10.4,
+     "areas": 43,
+     "mostly in": "Campania",
+     "same as it": 0.08
+    },
+    {
+     "chief place": "Palermo",
+     "days": 10.4,
+     "areas": 21,
+     "mostly in": "Sicily",
+     "same as it": 0.05
+    },
+    {
+     "chief place": "Pella",
+     "days": 10.4,
+     "areas": 307,
+     "mostly in": "Piemonte",
+     "same as it": 0.15
+    }
+   ]
+  },
+  "lower": {
+   "regions": 113,
+   "of one area": 6,
+   "over 10.5 days": 13,
+   "under 1 day": 0,
+   "most to do": [
+    {
+     "chief place": "Roma",
+     "days": 173.9,
+     "areas": 15,
+     "mostly in": "Lazio",
+     "same as it": 0.04
+    },
+    {
+     "chief place": "Venezia",
+     "days": 54.9,
+     "areas": 114,
+     "mostly in": "Veneto",
+     "same as it": 0.15
+    },
+    {
+     "chief place": "Firenze",
+     "days": 30.7,
+     "areas": 84,
+     "mostly in": "Toscana",
+     "same as it": 0.21
+    },
+    {
+     "chief place": "Milano",
+     "days": 30.6,
+     "areas": 332,
+     "mostly in": "Lombardia",
+     "same as it": 0.16
+    },
+    {
+     "chief place": "Napoli",
+     "days": 21.1,
+     "areas": 110,
+     "mostly in": "Campania",
+     "same as it": 0.2
+    },
+    {
+     "chief place": "Courmayeur",
+     "days": 18.1,
+     "areas": 3,
+     "mostly in": "Valle d'Aosta",
+     "same as it": 0.04
+    },
+    {
+     "chief place": "Isola del Gran Sasso d' Italia",
+     "days": 15.2,
+     "areas": 280,
+     "mostly in": "Marche",
+     "same as it": 0.27
+    },
+    {
+     "chief place": "Torino",
+     "days": 15.1,
+     "areas": 400,
+     "mostly in": "Piemonte",
+     "same as it": 0.33
+    },
+    {
+     "chief place": "Palermo",
+     "days": 13.8,
+     "areas": 81,
+     "mostly in": "Sicily",
+     "same as it": 0.21
+    },
+    {
+     "chief place": "Cortina d' Ampezzo",
+     "days": 11.9,
+     "areas": 12,
+     "mostly in": "Veneto",
+     "same as it": 0.01
+    },
+    {
+     "chief place": "Bellagio",
+     "days": 11.8,
+     "areas": 82,
+     "mostly in": "Lombardia",
+     "same as it": 0.05
+    },
+    {
+     "chief place": "Lanzada",
+     "days": 10.7,
+     "areas": 10,
+     "mostly in": "Lombardia",
+     "same as it": 0.01
+    }
+   ]
+  },
+  "bases": {
+   "regions": 36,
+   "of one area": 1,
+   "over 10.5 days": 21,
+   "under 1 day": 0,
+   "most to do": [
+    {
+     "chief place": "Roma",
+     "days": 187.9,
+     "areas": 240,
+     "mostly in": "Lazio",
+     "same as it": 0.6
+    },
+    {
+     "chief place": "Venezia",
+     "days": 75.6,
+     "areas": 384,
+     "mostly in": "Veneto",
+     "same as it": 0.59
+    },
+    {
+     "chief place": "Cortina d' Ampezzo",
+     "days": 72.8,
+     "areas": 253,
+     "mostly in": "Trentino-Alto Adige",
+     "same as it": 0.42
+    },
+    {
+     "chief place": "Napoli",
+     "days": 57.6,
+     "areas": 456,
+     "mostly in": "Campania",
+     "same as it": 0.61
+    },
+    {
+     "chief place": "Milano",
+     "days": 55.4,
+     "areas": 1083,
+     "mostly in": "Lombardia",
+     "same as it": 0.57
+    },
+    {
+     "chief place": "Firenze",
+     "days": 53.0,
+     "areas": 211,
+     "mostly in": "Toscana",
+     "same as it": 0.56
+    },
+    {
+     "chief place": "Courmayeur",
+     "days": 51.0,
+     "areas": 71,
+     "mostly in": "Valle d'Aosta",
+     "same as it": 0.84
+    },
+    {
+     "chief place": "Lanzada",
+     "days": 50.9,
+     "areas": 238,
+     "mostly in": "Lombardia",
+     "same as it": 0.14
+    },
+    {
+     "chief place": "Torri Del Benaco",
+     "days": 32.4,
+     "areas": 516,
+     "mostly in": "Lombardia",
+     "same as it": 0.12
+    },
+    {
+     "chief place": "Macugnaga",
+     "days": 29.4,
+     "areas": 140,
+     "mostly in": "Piemonte",
+     "same as it": 0.1
+    },
+    {
+     "chief place": "Torino",
+     "days": 29.2,
+     "areas": 707,
+     "mostly in": "Piemonte",
+     "same as it": 0.58
+    },
+    {
+     "chief place": "Bologna",
+     "days": 28.0,
+     "areas": 157,
+     "mostly in": "Emilia-Romagna",
+     "same as it": 0.3
+    }
+   ]
+  },
+  "steadiness": {
+   "written, trip 5.25 for 7": {
+    "regions": 112,
+    "pairs kept": 0.49
+   },
+   "written, trip 8.75 for 7": {
+    "regions": 78,
+    "pairs kept": 0.54
+   },
+   "written, reach 3.375 for 4.5": {
+    "regions": 95,
+    "pairs kept": 0.98
+   },
+   "written, reach 5.625 for 4.5": {
+    "regions": 92,
+    "pairs kept": 1.0
+   },
+   "lower, least 2.25 for 3": {
+    "regions": 140,
+    "pairs kept": 0.74
+   },
+   "lower, least 3.75 for 3": {
+    "regions": 93,
+    "pairs kept": 0.79
+   },
+   "bases, apart 1.5 for 2": {
+    "regions": 51,
+    "pairs kept": 0.48
+   },
+   "bases, apart 2.5 for 2": {
+    "regions": 25,
+    "pairs kept": 0.48
+   },
+   "bases, least 2.25 for 3": {
+    "regions": 37,
+    "pairs kept": 0.97
+   },
+   "bases, least 3.75 for 3": {
+    "regions": 31,
+    "pairs kept": 0.94
+   },
+   "bases, around 0.75 for 1": {
+    "regions": 33,
+    "pairs kept": 0.92
+   },
+   "bases, around 1.25 for 1": {
+    "regions": 38,
+    "pairs kept": 0.97
+   }
+  }
+ },
+ "th": {
+  "areas": 928,
+  "sights": 232,
+  "days": 85.6,
+  "official": {
+   "regions": 77,
+   "of one area": 0,
+   "over 10.5 days": 1,
+   "under 1 day": 52,
+   "most to do": [
+    {
+     "chief place": "Phra Nakhon",
+     "days": 16.1,
+     "areas": 50,
+     "mostly in": "Bangkok Metropolis",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Muang Chiang Mai",
+     "days": 6.1,
+     "areas": 24,
+     "mostly in": "Chiang Mai",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Ko Phangan",
+     "days": 5.0,
+     "areas": 19,
+     "mostly in": "Surat Thani",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Muang Chaiyaphum",
+     "days": 4.4,
+     "areas": 16,
+     "mostly in": "Chaiyaphum",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Mae Sai",
+     "days": 4.1,
+     "areas": 18,
+     "mostly in": "Chiang Rai",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Muang Kanchanaburi",
+     "days": 3.0,
+     "areas": 13,
+     "mostly in": "Kanchanaburi",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "K. Ko Chang",
+     "days": 2.4,
+     "areas": 7,
+     "mostly in": "Trat",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Phra Nakhon Si Ayutthaya",
+     "days": 2.1,
+     "areas": 15,
+     "mostly in": "Phra Nakhon Si Ayutthaya",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Bang Lamung",
+     "days": 2.0,
+     "areas": 11,
+     "mostly in": "Chon Buri",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Muang Krabi",
+     "days": 2.0,
+     "areas": 8,
+     "mostly in": "Krabi",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Muang Nakhon Sawan",
+     "days": 1.8,
+     "areas": 15,
+     "mostly in": "Nakhon Sawan",
+     "same as it": 1.0
+    },
+    {
+     "chief place": "Kantharalak",
+     "days": 1.6,
+     "areas": 22,
+     "mostly in": "Si Sa Ket",
+     "same as it": 1.0
+    }
+   ]
+  },
+  "written": {
+   "regions": 23,
+   "of one area": 1,
+   "over 10.5 days": 0,
+   "under 1 day": 4,
+   "most to do": [
+    {
+     "chief place": "Phra Nakhon",
+     "days": 9.1,
+     "areas": 58,
+     "mostly in": "Bangkok Metropolis",
+     "same as it": 0.23
+    },
+    {
+     "chief place": "Ko Samui",
+     "days": 8.6,
+     "areas": 69,
+     "mostly in": "Nakhon Si Thammarat",
+     "same as it": 0.33
+    },
+    {
+     "chief place": "Pathum Wan",
+     "days": 8.3,
+     "areas": 31,
+     "mostly in": "Bangkok Metropolis",
+     "same as it": 0.37
+    },
+    {
+     "chief place": "Muang Chiang Mai",
+     "days": 7.4,
+     "areas": 40,
+     "mostly in": "Chiang Mai",
+     "same as it": 0.45
+    },
+    {
+     "chief place": "Mae Sai",
+     "days": 6.3,
+     "areas": 47,
+     "mostly in": "Chiang Rai",
+     "same as it": 0.35
+    },
+    {
+     "chief place": "Phra Nakhon Si Ayutthaya",
+     "days": 5.3,
+     "areas": 64,
+     "mostly in": "Saraburi",
+     "same as it": 0.2
+    },
+    {
+     "chief place": "Muang Nakhon Sawan",
+     "days": 4.9,
+     "areas": 48,
+     "mostly in": "Nakhon Sawan",
+     "same as it": 0.17
+    },
+    {
+     "chief place": "Muang Chaiyaphum",
+     "days": 4.7,
+     "areas": 70,
+     "mostly in": "Nakhon Ratchasima",
+     "same as it": 0.23
+    },
+    {
+     "chief place": "Muang Satun",
+     "days": 4.0,
+     "areas": 66,
+     "mostly in": "Songkhla",
+     "same as it": 0.19
+    },
+    {
+     "chief place": "Muang Kanchanaburi",
+     "days": 3.2,
+     "areas": 16,
+     "mostly in": "Kanchanaburi",
+     "same as it": 0.71
+    },
+    {
+     "chief place": "Khong Chiam",
+     "days": 2.9,
+     "areas": 54,
+     "mostly in": "Ubon Ratchathani",
+     "same as it": 0.44
+    },
+    {
+     "chief place": "Bang Lamung",
+     "days": 2.7,
+     "areas": 16,
+     "mostly in": "Rayong",
+     "same as it": 0.5
+    }
+   ]
+  },
+  "lower": {
+   "regions": 14,
+   "of one area": 0,
+   "over 10.5 days": 0,
+   "under 1 day": 0,
+   "most to do": [
+    {
+     "chief place": "Muang Chaiyaphum",
+     "days": 8.4,
+     "areas": 100,
+     "mostly in": "Buri Ram",
+     "same as it": 0.22
+    },
+    {
+     "chief place": "Muang Chiang Mai",
+     "days": 8.3,
+     "areas": 63,
+     "mostly in": "Chiang Mai",
+     "same as it": 0.34
+    },
+    {
+     "chief place": "Muang Nakhon Sawan",
+     "days": 8.2,
+     "areas": 103,
+     "mostly in": "Nakhon Sawan",
+     "same as it": 0.13
+    },
+    {
+     "chief place": "Khong Chiam",
+     "days": 6.9,
+     "areas": 248,
+     "mostly in": "Khon Kaen",
+     "same as it": 0.1
+    },
+    {
+     "chief place": "Mae Sai",
+     "days": 6.3,
+     "areas": 48,
+     "mostly in": "Chiang Rai",
+     "same as it": 0.35
+    },
+    {
+     "chief place": "Muang Krabi",
+     "days": 6.2,
+     "areas": 52,
+     "mostly in": "Nakhon Si Thammarat",
+     "same as it": 0.39
+    },
+    {
+     "chief place": "Pathum Wan",
+     "days": 6.2,
+     "areas": 26,
+     "mostly in": "Bangkok Metropolis",
+     "same as it": 0.27
+    },
+    {
+     "chief place": "Phra Nakhon Si Ayutthaya",
+     "days": 6.2,
+     "areas": 56,
+     "mostly in": "Phra Nakhon Si Ayutthaya",
+     "same as it": 0.2
+    },
+    {
+     "chief place": "Phra Nakhon",
+     "days": 6.0,
+     "areas": 6,
+     "mostly in": "Bangkok Metropolis",
+     "same as it": 0.12
+    },
+    {
+     "chief place": "Ko Phangan",
+     "days": 5.4,
+     "areas": 37,
+     "mostly in": "Surat Thani",
+     "same as it": 0.37
+    },
+    {
+     "chief place": "Bang Lamung",
+     "days": 5.3,
+     "areas": 42,
+     "mostly in": "Chon Buri",
+     "same as it": 0.26
+    },
+    {
+     "chief place": "Dusit",
+     "days": 4.8,
+     "areas": 34,
+     "mostly in": "Bangkok Metropolis",
+     "same as it": 0.33
+    }
+   ]
+  },
+  "bases": {
+   "regions": 6,
+   "of one area": 0,
+   "over 10.5 days": 3,
+   "under 1 day": 0,
+   "most to do": [
+    {
+     "chief place": "Phra Nakhon",
+     "days": 32.0,
+     "areas": 211,
+     "mostly in": "Bangkok Metropolis",
+     "same as it": 0.24
+    },
+    {
+     "chief place": "Muang Chiang Mai",
+     "days": 15.2,
+     "areas": 119,
+     "mostly in": "Chiang Mai",
+     "same as it": 0.2
+    },
+    {
+     "chief place": "Muang Chaiyaphum",
+     "days": 14.6,
+     "areas": 332,
+     "mostly in": "Nakhon Ratchasima",
+     "same as it": 0.09
+    },
+    {
+     "chief place": "Ko Phangan",
+     "days": 9.7,
+     "areas": 98,
+     "mostly in": "Nakhon Si Thammarat",
+     "same as it": 0.22
+    },
+    {
+     "chief place": "Muang Nakhon Sawan",
+     "days": 8.1,
+     "areas": 113,
+     "mostly in": "Nakhon Sawan",
+     "same as it": 0.13
+    },
+    {
+     "chief place": "Muang Krabi",
+     "days": 6.0,
+     "areas": 55,
+     "mostly in": "Surat Thani",
+     "same as it": 0.16
+    }
+   ]
+  },
+  "steadiness": {
+   "written, trip 5.25 for 7": {
+    "regions": 25,
+    "pairs kept": 0.69
+   },
+   "written, trip 8.75 for 7": {
+    "regions": 22,
+    "pairs kept": 0.81
+   },
+   "written, reach 3.375 for 4.5": {
+    "regions": 26,
+    "pairs kept": 0.78
+   },
+   "written, reach 5.625 for 4.5": {
+    "regions": 17,
+    "pairs kept": 0.84
+   },
+   "lower, least 2.25 for 3": {
+    "regions": 22,
+    "pairs kept": 0.65
+   },
+   "lower, least 3.75 for 3": {
+    "regions": 13,
+    "pairs kept": 0.93
+   },
+   "bases, apart 1.5 for 2": {
+    "regions": 6,
+    "pairs kept": 1.0
+   },
+   "bases, apart 2.5 for 2": {
+    "regions": 6,
+    "pairs kept": 1.0
+   },
+   "bases, least 2.25 for 3": {
+    "regions": 6,
+    "pairs kept": 0.95
+   },
+   "bases, least 3.75 for 3": {
+    "regions": 4,
+    "pairs kept": 0.52
+   },
+   "bases, around 0.75 for 1": {
+    "regions": 5,
+    "pairs kept": 0.73
+   },
+   "bases, around 1.25 for 1": {
+    "regions": 6,
+    "pairs kept": 0.95
+   }
+  }
+ }
+}

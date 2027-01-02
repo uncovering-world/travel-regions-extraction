@@ -50,7 +50,7 @@ What is said of them comes from the [scale survey](../stage2-scale-survey/README
 
 **2. Size.** Regions per country; their area; how many places of the consumer's catalogue each holds (counts only). Reported, not judged by a target. About 1,300 in the world is an expectation.
 
-**3. Steadiness.** Each parameter is moved by a quarter up and down. The share of pairs of places that stay together or apart as before. Below 90%, the borders are accidents.
+**3. Steadiness.** Each parameter is moved by a quarter up and down. Of the pairs of places that are together before or after, the share that is together both times. Below 90%, the borders are accidents. (Changed on 2027-01-02 after the [first look](README.md#first-look-2027-01-02-erp-on-italy-and-thailand-with-crude-data), before any measurement: "together or apart as before" would count the many pairs that are always apart and hide every change. This is stricter.)
 
 **4. Names.** The share of regions that match a region a published source names: nine tenths of its places lie in the named region, and nine tenths of that region's places lie in it.
 
