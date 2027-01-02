@@ -4,9 +4,11 @@ Updated: 2027-01-02.
 
 ## Focus
 
-The first release of the political territory set (Stage 1; names: R068) for Track Your Regions (TYR): **the 2026 edition**, cutoff 2026-12-31; the next one is the end of 2027 (D049). It is what TYR needs to build points of view. The rules are decided (D038–D114 in [decisions.md](decisions.md), R045–R079 in [spec.md](spec.md)); the agent decides on further ones by the criteria of [deciding.md](deciding.md) (D111). The [release candidate](../experiments/release-draft/README.md) can be inspected on a local map ([tools/map-viewer](../tools/map-viewer/)) and, by anybody, in the [interactive report](../tools/report/README.md) (`make report`). Issue [#31](https://github.com/uncovering-world/travel-regions-extraction/issues/31).
+**The search for the way to build the travel canon** ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28)), started on the owner's word of 2027-01-02: first how others do it ([#33](https://github.com/uncovering-world/travel-regions-extraction/issues/33), in work), then the yardstick (#34) and the common data (#35), then the methods, among them ERP (#39). A simple first version comes before a complete one. How NomadMania builds its rules is studied; the rules themselves are not taken over (owner).
 
-## State of the candidate
+**The 2026 edition of the political territory set is released**: [political-territory-set-2026](https://github.com/uncovering-world/travel-regions-extraction/releases/tag/political-territory-set-2026), 2027-01-02, commit 1a31e6b. A build from nothing repeated all 1060 derived files byte for byte. The next edition describes the end of 2027 (D049); how to make it stands in the [README](../README.md).
+
+## State of the 2026 edition
 
 - **314 territories** by the [requirements of Track Your Regions](https://github.com/uncovering-world/track-your-regions/blob/main/docs/vision/political-territory-set.md) (D104, R076; adopted 2026-12-31, to be tried): 249 entries of ISO, 58 where states disagree whose the land is, 5 zones of their own, 2 that nobody claims. An entry rule makes no territory (D101), nor does a lease (D105). By name, against the 342 of 27 December: [2026-changes.md](releases/2026-changes.md).
 - One page of rules, [process/rules.md](../process/rules.md), and `process/4-decide.py` decide the list. The format of the package is 3.0.0 (2027-01-02: two lists of places of the consumer's catalogue left it; the catalogue is not public).
@@ -22,15 +24,15 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- Nothing for the release: the owner said yes on 2027-01-02, on the condition that the build from nothing gives the same package, and without a check by somebody from outside ([what the owner's own reading showed](../experiments/from-nothing/README.md#a-person-reads-the-rules-2027-01-02)).
-- A set for a past year. The owner asked on 2027-01-01 whether the world of about 2020 could be made, so that people who were in Nagorno-Karabakh can mark it. First look: `process/2-lists.py --day 2020-09-01` finds it in four lists, and Natural Earth 4.1.0 has its outline; the pages speak of "the day of the edition" everywhere. Not tried: who said what by that day (steps 3 and 6), the base map and the ISO list of that time. The end of 2019 would do for the owner. To be settled: how the consumer shows two years side by side. Not now: the release of 2026 comes first (owner, 2027-01-01).
-- When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
+- A set for a past year. The owner asked on 2027-01-01 whether the world of about 2020 could be made, so that people who were in Nagorno-Karabakh can mark it. First look: `process/2-lists.py --day 2020-09-01` finds it in four lists, and Natural Earth 4.1.0 has its outline; the pages speak of "the day of the edition" everywhere. Not tried: who said what by that day (steps 3 and 6), the base map and the ISO list of that time. The end of 2019 would do for the owner. To be settled: how the consumer shows two years side by side. Put off on 2027-01-01 until the release of 2026 was out.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
 ## Next step
 
-1. `tools/release.py`: `clean` (running since 2027-01-02), then `mark 2026`, `pack`, `publish` ([step 13](release-process.md#13-release)); then a message to the sessions of the consumer, which measures the places near borders once on the released build.
-2. Release notes: both readers and the makers are models of one maker, both sides read the same encyclopaedia, agreement is not correctness.
+1. The survey of #33: three threads (clubs and trackers, official bodies and guidebooks, research and data) into one report in `docs/research/`.
+2. The yardstick of #34; its product questions go to the owner one at a time.
+
+The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.
 
 After the release, asked for by the session of the requirements (2027-01-02):
 
