@@ -48,7 +48,7 @@ STEPS = [
     ["experiments/stage1-world-draft/run.py"],                      # ISO 3166-1 and Natural Earth's points of view
     ["data/disputed-areas/build.py", "data/custom-geometries/build.py", "experiments/expedition-regions/run.py"],
     ["experiments/claim-activity/run.py", "experiments/stage1-list/run.py"],              # the list of territories
-    ["experiments/stage1-list/to_facts.py", "experiments/gadm-binding/run.py", "experiments/outline-sources/run.py --items"],
+    ["experiments/gadm-binding/run.py", "experiments/outline-sources/run.py --items"],
     [f"{D}/build.py --first-pass"],
     [f"{D}/added_land_D081.py --workers @", f"{D}/overlaps_D078.py"],                    # the long one
     [f"{D}/build.py --first-pass"],
@@ -56,7 +56,7 @@ STEPS = [
     [f"{D}/areas.py", f"{D}/export_viewer_data.py", f"{D}/check_cover.py", f"{D}/check_custom.py"],
     [f"{D}/check_countries.py", f"{D}/check_display.py"],
     [f"{D}/build.py"],                                              # the package itself, with every hash
-    [f"{D}/sample.py"],
+    [f"{D}/sample.py", "experiments/stage1-list/to_facts.py"],       # the second compares its answers with the package
 ]
 LAND = {"added_land_D081.py", "overlaps_D078.py", "render_map.py", "areas.py", "export_viewer_data.py", "check_cover.py",
         "check_custom.py", "check_countries.py", "check_display.py"}             # what --tables leaves out
