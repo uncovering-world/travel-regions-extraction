@@ -27,6 +27,9 @@ import typical as water
 
 HERE = Path(__file__).resolve().parent
 
+# drawn without a code; without one a language would look unrelated to everything, its neighbours in the family included
+CODE = {"Borneo Coastal Malay": "nucl1806", "Northwest Malay": "keda1251", "Coastal Malay": "patt1249", "Java Languages": "java1253"}
+
 
 class Speech:
     def __init__(self, t):
@@ -53,7 +56,7 @@ class Speech:
 
     def key(self, j):
         p = self.name[j]
-        return p.get("cldf:languageReference") or self.code.get(p["name"], p["name"])
+        return p.get("cldf:languageReference") or self.code.get(p["name"]) or CODE.get(p["name"], p["name"])
 
     def way(self, code):
         out = []

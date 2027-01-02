@@ -543,7 +543,7 @@
   }
  },
  "ID": {
-  "regions": 17,
+  "regions": 16,
   "kept together, apart": [
    0.96,
    1.0
@@ -557,15 +557,15 @@
   },
   "moved": {
    "other 0.225": [
-    19,
-    0.99
+    16,
+    1.0
    ],
    "other 0.375": [
     16,
     1.0
    ],
    "floor 2.25": [
-    19,
+    18,
     0.99
    ],
    "floor 3.75": [
@@ -573,27 +573,27 @@
     1.0
    ],
    "typical 9": [
-    17,
+    16,
     1.0
    ],
    "typical 15": [
-    17,
+    16,
     1.0
    ],
    "cap 112.5": [
-    17,
+    16,
     1.0
    ],
    "cap 187.5": [
-    17,
+    16,
     1.0
    ],
    "half 0.375": [
-    17,
+    16,
     1.0
    ],
    "half 0.625": [
-    17,
+    16,
     1.0
    ]
   },
@@ -603,7 +603,7 @@
    "Central Sulawesi": 10.3,
    "Flores (Indonesia)": 15.9,
    "Java": 71.5,
-   "Kalimantan": 15.9,
+   "Kalimantan": 19.0,
    "Lombok": 8.4,
    "Maluku": 27.3,
    "Minahasa": 5.9,
@@ -613,7 +613,6 @@
    "Southeast Sulawesi + Southern Sulawesi": 6.6,
    "Sumatra": 60.7,
    "Sumbawa": 4.4,
-   "West Kalimantan": 3.1,
    "West Timor": 6.0
   }
  }

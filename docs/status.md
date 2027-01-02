@@ -38,6 +38,7 @@ After the release, small: rows of `control.csv` for the three leased lands (D105
 
 For the next edition:
 
+- who holds what: gaps and old figures found by a comparison with a de facto map of 2027-01-01 ([#52](https://github.com/uncovering-world/travel-regions-extraction/issues/52));
 - Western Sahara west of the berm: look for the own words of the states that recognise the Sahrawi republic (Algeria first) on the land that Morocco holds; their recognition alone does not count there (D085);
 - the United States and Greenland: words of a claim were found for one year, 2026; a second year would make it one ([trial-6.md](../experiments/per-place-questions/trial-6.md));
 - the UNDOF zone: two readers found Israeli and Syrian forces in it and no zone at work (no place there);
