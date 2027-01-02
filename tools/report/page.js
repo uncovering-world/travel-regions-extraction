@@ -1,7 +1,7 @@
 {
 const D = JSON.parse(document.getElementById('d').textContent), L = JSON.parse(document.getElementById('l').textContent)
 const $ = id => document.getElementById(id), by = new Map(D.t.map(t => [t.id, t]))
-const keep = { get(k) { try { return localStorage.getItem(k) } catch { return null } }, set(k, v) { try { localStorage.setItem(k, v) } catch {} } }
+const keep = { get(k) { try { return localStorage.getItem(k) } catch { return null } }, set(k, v) { try { localStorage.setItem(k, v) } catch {} }, works() { try { localStorage.setItem('try', '1'); return localStorage.getItem('try') === '1' } catch { return false } } }
 let lang = keep.get('lang') || D.lang || (navigator.language.startsWith('ru') ? 'ru' : 'en'), eyes = '', chosen = '', regions
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';')
 const num = n => Number(n).toLocaleString(lang)
@@ -240,6 +240,7 @@ function reader() {
   const Q = D.reader, box = $('reader'), F = [['who', 'r_who', 1], ['claims', 'r_claims', 1], ['basis', 'r_basis'], ['sure', 'r_sure']], E = ['r_q1', 'r_q2', 'r_q3']
   const full = () => Q.places.filter((_, i) => mine['who' + i]?.trim() && mine['claims' + i]?.trim()).length
   const text = () => Q.places.map((p, i) => `${i + 1}. ${p.name}\n` + F.map(([f, k]) => `${T(k)}: ${mine[f + i] || ''}`).join('\n')).join('\n\n') + '\n\n' + E.map(k => `${T(k)}\n${mine[k] || ''}`).join('\n\n')
+  const copy = () => navigator.clipboard.writeText(text()).then(() => $('copy').textContent = T('r_copied')).catch(() => { $('plain').innerHTML = `<p>${T('r_manual')}</p><textarea rows="12" readonly>${esc(text())}</textarea>`; $('plain').querySelector('textarea').select() })
   box.hidden = false; $('report').hidden = !mine.done; document.querySelector('nav').hidden = !mine.done; $('lead').hidden = !mine.done
   const field = (id, k, long) => `<label>${T(k)}${long ? `<textarea id="${id}">${esc(mine[id])}</textarea>` : `<input id="${id}" value="${esc(mine[id])}">`}</label>`
   if (mine.done) {
@@ -248,15 +249,17 @@ function reader() {
       return [`${esc(p.name)}<br><button type="button" data-id="${esc(p.region)}">${T('r_open')}</button>`, `${T('run_by')}: ${esc(mine['who' + i])}<br>${T('claimed_by')}: ${esc(mine['claims' + i])}`, `${T('run_by')}: ${esc(run)}<br>${T('claimed_by')}: ${esc(cl)}${p.note ? `<br><span class="small">${esc(p.note)}</span>` : ''}`]
     }))
     box.querySelectorAll('[data-id]').forEach(b => b.onclick = () => { choose(b.dataset.id, true); $('map').scrollIntoView() })
-    $('copy').onclick = () => navigator.clipboard.writeText(text()).then(() => $('copy').textContent = T('r_copied')).catch(() => { $('plain').innerHTML = `<p>${T('r_manual')}</p><textarea rows="12" readonly>${esc(text())}</textarea>`; $('plain').querySelector('textarea').select() })
+    $('copy').onclick = copy
     return
   }
   box.innerHTML = `<h2>${T('r_title')}</h2>${Q.intro.split('\n\n').map(p => p.startsWith('- ') ? `<ul class="plain">${p.split('\n').map(x => `<li>${esc(x.slice(2))}</li>`).join('')}</ul>` : p.startsWith('# ') ? `<h3>${esc(p.slice(2))}</h3>` : `<p>${esc(p)}</p>`).join('')}`
+    + (keep.works() ? '' : `<p><b>${T('r_lost', { n: full(), m: Q.places.length })}</b></p>`)
     + Q.places.map((p, i) => `<div class="q"><div><h3>${i + 1}. ${esc(p.name)}</h3><p class="small">${p.lat}, ${p.lon}<br><a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${p.lat}&amp;mlon=${p.lon}#map=8/${p.lat}/${p.lon}">OpenStreetMap</a></p></div><div>${F.map(([f, k], j) => field(f + i, k, j === 2)).join('')}</div></div>`).join('')
-    + `<h3>${T('r_end')}</h3>${E.map(k => `<div class="q"><div></div><div>${field(k, k, k !== 'r_q3')}</div></div>`).join('')}<div class="act"><button id="done" class="main" type="button">${T('r_done')}</button><span id="left"></span></div>`
-  const left = () => $('left').textContent = T('r_left', { n: full(), m: Q.places.length })
+    + `<h3>${T('r_end')}</h3>${E.map(k => `<div class="q"><div></div><div>${field(k, k, k !== 'r_q3')}</div></div>`).join('')}<div class="act"><button id="done" class="main" type="button">${T('r_done')}</button><button id="copy" type="button">${T('r_draft')}</button><span id="left"></span></div><div id="plain"></div>`
+  const left = () => $('left').textContent = T(keep.works() ? 'r_left' : 'r_lost', { n: full(), m: Q.places.length })
   left()
   box.oninput = e => { mine[e.target.id] = e.target.value; keep.set(KEY, JSON.stringify(mine)); left() }
+  $('copy').onclick = copy
   $('done').onclick = () => { if (full() < Q.places.length) { $('left').textContent = T('r_need'); return } mine.done = true; keep.set(KEY, JSON.stringify(mine)); reader(); box.scrollIntoView() }
 }
 

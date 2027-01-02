@@ -450,5 +450,13 @@
  "one_sided": [
   "Сравнить удалось {k} ответов. Ещё {r} ответов нашла только вторая сборка и {e} только наша: там, где ответ не найден, мы его не додумывали.",
   "{k} answers could be compared. Another {r} were found by the second build only and {e} by ours only: where no answer was found, none was made up."
+ ],
+ "r_draft": [
+  "Скопировать черновик",
+  "Copy the draft"
+ ],
+ "r_lost": [
+  "Ответов заполнено: {n} из {m}. Этот браузер ответы не хранит: не закрывайте страницу и копируйте черновик.",
+  "{n} of {m} answered. This browser does not keep the answers: leave the page open and copy the draft now and then."
  ]
 }
