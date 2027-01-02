@@ -274,7 +274,7 @@ The rule ([culture.py](culture.py), numbers in [outputs/culture.json](outputs/cu
 
 **Next**: real outlines of the regions, then readers with the owner's question: has somebody who saw the best of one part missed must-sees of another culture in the rest?
 
-`cache/asher_traditional.geojson` and `cache/glottolog_languoid.csv`: read on 2027-01-02.
+`cache/asher_traditional.geojson` (sha256 161a6fcb…) and `cache/glottolog_languoid.csv` (59ef4356…): read on 2027-01-02.
 
 ## Status
 

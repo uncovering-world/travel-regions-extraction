@@ -29,7 +29,7 @@ Updated: 2027-01-02.
 
 ## Next step
 
-1. Existing borders, level chosen by contents and by what travellers look up (#36, #38): two versions read blind, 56% and 49% of the regions right for both readers; the divisions of guides reach about 90% where they could be tested. The owner's test of 2027-01-02: can a visitor of one part honestly say they saw the region, or are there must-sees of another culture outside it. The sixth rule (`culture.py`) uses it with a map of languages: a part of another language stands by itself, the rest stays together; the steadiest and closest to the guides so far, not read yet. Next: and real outlines of every region before the next reading. The control countries stay closed (#42).
+1. Existing borders, level chosen by contents and by what travellers look up (#36, #38): two versions read blind, 56% and 49% of the regions right for both readers; the divisions of guides reach about 90% where they could be tested. The owner's test of 2027-01-02: can a visitor of one part honestly say they saw the region, or are there must-sees of another culture outside it. The sixth rule (`culture.py`) uses it with a map of languages: a part of another language stands by itself, the rest stays together; the steadiest and closest to the guides so far, not read yet. Next: real outlines of every region before the next reading. The control countries stay closed (#42).
 2. The remaining common data of #35, as far as that needs them.
 
 The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.
