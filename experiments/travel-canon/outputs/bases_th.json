@@ -1,0 +1,147 @@
+{
+ "small areas": 928,
+ "destinations": 381,
+ "regions": 21,
+ "bases": [
+  "Ko Tao",
+  "Ko Phi Phi",
+  "Karon",
+  "Chaweng",
+  "Ko Lipe",
+  "Chiang Mai",
+  "Pattaya",
+  "Ko Chang",
+  "Hua Hin",
+  "Khao Sok National Park",
+  "Udon Thani",
+  "Sukhothai",
+  "Hat Yai",
+  "Ko Kut",
+  "Nakhon Ratchasima",
+  "Ubon Ratchathani",
+  "Chumphon",
+  "Nan",
+  "Sungai Kolok",
+  "Chiang Saen",
+  "Dan Chang"
+ ],
+ "guides": {
+  "kept together": 0.39,
+  "of": 61,
+  "kept apart": 1.0,
+  "of ": 410
+ },
+ "moved by a quarter": {
+  "apart 2.25": [
+   28,
+   0.42
+  ],
+  "apart 3.75": [
+   17,
+   0.54
+  ],
+  "least 2.25": [
+   21,
+   1.0
+  ],
+  "least 3.75": [
+   20,
+   0.84
+  ],
+  "around 0.75": [
+   19,
+   0.78
+  ],
+  "around 1.25": [
+   22,
+   0.96
+  ]
+ },
+ "by contents": {
+  "regions": 23,
+  "bases": [
+   "Ko Tao",
+   "Ko Phi Phi",
+   "Karon",
+   "Chaweng",
+   "Ko Lipe",
+   "Chiang Mai",
+   "Pattaya",
+   "Ko Chang",
+   "Bangkok/Khao San Road",
+   "Hua Hin",
+   "Ko Chang (Southern Thailand)",
+   "Chiang Rai",
+   "Udon Thani",
+   "Sukhothai",
+   "Pai",
+   "Ko Kut",
+   "Nakhon Ratchasima",
+   "Poipet",
+   "Ubon Ratchathani",
+   "Surat Thani",
+   "Betong",
+   "Khao Yai National Park",
+   "Dan Chang"
+  ],
+  "guides": {
+   "kept together": 0.34,
+   "of": 61,
+   "kept apart": 1.0,
+   "of ": 410
+  },
+  "moved by a quarter": {
+   "trip 30": [
+    26,
+    0.66
+   ],
+   "trip 50": [
+    21,
+    0.62
+   ],
+   "low 0.75": [
+    23,
+    1.0
+   ],
+   "low 1.25": [
+    23,
+    1.0
+   ],
+   "high 4.5": [
+    23,
+    0.94
+   ],
+   "high 7.5": [
+    22,
+    0.99
+   ]
+  }
+ },
+ "official": [
+  77,
+  {
+   "kept together": 0.21,
+   "of": 61,
+   "kept apart": 1.0,
+   "of ": 410
+  }
+ ],
+ "by guides other than Wikivoyage: kept together, apart": {
+  "pairs together, apart": [
+   89,
+   450
+  ],
+  "official": [
+   0.15,
+   0.99
+  ],
+  "bases, 3 h": [
+   0.29,
+   0.99
+  ],
+  "bases by contents": [
+   0.25,
+   0.99
+  ]
+ }
+}

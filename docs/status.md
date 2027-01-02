@@ -4,7 +4,7 @@ Updated: 2027-01-02.
 
 ## Focus
 
-**The search for the way to build the travel canon** ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28)), started on the owner's word of 2027-01-02: [how others do it](research/2027-01-02-how-others-divide-the-world.md) is known: nobody has a repeatable rule for a border inside a country. The [search](../experiments/travel-canon/README.md) goes on with the first methods. A simple first version comes before a complete one. How NomadMania builds its rules is studied; the rules themselves are not taken over (owner).
+**The search for the way to build the travel canon** ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28)), started on the owner's word of 2027-01-02: [how others do it](research/2027-01-02-how-others-divide-the-world.md) is known: nobody has a repeatable rule for a border inside a country. First looks at [the first methods](../experiments/travel-canon/README.md): ERP as written takes famous places apart; lines a program draws itself move with every number; borders that exist, with the level chosen by what there is to do, come closest to the guides. A simple first version comes before a complete one. How NomadMania builds its rules is studied; the rules themselves are not taken over (owner).
 
 **The 2026 edition of the political territory set is released**: [political-territory-set-2026](https://github.com/uncovering-world/travel-regions-extraction/releases/tag/political-territory-set-2026), 2027-01-02, commit 1a31e6b. A build from nothing repeated all 1060 derived files byte for byte. The next edition describes the end of 2027 (D049); how to make it stands in the [README](../README.md).
 
@@ -29,8 +29,8 @@ Updated: 2027-01-02.
 
 ## Next step
 
-1. A simple first version of official divisions (#36) and ERP (#39) on Italy and Thailand, measured by the [yardstick](../experiments/travel-canon/yardstick.md) (#34) that was written before.
-2. The reference divisions of the guides and the common data for the working countries (#35).
+1. Existing borders, level chosen by contents (#36, #38): a measure of contents that does not favour places written about in English, and a rule for named destinations below the level (Everest, Zanzibar). Then the whole [yardstick](../experiments/travel-canon/yardstick.md) on the eight working countries.
+2. The remaining common data of #35, as far as that needs them.
 
 The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.
 

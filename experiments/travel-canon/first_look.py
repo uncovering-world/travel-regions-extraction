@@ -82,6 +82,9 @@ class Land:
         for i, j in zip(a, b):
             if i != j:
                 self.near[int(i)].add(int(j))
+        self.by_land = {i: set(v) for i, v in self.near.items()}
+        for i in range(len(self.rows)):
+            self.by_land.setdefault(i, {i})
         self.join_islands()
 
     def hours(self, i, j):

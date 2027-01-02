@@ -44,6 +44,40 @@ What follows: the variant "bases first" goes on in #39, with real travel times, 
 
 Wikidata was read on 2027-01-02 (`wd_it.csv` sha256 34467c14…, `wd_th.csv` 0016fab5…, `class_kinds.json` f71f76ae…, in the ignored `cache/`).
 
+## Second look, 2027-01-02: bases with real travel times, and borders people already use
+
+Same question, better data. Travel time: the motorized friction surface of the Malaria Atlas Project (2020, minutes per metre, about 1 km). Things to do and places to sleep: the listings in the articles of the English Wikivoyage, dump of 2027-01-01 ([destinations.py](destinations.py)). Nothing here is a verdict on a method: two countries for bases, one source of contents, no reader has looked.
+
+Measured by the pairs of destinations of the guides **other than Wikivoyage**, the same pairs in every row (Italy: Rough Guides, 124 pairs together and 1,829 apart; Thailand: Rough Guides and Lonely Planet, 89 and 450). This is weaker than the yardstick asks for: in Italy it is one guide, not two.
+
+| | Italy: regions | together, apart | Thailand: regions | together, apart |
+|---|---|---|---|---|
+| Official units | 20 | 0.90, 1.00 | 77 | 0.15, 0.99 |
+| Bases 3 hours apart | 12 | 0.69, 0.82 | 21 | 0.29, 0.99 |
+| Bases spaced by contents, 40 days | 37 | 0.48, 0.99 | 23 | 0.25, 0.99 |
+| Wikivoyage's tree, cut at 20 days | 16 | 0.92, 0.95 | 6 | 0.81, 0.88 |
+| Wikivoyage's tree, cut at 40 days | 7 | 0.92, 0.85 | 5 | 0.91, 0.88 |
+
+**Bases** ([bases.py](bases.py), #39)
+
+- One distance does not fit two countries. Three hours swallow Florence, Milan and Naples in Italy, and cut Thailand into 21. A quarter less or more keeps between 39% and 84% of the pairs.
+- Spacing by contents brings Florence, Milan and Naples back, and is no steadier where it decides (62% to 82% for a quarter of the 40 days). In Italy the smallest distance allowed, one hour, decides as much as the contents (63% and 71%).
+- The land is divided by "nearest base". Such a line is nowhere a border that people know, and no better data change that.
+
+**Borders people already use, level chosen by contents** ([tree.py](tree.py), #38; all eight working countries in two seconds)
+
+- The program draws no line. It goes down the tree of regions and stops where the parts no longer hold a trip's worth. The result is close to other guides in Italy, Thailand and Japan (Japan at 40 days: nine regions, every pair as in the guides).
+- **It follows how much has been written, not how much there is.** The United Kingdom has 1,349 destinations in this source, Nepal 71 and Tanzania 54. Nepal and Tanzania stay whole, so Everest and Zanzibar fail; the United Kingdom falls into 46 regions at 20 days, most of them counties. The days must come from something that does not depend on the language of the writers.
+- **It jumps.** Where the number passes a level of the tree, a whole level appears at once: Japan has 9, 17, 37 or 47 regions at 40, 20, 15 and 10 days. Between the jumps 90% or more of the pairs are kept, at them 40% to 60%.
+- It mixes levels: in Italy at 20 days three provinces of Sardinia stand beside "Southern Italy" as a whole.
+- Agreement is partly built in: guides and Wikivoyage both follow the official units in Italy and Japan. Russia cannot be measured this way at all, for lack of an independent guide.
+
+**What follows** (a proposal, to be tried): borders are taken from units that exist and have names; a program only chooses the level. ERP's part is then the measure of "a trip's worth", not the drawing. Next: a measure of contents that does not favour English, a rule for named destinations below the level (Everest, Zanzibar), and the same with official units instead of Wikivoyage's tree (#36). If regions are ever taken from Wikivoyage, its licence (CC BY-SA) has to be looked at first.
+
+The guides' divisions were collected on 2027-01-02: 2,990 rows of destinations with the region each guide puts them in. They stay in the ignored `cache/`, since two of the guides are commercial works. A sample of 12 pages was checked against them: nothing missing. Weak spots: Tanzania has seven shared destinations, Russia only two editions of Wikivoyage.
+
+Inputs in `cache/`, sha256: `destinations.csv` 29858353…, `guide_places.csv` fa176ebc…, `friction_it.tif` 7da368bc…, `friction_th.tif` be9194d0…; the dump `enwikivoyage-20270101-pages-articles.xml.bz2` has sha1 14bf2214….
+
 ## Status
 
-Running. Official divisions and ERP have had a first look; nothing was measured by the yardstick yet.
+Running. Official divisions, ERP and a cut tree have had first looks. No result has been put to the whole yardstick yet.

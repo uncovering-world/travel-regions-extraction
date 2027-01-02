@@ -1,0 +1,152 @@
+{
+ "small areas": 8100,
+ "destinations": 1318,
+ "regions": 12,
+ "bases": [
+  "Rome/Modern Centre",
+  "Venice/San Marco",
+  "Alcamo",
+  "Cuglieri",
+  "Bari",
+  "Turin",
+  "Favignana",
+  "Ragusa",
+  "Ustica",
+  "Lampedusa",
+  "Lamezia Terme",
+  "Malles Venosta"
+ ],
+ "guides": {
+  "kept together": 0.73,
+  "of": 101,
+  "kept apart": 0.84,
+  "of ": 1777
+ },
+ "moved by a quarter": {
+  "apart 2.25": [
+   17,
+   0.39
+  ],
+  "apart 3.75": [
+   10,
+   0.84
+  ],
+  "least 2.25": [
+   12,
+   1.0
+  ],
+  "least 3.75": [
+   11,
+   0.93
+  ],
+  "around 0.75": [
+   11,
+   0.94
+  ],
+  "around 1.25": [
+   12,
+   1.0
+  ]
+ },
+ "by contents": {
+  "regions": 37,
+  "bases": [
+   "Rome/Modern Centre",
+   "Venice/San Marco",
+   "Florence",
+   "Milan/North",
+   "Naples",
+   "Alcamo",
+   "Syracuse (Italy)",
+   "Taormina",
+   "Cuglieri",
+   "Gela",
+   "Golfo Aranci",
+   "Bari",
+   "Turin",
+   "Arco",
+   "Pescara",
+   "Cortina d'Ampezzo",
+   "Genoa",
+   "Rimini",
+   "Grosseto",
+   "Agrigento",
+   "Perugia",
+   "Favignana",
+   "Trieste",
+   "Lecce",
+   "Parma",
+   "Mantua",
+   "Madesimo",
+   "Ustica",
+   "Lampedusa",
+   "Civita di Bagnoregio",
+   "Pietrapertosa",
+   "Cefalù",
+   "Cagliari",
+   "Pian Camuno",
+   "San Fili",
+   "Lucera",
+   "Sperlonga"
+  ],
+  "guides": {
+   "kept together": 0.61,
+   "of": 101,
+   "kept apart": 0.99,
+   "of ": 1777
+  },
+  "moved by a quarter": {
+   "trip 30": [
+    44,
+    0.78
+   ],
+   "trip 50": [
+    32,
+    0.82
+   ],
+   "low 0.75": [
+    44,
+    0.63
+   ],
+   "low 1.25": [
+    35,
+    0.71
+   ],
+   "high 4.5": [
+    37,
+    1.0
+   ],
+   "high 7.5": [
+    37,
+    1.0
+   ]
+  }
+ },
+ "official": [
+  20,
+  {
+   "kept together": 1.0,
+   "of": 101,
+   "kept apart": 1.0,
+   "of ": 1777
+  }
+ ],
+ "by guides other than Wikivoyage: kept together, apart": {
+  "pairs together, apart": [
+   124,
+   1829
+  ],
+  "official": [
+   0.9,
+   1.0
+  ],
+  "bases, 3 h": [
+   0.69,
+   0.82
+  ],
+  "bases by contents": [
+   0.48,
+   0.99
+  ]
+ }
+}

@@ -1,0 +1,1071 @@
+{
+ "IT": {
+  "destinations": 715,
+  "days": 1215,
+  "pairs together, apart": [
+   124,
+   1829
+  ],
+  "10 days": {
+   "regions": 37,
+   "kept together, apart": [
+    0.7,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     37,
+     1.0
+    ],
+    "least 12.5": [
+     30,
+     0.89
+    ],
+    "share 0.6": [
+     37,
+     1.0
+    ],
+    "share 1": [
+     1,
+     0.04
+    ]
+   },
+   "names": [
+    "Abruzzo",
+    "Agrigento (province)",
+    "Apulia",
+    "Avellino (province)",
+    "Basilicata",
+    "Belluno (province)",
+    "Calabria",
+    "Caltanissetta (province)",
+    "Catania (province)",
+    "Emilia-Romagna",
+    "Friuli-Venezia Giulia",
+    "Grande Milano",
+    "Lake Como",
+    "Liguria",
+    "Lombardian Alps and Prealps",
+    "Marche",
+    "Messina (province)",
+    "Metropolitan Naples",
+    "Metropolitan Rome",
+    "Metropolitan Venice",
+    "Nuoro (province)",
+    "Oristano (province)",
+    "Palermo (province)",
+    "Piedmont",
+    "Ragusa (province)",
+    "Salerno (province)",
+    "Sassari (province)",
+    "South Tyrol",
+    "Southern Lombardy",
+    "Syracuse (province)",
+    "Trapani (province)",
+    "Trentino",
+    "Tuscany",
+    "Umbria",
+    "Varese (province)",
+    "Verona (province)",
+    "Viterbo (province)"
+   ]
+  },
+  "20 days": {
+   "regions": 16,
+   "kept together, apart": [
+    0.92,
+    0.95
+   ],
+   "moved": {
+    "least 15": [
+     25,
+     0.61
+    ],
+    "least 25": [
+     16,
+     1.0
+    ],
+    "share 0.6": [
+     22,
+     0.64
+    ],
+    "share 1": [
+     1,
+     0.09
+    ]
+   },
+   "names": [
+    "Abruzzo",
+    "Emilia-Romagna",
+    "Lazio",
+    "Liguria",
+    "Lombardy",
+    "Marche",
+    "Nuoro (province)",
+    "Oristano (province)",
+    "Piedmont",
+    "Sassari (province)",
+    "Sicily",
+    "Southern Italy",
+    "Trentino-Alto Adige",
+    "Tuscany",
+    "Umbria",
+    "Veneto"
+   ]
+  },
+  "40 days": {
+   "regions": 7,
+   "kept together, apart": [
+    0.92,
+    0.85
+   ],
+   "moved": {
+    "least 30": [
+     9,
+     0.93
+    ],
+    "least 50": [
+     6,
+     0.9
+    ],
+    "share 0.6": [
+     10,
+     0.66
+    ],
+    "share 1": [
+     1,
+     0.17
+    ]
+   },
+   "names": [
+    "Central Italy",
+    "Lombardy",
+    "Northeast Italy",
+    "Piedmont",
+    "Sardinia",
+    "Sicily",
+    "Southern Italy"
+   ]
+  }
+ },
+ "TH": {
+  "destinations": 255,
+  "days": 537,
+  "pairs together, apart": [
+   89,
+   450
+  ],
+  "10 days": {
+   "regions": 16,
+   "kept together, apart": [
+    0.29,
+    0.98
+   ],
+   "moved": {
+    "least 7.5": [
+     17,
+     0.96
+    ],
+    "least 12.5": [
+     13,
+     0.93
+    ],
+    "share 0.6": [
+     16,
+     1.0
+    ],
+    "share 1": [
+     11,
+     0.42
+    ]
+   },
+   "names": [
+    "Central Gulf Coast",
+    "Central Isaan",
+    "Central Thailand",
+    "Chiang Mai Province",
+    "Chiang Rai Province",
+    "Eastern Gulf Coast",
+    "Krabi Province",
+    "Lower Northern Thailand",
+    "Mae Hong Son Province",
+    "Northern Andaman Coast",
+    "Northern Isaan",
+    "Northern River Valleys",
+    "Phuket",
+    "Southern Gulf Coast",
+    "Southern Isaan",
+    "Trat Province"
+   ]
+  },
+  "20 days": {
+   "regions": 6,
+   "kept together, apart": [
+    0.81,
+    0.88
+   ],
+   "moved": {
+    "least 15": [
+     13,
+     0.4
+    ],
+    "least 25": [
+     5,
+     0.97
+    ],
+    "share 0.6": [
+     9,
+     0.5
+    ],
+    "share 1": [
+     5,
+     0.97
+    ]
+   },
+   "names": [
+    "Central Thailand",
+    "Eastern Thailand",
+    "Northern Isaan",
+    "Northern Thailand",
+    "Southern Isaan",
+    "Southern Thailand"
+   ]
+  },
+  "40 days": {
+   "regions": 5,
+   "kept together, apart": [
+    0.91,
+    0.88
+   ],
+   "moved": {
+    "least 30": [
+     5,
+     1.0
+    ],
+    "least 50": [
+     5,
+     1.0
+    ],
+    "share 0.6": [
+     6,
+     0.94
+    ],
+    "share 1": [
+     5,
+     1.0
+    ]
+   },
+   "names": [
+    "Central Thailand",
+    "Eastern Thailand",
+    "Isaan",
+    "Northern Thailand",
+    "Southern Thailand"
+   ]
+  }
+ },
+ "JP": {
+  "destinations": 723,
+  "days": 1188,
+  "pairs together, apart": [
+   1308,
+   9271
+  ],
+  "10 days": {
+   "regions": 47,
+   "kept together, apart": [
+    0.16,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     48,
+     0.99
+    ],
+    "least 12.5": [
+     44,
+     0.94
+    ],
+    "share 0.6": [
+     48,
+     0.98
+    ],
+    "share 1": [
+     1,
+     0.03
+    ]
+   },
+   "names": [
+    "Aichi",
+    "Akita (prefecture)",
+    "Aomori (prefecture)",
+    "Central Hokkaido",
+    "Chiba (prefecture)",
+    "Eastern Hokkaido",
+    "Ehime",
+    "Fukui (prefecture)",
+    "Fukuoka (prefecture)",
+    "Fukushima (prefecture)",
+    "Gifu (prefecture)",
+    "Gunma",
+    "Hiroshima (prefecture)",
+    "Hyogo",
+    "Ishikawa",
+    "Iwate",
+    "Kagawa",
+    "Kagoshima (prefecture)",
+    "Kanagawa",
+    "Kochi (prefecture)",
+    "Kumamoto (prefecture)",
+    "Kyoto (prefecture)",
+    "Mie",
+    "Miyagi",
+    "Miyazaki (prefecture)",
+    "Nagano (prefecture)",
+    "Nagasaki (prefecture)",
+    "Nara (prefecture)",
+    "Niigata (prefecture)",
+    "Northern Hokkaido",
+    "Oita (prefecture)",
+    "Okayama (prefecture)",
+    "Okinawa",
+    "Osaka (prefecture)",
+    "Saga (prefecture)",
+    "Saitama (prefecture)",
+    "Shiga",
+    "Shimane",
+    "Shizuoka (prefecture)",
+    "Tochigi (prefecture)",
+    "Tokushima (prefecture)",
+    "Tokyo (prefecture)",
+    "Tottori (prefecture)",
+    "Wakayama (prefecture)",
+    "Yamagata (prefecture)",
+    "Yamaguchi (prefecture)",
+    "Yamanashi (prefecture)"
+   ]
+  },
+  "20 days": {
+   "regions": 17,
+   "kept together, apart": [
+    0.82,
+    1.0
+   ],
+   "moved": {
+    "least 15": [
+     37,
+     0.43
+    ],
+    "least 25": [
+     9,
+     0.71
+    ],
+    "share 0.6": [
+     23,
+     0.64
+    ],
+    "share 1": [
+     1,
+     0.09
+    ]
+   },
+   "names": [
+    "Central Hokkaido",
+    "Chiba (prefecture)",
+    "Chubu",
+    "Eastern Hokkaido",
+    "Gunma",
+    "Hiroshima (prefecture)",
+    "Kanagawa",
+    "Kansai",
+    "Kyushu",
+    "Northern Hokkaido",
+    "Okayama (prefecture)",
+    "Okinawa",
+    "Shikoku",
+    "Shimane",
+    "Tohoku",
+    "Tokyo (prefecture)",
+    "Yamaguchi (prefecture)"
+   ]
+  },
+  "40 days": {
+   "regions": 9,
+   "kept together, apart": [
+    1.0,
+    1.0
+   ],
+   "moved": {
+    "least 30": [
+     9,
+     1.0
+    ],
+    "least 50": [
+     8,
+     0.94
+    ],
+    "share 0.6": [
+     9,
+     1.0
+    ],
+    "share 1": [
+     1,
+     0.13
+    ]
+   },
+   "names": [
+    "Chubu",
+    "Chugoku",
+    "Hokkaido",
+    "Kansai",
+    "Kanto",
+    "Kyushu",
+    "Okinawa",
+    "Shikoku",
+    "Tohoku"
+   ]
+  }
+ },
+ "NP": {
+  "destinations": 71,
+  "days": 67,
+  "pairs together, apart": [
+   53,
+   208
+  ],
+  "10 days": {
+   "regions": 1,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 7.5": [
+     1,
+     1.0
+    ],
+    "least 12.5": [
+     1,
+     1.0
+    ],
+    "share 0.6": [
+     2,
+     0.51
+    ],
+    "share 1": [
+     1,
+     1.0
+    ]
+   },
+   "names": [
+    "Nepal"
+   ]
+  },
+  "20 days": {
+   "regions": 1,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 15": [
+     1,
+     1.0
+    ],
+    "least 25": [
+     1,
+     1.0
+    ],
+    "share 0.6": [
+     2,
+     0.51
+    ],
+    "share 1": [
+     1,
+     1.0
+    ]
+   },
+   "names": [
+    "Nepal"
+   ]
+  },
+  "40 days": {
+   "regions": 1,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 30": [
+     1,
+     1.0
+    ],
+    "least 50": [
+     1,
+     1.0
+    ],
+    "share 0.6": [
+     1,
+     1.0
+    ],
+    "share 1": [
+     1,
+     1.0
+    ]
+   },
+   "names": [
+    "Nepal"
+   ]
+  }
+ },
+ "TZ": {
+  "destinations": 54,
+  "days": 46,
+  "pairs together, apart": [
+   3,
+   3
+  ],
+  "10 days": {
+   "regions": 1,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 7.5": [
+     1,
+     1.0
+    ],
+    "least 12.5": [
+     1,
+     1.0
+    ],
+    "share 0.6": [
+     1,
+     1.0
+    ],
+    "share 1": [
+     1,
+     1.0
+    ]
+   },
+   "names": [
+    "Tanzania"
+   ]
+  },
+  "20 days": {
+   "regions": 1,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 15": [
+     1,
+     1.0
+    ],
+    "least 25": [
+     1,
+     1.0
+    ],
+    "share 0.6": [
+     1,
+     1.0
+    ],
+    "share 1": [
+     1,
+     1.0
+    ]
+   },
+   "names": [
+    "Tanzania"
+   ]
+  },
+  "40 days": {
+   "regions": 1,
+   "kept together, apart": [
+    1.0,
+    0.0
+   ],
+   "moved": {
+    "least 30": [
+     1,
+     1.0
+    ],
+    "least 50": [
+     1,
+     1.0
+    ],
+    "share 0.6": [
+     1,
+     1.0
+    ],
+    "share 1": [
+     1,
+     1.0
+    ]
+   },
+   "names": [
+    "Tanzania"
+   ]
+  }
+ },
+ "RU": {
+  "destinations": 321,
+  "days": 551,
+  "pairs together, apart": [
+   0,
+   0
+  ],
+  "10 days": {
+   "regions": 9,
+   "kept together, apart": [
+    null,
+    null
+   ],
+   "moved": {
+    "least 7.5": [
+     17,
+     0.6
+    ],
+    "least 12.5": [
+     9,
+     1.0
+    ],
+    "share 0.6": [
+     15,
+     0.59
+    ],
+    "share 1": [
+     1,
+     0.14
+    ]
+   },
+   "names": [
+    "Eastern Siberia",
+    "Moscow Oblast",
+    "Northwestern Russia",
+    "Russian Far East",
+    "Southern Russia",
+    "Urals",
+    "Vladimir Oblast",
+    "Volga Region",
+    "Western Siberia"
+   ]
+  },
+  "20 days": {
+   "regions": 8,
+   "kept together, apart": [
+    null,
+    null
+   ],
+   "moved": {
+    "least 15": [
+     9,
+     0.93
+    ],
+    "least 25": [
+     7,
+     0.92
+    ],
+    "share 0.6": [
+     8,
+     1.0
+    ],
+    "share 1": [
+     1,
+     0.15
+    ]
+   },
+   "names": [
+    "Moscow Oblast",
+    "Northwestern Russia",
+    "Russian Far East",
+    "Siberia",
+    "Southern Russia",
+    "Urals",
+    "Vladimir Oblast",
+    "Volga Region"
+   ]
+  },
+  "40 days": {
+   "regions": 6,
+   "kept together, apart": [
+    null,
+    null
+   ],
+   "moved": {
+    "least 30": [
+     7,
+     0.95
+    ],
+    "least 50": [
+     5,
+     0.83
+    ],
+    "share 0.6": [
+     6,
+     1.0
+    ],
+    "share 1": [
+     1,
+     0.17
+    ]
+   },
+   "names": [
+    "Central Russia",
+    "Northwestern Russia",
+    "Russian Far East",
+    "Siberia",
+    "Southern Russia",
+    "Volga Region"
+   ]
+  }
+ },
+ "GB": {
+  "destinations": 1349,
+  "days": 2493,
+  "pairs together, apart": [
+   67,
+   842
+  ],
+  "10 days": {
+   "regions": 72,
+   "kept together, apart": [
+    0.49,
+    0.99
+   ],
+   "moved": {
+    "least 7.5": [
+     77,
+     0.94
+    ],
+    "least 12.5": [
+     63,
+     0.81
+    ],
+    "share 0.6": [
+     75,
+     0.93
+    ],
+    "share 1": [
+     1,
+     0.02
+    ]
+   },
+   "names": [
+    "Anglesey",
+    "Argyll and Bute",
+    "Ayrshire",
+    "Bedfordshire",
+    "Berkshire",
+    "Buckinghamshire",
+    "Cambridgeshire",
+    "Carmarthenshire",
+    "Ceredigion",
+    "Cheshire",
+    "Clwyd",
+    "Clydeside",
+    "Conwy (county borough)",
+    "County Durham",
+    "Cumbria",
+    "Dartmoor",
+    "Derbyshire",
+    "Dorset",
+    "Dumfries and Galloway",
+    "East Devon",
+    "East Sussex",
+    "East Yorkshire",
+    "English Riviera and South Devon",
+    "Essex (England)",
+    "Glamorgan",
+    "Gloucestershire",
+    "Greater Manchester",
+    "Gwynedd",
+    "Hampshire",
+    "Hertfordshire",
+    "Inner Hebrides",
+    "Isle of Wight",
+    "Kent",
+    "Lancashire",
+    "Leicestershire",
+    "Lincolnshire",
+    "Merseyside",
+    "Monmouthshire",
+    "Norfolk (England)",
+    "North Cornwall",
+    "North Devon",
+    "North East Scotland",
+    "North Yorkshire",
+    "Northamptonshire",
+    "Northern Ireland",
+    "Northumberland",
+    "Nottinghamshire",
+    "Orkney Islands",
+    "Outer Hebrides",
+    "Oxfordshire",
+    "Pembrokeshire",
+    "Powys",
+    "Ross and Cromarty",
+    "Scottish Borders",
+    "Shetland Islands",
+    "Shropshire",
+    "Somerset (England)",
+    "South Cornwall",
+    "South Yorkshire",
+    "Staffordshire",
+    "Suffolk",
+    "Surrey",
+    "The Great Glen and Strathspey",
+    "The Lothians",
+    "Tyne and Wear",
+    "Warwickshire",
+    "West Cornwall",
+    "West Midlands (county)",
+    "West Sussex",
+    "West Yorkshire",
+    "Wiltshire",
+    "Worcestershire"
+   ]
+  },
+  "20 days": {
+   "regions": 46,
+   "kept together, apart": [
+    0.67,
+    0.97
+   ],
+   "moved": {
+    "least 15": [
+     54,
+     0.81
+    ],
+    "least 25": [
+     45,
+     0.99
+    ],
+    "share 0.6": [
+     48,
+     0.92
+    ],
+    "share 1": [
+     1,
+     0.03
+    ]
+   },
+   "names": [
+    "Berkshire",
+    "Buckinghamshire",
+    "Cambridgeshire",
+    "Carmarthenshire",
+    "Cheshire",
+    "Clydeside",
+    "Cumbria",
+    "Devon",
+    "Dorset",
+    "East Midlands",
+    "East Sussex",
+    "Essex (England)",
+    "Glamorgan",
+    "Gloucestershire",
+    "Greater Manchester",
+    "Hampshire",
+    "Hebrides",
+    "Hertfordshire",
+    "Kent",
+    "Lancashire",
+    "Merseyside",
+    "Mid Wales",
+    "Norfolk (England)",
+    "North Cornwall",
+    "North East England",
+    "North East Scotland",
+    "North Wales",
+    "North Yorkshire",
+    "Northern Ireland",
+    "Oxfordshire",
+    "Pembrokeshire",
+    "Scottish Highlands",
+    "Shropshire",
+    "Somerset (England)",
+    "South West (Scotland)",
+    "South Yorkshire",
+    "Staffordshire",
+    "Suffolk",
+    "Surrey",
+    "The Lothians",
+    "West Cornwall",
+    "West Midlands (county)",
+    "West Sussex",
+    "West Yorkshire",
+    "Wiltshire",
+    "Worcestershire"
+   ]
+  },
+  "40 days": {
+   "regions": 15,
+   "kept together, apart": [
+    0.94,
+    0.69
+   ],
+   "moved": {
+    "least 30": [
+     31,
+     0.5
+    ],
+    "least 50": [
+     13,
+     0.87
+    ],
+    "share 0.6": [
+     21,
+     0.63
+    ],
+    "share 1": [
+     1,
+     0.1
+    ]
+   },
+   "names": [
+    "East Midlands",
+    "Essex (England)",
+    "Hertfordshire",
+    "Norfolk (England)",
+    "North East England",
+    "North Wales",
+    "North West England",
+    "Northern Ireland",
+    "Scotland",
+    "South East England",
+    "South Wales",
+    "Suffolk",
+    "West Country",
+    "West Midlands (region)",
+    "Yorkshire"
+   ]
+  }
+ },
+ "ID": {
+  "destinations": 415,
+  "days": 643,
+  "pairs together, apart": [
+   73,
+   335
+  ],
+  "10 days": {
+   "regions": 19,
+   "kept together, apart": [
+    0.38,
+    1.0
+   ],
+   "moved": {
+    "least 7.5": [
+     30,
+     0.43
+    ],
+    "least 12.5": [
+     10,
+     0.83
+    ],
+    "share 0.6": [
+     25,
+     0.48
+    ],
+    "share 1": [
+     8,
+     0.46
+    ]
+   },
+   "names": [
+    "Banyumas",
+    "Central Bali",
+    "East Bali",
+    "East Java",
+    "Jepara-Rembang",
+    "Kalimantan",
+    "Kedu",
+    "Maluku",
+    "Nusa Tenggara",
+    "Papua",
+    "Pekalongan",
+    "Semarang Metropolitan Area",
+    "South Bali",
+    "Southeastern Islands",
+    "Sulawesi",
+    "Sumatra",
+    "Surakarta",
+    "Western Java",
+    "Yogyakarta Special Region"
+   ]
+  },
+  "20 days": {
+   "regions": 10,
+   "kept together, apart": [
+    0.64,
+    1.0
+   ],
+   "moved": {
+    "least 15": [
+     10,
+     1.0
+    ],
+    "least 25": [
+     9,
+     0.98
+    ],
+    "share 0.6": [
+     11,
+     0.9
+    ],
+    "share 1": [
+     8,
+     0.55
+    ]
+   },
+   "names": [
+    "Bali",
+    "Central Java",
+    "East Java",
+    "Kalimantan",
+    "Maluku",
+    "Nusa Tenggara",
+    "Papua",
+    "Sulawesi",
+    "Sumatra",
+    "Western Java"
+   ]
+  },
+  "40 days": {
+   "regions": 6,
+   "kept together, apart": [
+    0.64,
+    0.92
+   ],
+   "moved": {
+    "least 30": [
+     6,
+     1.0
+    ],
+    "least 50": [
+     6,
+     1.0
+    ],
+    "share 0.6": [
+     6,
+     1.0
+    ],
+    "share 1": [
+     1,
+     0.18
+    ]
+   },
+   "names": [
+    "Bali",
+    "Central Java",
+    "East Java",
+    "Nusa Tenggara",
+    "Sumatra",
+    "Western Java"
+   ]
+  }
+ }
+}
