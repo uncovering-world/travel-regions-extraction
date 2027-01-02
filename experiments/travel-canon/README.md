@@ -263,7 +263,7 @@ The rule ([culture.py](culture.py), numbers in [outputs/culture.json](outputs/cu
 | Tanzania | 5 | 1.00, 1.00 | 7 of 10 | other 0.375: 31% |
 | Russia | 57 | no independent guide | 9 of 10 | cap 187.5: 64% |
 | United Kingdom | 20 | 0.81, 0.95 | 10 of 10 | floor 2.25: 98% |
-| Indonesia | 17 | 0.96, 1.00 | 10 of 10 | other 0.225: 99% |
+| Indonesia | 16 | 0.96, 1.00 | 10 of 10 | floor 2.25: 99% |
 
 - **The steadiest so far**: 73 of 80 moves keep 90%. The closest to the guides in Italy, Japan and Indonesia.
 - Every named case comes out, Zanzibar by the water and its name.
@@ -271,6 +271,7 @@ The rule ([culture.py](culture.py), numbers in [outputs/culture.json](outputs/cu
 - **Not read by anybody yet.** Regions that readers refused before are back or still there: the West Country, Chubu, South East England, Wales, the Volga. By the owner's test some of them may be right, since language shows no other culture in them; the readers were asked another question.
 - Weak: the 150 days cut Lazio into scraps because Rome is rich; the Malay south of Thailand stays with Phuket (0.23), since Wikivoyage's part there is mixed; mainland Tanzania keeps a remainder called "Tanzania"; language does not see religion, dialect or history (Venice and Verona, Wales and England are alike to it).
 - Five numbers, chosen with these countries in view.
+- Mended the same evening: four Malay and Javanese languages of the map have no code and counted as related to nothing, their own family included; they now have the code of the family or language they belong to (`CODE` in culture.py). The table is after the mending; only Indonesia changed.
 
 **Next**: real outlines of the regions, then readers with the owner's question: has somebody who saw the best of one part missed must-sees of another culture in the rest?
 
@@ -291,6 +292,8 @@ The owner asked whether ERP is being tuned here. It is not. The first two looks 
 | many passes and the stability of borders | no |
 
 So "ERP as written takes famous places apart" stands, since that is its upper limit of days. "The program draws lines nobody knows" was seen without culture, hubs and ferries, and is not shown for the whole method. The specification itself says that at the Thai-Malay border religion matters more than language; that is where the sixth rule fails.
+
+The program is written: [erp.py](erp.py), which says at its top where it departs from the text and why, and [osm_points.py](osm_points.py), which reads the data. It runs to the end without the data of OpenStreetMap; that run says nothing yet, since religion, vibe, hubs and ferries are empty in it, and its numbers are not kept.
 
 **Plan**
 
