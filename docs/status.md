@@ -4,7 +4,7 @@ Updated: 2027-01-02.
 
 ## Focus
 
-**The search for the way to build the travel canon** ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28)), started on the owner's word of 2027-01-02: first how others do it ([#33](https://github.com/uncovering-world/travel-regions-extraction/issues/33), in work), then the yardstick (#34) and the common data (#35), then the methods, among them ERP (#39). A simple first version comes before a complete one. How NomadMania builds its rules is studied; the rules themselves are not taken over (owner).
+**The search for the way to build the travel canon** ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28)), started on the owner's word of 2027-01-02: [how others do it](research/2027-01-02-how-others-divide-the-world.md) is known: nobody has a repeatable rule for a border inside a country. The [search](../experiments/travel-canon/README.md) goes on with the first methods. A simple first version comes before a complete one. How NomadMania builds its rules is studied; the rules themselves are not taken over (owner).
 
 **The 2026 edition of the political territory set is released**: [political-territory-set-2026](https://github.com/uncovering-world/travel-regions-extraction/releases/tag/political-territory-set-2026), 2027-01-02, commit 1a31e6b. A build from nothing repeated all 1060 derived files byte for byte. The next edition describes the end of 2027 (D049); how to make it stands in the [README](../README.md).
 
@@ -29,17 +29,12 @@ Updated: 2027-01-02.
 
 ## Next step
 
-1. The survey of #33: three threads (clubs and trackers, official bodies and guidebooks, research and data) into one report in `docs/research/`.
-2. The yardstick of #34; its product questions go to the owner one at a time.
+1. A simple first version of official divisions (#36) and ERP (#39) on Italy and Thailand, measured by the [yardstick](../experiments/travel-canon/yardstick.md) (#34) that was written before.
+2. The reference divisions of the guides and the common data for the working countries (#35).
 
 The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.
 
-After the release, asked for by the session of the requirements (2027-01-02):
-
-- rows of `control.csv` for the three leased lands (D105);
-- the description of milestone 1: add "How priority is set" as in TYR's milestone 10; its order begins with the closed #46 and names the closed #27;
-- [#47](https://github.com/uncovering-world/travel-regions-extraction/issues/47): named parts of a region where the source has them (TYR's ADR-0358), and a mark on a region that an empty disputed land was joined to (ADR-0356);
-- #28, #32, #34: "a region never leaves its political territory" now has the exception of ADR-0356; #34 still calls Zanzibar a territory, which ended with D101; #38 may refer to H1 to H8 in TYR's #786.
+After the release, small: rows of `control.csv` for the three leased lands (D105), for the next build. The package of the travel canon ([#47](https://github.com/uncovering-world/travel-regions-extraction/issues/47)) waits for the decision track-your-regions#3402.
 
 For the next edition:
 
