@@ -22,15 +22,14 @@ The first release of the political territory set (Stage 1; names: R068) for Trac
 
 ## Waiting for the owner
 
-- **The word that the package is released** (D094). The owner answered the eight questions for a person from outside on 2027-01-02: no answer of the edition was found wrong, two quiet claims were missed ([what it shows](../experiments/from-nothing/README.md#a-person-reads-the-rules-2027-01-02)). D094 does not ask for another person; the agent proposes to release without one and to say in the release notes that nobody from outside has checked the set.
-- The consumer's page of requirements says that only an act in force ends a claim; D112 adds the word of the claimant's own government. The session that keeps that page asks the owner.
+- Nothing for the release: the owner said yes on 2027-01-02, on the condition that the build from nothing gives the same package, and without a check by somebody from outside ([what the owner's own reading showed](../experiments/from-nothing/README.md#a-person-reads-the-rules-2027-01-02)).
 - A set for a past year. The owner asked on 2027-01-01 whether the world of about 2020 could be made, so that people who were in Nagorno-Karabakh can mark it. First look: `process/2-lists.py --day 2020-09-01` finds it in four lists, and Natural Earth 4.1.0 has its outline; the pages speak of "the day of the edition" everywhere. Not tried: who said what by that day (steps 3 and 6), the base map and the ISO list of that time. The end of 2019 would do for the owner. To be settled: how the consumer shows two years side by side. Not now: the release of 2026 comes first (owner, 2027-01-01).
 - When the search for the travel canon's method starts ([#28](https://github.com/uncovering-world/travel-regions-extraction/issues/28), #33–#45); it does not need the release to be tagged.
 - Open questions: Q013, Q015, Q016, Q018, Q019, Q020; Q024 items 1–6 belong to [#44](https://github.com/uncovering-world/travel-regions-extraction/issues/44).
 
 ## Next step
 
-1. The word of the owner; `make from-scratch` once more in a fresh clone (three hours of one core; the agent does it); then `status` `release` in the manifest, a tag, and a message to the sessions of the consumer.
+1. `tools/release.py`: `clean` (running since 2027-01-02), then `mark 2026`, `pack`, `publish` ([step 13](release-process.md#13-release)); then a message to the sessions of the consumer, which measures the places near borders once on the released build.
 2. Release notes: both readers and the makers are models of one maker, both sides read the same encyclopaedia, agreement is not correctness.
 
 For the next edition:
