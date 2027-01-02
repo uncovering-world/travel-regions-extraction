@@ -29,7 +29,7 @@ Updated: 2027-01-02.
 
 ## Next step
 
-1. Existing borders, level chosen by the typical part (#36, #38): all named cases of the eight working countries come out. Two readers who do not know the method mark every region; then the rules are mended and fixed, and the control countries are opened (#42). Open: steadiness where a country stands close to a jump.
+1. Existing borders, level chosen by the typical part (#36, #38): all named cases of the eight working countries come out, but two blind readers find only 83 of 148 regions right. Too large blocks and official scraps: to be tried, whether page views tell which level people speak of. Then names of joined parts and real outlines. The control countries stay closed (#42).
 2. The remaining common data of #35, as far as that needs them.
 
 The session «Регионы» of Track Your Regions measures the places near borders on the released edition ([track-your-regions#3387](https://github.com/uncovering-world/track-your-regions/issues/3387)) and is the partner for everything about both sets.

@@ -138,6 +138,33 @@ The third look lost names (Calabria in "Apulia") and Zanzibar, and made regions 
 
 `cache/points.csv`: Wikidata, 2027-01-02, sha256 66de2570…; `cache/sights.csv` now has a column for built or natural, sha256 731af4f9….
 
+## Two readers, 2027-01-02
+
+Two readers (Sonnet, medium effort) marked every region of the fourth look by a picture and a list, without knowing the method: [reader1.csv](outputs/readings/reader1.csv), [reader2.csv](outputs/readings/reader2.csv). Both are the same model and opened no web page, so their agreement is not two independent witnesses, and nothing they say is a source for a fact.
+
+| | Regions | Both right | Both wrong | Otherwise |
+|---|---|---|---|---|
+| Thailand | 5 | 3 | 0 | 2 |
+| Japan | 9 | 6 | 1 | 2 |
+| United Kingdom | 30 | 18 | 7 | 5 |
+| Italy | 33 | 20 | 11 | 2 |
+| Russia | 47 | 26 | 8 | 13 |
+| Indonesia | 15 | 8 | 1 | 6 |
+| Nepal | 7 | 2 | 4 | 1 |
+| Tanzania | 2 | 0 | 2 | 0 |
+| *Italy from random towns* | 20 | 0 | 20 | 0 |
+
+83 of 148 regions are right for both, 56%. The pass mark is nine of ten: **the method does not pass**. The bad division was refused whole, so the readers did read.
+
+What is wrong, by cause:
+
+- **Too large**: Chubu, South East England, the West Country, Central Russia, the Volga, Western Siberia, mainland Tanzania. Statistical or official blocks whose parts people name. Days do not tell them from good large regions: Tuscany has 68 and Kansai 76, the West Country 76 and Chubu 81.
+- **Official scraps**: Italian provinces (Frosinone, Padua, Vicenza, Varese) that nobody names as the aim of a trip.
+- **Names of remainders**: "Inner Hebrides" without Mull and Skye, "Nusa Tenggara" without Lombok and Flores, "Metropolitan Naples" with Molise, "Leningrad Oblast" for Saint Petersburg. A joined part must leave its name in the region's.
+- **The rough map**: Zanzibar with a strip of the mainland, pieces of Viterbo and of the Middle Hills. The nearest destination is not a border; the real small areas of each region are needed.
+
+**Next**: the first two have one cause. The tree does not know which of its levels people speak of. To be tried: how often travellers look a region up, against how often they look up its parts (page views of Wikivoyage in all languages). Popularity may decide a level (yardstick, second question); the named cases stay as they are.
+
 ## Status
 
-Running. The cut tree by its typical part leads and goes to the readers; the control countries are closed.
+Running. The cut tree by its typical part leads and does not pass; the control countries are closed.
